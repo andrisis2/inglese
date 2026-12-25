@@ -1,0 +1,755 @@
+# Settimana 20 | Cultura e opinioni
+
+## Giorno 134 | Cinema e serie TV
+obiettivo: Parlare di film e di serie TV.
+breve: `What's it about?` = Di che cosa parla?
+breve: `It's about…` = Parla di…
+breve: `It's set in…` = È ambientato a…
+breve: `It's worth seeing.` = Vale la pena vederlo.
+extra: Racconta in inglese l'ultimo film che hai visto.
+
+### Lezione
+#### Domande su un film
+| Domanda | Risposta |
+|---|---|
+| `What kind of film is it?` | `It's a comedy.` |
+| `What's it about?` | `It's about a family.` |
+| `Who's in it?` | `Two famous actors.` |
+| `Where's it set?` | `It's set in Rome.` |
+| `Is it any good?` | `Yes, it's great.` |
+
+---
+#### I generi
+`comedy` commedia · `thriller` · `horror film` film dell'orrore
+
+`cartoon` cartone animato · `documentary` documentario
+
+---
+#### La trama si racconta al presente
+`A man loses his memory and goes to Paris.`
+
+---
+#### Dare un giudizio
+`It's worth seeing.` · `It's a bit slow.` · `The ending is a surprise.`
+
+### Parole
+series = serie [n; plurale series] | I'm watching a new series. = Sto guardando una serie nuova.
+episode = episodio, puntata [n] | I watched two episodes last night. = Ieri sera ho guardato due puntate.
+director = regista [n] | Who's the director? = Chi è il regista?
+actress = attrice [n] | She's a great actress. = È un'attrice bravissima.
+scene = scena [n] | The last scene is very sad. = L'ultima scena è molto triste.
+plot = trama [n] | The plot is very simple. = La trama è molto semplice.
+ending = finale [n] | I didn't like the ending. = Il finale non mi è piaciuto.
+audience = pubblico (al cinema, a teatro) [n] | The audience loved it. = Al pubblico è piaciuto moltissimo.
+subtitles = sottotitoli [n; plurale] | I watch films with English subtitles. = Guardo i film con i sottotitoli in inglese.
+comedy = commedia [n] | It's a very good comedy. = È una commedia molto bella.
+thriller = thriller, giallo [n] | I love a good thriller. = Mi piace un bel thriller.
+horror film = film dell'orrore [n] | I never watch horror films. = Non guardo mai film dell'orrore.
+cartoon = cartone animato [n] | The children are watching a cartoon. = I bambini guardano un cartone.
+documentary = documentario [n] | There's a documentary about bees. = C'è un documentario sulle api.
+trailer = trailer [n] | Have you seen the trailer? = Hai visto il trailer?
+main = principale [agg] | Who plays the main part? = Chi interpreta la parte principale?
+be about = parlare di (libro, film) [v; was, been] | What's it about? = Di che cosa parla?
+be set in = essere ambientato a, in [v; was, been] | It's set in London. = È ambientato a Londra.
+be worth = valere la pena [v; was, been] | It's worth seeing. = Vale la pena vederlo.
+simple = semplice [agg] | It's a simple idea. = È un'idea semplice.
+
+### Dialogo | What shall we watch? | Che cosa guardiamo?
+Mia: Shall we watch something tonight? = Stasera guardiamo qualcosa?
+Jack: OK. There's a new series on TV. = Va bene. C'è una nuova serie in TV.
+Mia: What's it about? = Di che cosa parla?
+Jack: It's about a family with a small hotel in Scotland. = Di una famiglia con un piccolo albergo in Scozia.
+Mia: Is it a comedy? = È una commedia?
+Jack: No, it's a thriller. Somebody dies in the first episode. = No, è un thriller. Nella prima puntata muore qualcuno.
+Mia: I watched a thriller last week and I couldn't sleep. = La settimana scorsa ho visto un thriller e non sono riuscita a dormire.
+Jack: There's also a documentary about bees. = C'è anche un documentario sulle api.
+Mia: Perfect. Bees are much nicer. = Perfetto. Le api sono molto più simpatiche.
+Jack: Not when they're angry! = Non quando sono arrabbiate!
+
+### Domande
+? Di che cosa parla la serie? {di una famiglia con un albergo in Scozia | di un ragazzo a Londra | delle api}
+? Che cosa succede nella prima puntata? {muore qualcuno | si perde un bambino | c'è una festa}
+? Perché Mia non vuole un thriller? {dopo l'ultimo non è riuscita a dormire | non le piacciono gli attori | è troppo lungo}
+
+### Frasi
+What's your favourite series? = Qual è la tua serie preferita?
+It's a film about a young doctor. = È un film su un giovane medico.
+The story is set in London in the eighties. = La storia è ambientata a Londra negli anni Ottanta.
+Who plays the main part? = Chi interpreta il ruolo principale?
+Have you seen the last episode? = Hai visto l'ultima puntata?
+I didn't understand the ending. = Non ho capito il finale.
+
+### Esercizi
+? What's the film ___? {about | on | for} = Di che cosa parla il film?
+? The story is ___ in Rome. {set | put | sit} = La storia è ambientata a Roma.
+? I love this series. I can't wait for the next ___. {episode | scene | plot} = Adoro questa serie. Non vedo l'ora della prossima puntata.
+? It's ___ seeing. {worth | cost | good} = Vale la pena vederlo.
+? «Trama» {plot | scene | part}
+? «Regista» {director | actor | writer}
+? «Pubblico» (al cinema) {audience | crowd | guest}
+? «Sottotitoli» {subtitles | trailers | tickets}
+> Di che cosa parla? → What's it about? / What is it about?
+> Hai visto il trailer? → Have you seen the trailer? / Did you see the trailer?
+~ Who is your favourite actress? = Chi è la tua attrice preferita?
+~ The film is set in a small town. = Il film è ambientato in una cittadina.
+@ The plot is slow, but the actors are great. → Che cosa è piaciuto? {gli attori | la trama | la musica} = La trama è lenta, ma gli attori sono bravissimi.
+% I watched it with subtitles. = L'ho guardato con i sottotitoli.
+! The film speaks about a war. → The film is about a war. = Il film parla di una guerra. // Per un film o un libro si usa `be about`.
+! I saw three episode. → I saw three episodes. = Ho visto tre puntate. // Il plurale vuole la `-s`.
+! Is a very interesting series. → It's a very interesting series. / It is a very interesting series. = È una serie molto interessante. // Il soggetto `it` è obbligatorio.
+! It's worth to see. → It's worth seeing. = Vale la pena vederlo. // Dopo `worth` ci vuole la forma in `-ing`.
+& scene | seen
+
+### Traduci
+What's your favourite film? = Qual è il tuo film preferito?
+The series is set in Paris. = La serie è ambientata a Parigi.
+The ending is a surprise. = Il finale è una sorpresa.
+I don't like horror films. = Non mi piacciono i film dell'orrore.
+Shall we watch a documentary? = Guardiamo un documentario?
+She's a very good actress. = È un'attrice molto brava.
+
+### Parla
+- Di' che serie stai guardando. → I'm watching a series about a family of doctors.
+- Chiedi a un amico di che cosa parla un film. → What's the film about?
+
+### Scrivi
+Racconta di un film o di una serie.
+modello: I'm watching a series about a young woman who works in a small restaurant in Naples. It's a comedy, but some scenes are very sad. The actors are great and the ending of each episode is a surprise. It's worth seeing!
+controlla: `be about` e `be set in`?
+controlla: Il presente per raccontare la trama?
+
+### Glossario
+eighties = anni Ottanta
+Naples = Napoli
+some = alcuni, un po' di
+
+## Giorno 135 | Musica e libri
+obiettivo: Parlare di musica e di libri.
+breve: `What kind of music are you into?`
+breve: `I'm really into jazz.` = Il jazz mi piace un sacco.
+breve: `Who wrote it?` = Chi l'ha scritto?
+breve: `I couldn't put it down.` = Non riuscivo a smettere di leggerlo.
+extra: Scegli una canzone in inglese e cerca il testo.
+
+### Lezione
+#### La musica
+`rock music` · `pop music` · `classical music` · `jazz`
+
+`band` gruppo · `lyrics` testo · `tune` melodia
+
+---
+#### Gli strumenti
+`play the guitar` · `play the piano` · `play the drums` · `play the violin`
+
+---
+#### I libri
+`novel` romanzo · `author` autore · `poem` poesia · `chapter` capitolo · `character` personaggio
+
+---
+#### Le domande
+`Who wrote it?` `What's it about?` `Have you read it?`
+
+### Parole
+band = gruppo musicale [n] | My brother plays in a band. = Mio fratello suona in un gruppo.
+album = album [n] | Their new album is great. = Il loro nuovo album è bellissimo.
+lyrics = testo (di una canzone) [n; plurale] | I don't understand the lyrics. = Non capisco il testo.
+tune = melodia [n] | I can't remember the tune. = Non mi ricordo la melodia.
+drums = batteria (strumento) [n; plurale] | He plays the drums. = Suona la batteria.
+violin = violino [n] | She plays the violin. = Suona il violino.
+choir = coro [n] | I sing in a choir. = Canto in un coro.
+pop music = musica pop [n] | I usually listen to pop music. = Di solito ascolto musica pop.
+musician = musicista [n] | My uncle is a musician. = Mio zio è un musicista.
+rock music = musica rock [n] | My dad loves rock music. = A mio padre piace un sacco la musica rock.
+classical music = musica classica [n] | I listen to classical music when I work. = Ascolto musica classica quando lavoro.
+novel = romanzo [n] | I'm reading a novel. = Sto leggendo un romanzo.
+author = autore, autrice [n] | Who's the author? = Chi è l'autore?
+poem = poesia [n] | We read a poem in class. = In classe abbiamo letto una poesia.
+chapter = capitolo [n] | I'm on chapter three. = Sono al capitolo tre.
+character = personaggio; carattere [n] | The main character is a child. = Il protagonista è un bambino.
+title = titolo [n] | What's the title of the book? = Qual è il titolo del libro?
+biography = biografia [n] | I like reading biographies. = Mi piace leggere biografie.
+be into = essere appassionato di [v; was, been] | What kind of music are you into? = Che genere di musica ti piace?
+put down = posare, mettere giù [v; put, put] | I couldn't put the book down. = Non riuscivo a smettere di leggere il libro.
+
+### Dialogo | At the bookshop | In libreria
+Assistant: Can I help you? = Posso aiutarla?
+Jenny: I'm looking for a present for my dad. = Cerco un regalo per mio padre.
+Assistant: What is he into? = Che cosa gli piace?
+Jenny: Rock music and old films. = La musica rock e i vecchi film.
+Assistant: We've got a biography of a famous band. = Abbiamo la biografia di un gruppo famoso.
+Jenny: Hmm. He reads a lot of novels. = Mmm. Legge molti romanzi.
+Assistant: Then try this one. I couldn't put it down. = Allora provi questo. Non riuscivo a smettere di leggerlo.
+Jenny: What's it about? = Di che cosa parla?
+Assistant: A musician finds an old letter inside a violin. = Un musicista trova una vecchia lettera dentro un violino.
+Jenny: That sounds great. Who's the author? = Sembra bellissimo. Chi è l'autore?
+Assistant: A young writer from Ireland. = Un giovane scrittore irlandese.
+
+### Domande
+? Che cosa piace al padre di Jenny? {la musica rock e i vecchi film | la poesia | la musica classica}
+? Di che cosa parla il romanzo? {di un musicista che trova una lettera in un violino | di un gruppo famoso | di un vecchio film}
+? Di dov'è l'autore? {dell'Irlanda | della Scozia | dell'Italia}
+
+### Frasi
+I can't stop listening to this song. = Non riesco a smettere di ascoltare questa canzone.
+The lyrics are really beautiful. = Il testo è davvero bello.
+She sings in a choir on Tuesdays. = Il martedì canta in un coro.
+I'm reading the third chapter. = Sto leggendo il terzo capitolo.
+The main character is a young teacher. = Il protagonista è un giovane insegnante.
+Who wrote this poem? = Chi ha scritto questa poesia?
+
+### Esercizi
+? I'm really ___ jazz. {into | in | for} = Il jazz mi piace un sacco.
+? He plays ___ drums. {the | a | some} = Suona la batteria.
+? This book is so good that I can't ___ it down. {put | take | get} = Il libro è così bello che non riesco a posarlo.
+? «Testo di una canzone» {lyrics | letters | tune}
+? «Romanzo» {novel | news | chapter}
+? «Autore» {author | actor | character}
+? «Personaggio» {character | person | title}
+? «Capitolo» {chapter | page | title}
+> Che genere di musica ti piace? → What kind of music do you like? / What kind of music are you into?
+> Chi ha scritto questo libro? → Who wrote this book? / Who is the author of this book? / Who's the author of this book?
+~ My sister can play the violin. = Mia sorella sa suonare il violino.
+~ The title of the album is very strange. = Il titolo dell'album è molto strano.
+@ I love the tune, but I don't understand the lyrics. → Che cosa non capisce? {le parole | la melodia | il titolo} = Adoro la melodia, ma non capisco il testo.
+% The band is playing in London tonight. = Il gruppo suona a Londra stasera.
+! She plays violin very well. → She plays the violin very well. = Suona il violino benissimo. // Con gli strumenti ci vuole `the`.
+! The lyric are beautiful. → The lyrics are beautiful. = Il testo è bello. // `lyrics` è sempre plurale.
+! Who has written this novel in 1900? → Who wrote this novel in 1900? = Chi ha scritto questo romanzo nel 1900? // Con una data del passato: past simple.
+! I'm reading a romance about a doctor. → I'm reading a novel about a doctor. = Sto leggendo un romanzo su un medico. // «Romanzo» è `novel`.
+& tune | turn
+
+### Traduci
+My dad listens to classical music. = Mio padre ascolta musica classica.
+Do you play the guitar? = Suoni la chitarra?
+I've read all her novels. = Ho letto tutti i suoi romanzi.
+The last chapter is very sad. = L'ultimo capitolo è molto triste.
+We went to hear a band. = Siamo andati a sentire un gruppo.
+What's the title of the song? = Qual è il titolo della canzone?
+
+### Parla
+- Di' che musica ti piace. → I'm really into rock music, but I also listen to jazz.
+- Racconta che libro stai leggendo. → I'm reading a novel about a young doctor.
+
+### Scrivi
+Parla del tuo libro o del tuo gruppo preferito.
+modello: My favourite author writes novels about families in small towns. Her characters are very interesting and I can't put her books down. I'm also into music: I sing in a choir and I love old songs with beautiful lyrics.
+controlla: `be into` o `like` + `-ing`?
+controlla: `the` con gli strumenti?
+
+### Glossario
+Ireland = Irlanda
+hear = sentire
+romance = storia d'amore
+
+## Giorno 136 | Bored o boring?
+obiettivo: Distinguere gli aggettivi in `-ed` e in `-ing`.
+breve: `-ed` = come mi sento: `I'm bored.`
+breve: `-ing` = che cosa provoca il sentimento: `The film is boring.`
+breve: `I'm excited about the trip.` = Non vedo l'ora di partire.
+breve: `I'm boring` vuol dire «sono noioso»!
+extra: Descrivi tre cose della tua giornata con un aggettivo in `-ed` o in `-ing`.
+
+### Lezione
+#### La persona e la cosa
+| Mi sento (`-ed`) | È così (`-ing`) |
+|---|---|
+| `bored` | `boring` |
+| `interested` | `interesting` |
+| `excited` | `exciting` |
+| `surprised` | `surprising` |
+| `annoyed` | `annoying` |
+
+---
+#### Le preposizioni
+`interested in` · `excited about` · `surprised at` · `bored with` · `worried about`
+
+---
+#### Attenzione
+`I'm boring.` = Sono una persona noiosa.
+
+`I'm bored.` = Mi annoio.
+
+> La stessa persona può essere `-ed` e `-ing`: `He was bored because he's a boring man.`
+
+### Parole
+exciting = emozionante, avvincente [agg] | It was a very exciting match. = È stata una partita molto avvincente.
+surprised = sorpreso [agg] | I was surprised to see him. = Sono rimasto sorpreso di vederlo.
+surprising = sorprendente [agg] | The news was very surprising. = La notizia è stata molto sorprendente.
+annoyed = infastidito, seccato [agg] | She was annoyed with me. = Era seccata con me.
+annoying = fastidioso [agg] | That noise is really annoying. = Quel rumore è davvero fastidioso.
+frightened = spaventato [agg] | The little boy was frightened. = Il bambino era spaventato.
+frightening = spaventoso [agg] | It was a frightening experience. = È stata un'esperienza spaventosa.
+embarrassed = imbarazzato [agg] | I was so embarrassed! = Ero così in imbarazzo!
+embarrassing = imbarazzante [agg] | What an embarrassing mistake! = Che errore imbarazzante!
+disappointed = deluso [agg] | We were disappointed with the hotel. = Siamo rimasti delusi dall'albergo.
+disappointing = deludente [agg] | The film was disappointing. = Il film è stato deludente.
+confused = confuso [agg] | I'm a bit confused. = Sono un po' confuso.
+confusing = poco chiaro, che confonde [agg] | The map is very confusing. = La cartina è poco chiara.
+fascinating = affascinante [agg] | History is fascinating. = La storia è affascinante.
+sound = suono [n] | The sound was terrible. = L'audio era pessimo.
+during = durante [prep] | Don't talk during the film. = Non parlate durante il film.
+instructions = istruzioni [n; plurale] | Read the instructions first. = Prima leggi le istruzioni.
+
+### Dialogo | After the concert | Dopo il concerto
+Sara: How was the concert? = Com'è andato il concerto?
+Marco: Well, it was a bit disappointing. = Mah, un po' deludente.
+Sara: Why? = Perché?
+Marco: The band arrived an hour late and I was really annoyed. = Il gruppo è arrivato con un'ora di ritardo ed ero davvero seccato.
+Sara: That's so annoying. = Che seccatura.
+Marco: Then the singer forgot the lyrics. He looked very embarrassed! = Poi il cantante ha dimenticato il testo. Sembrava in grande imbarazzo!
+Sara: Poor man. = Poveretto.
+Marco: And the sound was terrible. = E l'audio era pessimo.
+Sara: Were you bored? = Ti sei annoiato?
+Marco: No, not bored. The girl on the drums was amazing. = No, annoiato no. La ragazza alla batteria era bravissima.
+Sara: So it wasn't all bad. = Allora non è andata tutta male.
+
+### Domande
+? Com'è stato il concerto secondo Marco? {un po' deludente | noiosissimo | bellissimo}
+? Che cosa è successo al cantante? {ha dimenticato il testo | ha perso la voce | è arrivato in anticipo}
+? Chi è stato bravissimo? {la ragazza alla batteria | il cantante | il chitarrista}
+
+### Frasi
+It's so annoying when people talk during a film. = È fastidiosissimo quando la gente parla durante un film.
+She was frightened of the dog. = Aveva paura del cane.
+The rules of this game are confusing. = Le regole di questo gioco non sono chiare.
+I'm really excited about the trip. = Non vedo l'ora di partire per il viaggio.
+We were surprised at the price. = Il prezzo ci ha sorpresi.
+I found the museum fascinating. = Ho trovato il museo affascinante.
+
+### Esercizi
+? The film was really ___. {boring | bored | interested} = Il film era davvero noioso.
+? I was really ___ during the lesson. {bored | boring | interesting} = Durante la lezione mi annoiavo moltissimo.
+? We're very ___ about the holiday. {excited | exciting | interested} = Non vediamo l'ora che arrivino le vacanze.
+? It was an ___ match. {exciting | excited | interested} = È stata una partita avvincente.
+? I'm interested ___ art. {in | on | at} = L'arte mi interessa.
+? The instructions are very ___. {confusing | confused | surprised} = Le istruzioni sono poco chiare.
+? He was very ___ when he fell in the street. {embarrassed | embarrassing | annoying} = Si è vergognato molto quando è caduto per strada.
+? «Deludente» {disappointing | disappointed | annoying}
+> Sono molto sorpreso. → I'm very surprised. / I am very surprised. / I'm really surprised.
+> Il finale è stato deludente. → The ending was disappointing. / The end was disappointing.
+~ I was so frightened that I couldn't move. = Ero così spaventato che non riuscivo a muovermi.
+~ This is the most exciting book I've ever read. = È il libro più avvincente che abbia mai letto.
+@ We were disappointed with the food. → Com'era il cibo per loro? {deludente | ottimo | sorprendente} = Siamo rimasti delusi dal cibo.
+% It's a bit embarrassing. = È un po' imbarazzante.
+! I'm very interesting in music. → I'm very interested in music. = La musica mi interessa molto. // Come mi sento: `-ed`.
+! I am boring in this class. → I am bored in this class. / I'm bored in this class. = In questa classe mi annoio. // `boring` vorrebbe dire «sono noioso».
+! The film was very excited. → The film was very exciting. = Il film era molto avvincente. // La cosa che provoca il sentimento: `-ing`.
+! I'm surprised of the news. → I'm surprised at the news. / I'm surprised by the news. = La notizia mi ha sorpreso. // `surprised at` o `by`.
+& bored | bird
+
+### Traduci
+I'm not interested in sport. = Lo sport non mi interessa.
+That was an exciting match. = È stata una partita avvincente.
+The children were tired and bored. = I bambini erano stanchi e annoiati.
+The museum was very interesting. = Il museo era molto interessante.
+I'm a bit confused. = Sono un po' confuso.
+His story is amazing. = La sua storia è incredibile.
+
+### Parla
+- Di' come ti senti oggi, con un aggettivo in `-ed`. → I'm really tired, but I'm excited about the weekend.
+- Di' che cosa trovi noioso e che cosa interessante. → I think football is boring, but history is interesting.
+
+### Scrivi
+Racconta un'esperienza usando `-ed` e `-ing`.
+modello: Last month I went to a cooking class. At first I was a bit embarrassed, because everybody was better than me. The recipes were confusing, but the teacher was very patient. In the end the food was amazing and I was really surprised!
+controlla: `-ed` per come ti senti, `-ing` per le cose?
+controlla: Le preposizioni (`interested in`, `excited about`)?
+
+### Glossario
+patient = paziente
+
+## Giorno 137 | Secondo me: dire la propria
+obiettivo: Dire la propria opinione con garbo.
+breve: `In my opinion…` = Secondo me…
+breve: `To be honest…` = A dire il vero…
+breve: `It depends on…` = Dipende da…
+breve: `I see what you mean, but…` = Capisco che cosa intendi, ma…
+extra: Scegli un argomento e di' la tua opinione a voce alta per un minuto.
+
+### Lezione
+#### Dire la propria
+`I think…` · `In my opinion…` · `Personally…` · `If you ask me…`
+
+---
+#### D'accordo o no
+| D'accordo | Non d'accordo |
+|---|---|
+| `I agree.` | `I disagree.` |
+| `That's true.` | `I'm not so sure.` |
+| `Good point.` | `I see what you mean, but…` |
+
+---
+#### Con garbo
+Dire `You're wrong` suona duro. Meglio `I'm not sure about that.`
+
+---
+#### Dipende
+`It depends on the price.` (sempre `on`)
+
+> `agree` è un verbo: `I agree`, non `I am agree`.
+
+### Parole
+opinion = opinione [n] | What's your opinion? = Qual è la tua opinione?
+in my opinion = secondo me [espr] | In my opinion, it's too expensive. = Secondo me è troppo caro.
+to be honest = a dire il vero [espr] | To be honest, I didn't like it. = A dire il vero non mi è piaciuto.
+personally = personalmente [avv] | Personally, I think it's a mistake. = Personalmente credo sia un errore.
+depend on = dipendere da [v] | It depends on the weather. = Dipende dal tempo.
+disagree = non essere d'accordo [v] | I'm afraid I disagree. = Temo di non essere d'accordo.
+point of view = punto di vista [n] | I understand your point of view. = Capisco il tuo punto di vista.
+I see what you mean = capisco che cosa intendi [espr] | I see what you mean, but it isn't easy. = Capisco, ma non è facile.
+suppose = supporre, immaginare [v] | I suppose you're right. = Immagino che tu abbia ragione.
+doubt = dubbio; dubitare [v] | I doubt it. = Ne dubito.
+ban = vietare [v] | Many schools ban phones. = Molte scuole vietano i telefoni.
+a waste of = uno spreco di [espr] | It's a waste of time. = È una perdita di tempo.
+on the other hand = d'altra parte [espr] | It's small. On the other hand, it's cheap. = È piccolo. D'altra parte costa poco.
+
+### Dialogo | Phones at school | I telefoni a scuola
+Teacher: Today's question: should schools ban phones? = La domanda di oggi: le scuole dovrebbero vietare i telefoni?
+Rita: In my opinion, they should. Students look at them all the time. = Secondo me sì. Gli studenti li guardano in continuazione.
+Omar: I'm not so sure. Phones are useful for lots of things. = Io non ne sono così sicuro. I telefoni servono a tante cose.
+Rita: That's true, but you can't study with a phone in your hand. = È vero, ma non si può studiare con il telefono in mano.
+Teacher: What about you, Tom? = E tu, Tom?
+Tom: To be honest, I think it depends. = A dire il vero, credo che dipenda.
+Teacher: On what? = Da che cosa?
+Tom: On the lesson. We use them in science. = Dalla lezione. A scienze li usiamo.
+Rita: I doubt that everybody uses them for science! = Dubito che tutti li usino per le scienze!
+Teacher: Good point. Who agrees with Rita? = Bella osservazione. Chi è d'accordo con Rita?
+
+### Domande
+? Che cosa pensa Rita? {che le scuole dovrebbero vietare i telefoni | che i telefoni sono utili | che dipende}
+? Che cosa dice Tom? {che dipende dalla lezione | che non è d'accordo con nessuno | che i telefoni vanno vietati}
+? Di che cosa dubita Rita? {che tutti usino il telefono per studiare | che Tom vada a scuola | che i telefoni siano cari}
+
+### Frasi
+In my opinion, that's a great idea. = Secondo me è un'ottima idea.
+I see what you mean, but I don't agree. = Capisco che cosa intendi, ma non sono d'accordo.
+It depends on the price. = Dipende dal prezzo.
+Personally, I'd rather stay at home. = Personalmente preferirei restare a casa.
+I suppose you're right. = Immagino che tu abbia ragione.
+If you ask me, it's a waste of money. = Secondo me sono soldi sprecati.
+
+### Esercizi
+? ___ my opinion, it's too expensive. {In | For | By} = Secondo me è troppo caro.
+? It depends ___ the price. {on | of | from} = Dipende dal prezzo.
+? ___ be honest, I'm a bit tired. {To | For | By} = A dire il vero sono un po' stanco.
+? I'm not ___ sure. {so | much | many} = Non ne sono così sicuro.
+? «Non sono d'accordo.» {I disagree. | I'm not agree. | I don't disagree.}
+? «Punto di vista» {point of view | view of point | point of look}
+? «Supporre» {suppose | support | depend}
+? «D'altra parte» {on the other hand | in the other hand | of the other hand}
+> Dipende. → It depends. / That depends.
+> Penso che tu abbia ragione. → I think you're right. / I think you are right.
+~ In my opinion the second film is better. = Secondo me il secondo film è migliore.
+~ I'm not sure I agree with you. = Non sono sicuro di essere d'accordo con te.
+@ Personally, I think it's a waste of money. → Che cosa pensa? {che sono soldi buttati | che è un affare | che costa poco} = Personalmente credo che siano soldi sprecati.
+% What's your point of view? = Qual è il tuo punto di vista?
+! I am agree with you. → I agree with you. = Sono d'accordo con te. // `agree` è un verbo: niente `am`.
+! It depends of you. → It depends on you. = Dipende da te. // `depend on`.
+! According to me, it's wrong. → In my opinion, it's wrong. / I think it's wrong. = Secondo me è sbagliato. // Per sé stessi: `in my opinion`; `according to` si usa per gli altri.
+! You have reason. → You're right. / You are right. = Hai ragione. // «Avere ragione» è `be right`.
+& think | thing
+
+### Traduci
+In my opinion, the book is better than the film. = Secondo me il libro è meglio del film.
+I disagree with you. = Non sono d'accordo con te.
+It depends on the day. = Dipende dal giorno.
+What do you think about it? = Che cosa ne pensi?
+To be honest, I don't know. = A dire il vero non lo so.
+I suppose it's true. = Immagino che sia vero.
+
+### Parla
+- Di' la tua opinione sui social. → In my opinion, social media can be useful, but we spend too much time on them.
+- Non sei d'accordo, ma dillo con garbo. → I see what you mean, but I'm not so sure.
+
+### Scrivi
+Scrivi la tua opinione su un argomento.
+modello: Should children have a smartphone? In my opinion, it depends on their age. A child of six doesn't need one. On the other hand, a phone can be useful when children are older and go to school alone. To be honest, I'm not sure what the right age is.
+controlla: Almeno due modi per dire «secondo me»?
+controlla: Una ragione a favore e una contro?
+
+### Glossario
+according to = secondo (qualcuno)
+
+## Giorno 138 | Falsi amici (1)
+obiettivo: Riconoscere le parole che ingannano.
+breve: `actually` = in realtà (non «attualmente»).
+breve: `eventually` = alla fine (non «eventualmente»).
+breve: `pretend` = fare finta (non «pretendere»).
+breve: `attend` = frequentare (non «attendere»).
+extra: Cerca in un testo inglese una parola che sembra italiana e controlla che cosa vuol dire davvero.
+
+### Lezione
+#### Verbi e avverbi
+| Inglese | Vuol dire | Non vuol dire |
+|---|---|---|
+| `actually` | in realtà | attualmente (`currently`) |
+| `eventually` | alla fine | eventualmente |
+| `pretend` | fare finta | pretendere (`demand`) |
+| `attend` | frequentare | attendere (`wait`) |
+
+---
+#### Nomi
+| Inglese | Vuol dire | Non vuol dire |
+|---|---|---|
+| `argument` | lite | argomento (`topic`) |
+| `notice` | avviso | notizia (`news`) |
+| `rumour` | pettegolezzo | rumore (`noise`) |
+| `firm` | azienda | firma (`signature`) |
+
+---
+#### Aggettivi
+| Inglese | Vuol dire | Non vuol dire |
+|---|---|---|
+| `brave` | coraggioso | bravo (`good`) |
+| `educated` | istruito | educato (`polite`) |
+| `sympathetic` | comprensivo | simpatico (`nice`) |
+
+### Parole
+actually = in realtà [avv] | Actually, I'm from Milan. = In realtà sono di Milano.
+currently = attualmente [avv] | I'm currently working in Turin. = Attualmente lavoro a Torino.
+eventually = alla fine [avv] | Eventually the bus arrived. = Alla fine l'autobus è arrivato.
+attend = frequentare, partecipare a [v] | I attend an English class. = Frequento un corso di inglese.
+pretend = fare finta [v] | The boy is pretending to be asleep. = Il bambino fa finta di dormire.
+demand = pretendere, esigere [v] | The customer demanded his money back. = Il cliente ha preteso indietro i soldi.
+argument = lite, discussione [n] | They had an argument about money. = Hanno litigato per i soldi.
+topic = argomento, tema [n] | What's the topic of the lesson? = Qual è l'argomento della lezione?
+notice = avviso, cartello [n] | Read the notice on the door. = Leggi l'avviso sulla porta.
+rumour = voce, pettegolezzo [n] | There's a rumour that she's leaving. = Gira voce che se ne vada.
+firm = azienda, studio [n] | She works for a law firm. = Lavora in uno studio legale.
+signature = firma [n] | I need your signature here. = Mi serve una firma qui.
+brave = coraggioso [agg] | You were very brave. = Sei stato molto coraggioso.
+educated = istruito [agg] | He's a very educated man. = È un uomo molto istruito.
+preservative = conservante [n] | This juice has no preservatives. = Questo succo non ha conservanti.
+annoy = dare fastidio a [v] | Don't annoy your sister. = Non dare fastidio a tua sorella.
+law firm = studio legale [n] | My uncle works for a law firm. = Mio zio lavora in uno studio legale.
+
+### Dialogo | The new colleague | Il nuovo collega
+Anna: How's the new colleague? = Com'è il nuovo collega?
+Ben: Very nice, actually. = A dire il vero molto simpatico.
+Anna: There's a rumour that he shouts a lot. = Gira voce che urli molto.
+Ben: That isn't true. = Non è vero.
+Anna: Did you have an argument with him on Monday? = Lunedì avete litigato?
+Ben: A small one, about the radio. Eventually he switched it off. = Una discussione da poco, per la radio. Alla fine l'ha spenta.
+Anna: Was he angry? = Si è arrabbiato?
+Ben: No, he was very sympathetic when I explained my problem. = No, è stato molto comprensivo quando gli ho spiegato il mio problema.
+Anna: And does he speak English well? = E l'inglese lo parla bene?
+Ben: He's pretending, I think. He attended one course ten years ago! = Secondo me fa finta. Ha frequentato un corso dieci anni fa!
+
+### Domande
+? Com'è il nuovo collega secondo Ben? {molto simpatico | severissimo | molto silenzioso}
+? Per che cosa hanno discusso? {per la radio | per il sito | per i soldi}
+? Che cosa pensa Ben del suo inglese? {che fa finta di saperlo | che è perfetto | che studia tutte le sere}
+
+### Frasi
+Actually, I've never been to London. = In realtà non sono mai stato a Londra.
+Eventually we found the hotel. = Alla fine abbiamo trovato l'albergo.
+She attends a dance class on Fridays. = Il venerdì frequenta un corso di ballo.
+There's a notice on the door. = C'è un avviso sulla porta.
+The little boy was very brave at the dentist's. = Il bambino è stato molto coraggioso dal dentista.
+Loud music really annoys me. = La musica alta mi dà proprio fastidio.
+
+### Esercizi
+? «Attualmente» {currently | actually | eventually}
+? ___, I don't like coffee. {Actually | Currently | Eventually} = In realtà il caffè non mi piace.
+? «Alla fine» {eventually | currently | actually}
+? «Fare finta» {pretend | demand | attend}
+? «Lite» {argument | topic | rumour}
+? «Rumore» {noise | rumour | voice}
+? He's very ___: he isn't afraid of anything. {brave | good | nice} = È molto coraggioso: non ha paura di niente.
+? «Firma» {signature | firm | factory}
+> Sto leggendo un avviso. → I'm reading a notice. / I am reading a notice.
+> In realtà abito a Roma. → Actually, I live in Rome. / I actually live in Rome. / Actually I live in Rome.
+~ My sister is a very educated woman. = Mia sorella è una donna molto istruita.
+~ There's a rumour about our new boss. = Gira una voce sul nostro nuovo capo.
+@ We waited for an hour and eventually the bus arrived. → Che cosa è successo? {alla fine l'autobus è arrivato | l'autobus non è passato | hanno preso un taxi} = Abbiamo aspettato un'ora e alla fine l'autobus è arrivato.
+% She pretended she didn't see me. = Ha fatto finta di non vedermi.
+! Actually I'm living in Turin, before in Rome. → Currently I'm living in Turin. / I'm currently living in Turin. = Attualmente vivo a Torino. // «Attualmente» è `currently`.
+! I attend you at the station. → I'll wait for you at the station. / I will wait for you at the station. = Ti aspetto alla stazione. // «Attendere» è `wait for`.
+! We had a nice argument in class about books. → We had a nice discussion in class about books. = In classe abbiamo fatto una bella discussione sui libri. // `argument` è una lite.
+! Be educated and say thank you. → Be polite and say thank you. = Sii educato e ringrazia. // «Educato» è `polite`.
+& firm | farm
+
+### Traduci
+I'm actually from Naples. = In realtà sono di Napoli.
+Don't pretend you don't know. = Non far finta di non saperlo.
+I'd like to attend that course. = Mi piacerebbe frequentare quel corso.
+He had an argument with his brother. = Ha litigato con suo fratello.
+What's the news today? = Che notizie ci sono oggi?
+Her children are very polite. = I suoi figli sono molto educati.
+
+### Parla
+- Chiarisci un malinteso con «Actually…». → Actually, I'm not a teacher. I'm a student.
+- Di' che cosa ti dà fastidio. → Loud music at night really annoys me.
+
+### Scrivi
+Usa tre o quattro falsi amici in un breve racconto.
+modello: Actually, I didn't want to go to the party. There was a rumour that it was boring. Eventually I went, and it was great. I didn't have to pretend: I really had a good time!
+controlla: `actually` usato per «in realtà»?
+controlla: `pretend` per «fare finta»?
+
+### Glossario
+discussion = discussione
+polite = educato
+law = legge
+shout = urlare
+
+## Giorno 139 | Parlare di sport
+obiettivo: Parlare di sport e di partite.
+breve: `Which team do you support?` = Per quale squadra tifi?
+breve: `play` (con la palla), `do` (ginnastica, yoga), `go` (`-ing`).
+breve: `We beat them two one.` = Li abbiamo battuti due a uno.
+breve: `It was a draw.` = È finita in pareggio.
+extra: Racconta in inglese l'ultima partita che hai visto.
+
+### Lezione
+#### Play, do o go?
+| Verbo | Sport |
+|---|---|
+| `play` | `football`, `tennis`, `volleyball` |
+| `do` | `judo`, `yoga`, `gymnastics` |
+| `go` | `swimming`, `running`, `cycling` |
+
+---
+#### La partita
+`score a goal` segnare un gol · `beat` battere · `a draw` un pareggio
+
+Si batte (`beat`) una squadra, si vince (`win`) una partita.
+
+---
+#### Chi e dove
+`coach` allenatore · `referee` arbitro · `opponent` avversario
+
+`pitch` campo da calcio · `court` campo da tennis o da basket
+
+### Parole
+player = giocatore, giocatrice [n] | She's our best player. = È la nostra giocatrice migliore.
+coach = allenatore [n] | Our coach never shouts. = Il nostro allenatore non urla mai.
+referee = arbitro [n] | The referee stopped the game. = L'arbitro ha fermato il gioco.
+opponent = avversario [n] | Our opponents were very strong. = I nostri avversari erano fortissimi.
+stadium = stadio [n] | The stadium was full. = Lo stadio era pieno.
+pitch = campo (da calcio) [n] | The players are on the pitch. = I giocatori sono in campo.
+court = campo (da tennis, da basket) [n] | The tennis court is behind the school. = Il campo da tennis è dietro la scuola.
+net = rete [n] | The ball hit the net. = La palla ha colpito la rete.
+hit = colpire [v; hit, hit] | He hit his head on the door. = Ha battuto la testa contro la porta.
+racket = racchetta [n] | I've got a new tennis racket. = Ho una racchetta nuova.
+beat = battere, sconfiggere [v; beat, beaten] | We beat them two one. = Li abbiamo battuti due a uno.
+kick = calciare, dare un calcio a [v] | Kick the ball! = Calcia il pallone!
+throw = lanciare [v; threw, thrown] | He threw the ball to me. = Mi ha lanciato la palla.
+a draw = un pareggio [n] | The match was a draw. = La partita è finita in pareggio.
+tournament = torneo [n] | The tournament starts in June. = Il torneo comincia a giugno.
+trophy = coppa, trofeo [n] | Our team won the trophy. = La nostra squadra ha vinto la coppa.
+injury = infortunio [n] | He's out with a knee injury. = È fermo per un infortunio al ginocchio.
+warm up = riscaldarsi [v] | Always warm up before you run. = Riscaldati sempre prima di correre.
+fan = tifoso; appassionato [n] | I'm a big fan of tennis. = Sono un grande appassionato di tennis.
+
+### Dialogo | Did you see the match? | Hai visto la partita?
+Luca: Did you see the match last night? = Hai visto la partita ieri sera?
+Dan: Of course. What a game! = Certo. Che partita!
+Luca: The referee was terrible. = L'arbitro è stato pessimo.
+Dan: He was fine. You only say that because your team lost. = Ha arbitrato bene. Lo dici solo perché la tua squadra ha perso.
+Luca: We didn't lose! It was a draw, two two. = Non abbiamo perso! È finita in pareggio, due a due.
+Dan: Until the last minute. Then our number nine scored. = Fino all'ultimo minuto. Poi ha segnato il nostro numero nove.
+Luca: What? I stopped watching after the second goal. = Cosa? Ho smesso di guardare dopo il secondo gol.
+Dan: So you didn't see it? We beat you three two! = Allora non l'hai visto? Vi abbiamo battuto tre a due!
+Luca: Don't tell me. I'm going to bed. = Non dirmelo. Vado a letto.
+
+### Domande
+? Com'è finita la partita? {tre a due per la squadra di Dan | due a due | uno a zero}
+? Chi è stato pessimo, secondo Luca? {l'arbitro | l'allenatore | il numero nove}
+? Perché Luca non sapeva il risultato? {ha smesso di guardare | non aveva la TV | si è addormentato subito}
+
+### Frasi
+Which team do you support? = Per quale squadra tifi?
+He scored in the last minute. = Ha segnato all'ultimo minuto.
+The players are warming up. = I giocatori si stanno riscaldando.
+I play tennis twice a week. = Gioco a tennis due volte alla settimana.
+She goes swimming every morning. = Va a nuotare ogni mattina.
+My brother does judo. = Mio fratello fa judo.
+
+### Esercizi
+? I ___ yoga on Mondays. {do | play | make} = Il lunedì faccio yoga.
+? We ___ swimming at the weekend. {go | do | play} = Nel fine settimana andiamo a nuotare.
+? They ___ football in the park. {play | do | go} = Giocano a calcio nel parco.
+? We ___ them two nil. {beat | won | lost} = Li abbiamo battuti due a zero.
+? «Arbitro» {referee | coach | player}
+? «Campo da tennis» {court | pitch | field}
+? «Pareggio» {a draw | a goal | a net}
+? «Avversario» {opponent | player | fan}
+> Per quale squadra tifi? → Which team do you support? / What team do you support? / Who do you support?
+> La partita è finita in pareggio. → The match ended in a draw. / It was a draw. / The match was a draw.
+~ The tournament starts next week. = Il torneo comincia la settimana prossima.
+~ Kick the ball to me! = Passami il pallone!
+@ The referee stopped the match because of the rain. → Che cosa è successo? {l'arbitro ha sospeso la partita | la squadra ha vinto | il pubblico se n'è andato} = L'arbitro ha sospeso la partita per la pioggia.
+% Our team won the trophy. = La nostra squadra ha vinto la coppa.
+! We won the other team. → We beat the other team. = Abbiamo battuto l'altra squadra. // Si batte (`beat`) una squadra, si vince (`win`) una partita.
+! I do football on Sundays. → I play football on Sundays. = La domenica gioco a calcio. // Con la palla: `play`.
+! She plays very good. → She plays very well. = Gioca molto bene. // L'avverbio di `good` è `well`.
+! I'm fan of this team. → I'm a fan of this team. / I am a fan of this team. = Sono un tifoso di questa squadra. // Ci vuole `a`.
+& beat | bit
+
+### Traduci
+Do you play any sports? = Fai qualche sport?
+We lost three one. = Abbiamo perso tre a uno.
+The stadium was full. = Lo stadio era pieno.
+I've hurt my ankle: I can't play. = Mi sono fatto male alla caviglia: non posso giocare.
+Who scored the goal? = Chi ha segnato il gol?
+Throw me the ball. = Lanciami la palla.
+
+### Parla
+- Di' che sport fai. → I play volleyball once a week and I sometimes go running.
+- Chiedi a un amico per chi tifa. → Which team do you support?
+
+### Scrivi
+Racconta una partita.
+modello: Last Sunday I watched the match with my friends. Our team played really well, but the others scored first. In the second half we scored two goals. We beat them two one and everybody was very happy.
+controlla: `beat` per la squadra, `win` per la partita?
+controlla: Il past simple?
+
+### Glossario
+volleyball = pallavolo
+basketball = pallacanestro
+judo = judo
+yoga = yoga
+gymnastics = ginnastica
+cycling = ciclismo
+nil = zero (nei punteggi)
+
+## Giorno 140 | Ripasso · Film night
+obiettivo: Rivedere cultura e opinioni leggendo di una serata cinema.
+
+### Lettura | Film night | Serata cinema
+Once a month, Nina and her neighbours have a film night. = Una volta al mese Nina e i vicini fanno una serata cinema.
+Last Friday it was Tom's turn to choose. = Venerdì scorso toccava a Tom scegliere.
+He wanted a thriller, but his wife can't stand thrillers. = Voleva un thriller, ma sua moglie non li sopporta.
+"Neither can I," said Nina. = «Neanch'io», ha detto Nina.
+In the end they chose a comedy about two old friends who open a restaurant in Wales. = Alla fine hanno scelto una commedia su due vecchi amici che aprono un ristorante in Galles.
+The actors were brilliant, but the plot was a bit confusing. = Gli attori erano bravissimi, ma la trama era un po' confusa.
+In the middle of the film, the internet stopped working. = A metà film internet ha smesso di funzionare.
+"Have you tried turning it off and on again?" asked Nina's son. = «Avete provato a spegnere e riaccendere?», ha chiesto il figlio di Nina.
+While they were waiting, they ate all the popcorn and talked about their favourite films. = Mentre aspettavano, hanno mangiato tutti i popcorn e parlato dei loro film preferiti.
+Eventually the film came back, but by then it was almost midnight. = Alla fine il film è tornato, ma ormai era quasi mezzanotte.
+Tom was asleep long before the ending. = Tom si era addormentato molto prima del finale.
+"Was it worth seeing?" he asked his wife the next morning. = «Valeva la pena vederlo?», ha chiesto a sua moglie la mattina dopo.
+"To be honest," she said, "the popcorn was the best part." = «A dire il vero», ha detto lei, «la cosa migliore erano i popcorn».
+
+### Domande
+? Che cosa voleva vedere Tom? {un thriller | una commedia | un documentario}
+? Che cosa è successo a metà film? {internet ha smesso di funzionare | è andata via la luce | Nina se n'è andata}
+? Come hanno passato il tempo mentre aspettavano? {mangiando popcorn e parlando di film | guardando un altro film | dormendo}
+? Che cosa ha trovato migliore la moglie di Tom? {i popcorn | la trama | gli attori}
+
+### Scrivi
+Racconta una serata davanti a un film o a una partita.
+modello: Last Saturday I had a film night with my family. We chose a documentary about bears. My dad was asleep after ten minutes, but my little sister was fascinated. In my opinion the pictures were amazing and it was really worth seeing.
+controlla: Aggettivi in `-ed` e in `-ing`?
+controlla: La tua opinione (`in my opinion`, `to be honest`)?
+
+### Parla
+- Consiglia un film a un amico. → You should watch it. It's worth seeing.
+- Di' che cosa hai visto di recente e che cosa ne pensi. → I watched a thriller last week. To be honest, it was a bit disappointing.
+
+### Glossario
+turn = turno
+brilliant = bravissimo, brillante
+popcorn = popcorn
+fascinated = affascinato

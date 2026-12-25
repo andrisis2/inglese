@@ -624,7 +624,7 @@ extra: Ripeti il dialogo in farmacia due volte, una per parte.
 ### Parole
 prescription = ricetta medica [n] | Take this prescription to the chemist's. = Porti questa ricetta in farmacia.
 pharmacist = farmacista [n] | Ask the pharmacist. = Chieda al farmacista.
-tablet = compressa, pastiglia [n] | Take one tablet every morning. = Prenda una compressa ogni mattina.
+tablet = compressa, pastiglia; tablet [n] | Take one tablet every morning. = Prenda una compressa ogni mattina.
 cough syrup = sciroppo per la tosse [n] | This cough syrup is terrible! = Questo sciroppo per la tosse è tremendo!
 cream = crema, pomata [n] | Put this cream on your knee. = Metta questa crema sul ginocchio.
 plaster = cerotto [n; in America: Band-Aid] | Have you got a plaster? = Hai un cerotto?

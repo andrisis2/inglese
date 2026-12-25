@@ -34,10 +34,10 @@ Con il verbo `go` spesso si accorcia: `I'm going to Spain.` (= `I'm going to go 
 plan = piano, programma [n] | Have you got any plans for the weekend? = Hai programmi per il weekend?
 soon = presto, tra poco [avv] | See you soon! = A presto!
 future = futuro [n] | In the future I want to live abroad. = In futuro voglio vivere all'estero.
-save = risparmiare [v] | I'm saving money for a new car. = Sto risparmiando per una macchina nuova.
+save = risparmiare; salvare [v] | I'm saving money for a new car. = Sto risparmiando per una macchina nuova.
 dream = sogno [n] | My dream is to see Australia. = Il mio sogno è vedere l'Australia.
 hope = sperare [v] | I hope to see you soon. = Spero di vederti presto.
-goal = obiettivo, traguardo [n] | My goal is to speak English well. = Il mio obiettivo è parlare bene l'inglese.
+goal = obiettivo; gol [n] | My goal is to speak English well. = Il mio obiettivo è parlare bene l'inglese.
 resolution = proposito [n] | I've got three New Year's resolutions. = Ho tre buoni propositi per l'anno nuovo.
 New Year = anno nuovo, Capodanno [nome] | Happy New Year! = Buon anno!
 get fit = rimettersi in forma [espr] | I want to get fit. = Voglio rimettermi in forma.
@@ -268,7 +268,7 @@ I don't think so = credo di no [espr] | Will he come? I don't think so. = Verrà
 I hope so = spero di sì [espr] | Will it be sunny? I hope so. = Ci sarà il sole? Spero di sì.
 forecast = previsioni (del tempo) [n] | What's the forecast for tomorrow? = Che cosa dicono le previsioni per domani?
 promise = promettere [v] | I promise I won't be late. = Prometto che non farò tardi.
-pass = superare (un esame) [v] | You'll pass the exam. = Supererai l'esame.
+pass = superare; passare [v] | You'll pass the exam. = Supererai l'esame.
 fail = essere bocciato a, non superare [v] | I hope I won't fail. = Spero di non essere bocciato.
 lend = prestare [v; lent, lent] | Can you lend me ten pounds? = Mi presti dieci sterline?
 borrow = prendere in prestito [v] | Can I borrow your pen? = Posso prendere la tua penna?

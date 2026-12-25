@@ -28,7 +28,9 @@ OUT = os.path.join(ROOT, 'data')
 TIPI = {'n', 'v', 'agg', 'avv', 'prep', 'pron', 'det', 'num', 'cong', 'inter', 'espr', 'phr', 'nome'}
 
 # Nomi di persona, di luogo e simili: si possono usare sempre.
-NOMI = set(""" ann
+NOMI = set(""" rita
+ clare
+ ann
 
 anna marco sara sarah tom emma paolo giulia luca john mary peter james sophie lucy david kate ben alice jack olivia harry
 chloe sam laura paul mark julia andrea elena francesco chiara davide martina simone giorgio lisa mike nick amy dan

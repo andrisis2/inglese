@@ -1,0 +1,699 @@
+# Settimana 19 | Tecnologia e comunicazione
+
+## Giorno 127 | Telefono e internet
+obiettivo: Parlare di quello che si fa con il telefono e su internet.
+breve: `download` scaricare · `upload` caricare.
+breve: `log in` accedere · `log out` uscire.
+breve: `click on` = cliccare su.
+breve: `on the internet`, `on my phone`, `on social media`.
+extra: Metti il telefono in inglese per un giorno.
+
+### Lezione
+#### Le azioni
+| Inglese | Italiano |
+|---|---|
+| `download` | scaricare |
+| `upload` | caricare |
+| `click on` | cliccare su |
+| `post a photo` | pubblicare una foto |
+| `follow` | seguire |
+| `share` | condividere |
+
+---
+#### Entrare e uscire
+`sign up` iscriversi · `log in` accedere · `log out` uscire
+
+---
+#### Le preposizioni
+`on the internet` · `on the website` · `on my phone` · `by email`
+
+### Parole
+smartphone = smartphone [n] | Everybody has got a smartphone. = Tutti hanno uno smartphone.
+download = scaricare [v] | Download the app. = Scarica l'app.
+upload = caricare (un file) [v] | I uploaded the photos. = Ho caricato le foto.
+log in = accedere [v] | You need a password to log in. = Per accedere serve la password.
+log out = uscire (da un sito) [v] | Don't forget to log out. = Non dimenticare di uscire.
+sign up = iscriversi [v] | I signed up for an English course. = Mi sono iscritto a un corso di inglese.
+click on = cliccare su [v] | Click on the blue button. = Clicca sul pulsante blu.
+link = link, collegamento [n] | I'll send you the link. = Ti mando il link.
+browser = browser [n] | Which browser do you use? = Che browser usi?
+search engine = motore di ricerca [n] | Which search engine do you use? = Che motore di ricerca usi?
+social media = social (network) [n] | I spend too much time on social media. = Passo troppo tempo sui social.
+post a photo = pubblicare una foto [v] | I never post photos of my children. = Non pubblico mai foto dei miei figli.
+account = account, profilo [n] | I've got an account. = Ho un account.
+keyboard = tastiera [n] | My keyboard is broken. = La mia tastiera è rotta.
+speaker = cassa, altoparlante [n] | The speakers are very loud. = Le casse sono fortissime.
+settings = impostazioni [n; plurale] | Go to settings. = Vai nelle impostazioni.
+data = dati [n] | I've used all my data this month. = Questo mese ho finito i dati.
+notification = notifica [n] | I get too many notifications. = Ricevo troppe notifiche.
+tap = toccare (lo schermo) [v] | Tap here. = Tocca qui.
+grandson = nipote (maschio, dei nonni) [n] | My grandson is six. = Mio nipote ha sei anni.
+granddaughter = nipote (femmina, dei nonni) [n] | My granddaughter is at school. = Mia nipote è a scuola.
+
+### Dialogo | A new phone | Un telefono nuovo
+Grandma: I've got a new smartphone, but I don't understand it. = Ho uno smartphone nuovo, ma non ci capisco niente.
+Leo: Let me help you. What do you want to do? = Ti aiuto io. Che cosa vuoi fare?
+Grandma: I want to see the photos of the baby. = Voglio vedere le foto del bambino.
+Leo: Your daughter has shared them. Click on this link. = Tua figlia le ha condivise. Clicca su questo link.
+Grandma: It says "Log in". = Dice «Accedi».
+Leo: OK. What's your password? = Va bene. Qual è la tua password?
+Grandma: I wrote it in my notebook. = L'ho scritta sul quaderno.
+Leo: Grandma! Never show your password to anyone. = Nonna! La password non si fa vedere a nessuno.
+Grandma: But you're my grandson. = Ma tu sei mio nipote.
+Leo: All right. Now tap here to download the photos. = Va bene. Ora tocca qui per scaricare le foto.
+
+### Domande
+? Che cosa vuole vedere la nonna? {le foto del bambino | un film | le notizie}
+? Dove ha scritto la password? {sul quaderno | sul telefono | su un biglietto sul frigo}
+? Chi ha condiviso le foto? {sua figlia | Leo | un'amica}
+
+### Frasi
+I found it on the internet. = L'ho trovato su internet.
+Can you send me the link? = Mi mandi il link?
+I can't log in: I've forgotten my password. = Non riesco ad accedere: ho dimenticato la password.
+Have you downloaded the new app? = Hai scaricato la nuova app?
+She posts a photo every day. = Pubblica una foto ogni giorno.
+You can change it in the settings. = Puoi cambiarlo nelle impostazioni.
+
+### Esercizi
+? «Scaricare» {download | upload | log out}
+? «Caricare» {upload | log in | click on}
+? Click ___ the button. {on | in | at} = Clicca sul pulsante.
+? I found the recipe ___ the internet. {on | in | at} = Ho trovato la ricetta su internet.
+? «Accedere» {log in | sign up | click on}
+? «Impostazioni» {settings | notifications | data}
+? I spend a lot of time ___ social media. {on | in | at} = Passo molto tempo sui social.
+> Qual è la password del Wi-Fi? → What's the Wi-Fi password? / What is the Wi-Fi password?
+> Ho scaricato l'app ieri. → I downloaded the app yesterday.
+~ Don't forget to log out when you finish. = Ricordati di uscire quando finisci.
+~ My grandson taught me to use a smartphone. = Mio nipote mi ha insegnato a usare lo smartphone.
+@ I've run out of data. → Che problema c'è? {ha finito i dati | ha la batteria scarica | ha perso il telefono} = Ho finito i dati.
+% I get too many notifications. = Mi arrivano troppe notifiche.
+! I searched it in internet. → I searched for it on the internet. / I looked for it on the internet. = L'ho cercato su internet. // Si dice `on the internet`.
+! Click here for download. → Click here to download. = Clicca qui per scaricare. // Scopo: `to` + verbo.
+! I can't make log in. → I can't log in. = Non riesco ad accedere. // `log in` è già un verbo.
+! Send me the link for email. → Send me the link by email. = Mandami il link per mail. // Il mezzo: `by`.
+& log | look
+
+### Traduci
+I'll send you the link by email. = Ti mando il link per mail.
+Turn off the notifications. = Disattiva le notifiche.
+Do you follow him on social media? = Lo segui sui social?
+The keyboard on my laptop doesn't work. = La tastiera del mio portatile non funziona.
+I signed up yesterday. = Mi sono iscritto ieri.
+Can you upload these photos? = Puoi caricare queste foto?
+
+### Parla
+- Di' quanto usi lo smartphone. → I use my smartphone all day, especially for social media.
+- Chiedi la password del Wi-Fi. → Excuse me, what's the Wi-Fi password?
+
+### Scrivi
+Descrivi come usi internet in un giorno normale.
+modello: In the morning I check my notifications and read the news online. At work I use a search engine all the time. In the evening I chat with friends and sometimes I upload photos. I try not to spend too much time on social media.
+controlla: Le preposizioni (`on the internet`, `click on`)?
+controlla: Il presente per le abitudini?
+
+## Giorno 128 | I phrasal verbs della tecnologia
+obiettivo: Usare i phrasal verb di computer e telefono.
+breve: `switch on / off` accendere e spegnere.
+breve: `plug in` attaccare alla presa · `unplug` staccare.
+breve: `back up` fare una copia di sicurezza.
+breve: Con i pronomi: `Plug it in.`
+extra: Spiega in inglese a qualcuno come si prepara un telefono nuovo.
+
+### Lezione
+#### I più comuni
+| Verbo | Significato |
+|---|---|
+| `plug in` / `unplug` | attaccare / staccare la spina |
+| `set up` | configurare |
+| `back up` | salvare una copia |
+| `scroll down` / `up` | scorrere in giù / in su |
+| `zoom in` / `out` | ingrandire / rimpicciolire |
+| `shut down` | spegnere il computer |
+
+---
+#### Il pronome sta in mezzo
+`Plug it in.` · `Back them up.` · `Set it up.`
+
+Con un nome due posti: `Shut down the computer.` o `Shut the computer down.`
+
+---
+#### La batteria
+`run out of battery` restare senza batteria · `top up` ricaricare il credito
+
+### Parole
+plug in = attaccare alla presa [v] | Plug in your laptop. = Attacca il portatile.
+unplug = staccare la spina [v] | Unplug the TV. = Stacca la spina della TV.
+set up = configurare [v; set, set] | Can you help me set up my new phone? = Mi aiuti a configurare il telefono nuovo?
+back up = salvare una copia di [v] | Back up your photos. = Fai una copia delle foto.
+scroll down = scorrere in basso [v] | Scroll down to see more. = Scorri in basso per vedere il resto.
+zoom in = ingrandire [v] | Zoom in on the map. = Ingrandisci la cartina.
+shut down = spegnere (un computer) [v; shut, shut] | Shut down your computer before you go. = Spegni il computer prima di andare.
+type in = digitare, inserire [v] | Type in your password. = Inserisci la password.
+top up = ricaricare (il credito) [v] | I need to top up my phone. = Devo ricaricare il telefono.
+run out of battery = restare senza batteria [v; ran, run] | My phone ran out of battery. = Il telefono si è scaricato.
+delete = cancellare [v] | I deleted the photo by mistake. = Ho cancellato la foto per sbaglio.
+page = pagina [n] | Go to the next page. = Vai alla pagina successiva.
+file = file [n] | I can't open the file. = Non riesco ad aprire il file.
+folder = cartella [n] | Save it in this folder. = Salvalo in questa cartella.
+cable = cavo [n] | Have you got a phone cable? = Hai un cavo per il telefono?
+socket = presa (della corrente) [n] | Is there a socket? = C'è una presa?
+
+### Dialogo | Setting up | La configurazione
+Nina: Can you help me set up my new laptop? = Mi aiuti a configurare il portatile nuovo?
+Sam: Sure. First, plug it in. = Certo. Prima attaccalo alla presa.
+Nina: Where's the socket? = Dov'è la presa?
+Sam: Under the desk. Now switch it on and type in your name. = Sotto la scrivania. Ora accendilo e scrivi il tuo nome.
+Nina: Done. What now? = Fatto. E adesso?
+Sam: Scroll down and click on "Next". = Scorri in basso e clicca su «Avanti».
+Nina: Should I back up my old files first? = Prima devo salvare una copia dei vecchi file?
+Sam: Yes, or you could lose them. = Sì, se no rischi di perderli.
+Nina: I've already deleted some by mistake. = Ne ho già cancellati alcuni per sbaglio.
+Sam: Oh dear. Let's look in the bin. = Oh no. Guardiamo nel cestino.
+
+### Domande
+? Che cosa deve fare Nina per prima cosa? {attaccare il portatile alla presa | accenderlo | salvare i file}
+? Dov'è la presa? {sotto la scrivania | accanto al letto | in cucina}
+? Che cosa ha fatto per sbaglio? {ha cancellato dei file | ha rotto il portatile | ha perso la password}
+
+### Frasi
+Plug it in before the battery runs out. = Attaccalo prima che si scarichi la batteria.
+Don't forget to back up your photos. = Non dimenticare di fare una copia delle foto.
+Switch it off and unplug it. = Spegnilo e stacca la spina.
+Can you zoom in? I can't read it. = Puoi ingrandire? Non riesco a leggere.
+I've topped up my phone. = Ho ricaricato il telefono.
+Shut down the computer before you go home. = Spegni il computer prima di andare a casa.
+
+### Esercizi
+? The battery is almost empty. Plug it ___. {in | on | up} = La batteria è quasi scarica. Attaccalo.
+? ___ down to see more. {Scroll | Zoom | Shut} = Scorri in basso per vedere il resto.
+? I've run ___ of battery. {out | off | away} = Ho finito la batteria.
+? «Configurare» {set up | back up | top up}
+? «Staccare la spina» {unplug | delete | shut}
+? «Presa» {socket | cable | folder}
+? The charger is ___ in. {plugged | plug | plugs} = Il caricabatterie è attaccato.
+> Puoi scrivere il tuo indirizzo email? → Can you type in your email address? / Can you type in your email? / Can you write your email address?
+> Ho cancellato il file per sbaglio. → I deleted the file by mistake. / I've deleted the file by mistake. / I have deleted the file by mistake.
+~ Can you help me set it up? = Mi aiuti a configurarlo?
+~ Save the file in a new folder. = Salva il file in una cartella nuova.
+@ My phone has run out of battery. → Di che cosa ha bisogno? {di un caricabatterie | di credito | di una nuova password} = Il mio telefono è scarico.
+% Shut the computer down, please. = Spegni il computer, per favore.
+! Plug in it. → Plug it in. = Attaccalo alla presa. // Il pronome va in mezzo.
+! I need to charge my phone credit. → I need to top up my phone. = Devo ricaricare il telefono. // Il credito si ricarica con `top up`.
+! Attach the cable in the socket. → Plug the cable in. = Attacca il cavo. // «Attaccare alla presa» è `plug in`.
+! I cancelled the photo. → I deleted the photo. = Ho cancellato la foto. // Un file si cancella con `delete`; `cancel` è annullare.
+& cable | table
+
+### Traduci
+Switch on the laptop. = Accendi il portatile.
+You should back up everything. = Dovresti fare una copia di tutto.
+I can't find the folder. = Non trovo la cartella.
+Scroll up to the top of the page. = Torna in cima alla pagina.
+Can I plug my phone in here? = Posso attaccare qui il telefono?
+He deleted all my messages. = Ha cancellato tutti i miei messaggi.
+
+### Parla
+- Chiedi dove puoi attaccare il telefono. → Is there a socket where I can plug in my phone?
+- Spiega come si accende e si prepara un computer. → Plug it in, switch it on and type in your password.
+
+### Scrivi
+Scrivi le istruzioni per un amico che ha un telefono nuovo.
+modello: First, plug it in and charge it. Then switch it on and choose your language. Type in your email and password. Don't forget to set up the screen lock, and back up your old photos before you delete them.
+controlla: Il pronome in mezzo (`plug it in`)?
+controlla: L'imperativo per le istruzioni?
+
+## Giorno 129 | Spiegare un problema
+obiettivo: Spiegare che qualcosa non funziona e chiedere aiuto.
+breve: `It doesn't work.` · `Something's wrong with my phone.`
+breve: `It keeps crashing.` = Continua a bloccarsi.
+breve: `I've tried restarting it.` = Ho provato a riavviarlo.
+breve: `Could you help me, please?`
+extra: Racconta a qualcuno l'ultimo problema che hai avuto con il telefono.
+
+### Lezione
+#### Frasi utili
+| Inglese | Italiano |
+|---|---|
+| `Something's wrong with my laptop.` | Il portatile ha qualcosa che non va. |
+| `It won't turn on.` | Non si accende. |
+| `It keeps crashing.` | Continua a bloccarsi. |
+| `The screen has frozen.` | Lo schermo si è bloccato. |
+| `I can't connect.` | Non riesco a collegarmi. |
+
+---
+#### Che cosa hai già provato
+`I've restarted it.` · `I've tried turning it off and on again.`
+
+`try` + `-ing` = provare a fare una cosa (per vedere se serve).
+
+---
+#### L'assistenza
+`help desk` assistenza · `technician` tecnico · `warranty` garanzia
+
+### Parole
+crash = bloccarsi, andare in crash [v] | My computer has crashed. = Il computer si è bloccato.
+freeze = bloccarsi; congelare [v; froze, frozen] | The screen has frozen. = Lo schermo si è bloccato.
+restart = riavviare [v] | Try restarting it. = Prova a riavviarlo.
+update = aggiornare; aggiornamento [v] | You need to update the app. = Devi aggiornare l'app.
+install = installare [v] | I can't install the new app. = Non riesco a installare la nuova app.
+connect = collegare, collegarsi [v] | I can't connect to the Wi-Fi. = Non riesco a collegarmi al Wi-Fi.
+connection = connessione [n] | The connection is very slow. = La connessione è lentissima.
+error message = messaggio di errore [n] | I keep getting an error message. = Mi compare sempre un messaggio di errore.
+virus = virus [n] | I think there's a virus. = Credo che ci sia un virus.
+technician = tecnico [n] | The technician is coming tomorrow. = Il tecnico viene domani.
+help desk = assistenza [n] | I phoned the help desk. = Ho chiamato l'assistenza.
+dead = scarico; morto [agg] | My battery is dead. = La batteria è scarica.
+crack = crepa, incrinatura [n] | There's a crack in the screen. = C'è una crepa sullo schermo.
+warranty = garanzia [n] | Is it still under warranty? = È ancora in garanzia?
+reset = reimpostare [v; reset, reset] | I had to reset my password. = Ho dovuto reimpostare la password.
+
+### Dialogo | At the help desk | All'assistenza
+Assistant: Good morning. How can I help you? = Buongiorno. Come posso aiutarla?
+Marco: Something's wrong with my laptop. It keeps freezing. = Il mio portatile ha qualcosa che non va. Si blocca in continuazione.
+Assistant: Have you tried restarting it? = Ha provato a riavviarlo?
+Marco: Yes, lots of times. = Sì, un sacco di volte.
+Assistant: When did the problem start? = Quando è cominciato il problema?
+Marco: Last week, after I installed a new game. = La settimana scorsa, dopo che ho installato un gioco nuovo.
+Assistant: I think it's a virus. Have you updated your software? = Credo sia un virus. Ha aggiornato il software?
+Marco: I don't know. I never update anything. = Non lo so. Non aggiorno mai niente.
+Assistant: That's the problem. Leave it with us until tomorrow. = È questo il problema. Ce lo lasci fino a domani.
+Marco: Is it still under warranty? = È ancora in garanzia?
+Assistant: Let's check. = Controlliamo.
+
+### Domande
+? Che cosa non va nel portatile? {si blocca in continuazione | non si accende | ha lo schermo rotto}
+? Quando è cominciato il problema? {dopo aver installato un gioco | dopo una caduta | ieri sera}
+? Che cosa non fa mai Marco? {gli aggiornamenti | le copie dei file | spegnere il computer}
+
+### Frasi
+My phone won't turn on. = Il telefono non si accende.
+It keeps crashing when I open the app. = Si blocca ogni volta che apro l'app.
+I've tried turning it off and on again. = Ho provato a spegnerlo e riaccenderlo.
+The internet connection isn't working. = La connessione a internet non funziona.
+Can you send a technician? = Potete mandare un tecnico?
+I need to reset my password. = Devo reimpostare la password.
+
+### Esercizi
+? Something's wrong ___ my phone. {with | to | in} = Il mio telefono ha qualcosa che non va.
+? It keeps ___. {crashing | to crash | crash} = Continua a bloccarsi.
+? Have you tried ___ it? {restarting | restart | to restarting} = Hai provato a riavviarlo?
+? «Aggiornare» {update | upload | install}
+? «Tecnico» {technician | secretary | electrician}
+? «Garanzia» {warranty | connection | message}
+? The battery is ___. {dead | died | death} = La batteria è scarica.
+> Non riesco a collegarmi a internet. → I can't connect to the internet. / I cannot connect to the internet.
+> Lo schermo è rotto. → The screen is broken. / The screen's broken.
+~ I keep getting the same error message. = Mi compare sempre lo stesso messaggio di errore.
+~ You should update your apps once a week. = Dovresti aggiornare le app una volta alla settimana.
+@ The connection is really slow today. → Di che si lamenta? {la connessione è lenta | il computer è rotto | il telefono è scarico} = Oggi la connessione è lentissima.
+% Have you tried switching it off? = Hai provato a spegnerlo?
+! My computer doesn't go. → My computer doesn't work. = Il computer non funziona. // «Funzionare» è `work`.
+! My phone is finished. → My phone is dead. / My phone's dead. = Il telefono è scarico. // Scarico si dice `dead`.
+! Since yesterday it doesn't work. → It hasn't worked since yesterday. = Non funziona da ieri. // `since` vuole il present perfect.
+! It keeps to freeze. → It keeps freezing. = Continua a bloccarsi. // `keep` + `-ing`.
+& dead | date
+
+### Traduci
+The screen has frozen again. = Lo schermo si è bloccato di nuovo.
+I can't open the attachment. = Non riesco ad aprire l'allegato.
+Did you install the update? = Hai installato l'aggiornamento?
+It's still under warranty. = È ancora in garanzia.
+I've lost all my files! = Ho perso tutti i file!
+Could you help me, please? = Mi può aiutare, per favore?
+
+### Parla
+- Spiega un problema al telefono. → Hello, something's wrong with my phone. It won't turn on.
+- Di' che cosa hai già provato. → I've charged it and I've tried restarting it.
+
+### Scrivi
+Scrivi una mail all'assistenza per un problema.
+modello: Dear Sir or Madam, I bought a laptop from your shop in March and it has stopped working. The screen freezes and the battery doesn't charge. I've tried restarting it, but nothing changes. Could you help me, please? It's still under warranty. Kind regards, Marco
+controlla: Present perfect per quello che hai provato?
+controlla: `keep` + `-ing` e `try` + `-ing`?
+
+## Giorno 130 | Give me the book: due oggetti
+obiettivo: Usare `give`, `send`, `show`, `lend` con la persona e la cosa.
+breve: `Give me the book.` = `Give the book to me.`
+breve: Prima la persona senza `to`, oppure la cosa e poi `to` + persona.
+breve: Con due pronomi: `Give it to me.`
+breve: `buy`, `make`, `cook`, `get` vogliono `for`.
+extra: A tavola chiedi le cose in inglese: `Pass me the salt, please.`
+
+### Lezione
+#### Due modi
+| Persona + cosa | Cosa + persona |
+|---|---|
+| `I sent Anna a message.` | `I sent a message to Anna.` |
+| `She made me a cake.` | `She made a cake for me.` |
+
+---
+#### To o for?
+`to`: `give`, `send`, `show`, `lend`, `tell`, `teach`, `write`
+
+`for`: `buy`, `make`, `cook`, `get`
+
+---
+#### Due pronomi
+`Give it to me.` · `I'll send them to you.`
+
+---
+#### Explain vuole `to`
+`Explain it to me.` (non `Explain me it`)
+
+### Parole
+hand = passare, porgere [v] | Can you hand me the salt? = Mi passi il sale?
+owe = dovere (dei soldi) [v] | You owe me ten pounds. = Mi devi dieci sterline.
+wrap = incartare [v] | I'll wrap the present. = Incarto il regalo.
+gift = regalo, dono [n] | It's a gift from my aunt. = È un regalo di mia zia.
+voucher = buono [n] | I gave her a gift voucher. = Le ho regalato un buono regalo.
+scissors = forbici [n; plurale] | Can you pass me the scissors? = Mi passi le forbici?
+paper = carta [n] | I need some wrapping paper. = Mi serve della carta da regalo.
+string = spago [n] | Have you got some string? = Hai dello spago?
+loan = prestito [n] | The bank gave us a loan. = La banca ci ha fatto un prestito.
+reward = ricompensa [n] | They offered a reward for the lost dog. = Hanno offerto una ricompensa per il cane smarrito.
+ring = anello [n] | It's a gold ring. = È un anello d'oro.
+get somebody something = procurare, prendere qualcosa a qualcuno [v; got, got] | Can you get me a glass of water? = Mi porti un bicchiere d'acqua?
+
+### Dialogo | A birthday present | Un regalo di compleanno
+Kate: What shall we give Mum for her birthday? = Che cosa regaliamo alla mamma per il compleanno?
+Ben: Let's buy her a book. = Compriamole un libro.
+Kate: We gave her a book last year. = Un libro gliel'abbiamo regalato l'anno scorso.
+Ben: OK, let's cook her a special dinner. = Allora le cuciniamo una cena speciale.
+Kate: Good idea. And I'll make her a cake. = Buona idea. E io le faccio una torta.
+Ben: Can you lend me ten pounds? = Mi presti dieci sterline?
+Kate: You already owe me twenty! = Me ne devi già venti!
+Ben: I'll pay you back next week. = Te li ridò la settimana prossima.
+Kate: All right. Here you are. Now hand me the scissors. = Va bene. Tieni. Ora passami le forbici.
+Ben: What for? = A che ti servono?
+Kate: To wrap her present. I've bought her a scarf! = A incartare il regalo. Le ho comprato una sciarpa!
+
+### Domande
+? Che cosa hanno regalato l'anno scorso alla mamma? {un libro | una sciarpa | una torta}
+? Chi deve soldi a chi? {Ben a Kate | Kate a Ben | la mamma a Kate}
+? Che cosa c'è nel pacchetto? {una sciarpa | un libro | un buono}
+
+### Frasi
+Can you show me your photos? = Mi fai vedere le tue foto?
+I'll send you the address tonight. = Stasera ti mando l'indirizzo.
+He lent his car to his brother. = Ha prestato la macchina a suo fratello.
+My grandma made this jumper for me. = Questo maglione me l'ha fatto la nonna.
+Can you get me a coffee, please? = Mi prendi un caffè, per favore?
+How much do I owe you? = Quanto ti devo?
+
+### Esercizi
+? Give ___ the remote control, please. {me | to me | for me} = Dammi il telecomando, per favore.
+? I sent a postcard ___ my parents. {to | for | at} = Ho mandato una cartolina ai miei.
+? She cooked dinner ___ us. {for | to | at} = Ci ha preparato la cena.
+? Can you lend it ___? {to me | me | for me} = Me lo puoi prestare?
+? «Mi devi cinque euro.» {You owe me five euros. | You must me five euros. | You own me five euros.}
+? «Incartare» {wrap | hand | owe}
+? «Spago» {string | paper | loan}
+> Me lo puoi mandare? → Can you send it to me? / Could you send it to me? / Will you send it to me?
+> Mostra la foto a tua madre. → Show your mother the photo. / Show the photo to your mother. / Show your mum the photo. / Show the photo to your mum.
+~ He bought his wife a beautiful ring. = Ha comprato un bellissimo anello a sua moglie.
+~ Can you explain the problem to me? = Mi puoi spiegare il problema?
+@ I owe my sister fifty pounds. → Chi deve dare soldi? {chi parla | la sorella | nessuno} = Devo cinquanta sterline a mia sorella.
+% Hand me that bag, please. = Passami quella borsa, per favore.
+! Explain me the rule. → Explain the rule to me. = Spiegami la regola. // `explain` + cosa + `to`.
+! I gave to him the keys. → I gave him the keys. / I gave the keys to him. = Gli ho dato le chiavi. // Se la persona viene prima, senza `to`.
+! Send me it. → Send it to me. = Mandamelo. // Con due pronomi: la cosa e poi `to`.
+! I've bought a present to my dad. → I've bought a present for my dad. / I've bought my dad a present. = Ho comprato un regalo a mio padre. // `buy` vuole `for`.
+& owe | own
+
+### Traduci
+Can you lend me your pen? = Mi presti la penna?
+I'll show you my new flat. = Ti faccio vedere il mio nuovo appartamento.
+They offered him a job. = Gli hanno offerto un lavoro.
+My dad taught me to swim. = Mio papà mi ha insegnato a nuotare.
+Write me a letter! = Scrivimi una lettera!
+She made us a cup of tea. = Ci ha preparato una tazza di tè.
+
+### Parla
+- Chiedi in prestito una cosa. → Could you lend me your phone charger?
+- Di' che cosa regali a un amico. → I'm going to give my friend a concert ticket.
+
+### Scrivi
+Racconta i regali che hai fatto o ricevuto.
+modello: Last Christmas I gave my mum a scarf and I sent my grandparents a photo of the family. My sister made me a chocolate cake. My best friend lent me a great book and I haven't given it back yet!
+controlla: Persona senza `to` quando viene prima della cosa?
+controlla: `to` o `for`?
+
+### Glossario
+Christmas = Natale
+gold = oro
+
+## Giorno 131 | Domande gentili (indirette)
+obiettivo: Fare domande in modo più educato.
+breve: `Can you tell me where the station is?`
+breve: Nella domanda indiretta prima il soggetto, poi il verbo.
+breve: Niente `do / does / did`: `Do you know what time it opens?`
+breve: Domande sì/no con `if`: `Do you know if the shop is open?`
+extra: Chiedi informazioni a un amico con tre domande indirette.
+
+### Lezione
+#### Diretta e indiretta
+| Diretta | Indiretta |
+|---|---|
+| `Where is the bank?` | `Can you tell me where the bank is?` |
+| `What time does it close?` | `Do you know what time it closes?` |
+| `Is it open?` | `Do you know if it's open?` |
+
+---
+#### L'ordine
+Dopo l'inizio gentile la frase torna normale: `…where the bank is` (non `where is the bank`).
+
+---
+#### Gli inizi gentili
+`Can you tell me…?` · `Could you tell me…?` · `Do you know…?` · `Have you any idea…?` · `I wonder…`
+
+### Parole
+wonder = chiedersi [v] | I wonder where Tom is. = Chissà dov'è Tom.
+whether = se (oppure no) [cong] | I don't know whether to go. = Non so se andare.
+have you any idea…? = hai idea di…? [espr] | Have you any idea where my keys are? = Hai idea di dove siano le mie chiavi?
+by any chance = per caso [espr] | Are you Mr Smith, by any chance? = Lei è per caso il signor Smith?
+directions = indicazioni (stradali) [n; plurale] | Can you give me directions? = Mi può dare indicazioni?
+information desk = banco informazioni [n] | Ask at the information desk. = Chieda al banco informazioni.
+opening hours = orario di apertura [n] | What are your opening hours? = Qual è il vostro orario di apertura?
+fare = prezzo del biglietto, tariffa [n] | How much is the bus fare? = Quanto costa il biglietto dell'autobus?
+toilet = bagno, gabinetto [n] | Excuse me, where are the toilets? = Scusi, dov'è il bagno?
+locker = armadietto [n] | Leave your bag in a locker. = Lasci la borsa in un armadietto.
+leaflet = volantino, opuscolo [n] | I picked up a leaflet about the museum. = Ho preso un opuscolo sul museo.
+nearest = il più vicino [agg] | Where's the nearest bank? = Dov'è la banca più vicina?
+
+### Dialogo | Tourist information | All'ufficio turistico
+Tourist: Excuse me, could you tell me where the museum is? = Scusi, mi sa dire dov'è il museo?
+Assistant: It's on Castle Road, next to the library. = È in Castle Road, accanto alla biblioteca.
+Tourist: Do you know what time it opens? = Sa a che ora apre?
+Assistant: I think it opens at ten. Here's a leaflet. = Credo alle dieci. Ecco un volantino.
+Tourist: And can you tell me if there's a bus? = E mi sa dire se c'è un autobus?
+Assistant: Yes, the number five. The stop is just outside. = Sì, il numero cinque. La fermata è proprio qui fuori.
+Tourist: Do you know how much the fare is? = Sa quanto costa il biglietto?
+Assistant: Two pounds. You can buy a ticket on the bus. = Due sterline. Il biglietto si fa sull'autobus.
+Tourist: One last thing: is there a toilet here, by any chance? = Un'ultima cosa: c'è per caso un bagno qui?
+Assistant: Of course. Through that door. = Certo. Da quella porta.
+
+### Domande
+? Dov'è il museo? {in Castle Road, accanto alla biblioteca | accanto alla stazione | in piazza}
+? Quale autobus va al museo? {il numero cinque | il numero dieci | nessuno}
+? Che cosa chiede alla fine? {dov'è il bagno | dove comprare il biglietto | una cartina}
+
+### Frasi
+Could you tell me where the station is, please? = Mi sa dire dov'è la stazione, per favore?
+Do you know what time the bank closes? = Sa a che ora chiude la banca?
+I wonder why she's so late. = Chissà perché è così in ritardo.
+Have you any idea where my glasses are? = Hai idea di dove siano i miei occhiali?
+Can you tell me if this is the right bus? = Mi sa dire se è l'autobus giusto?
+I don't know whether he's at home. = Non so se è a casa.
+
+### Esercizi
+? Can you tell me where the station ___? {is | are | be} = Mi sa dire dov'è la stazione?
+? Quale è giusta? {Do you know where he lives? | Do you know where does he live? | Do you know where lives he?}
+? Do you know ___ the shop is open? {if | do | that} = Sa se il negozio è aperto?
+? I wonder what time ___. {it is | is it | it does be} = Chissà che ore sono.
+? «Indicazioni» {directions | information | opening hours}
+? «Tariffa» {fare | fair | ticket}
+? «Bagno» (pubblico) {toilet | locker | towel}
+> Mi sa dire quanto costa? → Can you tell me how much it is? / Could you tell me how much it is? / Can you tell me how much it costs? / Could you tell me how much it costs?
+> Sai dove abita Anna? → Do you know where Anna lives?
+~ Do you know if there's a cash machine near here? = Sai se c'è un bancomat qui vicino?
+~ Could you tell me what time the next train leaves? = Mi sa dire a che ora parte il prossimo treno?
+@ Have you any idea where I can park? → Che cosa cerca? {un parcheggio | un parco | una panchina} = Ha idea di dove posso parcheggiare?
+% Excuse me, where's the nearest toilet? = Scusi, dov'è il bagno più vicino?
+! Can you tell me where is the bank? → Can you tell me where the bank is? = Mi può dire dov'è la banca? // Nell'indiretta: soggetto + verbo.
+! Do you know what time does it open? → Do you know what time it opens? = Sai a che ora apre? // Niente `does` nell'indiretta.
+! I don't know where is he. → I don't know where he is. = Non so dove sia. // Il soggetto prima del verbo.
+! Can you say me the time? → Can you tell me the time? = Mi dice l'ora? // `tell` + persona.
+& fare | far
+
+### Traduci
+Can you tell me where the toilets are? = Mi sa dire dove sono i bagni?
+Do you know what time it is? = Sai che ore sono?
+I wonder where they are. = Chissà dove sono.
+Could you tell me if breakfast is included? = Mi può dire se la colazione è compresa?
+Have you got any idea how it works? = Hai idea di come funziona?
+Do you know where I can buy a stamp? = Sai dove posso comprare un francobollo?
+
+### Parla
+- Chiedi con gentilezza dov'è la stazione. → Excuse me, could you tell me where the station is?
+- Chiedi a che ora apre un negozio. → Do you know what time the shop opens?
+
+### Scrivi
+Scrivi cinque domande gentili per la reception di un albergo.
+modello: Could you tell me what time breakfast starts? Do you know if there's a car park? Can you tell me how far the station is? I wonder whether you have a room for Friday. Could you tell me how much a double room costs?
+controlla: Prima il soggetto, poi il verbo?
+controlla: `if` per le domande sì/no?
+
+## Giorno 132 | So do I, neither do I
+obiettivo: Dire «anch'io» e «neanch'io».
+breve: `So do I.` = Anch'io (dopo una frase affermativa).
+breve: `Neither do I.` = Neanch'io (dopo una negativa).
+breve: L'ausiliare è quello della frase: `So am I`, `So can I`, `So did I`.
+breve: Colloquiale: `Me too.` · `Me neither.`
+extra: Ascolta un amico e rispondi `So do I` o `Neither do I`.
+
+### Lezione
+#### Anch'io
+| Frase | Risposta |
+|---|---|
+| `I like jazz.` | `So do I.` |
+| `I'm tired.` | `So am I.` |
+| `I can swim.` | `So can I.` |
+| `I went there.` | `So did I.` |
+
+---
+#### Neanch'io
+| Frase | Risposta |
+|---|---|
+| `I don't smoke.` | `Neither do I.` |
+| `I'm not ready.` | `Neither am I.` |
+| `I haven't seen it.` | `Neither have I.` |
+
+---
+#### Se non vale per te
+`I like jazz.` – `Oh, I don't.`
+
+`I don't like it.` – `Really? I do.`
+
+---
+#### In modo informale
+`Me too.` · `Me neither.` · `I don't either.`
+
+### Parole
+so do I = anch'io [espr] | I love old films. So do I. = Adoro i vecchi film. Anch'io.
+neither do I = neanch'io [espr] | I don't like it. Neither do I. = Non mi piace. Neanche a me.
+me too = anch'io [espr] | I'm hungry. Me too. = Ho fame. Anch'io.
+me neither = neanch'io [espr] | I can't sleep. Me neither. = Non riesco a dormire. Neanch'io.
+either = neanche (in frasi negative) [avv] | I don't like it either. = Non piace neanche a me.
+also = anche [avv] | She also speaks French. = Parla anche francese.
+as well = anche, pure [avv] | Can I come as well? = Posso venire anch'io?
+neither of us = nessuno di noi due [espr] | Neither of us likes fish. = A nessuno di noi due piace il pesce.
+have something in common = avere qualcosa in comune [v; had, had] | We have a lot in common. = Abbiamo molto in comune.
+taste = gusto; sapore [n] | We have the same taste in music. = Abbiamo gli stessi gusti musicali.
+
+### Dialogo | On a first date | Al primo appuntamento
+Lucy: I love old films. = Adoro i vecchi film.
+Max: So do I! Have you seen "Casablanca"? = Anch'io! Hai visto «Casablanca»?
+Lucy: Yes, I have. Three times. = Sì. Tre volte.
+Max: I can't stand horror films. = Non sopporto i film dell'orrore.
+Lucy: Neither can I. = Neanch'io.
+Max: I'm a vegetarian. = Sono vegetariano.
+Lucy: Oh, I'm not. I love a good steak. = Io no. Adoro una buona bistecca.
+Max: I didn't have any lunch today. = Oggi non ho pranzato.
+Lucy: Neither did I. Shall we order? = Neanch'io. Ordiniamo?
+Max: Yes! A salad for me and a steak for you. = Sì! Un'insalata per me e una bistecca per te.
+
+### Domande
+? Che cosa piace a tutti e due? {i vecchi film | i film dell'orrore | la bistecca}
+? Chi è vegetariano? {Max | Lucy | tutti e due}
+? Che cosa non hanno fatto oggi? {pranzare | dormire | lavorare}
+
+### Frasi
+I'm really tired. So am I. = Sono stanchissimo. Anch'io.
+I can't drive. Neither can I. = Non so guidare. Neanch'io.
+I went to bed late. So did I. = Sono andato a letto tardi. Anch'io.
+I haven't finished. Neither have I. = Non ho finito. Neanch'io.
+We've got a lot in common. = Abbiamo molte cose in comune.
+I'd like to come as well. = Vorrei venire anch'io.
+
+### Esercizi
+? "I like coffee." "___" {So do I. | So am I. | Neither do I.} = «Mi piace il caffè.» «Anche a me.»
+? "I'm bored." "___" {So am I. | So do I. | So I am.} = «Mi annoio.» «Anch'io.»
+? "I don't eat meat." "___" {Neither do I. | So do I. | Neither am I.} = «Non mangio carne.» «Neanch'io.»
+? "I can't swim." "___" {Neither can I. | So can I. | Neither do I.} = «Non so nuotare.» «Neanch'io.»
+? "I went to Paris last year." "___" {So did I. | So do I. | So have I.} = «L'anno scorso sono andato a Parigi.» «Anch'io.»
+? He doesn't like it, and I don't ___. {either | too | neither} = A lui non piace, e neanche a me.
+? «Gusto» {taste | touch | test}
+> Neanche a me piace. → I don't like it either. / Neither do I. / Me neither.
+> Anch'io ho fame. → I'm hungry too. / I'm also hungry. / So am I. / I'm hungry as well.
+~ We have the same taste in clothes. = Abbiamo gli stessi gusti in fatto di vestiti.
+~ She is also a very good singer. = È anche una bravissima cantante.
+@ I've never been to London. Neither have I. → Chi è stato a Londra? {nessuno dei due | tutti e due | solo uno} = Non sono mai stato a Londra. Neanch'io.
+% Can I come as well? = Posso venire anch'io?
+! Also I like it. → I like it too. / I also like it. = Anche a me piace. // `also` va prima del verbo, `too` alla fine.
+! I'm hungry. So do I. → I'm hungry. So am I. = Ho fame. Anch'io. // L'ausiliare è quello della frase: `am`.
+! I don't know. Neither I do. → I don't know. Neither do I. = Non lo so. Neanch'io. // Prima l'ausiliare, poi il soggetto.
+! I didn't see it neither. → I didn't see it either. = Non l'ho visto neanch'io. // Con una negazione: `either`.
+& so | saw
+
+### Traduci
+I'm from Italy. So am I. = Vengo dall'Italia. Anch'io.
+I can't cook. Neither can I. = Non so cucinare. Neanch'io.
+I don't want to go either. = Neanch'io voglio andarci.
+My sister also plays tennis. = Anche mia sorella gioca a tennis.
+We haven't got anything in common. = Non abbiamo niente in comune.
+Neither of us likes cold weather. = A nessuno di noi due piace il freddo.
+
+### Parla
+- Rispondi a un amico: «I love travelling.» → So do I.
+- Rispondi: «I can't ski.» → Neither can I.
+
+### Scrivi
+Confronta i tuoi gusti con quelli di un amico.
+modello: My friend Anna and I have a lot in common. She loves reading and so do I. She can't stand horror films and neither can I. She's a vegetarian, but I'm not. She also plays the guitar.
+controlla: L'ausiliare giusto dopo `so` e `neither`?
+controlla: `either` nelle negative, `also` e `too` nelle affermative?
+
+### Glossario
+jazz = jazz
+Casablanca = Casablanca
+horror = dell'orrore
+
+## Giorno 133 | Ripasso · No signal
+obiettivo: Rivedere la tecnologia leggendo di un campeggio senza campo.
+
+### Lettura | No signal | Senza campo
+Last weekend Tom and his friends went camping in Wales. = Lo scorso fine settimana Tom e i suoi amici sono andati in campeggio in Galles.
+There was no signal at the campsite. = In campeggio non c'era campo.
+"I can't send anyone a message!" said Lucy. = «Non riesco a mandare un messaggio a nessuno!», ha detto Lucy.
+"Neither can I," said Tom. "And my battery is almost dead." = «Neanch'io», ha detto Tom. «E ho la batteria quasi scarica».
+Max wanted to know where the nearest town was. = Max voleva sapere dove fosse il paese più vicino.
+Nobody knew, because nobody had a map. = Nessuno lo sapeva, perché nessuno aveva una cartina.
+So they sat by the fire and talked. = Allora si sono seduti accanto al fuoco a chiacchierare.
+They told each other stories and sang old songs. = Si sono raccontati storie e hanno cantato vecchie canzoni.
+Tom showed them how to find the North Star. = Tom ha mostrato a tutti come trovare la stella polare.
+Lucy made everybody a cup of hot chocolate. = Lucy ha preparato a tutti una cioccolata calda.
+At midnight Max said, "I haven't looked at my phone for six hours." = A mezzanotte Max ha detto: «Non guardo il telefono da sei ore».
+"Neither have I," said Lucy. "And I don't miss it." = «Neanch'io», ha detto Lucy. «E non mi manca».
+On Sunday, on the way home, the phones started to ring. = Domenica, sulla via di casa, i telefoni hanno cominciato a squillare.
+Tom switched his off and went to sleep. = Tom ha spento il suo e si è addormentato.
+
+### Domande
+? Perché non potevano mandare messaggi? {non c'era campo | avevano lasciato i telefoni a casa | era troppo tardi}
+? Come hanno passato la serata? {accanto al fuoco a chiacchierare | in un pub | a dormire}
+? Che cosa ha preparato Lucy? {la cioccolata calda | la cena | il caffè}
+? Che cosa ha fatto Tom tornando a casa? {ha spento il telefono | ha risposto a tutti | ha guidato}
+
+### Scrivi
+Racconta una giornata senza telefono.
+modello: Last Sunday I switched off my phone for the whole day. At first it was strange, and I wanted to check it all the time. Then I went for a long walk, cooked lunch for my family and read a book. In the evening I didn't want to switch it on!
+controlla: Past simple per raccontare?
+controlla: Almeno un phrasal verb?
+
+### Parla
+- Di' che cosa fai quando non hai il telefono. → When I haven't got my phone, I read or talk to people.
+- Rispondi a un amico: «I can't live without the internet.» → Neither can I.
+
+### Glossario
+Wales = Galles
+strange = strano

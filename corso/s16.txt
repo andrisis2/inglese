@@ -615,7 +615,7 @@ fall in love = innamorarsi [v; fell, fallen] | They fell in love in Paris. = Si 
 get engaged = fidanzarsi [v; got, got] | They got engaged in May. = Si sono fidanzati a maggio.
 relationship = rapporto, relazione [n] | We have a good relationship. = Abbiamo un bel rapporto.
 trust = fidarsi di [v] | I trust her. = Mi fido di lei.
-support = sostenere, appoggiare [v] | My family always supports me. = La mia famiglia mi sostiene sempre.
+support = sostenere, appoggiare; tifare per [v] | My family always supports me. = La mia famiglia mi sostiene sempre.
 keep in touch = restare in contatto [v; kept, kept] | Keep in touch! = Fatti sentire!
 lose touch = perdersi di vista [v; lost, lost] | We lost touch after school. = Dopo la scuola ci siamo persi di vista.
 close friend = amico stretto [n] | He's a close friend. = È un caro amico.

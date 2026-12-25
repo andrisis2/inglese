@@ -29,7 +29,7 @@ TIPI = {'n', 'v', 'agg', 'avv', 'prep', 'pron', 'det', 'num', 'cong', 'inter', '
 
 # Nomi di persona, di luogo e simili: si possono usare sempre.
 NOMI = set("""
-jo lea raj tommaso ferri meg chris rob rita clare ann pietro
+jo lea raj tommaso ferri meg chris rob rita clare ann pietro tuscany britain kim lucca
 anna marco sara sarah tom emma paolo giulia luca john mary peter james sophie lucy david kate ben alice jack olivia harry
 chloe sam laura paul mark julia andrea elena francesco chiara davide martina simone giorgio lisa mike nick amy dan
 rose george william charlotte daniel lily max oliver ruby leo mia noah ella oscar grace ahmed priya carlos yuki
@@ -69,7 +69,8 @@ spill spilt; freeze froze frozen; bear bore born; beat beaten; hit; hurt; cost; 
 forbid forbade forbidden; forgive forgave forgiven; mistake mistook mistaken; overcome overcame; sink sank sunk;
 spring sprang sprung; withdraw withdrew withdrawn; spin spun; shrink shrank shrunk; swell swollen; sting stung; arise arose arisen; overtake overtook overtaken; undergo underwent undergone; overhear overheard; mislead misled; broadcast; forecast; stink stank stunk; wind wound; shine shone; show showed shown; sew sewn; sow sown; mow mown;
 saw sawn; prove proven; lay laid; bet; burst; cast; knit; thrust; upset; kneel knelt; leap leapt; lean leant;
-creep crept; weep wept; sweep swept; kneel; grind ground; wring wrung; cling clung; fling flung; sling slung
+creep crept; weep wept; sweep swept; kneel; grind ground; wring wrung; cling clung; fling flung; sling slung;
+misunderstand misunderstood; rewrite rewrote rewritten; redo redid redone
 """
 for _riga in _VERBI_IRR.split(';'):
     _p = _riga.split()
@@ -94,6 +95,8 @@ CANCELLI = {"does": 25, "don't": 25, "doesn't": 25, 'can': 31, "can't": 31, 'can
 _PART = (r"(?:been|gone|seen|done|made|eaten|had|read|met|written|taken|given|come|become|found|forgotten|lost|won|"
          r"sold|bought|heard|left|paid|said|sent|spent|told|thought|understood|brought|begun|broken|chosen|drunk|"
          r"driven|flown|grown|known|ridden|run|sung|swum|worn|[a-z]{2,}ed)")
+# Formule di cortesia che si imparano a memoria prima del secondo condizionale (lettere ed e-mail)
+RE_FORMULE = re.compile(r"(?i)\b(?:I|we)(?:'d| would)\s+(?:be\s+(?:very\s+)?grateful|appreciate\s+it)\s+if\b")
 CANCELLI_FRASI = [
     (re.compile(r"\b[Gg]oing\s+to\s+(?!the\b|a\b|an\b|my\b|your\b|his\b|her\b|our\b|their\b|work\b|school\b|bed\b|"
                 r"university\b|church\b|[A-Z])[a-z]+"), 64, '«going to» per il futuro'),
@@ -846,7 +849,7 @@ def main():
                         americane.setdefault(americana.lower(), (p['it'], ipa.parola(americana), p['en']))
             if ' ' not in p['en']:
                 v = sensi.setdefault(p['en'].lower(), {'en': p['en'], 'ipa': p['ipa'], 's': []})
-                v['s'].append((p['t'], p['it']))
+                v['s'].append((p['t'], p['it'], g))
         for k_, it_ in d['_gloss'].items():
             voc.aggiungi(k_)
             lessico.setdefault(k_, (it_, ipa.parola(k_) if ' ' not in k_ else ipa.frase(k_), k_))
@@ -863,8 +866,9 @@ def main():
                     soglia = 66
                 if soglia and g < soglia and t not in ('left',):
                     avviso(f, n, f'giorno {g}: «{tok}» prima della lezione che la spiega (giorno {soglia})')
+            senza_formule = RE_FORMULE.sub('', testo)
             for rx, soglia, cosa in CANCELLI_FRASI:
-                if g < soglia and (trovato := rx.search(testo)):
+                if g < soglia and (trovato := rx.search(senza_formule)):
                     avviso(f, n, f'giorno {g}: «{trovato.group(0)}» ({cosa}) prima del giorno {soglia}')
         if ignote:
             mancanti[g] = ignote
@@ -877,50 +881,82 @@ def main():
                 e['id'] = e['id'] + 'x' + str(g)
             ids.add(e['id'])
 
-    # traduzione al tocco: per ogni parola dei testi del modulo
-    def voce(w, forma):
-        """Il significato di w quando nel testo è scritta «forma»: le Parole vincono sul Glossario;
-        per i passati e le «-ing» contano i verbi, per «-er/-est» gli aggettivi."""
-        if w not in sensi:
-            return lessico.get(w)
-        v = sensi[w]
-        s = v['s']
+    # traduzione al tocco: per ogni parola dei testi.
+    # L’app unisce i dizionari di tutti i moduli, quindi ogni parola ha una sola traduzione: prima il
+    # significato già insegnato quando la si incontra la prima volta, poi quelli aggiunti più avanti
+    # (così «minutes» resta «minuto» e solo dopo aggiunge «verbale»).
+    def voce(w, forma, fino, stretto=False):
+        """Il significato di w, fra le Parole insegnate entro il giorno «fino», quando nel testo è scritta
+        «forma»: per i passati e le «-ing» contano i verbi, per «-er/-est» gli aggettivi."""
+        v = sensi.get(w)
+        s = [x for x in v['s'] if x[2] <= fino] if v else []
+        if not s:
+            return None
         if forma != w:
             if forma in IRREGOLARI or re.search(r'(ed|ing)$', forma):
-                s = [x for x in s if x[0] == 'v'] or s
+                s = [x for x in s if x[0] == 'v'] or ([] if stretto and re.search(r'(ed|ing)$', forma) else s)
             elif re.search(r'(er|est)$', forma):
                 s = [x for x in s if x[0] in ('agg', 'avv')] or s
         else:                                   # «left» = sinistra, ma anche passato di «leave»
             for b in IRREGOLARI.get(w, []):
-                s = s + [x for x in sensi.get(b, {}).get('s', []) if x[0] == 'v']
-        return ('; '.join(dict.fromkeys(x[1] for x in s)), v['ipa'], v['en'])
+                s = s + [x for x in sensi.get(b, {}).get('s', []) if x[0] == 'v' and x[2] <= fino]
+        return ('; '.join(dict.fromkeys(x[1] for x in s)), v['ipa'], v['en']) if s else None
 
-    def cerca(tok):
+    def cerca(tok, fino=999, solo_parole=False):
+        """Le Parole vincono sul Glossario, il Glossario sul glossario di base."""
         t = tok.lower()
-        r = voce(t, t)
+
+        def altrove(w):
+            if solo_parole:
+                return None
+            if w in lessico:
+                return lessico[w]
+            return (base[w], ipa.parola(w), w) if w in base else None
+
+        r = voce(t, t, fino, solo_parole) or altrove(t)
         if r:
             return r
-        if t in base:
-            return (base[t], ipa.parola(t), t)
-        if numero := numero_composto(t):
-            return (numero, ipa.parola(t), t)
-        if t in americane:
-            return americane[t]
+        if solo_parole and (t in lessico or t in base):     # la forma ha già un significato suo («doesn’t»)
+            return None
+        if not solo_parole:
+            if numero := numero_composto(t):
+                return (numero, ipa.parola(t), t)
+            if t in americane:
+                return americane[t]
         if re.sub(r"['’]s$", '', t) in NOMI:      # «James's» non è «jam»
             return None
         for c in candidati(t)[1:]:
-            r = voce(c, t)
+            r = voce(c, t, fino, solo_parole) or altrove(c)
             if r:
                 return r
-            if c in base:
-                return (base[c], ipa.parola(c), c)
         if "'" in t:
             parti = espandi(t)
             if parti and parti[0] != t:
-                r = cerca(parti[0])
+                r = cerca(parti[0], fino, solo_parole)
                 if r:
                     return r
         return None
+
+    def parole_del_giorno(d):
+        testi = [t for _, t in testi_inglesi(d)]
+        testi += re.findall(r'`([^`]+)`', d.get('lezione', '') + ' ' + ' '.join(d['breve']))
+        return [tok.lower() for testo in testi for tok in tokens(testo) if len(tok) > 1]
+
+    primo, visti = {}, set()                    # parola → significato già noto al primo incontro
+    for g, d in giorni.items():
+        for k in parole_del_giorno(d):
+            if k not in visti:
+                visti.add(k)
+                if r := cerca(k, g, solo_parole=True):
+                    primo[k] = r
+
+    def traduzione(k):
+        r = cerca(k)
+        if not r or k not in primo:
+            return r
+        p = primo[k]
+        pezzi = list(dict.fromkeys(p[0].split('; ') + r[0].split('; ')))
+        return ('; '.join(pezzi), p[1], p[2])
 
     settimane_moduli = {m['n']: list(range(4 * m['n'] - 3, 4 * m['n'] + 1)) for m in moduli}
     ndx_moduli = []
@@ -930,23 +966,19 @@ def main():
         if gg:
             gl = {}
             for d in gg:
-                testi = [t for _, t in testi_inglesi(d)]
-                testi += re.findall(r'`([^`]+)`', d.get('lezione', '') + ' ' + ' '.join(d['breve']))
-                for testo in testi:
-                    for tok in tokens(testo):
-                        k = tok.lower()
-                        if k in gl or len(k) < 2:
-                            continue
-                        nome = re.sub(r"['’]s$", '', k)
-                        if nome in NOMI and nome not in lessico and nome not in sensi and nome not in base:
-                            gl[k] = ['nome proprio', '', '', 'nome']
-                            continue
-                        r = cerca(k)
-                        if r:
-                            v = [r[0], r[1] if r[2].lower() == k else ipa.parola(k)]
-                            if r[2].lower() != k:
-                                v.append(r[2])
-                            gl[k] = v
+                for k in parole_del_giorno(d):
+                    if k in gl:
+                        continue
+                    nome = re.sub(r"['’]s$", '', k)
+                    if nome in NOMI and nome not in lessico and nome not in sensi and nome not in base:
+                        gl[k] = ['nome proprio', '', '', 'nome']
+                        continue
+                    r = traduzione(k)
+                    if r:
+                        v = [r[0], r[1] if r[2].lower() == k else ipa.parola(k)]
+                        if r[2].lower() != k:
+                            v.append(r[2])
+                        gl[k] = v
             nome = f'm{m["n"]:02d}.json'
             scrivi_json(nome, {'modulo': m['n'], 'gl': gl, 'giorni': [pulisci(d) for d in gg]}, a_righe='giorni')
             entry['file'] = nome

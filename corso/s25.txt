@@ -1,0 +1,696 @@
+# Settimana 25 | La forma passiva
+
+## Giorno 169 | Il passivo al presente
+obiettivo: Dire che cosa si fa, quando non importa chi lo fa.
+breve: `am / is / are` + participio passato.
+breve: `English is spoken here.` = Qui si parla inglese.
+breve: `These cars are made in Japan.`
+breve: Chi fa l'azione si introduce con `by`.
+extra: Cerca tre etichette con `made in` o `made of` e traducile.
+
+### Lezione
+#### Chi conta?
+| Attivo | Passivo |
+|---|---|
+| `Someone cleans the rooms every day.` | `The rooms are cleaned every day.` |
+| `They speak English here.` | `English is spoken here.` |
+
+Con il passivo conta la cosa, non chi la fa.
+
+---
+#### La forma
+`be` al presente + participio passato: `it is made`, `they are sold`, `is it included?`
+
+> Il nostro «si» («qui si parla inglese») diventa quasi sempre un passivo.
+
+---
+#### By
+`The bread is made by my uncle.` = Il pane lo fa mio zio.
+
+### Parole
+produce = produrre [v] | This region produces a lot of wine. = Questa regione produce molto vino.
+grow = coltivare; crescere [v; grew, grown] | Rice is grown in this area. = In questa zona si coltiva il riso.
+export = esportare [v] | Italy exports a lot of pasta. = L'Italia esporta molta pasta.
+import = importare [v] | We import most of our coffee. = Importiamo gran parte del nostro caffè.
+pasta = pasta [n] | Fresh pasta is made every morning. = La pasta fresca si fa tutte le mattine.
+olive = oliva [n] | These olives are picked by hand. = Queste olive si raccolgono a mano.
+grape = uva, acino [n] | Wine is made from grapes. = Il vino si fa con l'uva.
+worker = operaio, lavoratore [n] | The workers are paid every Friday. = Gli operai vengono pagati ogni venerdì.
+area = zona [n] | There are many farms in this area. = In questa zona ci sono molte fattorie.
+serve = servire [v] | Breakfast is served from seven. = La colazione si serve dalle sette.
+worldwide = in tutto il mondo [avv] | This cheese is sold worldwide. = Questo formaggio si vende in tutto il mondo.
+product = prodotto [n] | Only local products are used. = Si usano solo prodotti del posto.
+
+### Dialogo | A visit to the farm | Una visita in fattoria
+Guide: Welcome to Hill Farm. We make olive oil here. = Benvenuti a Hill Farm. Qui facciamo l'olio d'oliva.
+Visitor: When are the olives picked? = Quando si raccolgono le olive?
+Guide: They're picked in October and November. = Si raccolgono in ottobre e novembre.
+Visitor: By hand? = A mano?
+Guide: Most of them are. Machines would damage the old trees. = La maggior parte sì. Le macchine rovinerebbero gli alberi vecchi.
+Visitor: Is the oil sold here? = L'olio si vende qui?
+Guide: Yes, it is. It's also sold online and exported to Japan. = Sì. Si vende anche online ed è esportato in Giappone.
+Visitor: How much is it? = Quanto costa?
+Guide: Twelve pounds a bottle. But you're given a free taste first. = Dodici sterline a bottiglia. Ma prima vi si fa assaggiare gratis.
+Visitor: In that case, I'll try it. = In tal caso lo provo.
+
+### Domande
+? Quando si raccolgono le olive? {in ottobre e novembre | in estate | tutto l'anno}
+? Perché non si usano le macchine sugli alberi vecchi? {li rovinerebbero | costano troppo | fanno rumore}
+? Che cosa si può fare prima di comprare? {assaggiare l'olio | raccogliere le olive | visitare il Giappone}
+
+### Frasi
+English is spoken all over the world. = L'inglese si parla in tutto il mondo.
+These cars are made in Germany. = Queste auto si producono in Germania.
+The rooms are cleaned every morning. = Le camere vengono pulite ogni mattina.
+Is service included? = Il servizio è compreso?
+Breakfast isn't served after ten. = Dopo le dieci la colazione non si serve.
+Cheese is made from milk. = Il formaggio si fa con il latte.
+
+### Esercizi
+? English ___ spoken here. {is | are | be} = Qui si parla inglese.
+? These shoes ___ made in Italy. {are | is | have} = Queste scarpe sono fatte in Italia.
+? Coffee is ___ in Brazil. {grown | grew | growing} = Il caffè si coltiva in Brasile.
+? Wine is made ___ grapes. {from | by | at} = Il vino si fa con l'uva.
+? The flowers are brought ___ my neighbour. {by | from | of} = I fiori li porta il mio vicino.
+? «Esportare» {export | import | report}
+? «Operaio» {worker | work | job}
+? «In tutto il mondo» {worldwide | anywhere | all day}
+> Il pane si fa ogni giorno. → Bread is made every day. / The bread is made every day.
+> Qui non si parla italiano. → Italian isn't spoken here. / Italian is not spoken here.
+~ Tickets are sold at the station. = I biglietti si vendono in stazione.
+~ Where are these cars built? = Dove si costruiscono queste auto?
+@ The beds are made every morning. → Chi rifà i letti? {non viene detto | gli ospiti | il direttore} = I letti vengono rifatti ogni mattina.
+% The food is cooked here. = Il cibo si cucina qui.
+! English speaks here. → English is spoken here. = Qui si parla inglese. // Serve il passivo: `is spoken`.
+! These cars are make in Japan. → These cars are made in Japan. = Queste auto sono fatte in Giappone. // Dopo `are` il participio.
+! The rooms is cleaned every day. → The rooms are cleaned every day. = Le camere vengono pulite ogni giorno. // Soggetto plurale: `are`.
+! The bread is made from my aunt. → The bread is made by my aunt. = Il pane lo fa mia zia. // Chi fa l'azione: `by`.
+& sold | salt
+
+### Traduci
+This wine is produced in Tuscany. = Questo vino si produce in Toscana.
+The office is cleaned on Fridays. | The office is cleaned every Friday. = L'ufficio viene pulito il venerdì.
+Where are these shoes made? = Dove si fanno queste scarpe?
+Cards aren't accepted here. | Cards are not accepted here. = Qui le carte non si accettano.
+We are paid every month. | We're paid monthly. = Veniamo pagati ogni mese.
+The olives are picked by hand. = Le olive si raccolgono a mano.
+
+### Parla
+- Di' tre cose che si producono nella tua zona. → Wine and cheese are produced in my area, and olives are grown too.
+- Chiedi in un negozio se accettano le carte. → Excuse me, are cards accepted here?
+
+### Scrivi
+Descrivi che cosa si produce nella tua zona.
+modello: In my area a lot of fruit is grown. Apples are picked in autumn and they're sold in the local market. Some of them are exported to other countries. Cheese is also made here and it's served in every restaurant.
+controlla: `is` / `are` + participio?
+controlla: `by` per chi fa l'azione?
+
+### Glossario
+Tuscany = Toscana
+monthly = ogni mese
+
+## Giorno 170 | Il passivo al passato
+obiettivo: Raccontare che cosa è stato fatto, e quando.
+breve: `was / were` + participio passato.
+breve: `The bridge was built in 1890.`
+breve: `I was born in May.` = Sono nato a maggio.
+breve: `When was it built?`
+extra: Scopri quando sono stati costruiti due edifici della tua città e dillo in inglese.
+
+### Lezione
+#### Presente e passato
+| Presente | Passato |
+|---|---|
+| `It is made in China.` | `It was made in China.` |
+| `They are sold here.` | `They were sold here.` |
+
+---
+#### Le domande
+`When was it built?` · `Were you invited?` · `Who was it painted by?`
+
+---
+#### Storia e cronaca
+`The city was destroyed by an earthquake.` · `The thieves were arrested.`
+
+> Se non si sa chi è stato, `by` non serve: `My bike was stolen.`
+
+### Parole
+found = fondare [v] | The school was founded in 1850. = La scuola fu fondata nel 1850.
+destroy = distruggere [v] | The village was destroyed by a fire. = Il paese fu distrutto da un incendio.
+king = re [n] | The castle was built for a king. = Il castello fu costruito per un re.
+queen = regina [n] | The letter was written by a queen. = La lettera fu scritta da una regina.
+gold = oro [n] | Gold was found near the river. = Vicino al fiume fu trovato l'oro.
+tower = torre [n] | The tower was built later. = La torre fu costruita dopo.
+steal = rubare [v; stole, stolen] | My bike was stolen last week. = La settimana scorsa mi hanno rubato la bici.
+rob = rapinare [v] | The bank was robbed at noon. = La banca fu rapinata a mezzogiorno.
+police = polizia [n] | The police were called immediately. = Fu chiamata subito la polizia.
+arrest = arrestare [v] | Two men were arrested. = Furono arrestati due uomini.
+injure = ferire [v] | Nobody was injured. = Nessuno rimase ferito.
+earthquake = terremoto [n] | The church was damaged in an earthquake. = La chiesa fu danneggiata da un terremoto.
+
+### Dialogo | At the castle | Al castello
+Tourist: How old is this castle? = Quanti anni ha questo castello?
+Guide: It was built more than six hundred years ago. = Fu costruito più di seicento anni fa.
+Tourist: Who was it built for? = Per chi fu costruito?
+Guide: For a king who was afraid of almost everything. = Per un re che aveva paura di quasi tutto.
+Tourist: Was it ever destroyed? = Fu mai distrutto?
+Guide: Part of it was destroyed by fire, but it was rebuilt. = Una parte fu distrutta da un incendio, ma fu ricostruita.
+Tourist: Is it true that there's a ghost? = È vero che c'è un fantasma?
+Guide: A white figure was seen in the tower last winter. = L'inverno scorso nella torre fu vista una figura bianca.
+Tourist: Really? Who was it? = Davvero? Chi era?
+Guide: My colleague, in a white coat, looking for her keys. = La mia collega, con un cappotto bianco, che cercava le chiavi.
+
+### Domande
+? Per chi fu costruito il castello? {per un re | per una regina | per un soldato}
+? Che cosa successe a una parte del castello? {fu distrutta da un incendio | crollò per un terremoto | fu venduta}
+? Chi era la figura bianca? {la collega della guida | un fantasma vero | una turista}
+
+### Frasi
+The house was built in 1920. = La casa fu costruita nel 1920.
+When was it painted? = Quando è stato dipinto?
+My car was stolen last night. = Stanotte mi hanno rubato la macchina.
+Nobody was hurt in the accident. = Nell'incidente non si è fatto male nessuno.
+The letters were written by hand. = Le lettere erano scritte a mano.
+We weren't invited to the party. = Non siamo stati invitati alla festa.
+
+### Esercizi
+? The museum ___ opened in 1980. {was | were | is} = Il museo fu inaugurato nel 1980.
+? The thieves ___ arrested yesterday. {were | was | are} = Ieri i ladri sono stati arrestati.
+? This song was ___ by my uncle. {written | wrote | writing} = Questa canzone è stata scritta da mio zio.
+? When ___ you born? {were | was | are} = Quando sei nato?
+? «Terremoto» {earthquake | flood | storm}
+? «Rapinare» (una banca) {rob | steal | sell}
+? «Rubare» (un oggetto) {steal | rob | still}
+? «Polizia» {police | polite | post}
+> La chiesa fu costruita cento anni fa. → The church was built a hundred years ago. / The church was built one hundred years ago.
+> Nessuno è stato ferito. → Nobody was injured. / No one was injured. / Nobody was hurt. / No one was hurt.
+~ Where was this photo taken? = Dove è stata scattata questa foto?
+~ The game was cancelled because of the rain. = La partita fu annullata per la pioggia.
+@ My wallet was stolen on the bus. → Che cosa è successo? {gli hanno rubato il portafoglio | ha perso il biglietto | ha trovato dei soldi} = Sull'autobus mi hanno rubato il portafoglio.
+% Two people were injured. = Sono rimaste ferite due persone.
+! The telephone was invent a long time ago. → The telephone was invented a long time ago. = Il telefono fu inventato molto tempo fa. // Participio: `invented`.
+! The pictures was taken by my father. → The pictures were taken by my father. = Le foto le ha fatte mio padre. // Plurale: `were`.
+! When did the castle built? → When was the castle built? = Quando fu costruito il castello? // La domanda passiva si fa con `was`.
+! I born in May. → I was born in May. = Sono nato a maggio. // «Sono nato» = `I was born`.
+& steal | still
+
+### Traduci
+This bridge was built a long time ago. = Questo ponte fu costruito molto tempo fa.
+The window was broken last night. = Stanotte è stata rotta la finestra.
+Were you invited to the wedding? = Sei stato invitato al matrimonio?
+The police were called. = Fu chiamata la polizia.
+My phone was stolen. | My mobile was stolen. = Mi hanno rubato il telefono.
+The film was made in Italy. = Il film è stato girato in Italia.
+
+### Parla
+- Di' quando e dove sei nato. → I was born in Milan in May.
+- Parla di un edificio antico della tua città. → There's a beautiful church in my town. It was built in the fifteenth century.
+
+### Scrivi
+Racconta la storia di un edificio che conosci.
+modello: My old school was founded in 1905. It was built near the river and it was painted yellow. In 1944 part of it was destroyed, but it was rebuilt a few years later. Thousands of children have studied there.
+controlla: `was` / `were` + participio?
+controlla: Le date con `in`?
+
+### Glossario
+rebuilt = ricostruito
+ghost = fantasma
+figure = figura
+fifteenth = quindicesimo
+
+## Giorno 171 | Il passivo con i modali e i tempi composti
+obiettivo: Usare il passivo con can e must, con il present perfect e con il futuro.
+breve: `can be` / `must be` / `should be` + participio.
+breve: `It has been repaired.` = È stata riparata.
+breve: `It will be sent tomorrow.`
+breve: `It is being cleaned.` = La stanno pulendo.
+extra: Scrivi tre regole di casa tua con `must be`.
+
+### Lezione
+#### Cambia solo be
+| Tempo | Esempio |
+|---|---|
+| present perfect | `It has been sold.` |
+| futuro | `It will be sent.` |
+| in corso | `It is being repaired.` |
+| con un modale | `It must be signed.` |
+
+---
+#### Il participio resta
+`The car can be repaired.` · `The car has been repaired.` · `The car is being repaired.`
+
+---
+#### Avvisi e regole
+`Shoes must be worn.` · `This form should be filled in.`
+
+> In italiano: «va firmato», «si può riciclare», «è in riparazione».
+
+### Parole
+renovate = ristrutturare [v] | Our house is being renovated. = Stanno ristrutturando casa nostra.
+carry out = effettuare, eseguire [v] | Tests are being carried out. = Si stanno facendo delle prove.
+cut down = abbattere; ridurre [v; cut, cut] | The old tree has been cut down. = Il vecchio albero è stato abbattuto.
+take away = portare via [v; took, taken] | The rubbish will be taken away tomorrow. = La spazzatura sarà portata via domani.
+postpone = rinviare [v] | The meeting has been postponed. = La riunione è stata rinviata.
+organise = organizzare [v] | The party is being organised by Lucy. = La festa la sta organizzando Lucy.
+hold = tenere; svolgere (un evento); hold on = aspettare [v; held, held] | The concert will be held in the park. = Il concerto si terrà nel parco.
+sign = firmare [v] | The form must be signed. = Il modulo va firmato.
+inform = informare [v] | You will be informed by email. = Sarete informati via e-mail.
+cover = coprire [v] | The furniture is covered in plastic. = I mobili sono coperti di plastica.
+recycle = riciclare [v] | Glass is easily recycled. = Il vetro si ricicla facilmente.
+
+### Dialogo | Painting the flat | Imbiancano l'appartamento
+Tenant: Why is everything covered in plastic? = Perché è tutto coperto di plastica?
+Landlord: The flat is being painted. = Stiamo imbiancando l'appartamento.
+Tenant: Nobody told me! = Nessuno me l'ha detto!
+Landlord: You were informed. A letter was sent last week. = Era stato avvisato: la settimana scorsa è stata spedita una lettera.
+Tenant: I never got it. = Non l'ho mai ricevuta.
+Landlord: The work will be finished by Friday. = I lavori saranno finiti entro venerdì.
+Tenant: And the kitchen? = E la cucina?
+Landlord: The kitchen has already been painted. = La cucina è già stata imbiancata.
+Tenant: Purple? = Viola?
+Landlord: It was on special offer. = Era in offerta.
+Tenant: Can it be changed? = Si può cambiare?
+Landlord: Of course it can. Next year. = Certo. L'anno prossimo.
+
+### Domande
+? Che cosa sta succedendo nell'appartamento? {lo stanno imbiancando | lo stanno vendendo | c'è un trasloco}
+? Quando finiranno i lavori? {entro venerdì | tra un mese | l'anno prossimo}
+? Di che colore è la cucina? {viola | gialla | bianca}
+
+### Frasi
+Your parcel has been sent. = Il suo pacco è stato spedito.
+The road is being repaired. = Stanno riparando la strada.
+This bottle can be recycled. = Questa bottiglia si può riciclare.
+The form must be filled in. = Il modulo va compilato.
+You will be informed by email. = Sarà informato per e-mail.
+The match has been postponed. = La partita è stata rinviata.
+
+### Esercizi
+? This bottle ___ be recycled. {can | is | has} = Questa bottiglia si può riciclare.
+? The bridge is ___ repaired. {being | been | be} = Stanno riparando il ponte.
+? Your order has ___ sent. {been | being | be} = Il suo ordine è stato spedito.
+? The tickets will be ___ tomorrow. {delivered | deliver | delivering} = I biglietti saranno consegnati domani.
+? «Rinviare» {postpone | cancel | invite}
+? «Firmare» {sign | sing | sit}
+? «Abbattere un albero» {cut down a tree | cut up a tree | cut out a tree}
+? The concert will be ___ in the park. {held | hold | holding} = Il concerto si terrà nel parco.
+> La macchina va riparata. → The car must be repaired. / The car needs to be repaired. / The car has to be repaired.
+> Stanno costruendo un nuovo ospedale. → A new hospital is being built. / They're building a new hospital.
+~ This medicine should be taken after meals. = Questa medicina va presa dopo i pasti.
+~ Has the room been cleaned? = La camera è stata pulita?
+@ The exam has been postponed until June. → Quando sarà l'esame? {a giugno | domani | non si farà più} = L'esame è stato rinviato a giugno.
+% It must be done today. = Va fatto oggi.
+! The room is been cleaned. → The room is being cleaned. / The room has been cleaned. = La camera è stata pulita, oppure la stanno pulendo. // `is being` (in corso) o `has been` (finito).
+! The form must to be signed. → The form must be signed. = Il modulo va firmato. // Dopo `must` niente `to`.
+! This can recycle. → This can be recycled. = Si può riciclare. // Passivo: `be` + participio.
+! The letter will send tomorrow. → The letter will be sent tomorrow. = La lettera sarà spedita domani. // La lettera non spedisce: viene spedita.
+& sent | send
+
+### Traduci
+The new school is being built. = Stanno costruendo la nuova scuola.
+Your room has been booked. = La sua camera è stata prenotata.
+The exam can't be postponed. = L'esame non si può rinviare.
+You'll be paid next week. = Sarai pagato la prossima settimana.
+The keys must be returned by noon. | The keys have to be returned by noon. = Le chiavi vanno restituite entro mezzogiorno.
+Has the email been sent? = L'e-mail è stata mandata?
+
+### Parla
+- Di' che cosa va fatto in casa tua questa settimana. → The bathroom must be cleaned and the shopping has to be done.
+- Chiedi in un negozio se un regalo si può cambiare. → Can this present be changed?
+
+### Scrivi
+Scrivi un avviso ai vicini su dei lavori nel palazzo.
+modello: Dear neighbours, the stairs are being painted this week. The work will be finished on Friday. The front door must be kept closed and bikes can't be left near the stairs. Thank you for your patience.
+controlla: `be` nel tempo giusto + participio?
+controlla: Almeno un modale con il passivo?
+
+### Glossario
+purple = viola
+special = speciale
+tenant = inquilino
+patience = pazienza
+
+## Giorno 172 | Come si fa: descrivere un processo
+obiettivo: Spiegare come si fa una cosa, passo per passo.
+breve: Passivo presente + parole di ordine.
+breve: `First… Then… After that… Finally…`
+breve: `made of` (il materiale si vede) · `made from` (è trasformato)
+breve: `Once the water is boiling…` = Una volta che l'acqua bolle…
+extra: Spiega ad alta voce come si fa un piatto, senza dire «I».
+
+### Lezione
+#### Le tappe
+`First, the beans are picked.` · `Then they are dried.` · `After that, they are roasted.` · `Finally, they are packed.`
+
+---
+#### Prima e dopo
+`Once the milk has been added, the mixture is heated.` = Una volta aggiunto il latte, si scalda il composto.
+
+---
+#### Of o from?
+| Espressione | Quando | Esempio |
+|---|---|---|
+| `made of` | il materiale si riconosce | `made of wood` |
+| `made from` | il materiale è trasformato | `made from grapes` |
+
+### Parole
+process = processo, procedimento [n] | It's a very long process. = È un procedimento molto lungo.
+stage = fase [n] | Each stage is important. = Ogni fase è importante.
+bean = chicco; fagiolo [n] | Coffee beans are roasted. = I chicchi di caffè si tostano.
+roast = arrostire, tostare (roast chicken = pollo arrosto) [v] | The meat is roasted in the oven. = La carne si arrostisce in forno.
+grind = macinare [v; ground, ground] | The beans are ground in the shop. = I chicchi vengono macinati in negozio.
+mix = mescolare [v] | The flour and eggs are mixed together. = Farina e uova si mescolano insieme.
+heat = scaldare [v] | The milk is heated slowly. = Il latte viene scaldato lentamente.
+boil = bollire, far bollire [v] | The water is boiled first. = Prima si fa bollire l'acqua.
+add = aggiungere [v] | Then salt is added. = Poi si aggiunge il sale.
+stir = girare, mescolare [v] | It must be stirred all the time. = Va mescolato in continuazione.
+mould = stampo [n] | The chocolate is poured into a mould. = Il cioccolato si versa in uno stampo.
+leaf = foglia [n; pl. leaves] | Tea is made from leaves. = Il tè si fa con le foglie.
+bowl = ciotola [n] | Put the eggs in a bowl. = Metti le uova in una ciotola.
+
+### Dialogo | How coffee is made | Come si fa il caffè
+Child: Dad, how is coffee made? = Papà, come si fa il caffè?
+Dad: Well, first the red fruit is picked by hand. = Beh, prima si raccolgono a mano dei frutti rossi.
+Child: Coffee is a fruit? = Il caffè è un frutto?
+Dad: The bean is inside the fruit. Then the beans are dried in the sun. = Il chicco è dentro il frutto. Poi i chicchi si essiccano al sole.
+Child: And then you drink it? = E poi si beve?
+Dad: Not yet. First they're roasted. That's when they turn brown. = Non ancora. Prima si tostano: è allora che diventano marroni.
+Child: And after that? = E dopo?
+Dad: They're ground, packed and sold. = Si macinano, si confezionano e si vendono.
+Child: And you buy them? = E tu li compri?
+Dad: I buy them, I make the coffee, and you ask me questions before it's ready. = Li compro, faccio il caffè, e tu mi fai domande prima che sia pronto.
+
+### Domande
+? Dove si trova il chicco di caffè? {dentro il frutto | sulle foglie | sotto terra}
+? Quando diventano marroni i chicchi? {quando vengono tostati | quando si essiccano | appena raccolti}
+? Che cosa succede dopo la tostatura? {vengono macinati e confezionati | vengono lavati | tornano sulla pianta}
+
+### Frasi
+First, the fruit is picked by hand. = Prima i frutti si raccolgono a mano.
+Then the beans are dried in the sun. = Poi i chicchi si essiccano al sole.
+After that, they are roasted. = Dopo si tostano.
+Finally, the coffee is packed and sold. = Infine il caffè viene confezionato e venduto.
+The water is heated to ninety degrees. = L'acqua si scalda a novanta gradi.
+The butter and sugar are mixed together. = Burro e zucchero si mescolano insieme.
+
+### Esercizi
+? First, the leaves ___ picked. {are | is | do} = Prima si raccolgono le foglie.
+? Then the milk is ___. {added | add | adding} = Poi si aggiunge il latte.
+? This table is made ___ wood. {of | from | by} = Questo tavolo è di legno.
+? «Macinare» {grind | grow | greet}
+? «Bollire» {boil | burn | bake}
+? «Aggiungere» {add | had | ask}
+? «Fase» {stage | staff | stairs}
+? «Foglia» {leaf | life | leave}
+> Prima si lavano le verdure. → First, the vegetables are washed. / First the vegetables are washed.
+> Poi si aggiunge il sale. → Then salt is added. / Then the salt is added. / Then you add the salt.
+~ The mixture is poured into a mould. = Il composto si versa in uno stampo.
+~ Once the water is boiling, add the pasta. = Quando l'acqua bolle, aggiungi la pasta.
+@ The bread is baked for forty minutes. → Quanto cuoce il pane? {quaranta minuti | un'ora | quattordici minuti} = Il pane cuoce per quaranta minuti.
+% The beans are roasted and then ground. = I chicchi si tostano e poi si macinano.
+! First, the grapes is picked. → First, the grapes are picked. = Prima si raccoglie l'uva. // Plurale: `are`.
+! Then it is mix with milk. → Then it is mixed with milk. = Poi si mescola con il latte. // Participio: `mixed`.
+! After that, they are roast. → After that, they are roasted. = Dopo vengono tostati. // Serve `roasted`.
+! The ring is made from gold. → The ring is made of gold. = L'anello è d'oro. // Il materiale si riconosce: `made of`.
+& boil | bowl
+
+### Traduci
+First, the eggs are added. = Prima si aggiungono le uova.
+The water is boiled. = L'acqua viene bollita.
+The mixture is heated for ten minutes. = Il composto si scalda per dieci minuti.
+It's made of plastic. = È di plastica.
+Wine is made from grapes. = Il vino si fa con l'uva.
+Then the boxes are sent to the shops. = Poi le scatole vengono mandate ai negozi.
+
+### Parla
+- Spiega come si fa il tè. → First the water is boiled, then it's poured on the tea and finally milk is added.
+- Di' di che materiale sono tre oggetti. → My desk is made of wood, my bag is made of leather and my bottle is made of glass.
+
+### Scrivi
+Spiega passo per passo come si fa un piatto.
+modello: Pancakes are very easy. First, flour, eggs and milk are mixed in a bowl. Then a little butter is heated in a pan. After that, some of the mixture is poured in. When one side is brown, the pancake is turned. Finally, it's served with sugar.
+controlla: Le parole d'ordine (`First`, `Then`, `Finally`)?
+controlla: Il passivo presente in ogni passo?
+
+### Glossario
+mixture = composto, impasto
+pan = padella
+pancake = frittella
+side = lato
+
+## Giorno 173 | Le notizie e il passivo
+obiettivo: Capire e dare notizie con il passivo.
+breve: Nelle notizie il passivo è dappertutto.
+breve: `A man has been arrested.`
+breve: `According to the police…` = Secondo la polizia…
+breve: `Apparently…` = A quanto pare…
+extra: Leggi i titoli di un giornale inglese online e cerca tre passivi.
+
+### Lezione
+#### I titoli
+I titoli tagliano le parole: `Two men arrested` = `Two men have been arrested.`
+
+---
+#### La notizia, poi i dettagli
+1. present perfect per la novità: `A new hospital has been opened.`
+2. past simple per i dettagli: `It was opened by the mayor on Friday.`
+
+---
+#### Le fonti
+`According to the paper…` · `Apparently…` · `A spokesperson said…`
+
+> `news` è singolare: `The news is good.`
+
+### Parole
+headline = titolo (di giornale) [n] | The headline was in big letters. = Il titolo era scritto in grande.
+journalist = giornalista [n] | A journalist asked her some questions. = Un giornalista le ha fatto alcune domande.
+according to = secondo [prep] | According to the news, it's going to snow. = Secondo il notiziario nevicherà.
+apparently = a quanto pare [avv] | Apparently, he's left the company. = A quanto pare ha lasciato l'azienda.
+report = riferire, segnalare [v] | The accident was reported to the police. = L'incidente è stato segnalato alla polizia.
+spokesperson = portavoce [n] | A spokesperson has denied the story. = Un portavoce ha smentito la notizia.
+victim = vittima [n] | The victims were taken to hospital. = Le vittime sono state portate in ospedale.
+election = elezione [n] | The election will be held in May. = Le elezioni si terranno a maggio.
+vote = votare; voto [v] | Who did you vote for? = Per chi hai votato?
+law = legge [n] | A new law has been passed. = È stata approvata una nuova legge.
+rescue = salvare, soccorrere [v] | A child was rescued from the river. = Un bambino è stato salvato dal fiume.
+announce = annunciare [v] | The winner will be announced tonight. = Il vincitore sarà annunciato stasera.
+deny = negare, smentire [v] | He denied everything. = Ha negato tutto.
+winner = vincitore [n] | The winner gets a car. = Il vincitore riceve un'auto.
+
+### Dialogo | Have you seen the news? | Hai visto le notizie?
+Ann: Have you seen the news? = Hai visto le notizie?
+Joe: No. What's happened? = No. Che cosa è successo?
+Ann: The old cinema has been closed. = Il vecchio cinema è stato chiuso.
+Joe: Closed? Why? = Chiuso? Perché?
+Ann: According to the paper, a snake was found under a seat. = Secondo il giornale, sotto una poltrona è stato trovato un serpente.
+Joe: A snake! Was anyone hurt? = Un serpente! Si è fatto male qualcuno?
+Ann: Nobody was hurt. Apparently it was made of rubber. = Nessuno. A quanto pare era di gomma.
+Joe: So why is it still closed? = E allora perché è ancora chiuso?
+Ann: The owner says the real one still hasn't been found. = Il proprietario dice che quello vero non è stato ancora trovato.
+Joe: I think I'll watch films at home. = Credo che i film li guarderò a casa.
+
+### Domande
+? Che cosa è successo al cinema? {è stato chiuso | è stato venduto | ha preso fuoco}
+? Di che cosa era fatto il serpente trovato? {di gomma | di stoffa | era vero}
+? Perché il cinema è ancora chiuso? {quello vero non è stato trovato | mancano i film | lo stanno imbiancando}
+
+### Frasi
+A man has been arrested in London. = A Londra è stato arrestato un uomo.
+According to the police, nobody was injured. = Secondo la polizia non ci sono feriti.
+Apparently the road has been closed. = A quanto pare la strada è stata chiusa.
+The new law was passed last week. = La nuova legge è stata approvata la settimana scorsa.
+The story was reported in all the papers. = La notizia è uscita su tutti i giornali.
+Three people were rescued from the river. = Tre persone sono state salvate dal fiume.
+
+### Esercizi
+? A new library ___ been opened. {has | is | was} = È stata aperta una nuova biblioteca.
+? According ___ the police, he is safe. {to | with | at} = Secondo la polizia, è al sicuro.
+? Nobody ___ injured. {was | did | has} = Nessuno è rimasto ferito.
+? «Titolo di giornale» {headline | headache | headphones}
+? «Giornalista» {journalist | journey | tourist}
+? «Votare» {vote | wait | wave}
+? «Legge» {law | low | lawyer}
+? «A quanto pare» {apparently | especially | exactly}
+> È stato rubato un quadro. → A painting has been stolen. / A painting was stolen.
+> Secondo il giornale, la strada è chiusa. → According to the paper, the road is closed. / According to the newspaper, the road is closed. / The road is closed, according to the paper.
+~ The winner will be announced tomorrow. = Il vincitore sarà annunciato domani.
+~ The victims were taken to hospital. = Le vittime sono state portate in ospedale.
+@ Two bikes have been stolen from outside the school. → Dove sono state rubate le bici? {fuori dalla scuola | dentro la palestra | in stazione} = Fuori dalla scuola sono state rubate due bici.
+% The election will be held in May. = Le elezioni si terranno a maggio.
+! Nobody was not hurt. → Nobody was hurt. = Nessuno si è fatto male. // Una sola negazione.
+! According the police, it was an accident. → According to the police, it was an accident. = Secondo la polizia è stato un incidente. // `according to`.
+! The man has arrested. → The man has been arrested. = L'uomo è stato arrestato. // Passivo: `has been` + participio.
+! The news are bad. → The news is bad. = Le notizie sono brutte. // `news` è singolare.
+& law | low
+
+### Traduci
+The museum has been closed. = Il museo è stato chiuso.
+He was taken to hospital. | He has been taken to hospital. = È stato portato in ospedale.
+According to the paper, it's going to snow. | According to the newspaper, it's going to snow. = Secondo il giornale nevicherà.
+Apparently, she's moved to Japan. = A quanto pare si è trasferita in Giappone.
+The winner hasn't been announced yet. = Il vincitore non è stato ancora annunciato.
+The town was hit by a storm. = La città è stata colpita da un temporale.
+
+### Parla
+- Riferisci una notizia in due frasi. → A new school is going to be built in my town. It will be opened next year.
+- Chiedi a un amico se ha saputo che cosa è successo. → Have you heard? The station has been closed.
+
+### Scrivi
+Scrivi una breve notizia di cronaca, anche inventata.
+modello: A dog has been rescued from a river in Bristol. It was seen by a young man who was walking to work. The animal was pulled out of the water and taken to a vet. According to the police, it is now doing well. Its owner has not been found yet.
+controlla: Present perfect passivo per la novità, past simple per i dettagli?
+controlla: Una fonte con `according to`?
+
+### Glossario
+real = vero
+mayor = sindaco
+rubber = gomma
+safe = al sicuro
+
+## Giorno 174 | Invenzioni e scoperte
+obiettivo: Dire chi ha inventato e scoperto che cosa, e a che serve.
+breve: `It was invented by…`
+breve: `invent` = inventare · `discover` = scoprire
+breve: `It's used to cut paper.` = Serve per tagliare la carta.
+breve: `by accident` = per caso
+extra: Scegli un'invenzione e raccontala in quattro frasi.
+
+### Lezione
+#### Inventare o scoprire?
+`invent`: una cosa che prima non esisteva. `discover`: una cosa che c'era già.
+
+---
+#### A che cosa serve
+`It's used to cut paper.` · `It's used for cutting paper.`
+
+---
+#### Il secolo
+`It was invented in the nineteenth century.` = Fu inventato nell'Ottocento.
+
+> «L'Ottocento» è `the nineteenth century`: il diciannovesimo secolo.
+
+### Parole
+invention = invenzione [n] | The wheel was a great invention. = La ruota fu una grande invenzione.
+inventor = inventore [n] | Who was the inventor? = Chi fu l'inventore?
+discovery = scoperta [n] | It was an important discovery. = Fu una scoperta importante.
+research = ricerca [n] | He's doing research on sleep. = Sta facendo ricerche sul sonno.
+experiment = esperimento [n] | The experiment was repeated. = L'esperimento fu ripetuto.
+laboratory = laboratorio [n] | She works in a laboratory. = Lavora in un laboratorio.
+vaccine = vaccino [n] | A new vaccine has been developed. = È stato messo a punto un nuovo vaccino.
+electricity = elettricità [n] | The house has no electricity. = La casa non ha la corrente.
+wheel = ruota [n] | The first wheels were made of wood. = Le prime ruote erano di legno.
+engine = motore (search engine = motore di ricerca) [n] | The engine is making a strange noise. = Il motore fa un rumore strano.
+by accident = per caso, per sbaglio [espr] | It was found by accident. = Fu trovato per caso.
+be used for = servire per [v; was, been] | What is this used for? = A che cosa serve?
+light bulb = lampadina [n] | The light bulb has gone. = La lampadina si è fulminata.
+discover = scoprire [v] | Who discovered it? = Chi l'ha scoperto?
+result = risultato [n] | The results were surprising. = I risultati sono stati sorprendenti.
+
+### Dialogo | A school project | Una ricerca per la scuola
+Son: Mum, I need an important invention for my homework. = Mamma, per i compiti mi serve un'invenzione importante.
+Mum: What about the wheel? = Che ne dici della ruota?
+Son: Everybody will choose the wheel. = La sceglieranno tutti.
+Mum: Penicillin, then. It was discovered by accident. = Allora la penicillina. Fu scoperta per caso.
+Son: By accident? = Per caso?
+Mum: A scientist left a dish in his laboratory and went on holiday. = Uno scienziato lasciò un piatto in laboratorio e andò in vacanza.
+Son: So if I leave my dirty plates in my room, I'm doing research? = Quindi se lascio i piatti sporchi in camera sto facendo ricerca?
+Mum: Nice try. Has your room been cleaned this week? = Ci hai provato. La tua camera è stata pulita questa settimana?
+Son: It's being studied. = La stiamo studiando.
+
+### Domande
+? Perché il figlio non vuole parlare della ruota? {la sceglieranno tutti | non la conosce | è troppo antica}
+? Come fu scoperta la penicillina? {per caso | dopo un esperimento preparato a lungo | da un bambino}
+? Che cosa chiede la mamma alla fine? {se la camera è stata pulita | se i compiti sono finiti | se ha fame}
+
+### Frasi
+The light bulb was invented in the nineteenth century. = La lampadina fu inventata nell'Ottocento.
+Penicillin was discovered by accident. = La penicillina fu scoperta per caso.
+Who was the telephone invented by? = Da chi fu inventato il telefono?
+This machine is used for making coffee. = Questa macchina serve per fare il caffè.
+The research is being carried out in Milan. = La ricerca viene svolta a Milano.
+It was the most important discovery of the century. = Fu la scoperta più importante del secolo.
+
+### Esercizi
+? The vaccine was ___ by a British doctor. {discovered | discovery | discover} = Il vaccino fu scoperto da un medico britannico.
+? A knife is used ___ cutting. {for | to | by} = Il coltello serve per tagliare.
+? Electricity was not invented: it was ___. {discovered | invented | built} = L'elettricità non è stata inventata: è stata scoperta.
+? «Motore» {engine | engineer | energy}
+? «Ricerca» {research | record | recipe}
+? «Esperimento» {experiment | experience | expert}
+? «Per caso» {by accident | by the way | by then}
+? «Ruota» {wheel | well | week}
+> Chi ha scritto questo libro? → Who wrote this book? / Who was this book written by?
+> Il telefono fu inventato nell'Ottocento. → The telephone was invented in the nineteenth century.
+~ Some of the best things are discovered by accident. = Alcune delle cose migliori si scoprono per caso.
+~ This tool is used to open bottles. = Questo attrezzo serve per aprire le bottiglie.
+@ The first computers were as big as a room. → Com'erano i primi computer? {grandi come una stanza | piccoli come un libro | uguali a quelli di oggi} = I primi computer erano grandi come una stanza.
+% It was a great discovery. = Fu una grande scoperta.
+! America was discover in 1492. → America was discovered in 1492. = L'America fu scoperta nel 1492. // Participio: `discovered`.
+! This is used for to cut bread. → This is used for cutting bread. / This is used to cut bread. = Serve per tagliare il pane. // `for` + `-ing` oppure `to` + verbo.
+! The radio was invented from an Italian. → The radio was invented by an Italian. = La radio fu inventata da un italiano. // Chi fa l'azione: `by`.
+! Who did invent the computer? → Who invented the computer? = Chi ha inventato il computer? // Se `who` è il soggetto, niente `did`.
+& wheel | well
+
+### Traduci
+It was invented more than a century ago. = Fu inventato più di un secolo fa.
+What is it used for? = A che cosa serve?
+It was discovered by accident. = Fu scoperto per caso.
+Electricity is used every day. = L'elettricità si usa tutti i giorni.
+The results of the experiment will be published soon. = I risultati dell'esperimento saranno pubblicati presto.
+Who was it invented by? | Who invented it? = Chi l'ha inventato?
+
+### Parla
+- Scegli un'invenzione e di' perché è importante. → I think the washing machine is very important. It has saved people hours of work.
+- Di' a che cosa serve un oggetto che hai con te. → This is a key. It's used for opening my front door.
+
+### Scrivi
+Presenta un'invenzione che ha cambiato la vita.
+modello: The bicycle is a simple invention that changed many lives. The first ones were built about two hundred years ago. They didn't have pedals! Today bicycles are used all over the world, for work and for fun.
+controlla: Il passivo per dire quando e da chi?
+controlla: `invent` e `discover` usati bene?
+
+### Glossario
+nineteenth = diciannovesimo
+penicillin = penicillina
+develop = mettere a punto, sviluppare
+publish = pubblicare
+bicycle = bicicletta
+pedal = pedale
+
+## Giorno 175 | Ripasso · How chocolate is made
+obiettivo: Rivedere il passivo leggendo come nasce il cioccolato.
+
+### Lettura | How chocolate is made | Come si fa il cioccolato
+Chocolate is loved all over the world, but few people know how it is made. = Il cioccolato è amato in tutto il mondo, ma pochi sanno come si fa.
+It comes from the cocoa tree, which grows in hot, wet countries. = Viene dall'albero del cacao, che cresce nei paesi caldi e umidi.
+The fruit is picked by hand and opened. = I frutti si raccolgono a mano e si aprono.
+Inside, there are white beans. = Dentro ci sono dei semi bianchi.
+The beans are left under big leaves for about a week. = I semi vengono lasciati sotto grandi foglie per circa una settimana.
+This is when the taste begins to develop. = È in questa fase che comincia a svilupparsi il gusto.
+After that, they are dried in the sun and sent to factories. = Poi si essiccano al sole e si mandano nelle fabbriche.
+There they are roasted and ground into a thick paste. = Lì vengono tostati e macinati fino a diventare una pasta densa.
+Sugar and often milk are added. = Si aggiungono zucchero e spesso latte.
+The mixture is heated, stirred for many hours and poured into moulds. = Il composto viene scaldato, mescolato per molte ore e versato negli stampi.
+Finally, the bars are wrapped and delivered to shops. = Infine le tavolette vengono incartate e consegnate ai negozi.
+And then, of course, they are eaten, usually much faster than they were made. = E poi, naturalmente, vengono mangiate, di solito molto più in fretta di quanto ci sia voluto a farle.
+
+### Domande
+? Dove cresce l'albero del cacao? {nei paesi caldi e umidi | in alta montagna | nei paesi freddi}
+? Che cosa si fa con i semi appena aperti i frutti? {si lasciano sotto delle foglie | si tostano subito | si mandano in fabbrica}
+? Che cosa si aggiunge in fabbrica? {zucchero e spesso latte | sale | farina}
+? Per quanto tempo si mescola il composto? {per molte ore | per un minuto | per una settimana}
+
+### Scrivi
+Riassumi in poche righe come si fa il cioccolato.
+modello: Chocolate is made from cocoa beans. First the fruit is picked, then the beans are left under leaves and dried. In the factory they are roasted, ground and mixed with sugar. Finally the chocolate is poured into moulds and wrapped.
+controlla: Il passivo in ogni frase?
+controlla: Le parole d'ordine?
+
+### Parla
+- Racconta il procedimento senza guardare il testo. → First the fruit is picked by hand and then the beans are dried in the sun.
+- Di' quale cioccolato ti piace. → I like milk chocolate best.
+
+### Glossario
+cocoa = cacao
+paste = pasta, crema
+bar = tavoletta

@@ -1,0 +1,717 @@
+# Settimana 26 | Cercare lavoro
+
+## Giorno 176 | CV e lettera di presentazione
+obiettivo: Presentarsi per iscritto a un datore di lavoro.
+breve: `I am writing to apply for…` = Scrivo per candidarmi…
+breve: `Please find my CV attached.`
+breve: `I look forward to hearing from you.`
+breve: `Yours sincerely` se sai il nome, `Yours faithfully` se non lo sai.
+extra: Cerca un annuncio di lavoro in inglese e sottolinea le competenze richieste.
+
+### Lezione
+#### Il CV britannico
+`Personal profile` · `Work experience` · `Education` · `Skills` · `References`
+
+> In Gran Bretagna di solito non si mettono foto e data di nascita.
+
+---
+#### La lettera in cinque mosse
+1. `Dear Ms Brown,` oppure `Dear Sir or Madam,`
+2. `I am writing to apply for the position of…`
+3. `I have two years' experience…`
+4. `I look forward to hearing from you.`
+5. il saluto finale
+
+---
+#### Il saluto finale
+| Se cominci con | Chiudi con |
+|---|---|
+| `Dear Ms Brown,` | `Yours sincerely,` |
+| `Dear Sir or Madam,` | `Yours faithfully,` |
+
+### Parole
+position = posto, posizione (di lavoro) [n] | I'm applying for the position of shop manager. = Mi candido per il posto di responsabile del negozio.
+vacancy = posto libero [n] | Do you have any vacancies? = Avete posti liberi?
+advert = annuncio [n] | I saw your advert online. = Ho visto il vostro annuncio online.
+candidate = candidato [n] | We've chosen five candidates. = Abbiamo scelto cinque candidati.
+qualification = titolo di studio, qualifica [n] | What qualifications have you got? = Che titoli di studio hai?
+skill = abilità, competenza [n] | Computer skills are important. = Le competenze informatiche sono importanti.
+organised = organizzato [agg] | I'm a very organised person. = Sono una persona molto organizzata.
+motivated = motivato [agg] | We're looking for a motivated person. = Cerchiamo una persona motivata.
+team player = che sa lavorare in squadra [n] | She's a real team player. = Sa davvero lavorare in squadra.
+reference = referenza [n] | My old boss will give me a reference. = Il mio vecchio capo mi darà le referenze.
+employer = datore di lavoro [n] | My last employer was a hotel. = Il mio ultimo datore di lavoro era un albergo.
+covering letter = lettera di presentazione [n] | Send your CV with a covering letter. = Mandi il curriculum con una lettera di presentazione.
+enclose = allegare (in busta) [v] | I enclose my CV. = Allego il mio curriculum.
+yours sincerely = cordiali saluti (se sai il nome) [espr] | Yours sincerely, Anna Rossi = Cordiali saluti, Anna Rossi
+yours faithfully = distinti saluti (se non sai il nome) [espr] | Yours faithfully, Paolo Bianchi = Distinti saluti, Paolo Bianchi
+
+### Dialogo | Looking at a CV | Guardando un curriculum
+Friend: Can you have a look at my CV? = Puoi dare un'occhiata al mio curriculum?
+Adviser: Sure. Why have you put a photo on it? = Certo. Perché ci hai messo una foto?
+Friend: So that they can see me. = Così mi vedono.
+Adviser: In Britain that isn't usually done. And what's this? "I like pizza." = In Gran Bretagna di solito non si fa. E questo cos'è? «Mi piace la pizza».
+Friend: It's under "Interests". = È alla voce «Interessi».
+Adviser: Take it out. Write about your skills. Are you organised? = Toglilo. Scrivi delle tue competenze. Sei organizzato?
+Friend: Very. My socks are arranged by colour. = Moltissimo. Le mie calze sono in ordine di colore.
+Adviser: Say you're good at planning, and leave the socks out. = Di' che sei bravo a pianificare, e le calze lasciale fuori.
+Friend: Shall I say I'm a team player? = Dico che so lavorare in squadra?
+Adviser: Only if you can give an example. = Solo se puoi fare un esempio.
+
+### Domande
+? Che cosa c'è di strano nel curriculum? {c'è una foto | manca il nome | è scritto a mano}
+? Che cosa va tolto? {la frase sulla pizza | l'indirizzo | le esperienze di lavoro}
+? Quando conviene scrivere «team player»? {quando si può fare un esempio | sempre | mai}
+
+### Frasi
+I am writing to apply for the position of receptionist. = Scrivo per candidarmi al posto di receptionist.
+I saw your advert on your website. = Ho visto il vostro annuncio sul vostro sito.
+I have three years' experience in a hotel. = Ho tre anni di esperienza in un albergo.
+Please find my CV attached. = In allegato trova il mio curriculum.
+I am available for an interview at any time. = Sono disponibile per un colloquio in qualsiasi momento.
+Do you have any vacancies? = Avete posti liberi?
+
+### Esercizi
+? I am writing to apply ___ the position. {for | to | at} = Scrivo per candidarmi al posto.
+? I have five years' ___ as a chef. {experience | experiment | expert} = Ho cinque anni di esperienza come cuoco.
+? Please find my CV ___. {attached | attaching | attach} = In allegato il mio curriculum.
+? Cominci con «Dear Sir or Madam». Chiudi con: {Yours faithfully | Yours sincerely | See you}
+? Cominci con «Dear Ms Brown». Chiudi con: {Yours sincerely | Yours faithfully | Yours friendly}
+? «Posto libero» {vacancy | vacation | holiday}
+? «Competenza» {skill | school | skin}
+? «Datore di lavoro» {employer | worker | colleague}
+> Scrivo per chiedere informazioni. → I am writing to ask for information. / I'm writing to ask for information.
+> Ho esperienza come cameriere. → I have experience as a waiter. / I've got experience as a waiter. / I have some experience as a waiter.
+~ I am very interested in this position. = Sono molto interessato a questo posto.
+~ I would like to work for your company. = Vorrei lavorare per la vostra azienda.
+@ I enclose a reference from my last employer. → Che cosa manda? {le referenze del vecchio datore di lavoro | il diploma | una foto} = Allego le referenze del mio ultimo datore di lavoro.
+% I look forward to hearing from you. = In attesa di un suo riscontro.
+! I am writing for apply. → I am writing to apply. / I'm writing to apply. = Scrivo per candidarmi. // Scopo: `to` + verbo.
+! I have much experiences. → I have a lot of experience. / I have lots of experience. = Ho molta esperienza. // `experience` qui non ha plurale.
+! I look forward to hear from you. → I look forward to hearing from you. = In attesa di un suo riscontro. // `look forward to` + `-ing`.
+! I work here since 2020. → I have worked here since 2020. / I've been working here since 2020. = Lavoro qui dal 2020. // Con `since` il present perfect.
+& apply | reply
+
+### Traduci
+I'd like to apply for the job. = Vorrei candidarmi per il lavoro.
+I've been working as a waiter for two years. | I've worked as a waiter for two years. = Lavoro come cameriere da due anni.
+My CV is attached. = Il mio curriculum è allegato.
+I speak English and Spanish. = Parlo inglese e spagnolo.
+What qualifications do you need? = Che titoli di studio servono?
+I'm available from next month. = Sono disponibile dal mese prossimo.
+
+### Parla
+- Presentati in due frasi per un lavoro che ti piacerebbe. → I'm an organised and motivated person, and I have experience in a shop.
+- Di' le tue competenze principali. → I'm good with computers and I can speak three languages.
+
+### Scrivi
+Scrivi una breve lettera di presentazione.
+modello: Dear Ms Brown, I am writing to apply for the position of receptionist at your hotel, which I saw on your website. I have two years' experience in a similar job and I speak English, Italian and some French. I am organised and I enjoy working with people. Please find my CV attached. I look forward to hearing from you. Yours sincerely, Anna Rossi
+controlla: `I am writing to apply for…` e il saluto finale giusto?
+controlla: Present perfect o `have` per l'esperienza?
+
+### Glossario
+Ms = signora
+provided = fornito
+adviser = consulente
+profile = profilo
+education = istruzione
+personal = personale
+interests = interessi
+French = francese
+
+## Giorno 177 | Il colloquio
+obiettivo: Rispondere alle domande di un colloquio di lavoro.
+breve: `Tell me about yourself.` = Mi parli di lei.
+breve: `My greatest strength is…`
+breve: `I'm good at` + `-ing`.
+breve: I riflessivi: `myself`, `yourself`, `himself`…
+extra: Registra le tue risposte a tre domande di colloquio e riascoltale.
+
+### Lezione
+#### Le domande che arrivano sempre
+| Domanda | Come rispondere |
+|---|---|
+| `Tell me about yourself.` | studi, lavoro, perché sei qui |
+| `What are your strengths?` | due qualità con un esempio |
+| `Why do you want this job?` | che cosa ti interessa |
+| `Have you got any questions?` | sì, sempre |
+
+---
+#### I riflessivi
+| Soggetto | Riflessivo |
+|---|---|
+| I / you | `myself` / `yourself` |
+| he / she / it | `himself` / `herself` / `itself` |
+| we / you / they | `ourselves` / `yourselves` / `themselves` |
+
+`I taught myself to cook.` · `She did it by herself.` = da sola · `Enjoy yourself!` = Divertiti!
+
+---
+#### Attenzione
+Molti verbi riflessivi italiani in inglese non lo sono: `I get up`, `I feel tired`, `I remember`.
+
+### Parole
+strength = punto di forza [n] | What's your greatest strength? = Qual è il suo principale punto di forza?
+weakness = punto debole [n] | Chocolate is my weakness. = Il cioccolato è il mio punto debole.
+challenge = sfida [n] | I like a challenge. = Mi piacciono le sfide.
+myself = me stesso, da solo [pron] | I taught myself to cook. = Ho imparato a cucinare da solo.
+yourself = te stesso, se stesso (lei) [pron] | Tell me about yourself. = Mi parli di lei.
+himself = se stesso (lui) [pron] | He made it himself. = L'ha fatto da sé.
+herself = se stessa [pron] | She works by herself. = Lavora da sola.
+ourselves = noi stessi [pron] | We painted the house ourselves. = La casa l'abbiamo imbiancata noi.
+themselves = loro stessi [pron] | They built it themselves. = L'hanno costruito loro.
+enjoy yourself = divertirsi [v] | Did you enjoy yourself? = Ti sei divertito?
+punctual = puntuale [agg] | She's always punctual. = È sempre puntuale.
+flexible = flessibile [agg] | I can be flexible about hours. = Posso essere flessibile con gli orari.
+solve = risolvere [v] | I enjoy solving problems. = Mi piace risolvere problemi.
+training = formazione, addestramento [n] | Full training is provided. = La formazione è completa.
+prepare = preparare, prepararsi [v] | Prepare your answers. = Preparati le risposte.
+
+### Dialogo | A practice interview | Prova di colloquio
+Interviewer: So, tell me about yourself. = Allora, mi parli di lei.
+Luca: I studied economics and I've been working in a bank for two years. = Ho studiato economia e lavoro in banca da due anni.
+Interviewer: What are your strengths? = Quali sono i suoi punti di forza?
+Luca: I'm organised and I learn quickly. I taught myself two computer languages. = Sono organizzato e imparo in fretta. Ho imparato da solo due linguaggi di programmazione.
+Interviewer: And your weaknesses? = E i suoi punti deboli?
+Luca: I sometimes try to do everything myself. = A volte cerco di fare tutto da solo.
+Interviewer: Why do you want to leave your job? = Perché vuole lasciare il suo lavoro?
+Luca: I'd like a new challenge. = Vorrei una nuova sfida.
+Interviewer: Have you got any questions for us? = Ha domande per noi?
+Luca: Is there any training? = È prevista una formazione?
+Interviewer: There is. You'll be trained by me. = Sì. La formerò io.
+Luca: Then I've got one more question: are you very strict? = Allora ho un'altra domanda: lei è molto severo?
+
+### Domande
+? Da quanto tempo Luca lavora in banca? {da due anni | da due mesi | da dieci anni}
+? Quale punto debole confessa? {vuole fare tutto da solo | arriva sempre tardi | non sa usare il computer}
+? Chi formerà Luca? {la persona che lo sta intervistando | un collega giovane | nessuno}
+
+### Frasi
+Tell me about yourself. = Mi parli di lei.
+I'm good at working in a team. = Sono bravo a lavorare in squadra.
+I can work by myself or in a team. = So lavorare da solo o in squadra.
+What are the working hours? = Qual è l'orario di lavoro?
+I'm very interested in your company. = La vostra azienda mi interessa molto.
+When will I hear from you? = Quando avrò vostre notizie?
+
+### Esercizi
+? I taught ___ to play the piano. {myself | me | mine} = Ho imparato a suonare il piano da solo.
+? She made the cake ___. {herself | her | hers} = La torta l'ha fatta lei.
+? We enjoyed ___ at the party. {ourselves | us | our} = Alla festa ci siamo divertiti.
+? They did it by ___. {themselves | them | their} = L'hanno fatto da soli.
+? «Punto debole» {weakness | weekend | strength}
+? «Sfida» {challenge | change | chance}
+? «Puntuale» {punctual | perfect | ready}
+? I'm good at ___ in a team. {working | work | to work} = Sono bravo a lavorare in squadra.
+> Divertiti! → Enjoy yourself! / Have fun! / Have a good time!
+> Mi parli di lei. → Tell me about yourself. / Can you tell me about yourself? / Could you tell me about yourself?
+~ Help yourself to some coffee. = Si serva pure un caffè.
+~ He lives by himself. = Vive da solo.
+@ I'd rather do it myself, thank you. → Che cosa vuole? {farlo da sé | farsi aiutare | rimandare} = Preferisco farlo da solo, grazie.
+% What are your strengths? = Quali sono i suoi punti di forza?
+! I get myself up at seven. → I get up at seven. = Mi alzo alle sette. // `get up` non è riflessivo.
+! He cut hisself. → He cut himself. = Si è tagliato. // La forma è `himself`.
+! We enjoyed very much. → We enjoyed ourselves very much. / We enjoyed ourselves a lot. / We enjoyed it very much. = Ci siamo divertiti molto. // `enjoy` vuole sempre un oggetto.
+! I feel myself tired. → I feel tired. = Mi sento stanco. // `feel` qui non vuole il riflessivo.
+& live | leave
+
+### Traduci
+Tell me about your experience. = Mi parli della sua esperienza.
+I can do it myself. = Posso farlo da solo.
+Did you enjoy yourselves? = Vi siete divertiti?
+She taught herself to draw. = Ha imparato a disegnare da sola.
+What's your greatest weakness? = Qual è il suo principale difetto?
+I'm looking for a new challenge. = Cerco una nuova sfida.
+
+### Parla
+- Rispondi a «Tell me about yourself» in tre frasi. → I'm from Turin, I studied tourism and I've been working in a hotel for a year.
+- Di' un tuo punto di forza con un esempio. → I'm very organised: I always plan my week on Sunday.
+
+### Scrivi
+Prepara le risposte a due domande di colloquio.
+modello: I'm a reliable person and I learn quickly. For example, I taught myself to use a new program in a weekend. My weakness is that I sometimes find it difficult to say no. I'd like to work for your company because I want a new challenge.
+controlla: Un punto di forza con un esempio concreto?
+controlla: I riflessivi dove servono, e solo lì?
+
+### Glossario
+itself = se stesso
+tourism = turismo
+yourselves = voi stessi
+program = programma
+
+## Giorno 178 | L'e-mail formale
+obiettivo: Scrivere un'e-mail formale corretta e cortese.
+breve: `I am writing to enquire about…` = Scrivo per informarmi su…
+breve: `I would be grateful if you could…` (formula)
+breve: `I look forward to your reply.`
+breve: Nelle lettere formali niente contrazioni.
+extra: Riscrivi in modo formale un messaggio che manderesti a un amico.
+
+### Lezione
+#### Formale o informale?
+| Formale | Informale |
+|---|---|
+| `Dear Mr Smith,` | `Hi Tom,` |
+| `I am writing to enquire about…` | `Quick question…` |
+| `Could you please confirm?` | `Can you confirm?` |
+| `Yours sincerely` | `Cheers` / `Love` |
+
+---
+#### Le formule
+`I would be grateful if you could send me…` · `Please find attached…` · `I look forward to your reply.`
+
+> `I would be grateful if…` per ora imparala così: il condizionale con `if` arriva tra pochi giorni.
+
+---
+#### Niente contrazioni
+Si scrive `I am`, `do not`, `would like`.
+
+### Parole
+enquire = informarsi, chiedere informazioni [v] | I am writing to enquire about your courses. = Scrivo per informarmi sui vostri corsi.
+enquiry = richiesta di informazioni [n] | Thank you for your enquiry. = Grazie per la sua richiesta.
+I would be grateful if you could = le sarei grato se potesse [espr] | I would be grateful if you could reply soon. = Le sarei grato se potesse rispondere presto.
+regarding = riguardo a [prep] | I am writing regarding my order. = Scrivo riguardo al mio ordine.
+further = ulteriore [agg] | For further information, visit our website. = Per ulteriori informazioni, visitate il nostro sito.
+convenient = comodo, che va bene [agg] | Please let me know a convenient time. = Mi faccia sapere un orario comodo.
+at your earliest convenience = appena le è possibile [espr] | Please reply at your earliest convenience. = La prego di rispondere appena può.
+contact = contattare [v] | Please contact us by email. = Contattateci per e-mail.
+hesitate = esitare [v] | Do not hesitate to contact me. = Non esiti a contattarmi.
+enrol = iscriversi [v] | I would like to enrol on the course. = Vorrei iscrivermi al corso.
+detail = dettaglio [n] | Could you send me more details? = Potrebbe mandarmi altri dettagli?
+price list = listino prezzi [n] | Please find our price list attached. = In allegato il nostro listino.
+copy = copia [n] | Please send me a copy of your passport. = Mi mandi una copia del passaporto.
+cheers = grazie, ciao (informale); salute! [inter] | See you on Friday. Cheers! = Ci vediamo venerdì. Ciao!
+
+### Dialogo | An email and a reply | Un'e-mail e la risposta
+Elena: Dear Sir or Madam, I am writing to enquire about your evening courses. = Gentile Signore o Signora, scrivo per informarmi sui vostri corsi serali.
+Elena: I would be grateful if you could tell me how much they cost. = Le sarei grata se potesse dirmi quanto costano.
+Elena: Could you also confirm the start date? = Potrebbe anche confermarmi la data d'inizio?
+School: Dear Ms Conti, thank you for your enquiry. = Gentile signora Conti, grazie per la sua richiesta.
+School: The courses begin on the fifth of October. = I corsi cominciano il cinque ottobre.
+School: Please find our price list attached. = In allegato trova il nostro listino prezzi.
+School: If you have any further questions, please do not hesitate to contact me. = Per ulteriori domande, non esiti a contattarmi.
+School: Yours sincerely, Mark Jones = Cordiali saluti, Mark Jones
+Elena: Dear Mr Jones, thank you for your quick reply. I would like to enrol. = Gentile signor Jones, grazie per la risposta rapida. Vorrei iscrivermi.
+
+### Domande
+? Che cosa vuole sapere Elena? {il costo e la data d'inizio | l'indirizzo della scuola | il nome dell'insegnante}
+? Che cosa allega la scuola? {il listino prezzi | il programma del corso | un modulo}
+? Che cosa decide Elena? {di iscriversi | di rinunciare | di chiedere uno sconto}
+
+### Frasi
+I am writing to enquire about your courses. = Scrivo per avere informazioni sui vostri corsi.
+I would be grateful if you could reply soon. = Le sarei grato se potesse rispondere presto.
+Please find attached a copy of the form. = In allegato trova una copia del modulo.
+Could you please confirm the date? = Potrebbe confermare la data?
+Thank you for your enquiry. = Grazie per la sua richiesta.
+I look forward to your reply. = In attesa di una sua risposta.
+
+### Esercizi
+? I am writing to ___ about your courses. {enquire | answer | reply} = Scrivo per informarmi sui vostri corsi.
+? I would be grateful if you ___ send me the details. {could | can | will} = Le sarei grato se potesse mandarmi i dettagli.
+? Please find ___ the price list. {attached | attach | attachment} = In allegato il listino.
+? Thank you for your ___. {enquiry | enquire | quiet} = Grazie per la sua richiesta.
+? Quale chiude un'e-mail formale? {Yours sincerely | Lots of love | Bye bye}
+? «Confermare» {confirm | complain | compare}
+? «Inoltrare» {forward | follow | further}
+? «Riguardo a» {regarding | looking | wondering}
+> La ringrazio per la risposta. → Thank you for your reply. / Thank you for your answer. / Thank you for replying.
+> Scrivo per annullare la mia prenotazione. → I am writing to cancel my booking. / I'm writing to cancel my booking. / I am writing to cancel my reservation.
+~ Please let me know as soon as possible. = La prego di farmi sapere il prima possibile.
+~ I would like to book a place on the course. = Vorrei prenotare un posto nel corso.
+@ The office will be closed from the first to the tenth of August. → Quando è chiuso l'ufficio? {dall'1 al 10 agosto | tutto agosto | dal 10 al 20} = L'ufficio resterà chiuso dall'1 al 10 agosto.
+% I look forward to your reply. = In attesa di una sua risposta.
+! I'm writing you for ask information. → I am writing to ask for information. / I'm writing to ask for information. / I am writing to you to ask for information. = Scrivo per chiedere informazioni. // `write to ask for`.
+! Please find attach my CV. → Please find attached my CV. / Please find my CV attached. = In allegato il mio curriculum. // Ci vuole `attached`.
+! Thank you for your answer me. → Thank you for your answer. / Thank you for answering me. = Grazie per la risposta. // `for` + nome oppure `-ing`.
+! I wait your reply. → I am waiting for your reply. / I'm waiting for your reply. / I look forward to your reply. = Aspetto la sua risposta. // `wait for`.
+& could | cold
+
+### Traduci
+I am writing to confirm my booking. | I'm writing to confirm my booking. = Scrivo per confermare la mia prenotazione.
+Could you send me more information? = Potrebbe mandarmi altre informazioni?
+Please find the form attached. | Please find attached the form. = In allegato trova il modulo.
+I would like to cancel my order. = Vorrei annullare il mio ordine.
+Thank you very much for your help. = La ringrazio molto per l'aiuto.
+I look forward to hearing from you. = In attesa di sue notizie.
+
+### Parla
+- Di' la prima frase di un'e-mail per chiedere informazioni su un corso. → I am writing to enquire about your English courses.
+- Chiudi un'e-mail formale. → I look forward to your reply. Yours sincerely.
+
+### Scrivi
+Scrivi un'e-mail formale per chiedere informazioni.
+modello: Dear Sir or Madam, I am writing to enquire about your weekend photography course. I would be grateful if you could tell me the dates and the price. Do I need to have my own camera? I look forward to your reply. Yours faithfully, Paolo Bianchi
+controlla: Nessuna contrazione?
+controlla: Saluto finale adatto al saluto iniziale?
+
+
+## Giorno 179 | Le riunioni
+obiettivo: Partecipare a una riunione: dire la propria, interrompere con garbo.
+breve: `In my opinion…` · `I think we should…`
+breve: `Sorry to interrupt, but…`
+breve: `I see your point, but…`
+breve: «Secondo me» non è `according to me`.
+extra: Guarda un video di una riunione in inglese e annota le formule che senti.
+
+### Lezione
+#### Le frasi che servono
+| Per | Frase |
+|---|---|
+| cominciare | `Shall we start?` |
+| dire la tua | `In my opinion…` |
+| interrompere | `Sorry to interrupt, but…` |
+| non essere d'accordo | `I see your point, but…` |
+| passare oltre | `Let's move on.` |
+| chiudere | `That's all for today.` |
+
+---
+#### Online
+`You're on mute.` = Hai il microfono spento. · `Can you see my screen?`
+
+---
+#### Suggest
+`I suggest waiting.` · `I suggest we wait.` · mai `suggest to wait`.
+
+### Parole
+agenda = ordine del giorno [n] | What's on the agenda? = Che cosa c'è all'ordine del giorno?
+minutes = verbale (di riunione) [n] | Who's taking the minutes? = Chi scrive il verbale?
+item = punto, voce [n] | Let's move to the next item. = Passiamo al punto successivo.
+chair = presiedere [v] | Who's chairing the meeting? = Chi presiede la riunione?
+point = punto, osservazione [n] | That's a good point. = È una buona osservazione.
+discuss = discutere di [v] | We need to discuss the prices. = Dobbiamo parlare dei prezzi.
+suggest = suggerire, proporre [v] | I suggest we meet again on Friday. = Propongo di rivederci venerdì.
+move on = passare oltre, andare avanti [v] | Shall we move on? = Andiamo avanti?
+summarise = riassumere [v] | Let me summarise. = Faccio un riassunto.
+on mute = con il microfono spento [espr] | You're on mute. = Hai il microfono spento.
+share your screen = condividere lo schermo [v] | Can you share your screen? = Puoi condividere lo schermo?
+
+### Dialogo | A short meeting | Una riunione breve
+Chair: Right, shall we start? First item on the agenda: the summer party. = Bene, cominciamo? Primo punto all'ordine del giorno: la festa d'estate.
+Sam: In my opinion, we should have it in June. = Secondo me dovremmo farla a giugno.
+Kim: Sorry to interrupt, but half of us are on holiday in June. = Scusa se ti interrompo, ma a giugno metà di noi è in vacanza.
+Chair: Good point. What do you suggest? = Giusta osservazione. Che cosa proponi?
+Kim: How about the end of May? = Che ne dite di fine maggio?
+Sam: I see your point, but it's very busy then. = Capisco, ma in quel periodo c'è molto da fare.
+Chair: Tom, you haven't said anything. = Tom, non hai detto niente.
+Kim: You're on mute, Tom. = Hai il microfono spento, Tom.
+Tom: Sorry. I said we could have it in July, in my garden. = Scusate. Dicevo che potremmo farla a luglio, nel mio giardino.
+Chair: Perfect. Let's move on. Who's taking the minutes? = Perfetto. Andiamo avanti. Chi scrive il verbale?
+Sam: Tom. He loves it. = Tom. Gli piace tanto.
+
+### Domande
+? Di che cosa si discute per primo? {della festa d'estate | degli stipendi | delle ferie}
+? Perché non a giugno? {metà delle persone è in vacanza | fa troppo caldo | il giardino non è libero}
+? Perché nessuno aveva sentito Tom? {aveva il microfono spento | era uscito | parlava piano}
+
+### Frasi
+Shall we start? = Cominciamo?
+In my opinion, it's too expensive. = Secondo me è troppo caro.
+Sorry to interrupt, but I don't agree. = Scusa se interrompo, ma non sono d'accordo.
+I see your point, but we haven't got time. = Capisco, ma non abbiamo tempo.
+Let's move on to the next item. = Passiamo al prossimo punto.
+Can you share your screen, please? = Puoi condividere lo schermo, per favore?
+
+### Esercizi
+? What's ___ the agenda? {on | in | at} = Che cosa c'è all'ordine del giorno?
+? Sorry to ___, but I have a question. {interrupt | interest | invite} = Scusate se interrompo, ma ho una domanda.
+? I ___ we meet on Monday. {suggest | suggestion | suggesting} = Propongo di vederci lunedì.
+? Let's ___ on to the next item. {move | make | take} = Passiamo al punto successivo.
+? «Verbale» {minutes | moments | meetings}
+? «Riassumere» {summarise | surprise | suppose}
+? «Presiedere» {chair | share | change}
+? «Hai il microfono spento» {You're on mute. | You're on the screen. | You're on time.}
+> Secondo me dovremmo aspettare. → In my opinion, we should wait. / I think we should wait. / In my view, we should wait.
+> Scusa se interrompo. → Sorry to interrupt. / Sorry to interrupt you. / I'm sorry to interrupt.
+~ Who is going to chair the meeting? = Chi presiederà la riunione?
+~ Let me summarise what we've decided. = Riassumo quello che abbiamo deciso.
+@ We'll discuss it at the next meeting. → Quando se ne parla? {alla prossima riunione | subito | mai} = Ne parleremo alla prossima riunione.
+% Does everyone agree? = Siete tutti d'accordo?
+! I'm agree with you. → I agree with you. = Sono d'accordo con te. // `agree` è un verbo: niente `am`.
+! We need to discuss about the prices. → We need to discuss the prices. = Dobbiamo parlare dei prezzi. // `discuss` senza `about`.
+! I suggest to wait. → I suggest waiting. / I suggest we wait. / I suggest that we wait. = Propongo di aspettare. // `suggest` + `-ing` oppure una frase.
+! According to me, it's too late. → In my opinion, it's too late. / I think it's too late. = Secondo me è troppo tardi. // «Secondo me» = `in my opinion`.
+& chair | share
+
+### Traduci
+What do you think? = Che ne pensi?
+I agree with you. = Sono d'accordo con te.
+Let's discuss it later. = Parliamone più tardi.
+Can I say something? = Posso dire una cosa?
+I think you're right. = Credo che tu abbia ragione.
+That's all for today. = Per oggi è tutto.
+
+### Parla
+- Di' la tua opinione su dove fare una festa. → In my opinion, we should have it in the park.
+- Interrompi con garbo per fare una domanda. → Sorry to interrupt, but can I ask a question?
+
+### Scrivi
+Scrivi il breve verbale di una riunione o di una decisione tra amici.
+modello: Meeting, 4 May. We discussed the summer party. Sam suggested having it in June, but many people are on holiday then. Tom's garden was chosen, and the party will be held on 6 July. Food will be ordered by Kim.
+controlla: Almeno due passivi?
+controlla: `suggest` + `-ing`?
+
+### Glossario
+view = punto di vista
+
+## Giorno 180 | Stipendi e soldi
+obiettivo: Parlare di stipendio, spese e risparmi.
+breve: `earn` = guadagnare lavorando.
+breve: `a pay rise` = un aumento.
+breve: `before tax` / `after tax` = lordo / netto.
+breve: `lend` = prestare · `borrow` = prendere in prestito.
+extra: Scrivi il tuo bilancio di una settimana in inglese.
+
+### Lezione
+#### Le parole dello stipendio
+| Inglese | Italiano |
+|---|---|
+| `salary` | stipendio (di solito all'anno) |
+| `wage` | paga (a settimana o a ore) |
+| `pay rise` | aumento |
+| `tax` | tasse |
+| `bills` | bollette |
+
+---
+#### Due coppie da non confondere
+`earn` (con il lavoro) ≠ `win` (a un gioco).
+
+`lend` (do) ≠ `borrow` (prendo).
+
+> In Gran Bretagna chiedere quanto guadagna qualcuno è considerato poco educato.
+
+### Parole
+earn = guadagnare [v] | How much do you earn? = Quanto guadagni?
+wage = paga [n] | The wages are paid every week. = La paga si riceve ogni settimana.
+pay rise = aumento di stipendio [n] | I've asked for a pay rise. = Ho chiesto un aumento.
+tax = tassa, imposta [n] | I earn two thousand euros after tax. = Guadagno duemila euro netti.
+income = reddito [n] | They live on a small income. = Vivono con un reddito modesto.
+budget = bilancio, soldi a disposizione [n] | We're on a tight budget. = Abbiamo pochi soldi da spendere.
+debt = debito [n] | He's paid off his debts. = Ha saldato i debiti.
+bank account = conto in banca [n] | The money is paid into my bank account. = I soldi arrivano sul mio conto.
+benefit = vantaggio; sussidio [n] | The job has a lot of benefits. = Il lavoro ha molti vantaggi.
+bonus = premio, gratifica [n] | We got a bonus at Christmas. = A Natale abbiamo avuto un premio.
+employee = dipendente [n] | The company has fifty employees. = L'azienda ha cinquanta dipendenti.
+hire = assumere [v] | They've hired a new manager. = Hanno assunto un nuovo responsabile.
+sack = licenziare [v] | He was sacked for being late. = È stato licenziato per i ritardi.
+resign = dare le dimissioni [v] | She resigned last month. = Si è dimessa il mese scorso.
+
+### Dialogo | Asking for a rise | Chiedere un aumento
+Nina: Have you got a minute? It's about my salary. = Ha un minuto? Si tratta del mio stipendio.
+Boss: Of course. Sit down. = Certo. Si accomodi.
+Nina: I've been here for three years and I haven't had a pay rise. = Sono qui da tre anni e non ho avuto aumenti.
+Boss: The company isn't doing very well this year. = Quest'anno l'azienda non va molto bene.
+Nina: Two new people have been hired, and you've bought a new car. = Sono state assunte due persone nuove e lei ha comprato una macchina nuova.
+Boss: Ah. You noticed. = Ah. L'ha notato.
+Nina: I'm asking for five per cent. = Chiedo il cinque per cento.
+Boss: Two. = Due.
+Nina: Four, and one day a week at home. = Quattro, e un giorno a settimana da casa.
+Boss: Three, and the day at home. = Tre, e il giorno da casa.
+Nina: Done. = Affare fatto.
+
+### Domande
+? Da quanto tempo Nina lavora lì? {da tre anni | da cinque mesi | da un anno}
+? Che cosa risponde all'inizio il capo? {che l'azienda non va bene | che ci penserà | che è troppo presto}
+? Come finisce? {tre per cento e un giorno a casa | cinque per cento | nessun aumento}
+
+### Frasi
+I can't afford a new car. = Non posso permettermi una macchina nuova.
+What's the salary? = Quant'è lo stipendio?
+She earns more than her brother. = Guadagna più di suo fratello.
+I've asked for a pay rise. = Ho chiesto un aumento.
+We spend too much on food. = Spendiamo troppo per mangiare.
+He was sacked last week. = È stato licenziato la settimana scorsa.
+
+### Esercizi
+? She ___ two thousand pounds a month. {earns | wins | spends} = Guadagna duemila sterline al mese.
+? We spend a lot of money ___ bills. {on | for | in} = Spendiamo molto in bollette.
+? I can't ___ to buy it. {afford | offer | forget} = Non posso permettermi di comprarlo.
+? «Aumento di stipendio» {pay rise | pay bill | bonus}
+? «Assumere» {hire | sack | resign}
+? «Dare le dimissioni» {resign | retire | return}
+? «Debito» {debt | date | doubt}
+? «Reddito» {income | tax | budget}
+> Quanto guadagni? → How much do you earn? / How much money do you earn? / How much do you make?
+> Non posso permettermelo. → I can't afford it. / I cannot afford it.
+~ The money is paid into my bank account. = I soldi arrivano sul mio conto.
+~ They've given me a bonus. = Mi hanno dato un premio.
+@ I'm going to resign at the end of the month. → Che cosa farà? {lascerà il lavoro | chiederà un aumento | andrà in ferie} = A fine mese do le dimissioni.
+% We're on a tight budget. = Abbiamo pochi soldi da spendere.
+! I gain two thousand euros a month. → I earn two thousand euros a month. = Guadagno duemila euro al mese. // Uno stipendio si guadagna con `earn`.
+! Can you borrow me some money? → Can you lend me some money? / Could you lend me some money? = Mi presti dei soldi? // `lend` = prestare.
+! The salaries is paid today. → The salaries are paid today. = Gli stipendi vengono pagati oggi. // Plurale: `are`.
+! I spent all for the holiday. → I spent everything on the holiday. / I spent it all on the holiday. / I spent all my money on the holiday. = Ho speso tutto per la vacanza. // `spend on`.
+& rise | rice
+
+### Traduci
+I earn more than last year. = Guadagno più dell'anno scorso.
+They can't afford a holiday. = Non possono permettersi una vacanza.
+How much do you spend on food? = Quanto spendi per mangiare?
+She's got a promotion and a pay rise. = Ha avuto una promozione e un aumento.
+I've saved enough for a new computer. = Ho risparmiato abbastanza per un computer nuovo.
+He lent me fifty euros. = Mi ha prestato cinquanta euro.
+
+### Parla
+- Di' che cosa non puoi permetterti quest'anno. → I can't afford a new car this year.
+- Chiedi un aumento con garbo. → Excuse me, could we talk about my salary?
+
+### Scrivi
+Scrivi come usi i tuoi soldi ogni mese.
+modello: I'm paid at the end of the month. First the rent and the bills are paid. Then I spend some money on food and transport. I try to save a little every month because I'd like to travel next year.
+controlla: `spend on` e `save for`?
+controlla: Almeno un passivo?
+
+### Glossario
+ah = ah
+rent = affitto
+transport = trasporti
+
+## Giorno 181 | Collocazioni: make, do, take, have
+obiettivo: Usare il verbo giusto con le parole giuste.
+breve: `make` = creare: `make a mistake`
+breve: `do` = svolgere: `do the homework`
+breve: `take a photo`, `take a break`
+breve: `have a shower`, `have a chat`
+extra: Scrivi quattro colonne (make, do, take, have) e riempile a memoria.
+
+### Lezione
+#### Make e do
+| Con make | Con do |
+|---|---|
+| `a mistake` | `homework` |
+| `a decision` | `the shopping` |
+| `a phone call` | `your best` |
+| `an effort` | `a favour` |
+| `progress` | `a course` |
+
+---
+#### Take e have
+| Con take | Con have |
+|---|---|
+| `a photo` | `breakfast` |
+| `a break` | `a shower` |
+| `an exam` | `a chat` |
+| `notes` | `a rest` |
+| `your time` | `a good time` |
+
+> In italiano diciamo quasi sempre «fare»: in inglese il verbo va imparato insieme al nome.
+
+### Parole
+make an effort = fare uno sforzo [v; made, made] | You must make an effort. = Devi fare uno sforzo.
+make progress = fare progressi [v] | You're making progress. = Stai facendo progressi.
+take notes = prendere appunti [v; took, taken] | I always take notes. = Prendo sempre appunti.
+take your time = fare con calma [v] | Take your time: there's no hurry. = Fai con calma, non c'è fretta.
+take part = partecipare [v] | Thirty people took part. = Hanno partecipato trenta persone.
+take a break = fare una pausa [v] | Let's take a break. = Facciamo una pausa.
+take a seat = accomodarsi [v] | Please take a seat. = Si accomodi.
+have a chat = fare due chiacchiere [v] | Let's have a chat. = Facciamo due chiacchiere.
+have a rest = riposarsi [v] | You should have a rest. = Dovresti riposarti.
+have a go = fare un tentativo [v] | Have a go! = Provaci!
+do business = fare affari [v] | We do business with Japan. = Facciamo affari con il Giappone.
+hurry = fretta [n] | I'm in a hurry. = Vado di fretta.
+
+### Dialogo | The first week | La prima settimana
+Olga: How are you getting on? = Come te la cavi?
+Dan: I've made a few mistakes. = Ho fatto qualche errore.
+Olga: Everybody does. Take your time. = Capita a tutti. Fai con calma.
+Dan: I'm doing my best to remember all the names. = Sto facendo del mio meglio per ricordare tutti i nomi.
+Olga: Do you take notes? = Prendi appunti?
+Dan: Yes, but I can't read them. = Sì, ma non riesco a leggerli.
+Olga: Come and have a coffee. We can have a chat. = Vieni a prendere un caffè. Facciamo due chiacchiere.
+Dan: I'd love to, but I have to make a phone call first. = Volentieri, ma prima devo fare una telefonata.
+Olga: Who to? = A chi?
+Dan: To the manager. I've just drunk her coffee. = Alla responsabile. Ho appena bevuto il suo caffè.
+
+### Domande
+? Come va la prima settimana di Dan? {ha fatto qualche errore | va tutto benissimo | vuole andarsene}
+? Che cosa non riesce a fare con i suoi appunti? {leggerli | scriverli | trovarli}
+? Perché deve telefonare alla responsabile? {le ha bevuto il caffè | arriverà in ritardo | ha perso un documento}
+
+### Frasi
+I've made a decision. = Ho preso una decisione.
+We had a great time. = Ci siamo divertiti molto.
+You've made a lot of progress. = Hai fatto molti progressi.
+Take your time, there's no hurry. = Fai pure con calma, non c'è fretta.
+Thirty students took part in the competition. = Alla gara hanno partecipato trenta studenti.
+Can I take a photo here? = Si possono fare foto qui?
+
+### Esercizi
+? I need to ___ a phone call. {make | do | take} = Devo fare una telefonata.
+? Can you ___ me a favour? {do | make | take} = Mi fai un favore?
+? Let's ___ a break. {take | make | do} = Facciamo una pausa.
+? I'm going to ___ a shower. {have | make | do} = Vado a farmi una doccia.
+? She ___ a mistake in the email. {made | did | took} = Nell'e-mail ha fatto un errore.
+? Have you ___ your homework? {done | made | taken} = Hai fatto i compiti?
+? We ___ some photos of the castle. {took | made | did} = Abbiamo fatto qualche foto al castello.
+? Thirty people ___ part in the race. {took | made | did} = Trenta persone hanno partecipato alla gara.
+> Fai del tuo meglio. → Do your best.
+> Dobbiamo prendere una decisione. → We have to make a decision. / We need to make a decision. / We must make a decision. / We have to take a decision. / We need to take a decision.
+~ He's making an effort to arrive on time. = Si sta sforzando di arrivare puntuale.
+~ Have a go: it isn't difficult. = Prova, non è difficile.
+@ I'm going to have a rest. → Che cosa fa? {si riposa | va al ristorante | finisce il lavoro} = Vado a riposarmi.
+% Please take notes. = Prendete appunti, per favore.
+! I did a mistake. → I made a mistake. = Ho fatto un errore. // Gli errori si «creano»: `make`.
+! He makes his homework. → He does his homework. = Fa i compiti. // I compiti si «svolgono»: `do`.
+! Can I make a photo? → Can I take a photo? = Posso fare una foto? // `take a photo`.
+! We made a walk after lunch. → We went for a walk after lunch. / We had a walk after lunch. / We took a walk after lunch. = Dopo pranzo abbiamo fatto una passeggiata. // `go for a walk`, `have a walk`.
+& chat | cat
+
+### Traduci
+I made a phone call. = Ho fatto una telefonata.
+She always does her best. = Fa sempre del suo meglio.
+Take a seat, please. | Please take a seat. | Have a seat, please. = Si accomodi, prego.
+Let's have a chat. = Facciamo due chiacchiere.
+He takes part in every meeting. = Partecipa a tutte le riunioni.
+Don't make so much noise. = Non fare tanto rumore.
+
+### Parla
+- Di' tre cose che hai fatto oggi con `make`, `do` e `have`. → I've had breakfast, I've done the shopping and I've made a phone call.
+- Di' a un amico di fare con calma. → Take your time, there's no hurry.
+
+### Scrivi
+Racconta la tua giornata con almeno due espressioni per ogni verbo.
+modello: This morning I had a shower and had breakfast. At work I made two phone calls and did some paperwork. I took notes at a meeting and took a short break. At lunch I had a chat with a colleague. In the evening I did my homework and made an effort to go to bed early.
+controlla: `make` o `do`: il verbo giusto?
+controlla: Almeno otto espressioni?
+
+### Glossario
+paperwork = lavoro d'ufficio, scartoffie
+
+## Giorno 182 | Ripasso · The interview
+obiettivo: Rivedere lavoro, passivo e riflessivi leggendo un racconto.
+
+### Lettura | The interview | Il colloquio
+For six months Marta had sent her CV everywhere. = Per sei mesi Marta aveva mandato il curriculum dappertutto.
+At last she was invited to an interview at a travel company. = Finalmente è stata invitata a un colloquio in un'agenzia di viaggi.
+The night before, she prepared answers to every possible question. = La sera prima si è preparata le risposte a tutte le domande possibili.
+She chose her clothes, charged her phone and set three alarms. = Ha scelto i vestiti, caricato il telefono e messo tre sveglie.
+In the morning she arrived half an hour early and sat in a cafe next door. = Al mattino è arrivata con mezz'ora di anticipo e si è seduta nel bar accanto.
+A woman at the next table was having trouble with her laptop. = Una signora al tavolo vicino era alle prese con un problema al portatile.
+Marta helped her to fix it and they had a chat. = Marta l'ha aiutata a risolverlo e hanno fatto due chiacchiere.
+"I've got an interview in ten minutes," said Marta, "and to be honest, I'm very nervous." = «Tra dieci minuti ho un colloquio», ha detto Marta, «e sinceramente sono agitatissima».
+The woman smiled and wished her luck. = La signora ha sorriso e le ha augurato buona fortuna.
+Ten minutes later, Marta walked into the office. = Dieci minuti dopo Marta è entrata nell'ufficio.
+Behind the desk sat the woman from the cafe. = Dietro la scrivania era seduta la signora del bar.
+"So," she said, "we already know that you're good at solving problems." = «Bene», ha detto, «sappiamo già che è brava a risolvere i problemi».
+
+### Domande
+? Da quanto tempo Marta cercava lavoro? {da sei mesi | da una settimana | da due anni}
+? Che cosa ha fatto la sera prima? {ha preparato le risposte | è uscita con gli amici | ha scritto il curriculum}
+? Chi ha aiutato al bar? {la donna che poi le fa il colloquio | un cameriere | un collega}
+? Che cosa sa già la donna di Marta? {che è brava a risolvere problemi | che arriva sempre tardi | che parla cinque lingue}
+
+### Scrivi
+Racconta un colloquio o un esame, vero o inventato.
+modello: Last year I had an interview at a big hotel. I had prepared my answers, but the first question was strange: I was asked what my favourite animal was. I said a dog, because dogs are reliable. I got the job!
+controlla: Past simple e past perfect?
+controlla: Almeno un passivo?
+
+### Parla
+- Riassumi il racconto in due frasi. → Marta helped a woman in a cafe, and then she found out that the woman was the interviewer.
+- Di' come ti prepari prima di una giornata importante. → I choose my clothes the night before and I go to bed early.
+
+### Glossario
+luck = fortuna
+honest = sincero
+interviewer = esaminatore, chi fa il colloquio

@@ -283,7 +283,7 @@ Il verbo dopo `can` è sempre alla forma base.
 ### Parole
 can = potere, sapere [v] | I can swim. = So nuotare.
 can't = non potere, non sapere [v] | He can't drive. = Non sa guidare.
-well = bene [avv] | She speaks English very well. = Parla inglese molto bene.
+well = bene (Well, … = beh) [avv] | She speaks English very well. = Parla inglese molto bene.
 a little = un po' [avv] | I can cook a little. = So cucinare un po'.
 not at all = per niente [espr] | Can you ski? No, not at all! = Sai sciare? No, per niente!
 sing = cantare [v; sang, sung] | Can you sing? = Sai cantare?

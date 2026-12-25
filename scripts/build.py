@@ -29,7 +29,7 @@ TIPI = {'n', 'v', 'agg', 'avv', 'prep', 'pron', 'det', 'num', 'cong', 'inter', '
 
 # Nomi di persona, di luogo e simili: si possono usare sempre.
 NOMI = set("""
-anna marco sara tom emma paolo giulia luca john mary peter james sophie lucy david kate ben alice jack olivia harry
+anna marco sara sarah tom emma paolo giulia luca john mary peter james sophie lucy david kate ben alice jack olivia harry
 chloe sam laura paul mark julia andrea elena francesco chiara davide martina simone giorgio lisa mike nick amy dan
 rose george william charlotte daniel lily max oliver ruby leo mia noah ella oscar grace ahmed priya carlos yuki
 paola roberto stefano francesca sofia giovanni alessandro valentina federico silvia matteo nina eva marta rosa luigi nico browns
@@ -89,6 +89,26 @@ CANCELLI = {"does": 25, "don't": 25, "doesn't": 25, 'can': 31, "can't": 31, 'can
             'some': 37, 'any': 37,
             'was': 50, 'were': 50, "wasn't": 50, "weren't": 50, 'did': 55, "didn't": 55, 'will': 66, "won't": 66,
             'should': 80, "shouldn't": 80, 'must': 82, "mustn't": 82}
+# Strutture di più parole da non usare prima della lezione che le spiega
+_PART = (r"(?:been|gone|seen|done|made|eaten|had|read|met|written|taken|given|come|become|found|forgotten|lost|won|"
+         r"sold|bought|heard|left|paid|said|sent|spent|told|thought|understood|brought|begun|broken|chosen|drunk|"
+         r"driven|flown|grown|known|ridden|run|sung|swum|worn|[a-z]{2,}ed)")
+CANCELLI_FRASI = [
+    (re.compile(r"\b[Gg]oing\s+to\s+(?!the\b|a\b|an\b|my\b|your\b|his\b|her\b|our\b|their\b|work\b|school\b|bed\b|"
+                r"university\b|church\b|[A-Z])[a-z]+"), 64, '«going to» per il futuro'),
+    (re.compile(r"(?i)(?:\b(?:have|has)|'ve|\bhaven't|\bhasn't)\s+(?:(?:never|ever|already|just|not)\s+)?" + _PART + r"\b"),
+     85, 'present perfect'),
+    (re.compile(r"(?i)'s\s+(?:(?:never|ever|already|just|not)\s+)?(?:been|gone)\b"), 85, 'present perfect'),
+    (re.compile(r"(?i)\b(?:have|has|having|had)\s+to\b"), 81, '«have to»'),
+    (re.compile(r"(?i)\b(?:than|bigger|smaller|cheaper|older|younger|better|worse|taller|longer|shorter|faster|nicer|"
+                r"easier|warmer|colder|hotter|larger|quieter|busier|happier)\b"), 71, 'comparativo'),
+    (re.compile(r"(?i)\bthe\s+(?:most\s+[a-z]+|best|worst|[a-z]+iest|biggest|largest|oldest|youngest|newest|cheapest|"
+                r"nicest|smallest|tallest|longest|fastest)\b"), 72, 'superlativo'),
+    (re.compile(r"(?i)\btoo\s+(?:small|big|old|young|hot|cold|expensive|late|long|short|tired|busy|noisy|far|difficult|"
+                r"easy|heavy|tight|loose)\b"), 75, '«too» + aggettivo'),
+    (re.compile(r"(?i)\b(?:a|an|the)\s+[a-z]+\s+(?:who|which)\b"), 110, 'frase relativa'),
+]
+
 # Le forme passate vere e proprie (non i plurali come «lives» e «leaves»): quelle che
 # sono anche presenti o parole comuni non contano.
 PASSATI_IRREGOLARI = {f for _r in _VERBI_IRR.split(';') if _r.split() for f in _r.split()[1:]
@@ -755,7 +775,8 @@ def main():
     voc = Vocabolario()
     viste, ids = {}, set()
     mancanti = OrderedDict()
-    lessico = {}           # forma → (traduzione, ipa, lemma) per il tocco sulle parole
+    lessico = {}           # parola del Glossario → (traduzione, ipa, lemma), per il tocco sulle parole
+    sensi = {}             # parola delle Parole → tutti i suoi significati («book» = libro, prenotare)
     americane = {}         # le varianti americane valgono solo scritte così («check», non «checked»)
     frasi_viste = {}
     for g, d in giorni.items():
@@ -780,7 +801,8 @@ def main():
                     if ' ' not in americana:      # di «to go» non si ricava il significato di «to»
                         americane.setdefault(americana.lower(), (p['it'], ipa.parola(americana), p['en']))
             if ' ' not in p['en']:
-                lessico.setdefault(p['en'].lower(), (p['it'], p['ipa'], p['en']))
+                v = sensi.setdefault(p['en'].lower(), {'en': p['en'], 'ipa': p['ipa'], 's': []})
+                v['s'].append((p['t'], p['it']))
         for k_, it_ in d['_gloss'].items():
             voc.aggiungi(k_)
             lessico.setdefault(k_, (it_, ipa.parola(k_) if ' ' not in k_ else ipa.frase(k_), k_))
@@ -797,6 +819,9 @@ def main():
                     soglia = 66
                 if soglia and g < soglia and t not in ('left',):
                     avviso(f, n, f'giorno {g}: «{tok}» prima della lezione che la spiega (giorno {soglia})')
+            for rx, soglia, cosa in CANCELLI_FRASI:
+                if g < soglia and (trovato := rx.search(testo)):
+                    avviso(f, n, f'giorno {g}: «{trovato.group(0)}» ({cosa}) prima del giorno {soglia}')
         if ignote:
             mancanti[g] = ignote
         for x in d['frasi']:
@@ -809,10 +834,28 @@ def main():
             ids.add(e['id'])
 
     # traduzione al tocco: per ogni parola dei testi del modulo
+    def voce(w, forma):
+        """Il significato di w quando nel testo è scritta «forma»: le Parole vincono sul Glossario;
+        per i passati e le «-ing» contano i verbi, per «-er/-est» gli aggettivi."""
+        if w not in sensi:
+            return lessico.get(w)
+        v = sensi[w]
+        s = v['s']
+        if forma != w:
+            if forma in IRREGOLARI or re.search(r'(ed|ing)$', forma):
+                s = [x for x in s if x[0] == 'v'] or s
+            elif re.search(r'(er|est)$', forma):
+                s = [x for x in s if x[0] in ('agg', 'avv')] or s
+        else:                                   # «left» = sinistra, ma anche passato di «leave»
+            for b in IRREGOLARI.get(w, []):
+                s = s + [x for x in sensi.get(b, {}).get('s', []) if x[0] == 'v']
+        return ('; '.join(dict.fromkeys(x[1] for x in s)), v['ipa'], v['en'])
+
     def cerca(tok):
         t = tok.lower()
-        if t in lessico:
-            return lessico[t]
+        r = voce(t, t)
+        if r:
+            return r
         if t in base:
             return (base[t], '', t)
         if t in americane:
@@ -820,8 +863,9 @@ def main():
         if re.sub(r"['’]s$", '', t) in NOMI:      # «James's» non è «jam»
             return None
         for c in candidati(t)[1:]:
-            if c in lessico:
-                return lessico[c]
+            r = voce(c, t)
+            if r:
+                return r
             if c in base:
                 return (base[c], '', c)
         if "'" in t:
@@ -845,7 +889,7 @@ def main():
                 for testo in testi:
                     for tok in tokens(testo):
                         k = tok.lower()
-                        if k in gl or (k in NOMI and k not in lessico and k not in base):
+                        if k in gl or (k in NOMI and k not in lessico and k not in sensi and k not in base):
                             continue
                         r = cerca(k)
                         if r:

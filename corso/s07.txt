@@ -162,7 +162,7 @@ L'imperativo va benissimo per istruzioni, ricette e indicazioni. Per **chiedere 
 `PUSH` spingere · `PULL` tirare · `ENTRANCE` entrata · `EXIT` uscita · `NO SMOKING` vietato fumare
 
 ### Parole
-look = guardare [v] | Look! There's a cat in the car. = Guarda! C'è un gatto in macchina.
+look = guardare; sembrare [v] | Look! There's a cat in the car. = Guarda! C'è un gatto in macchina.
 listen = ascoltare [v] | Listen and repeat. = Ascolta e ripeti.
 stop = fermarsi, fermare [v] | Stop the car, please. = Ferma la macchina, per favore.
 come in = entrare; avanti! [espr] | Come in, please. = Avanti, prego.

@@ -274,6 +274,8 @@ person = persona [n; pl. people] | He's a nice person. = È una brava persona.
 dog = cane [n] | This is my dog. = Questo è il mio cane.
 cat = gatto [n] | Two cats are on the chair. = Due gatti sono sulla sedia.
 baby = bebè, neonato [n; pl. babies] | The baby is tired. = Il piccolo è stanco.
+boy = ragazzo, bambino [n] | That boy is my friend. = Quel ragazzo è mio amico.
+girl = ragazza, bambina [n] | The girl is at school. = La bambina è a scuola.
 box = scatola [n; pl. boxes] | These boxes are heavy. = Queste scatole sono pesanti.
 car = macchina, automobile [n] | My car is near the school. = La mia macchina è vicino alla scuola.
 glass = bicchiere [n; pl. glasses] | Two glasses, please. = Due bicchieri, per favore.

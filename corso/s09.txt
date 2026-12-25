@@ -1,0 +1,737 @@
+# Settimana 9 | Il passato
+
+## Giorno 57 | I verbi irregolari (1): go, have, get, see, do
+obiettivo: Usare al passato i cinque verbi più comuni.
+breve: `go → went` · `have → had` · `get → got` · `see → saw` · `do → did`
+breve: Nelle domande e nelle negazioni torna la forma base: `Did you go?` `I didn't see it.`
+breve: `get` ha tanti significati: ricevere, prendere, arrivare.
+breve: `do` può essere anche il verbo principale: `Did you do your homework?`
+extra: Racconta ad alta voce cinque cose che hai fatto ieri con questi cinque verbi.
+
+### Lezione
+#### Niente `-ed`
+I verbi più usati hanno un passato tutto loro, uguale per tutte le persone.
+
+| Base | Passato | Significato |
+|---|---|---|
+| `go` | `went` | andare |
+| `have` | `had` | avere |
+| `get` | `got` | ricevere, arrivare |
+| `see` | `saw` | vedere |
+| `do` | `did` | fare |
+
+---
+#### Domande e negazioni
+Il passato sta già in `did`: il verbo principale torna alla forma base.
+- `Did you go to work?` (non `Did you went`)
+- `I didn't have breakfast.`
+- `What did you do?` = Che cosa hai fatto?
+
+---
+#### I mille usi di `get`
+| Espressione | Significato |
+|---|---|
+| `get home` | arrivare a casa |
+| `get a message` | ricevere un messaggio |
+| `get a taxi` | prendere un taxi |
+| `get up` | alzarsi |
+
+---
+#### Con `have`
+`have breakfast` fare colazione · `have a shower` fare la doccia · `have a good time` divertirsi
+
+### Parole
+have = avere; fare (un pasto, una doccia) [v; had, had] | We had a great time. = Ci siamo divertiti molto.
+get = ricevere, prendere; arrivare [v; got, got] | I got your message. = Ho ricevuto il tuo messaggio.
+find = trovare [v; found, found] | I found ten pounds in the street. = Ho trovato dieci sterline per strada.
+lose = perdere [v; lost, lost] | I lost my keys yesterday. = Ieri ho perso le chiavi.
+bring = portare (qui, con sé) [v; brought, brought] | She brought a cake to the party. = Ha portato una torta alla festa.
+month = mese [n] | We moved here last month. = Ci siamo trasferiti qui il mese scorso.
+this morning = stamattina [espr] | I saw her this morning. = L'ho vista stamattina.
+a long time = molto tempo [espr] | We waited for a long time. = Abbiamo aspettato a lungo.
+in the end = alla fine [espr] | In the end we got a taxi. = Alla fine abbiamo preso un taxi.
+news = notizia, notizie [n] | I've got some good news. = Ho una buona notizia.
+diary = diario, agenda [n] | Look in your diary. = Guarda nella tua agenda.
+bank holiday = giorno festivo [n] | Monday is a bank holiday. = Lunedì è festa.
+
+### Dialogo | A long weekend | Un weekend lungo
+Anna: Hi, Paul! Did you have a good weekend? = Ciao, Paul! Hai passato un bel weekend?
+Paul: Yes, I did. We went to the mountains. = Sì. Siamo andati in montagna.
+Anna: How did you get there? = Come ci siete arrivati?
+Paul: We got the train on Friday night. = Abbiamo preso il treno venerdì sera.
+Anna: What did you do there? = Che cosa avete fatto?
+Paul: We went walking and we saw a beautiful lake. = Abbiamo camminato e abbiamo visto un bel lago.
+Anna: Did you have good weather? = Avete avuto bel tempo?
+Paul: Not really! On Sunday we got lost. = Non proprio! Domenica ci siamo persi.
+Anna: Oh no! What happened? = Oh no! Che cosa è successo?
+Paul: My brother lost the map! In the end a man with a dog helped us. = Mio fratello ha perso la cartina! Alla fine ci ha aiutati un signore con un cane.
+Anna: Lucky you! = Che fortuna!
+
+### Domande
+? Dove sono andati? {in montagna | al mare | in città}
+? Come ci sono arrivati? {in treno | in macchina | in autobus}
+? Chi ha perso la cartina? {il fratello di Paul | Paul | Anna}
+? Chi li ha aiutati? {un signore con un cane | un poliziotto | una ragazza}
+
+### Frasi
+I went to bed early last night. = Ieri sera sono andato a letto presto.
+We had lunch at one o'clock. = Abbiamo pranzato all'una.
+I got your message this morning. = Stamattina ho ricevuto il tuo messaggio.
+We saw a good film on Saturday. = Sabato abbiamo visto un bel film.
+Did you do your homework? = Hai fatto i compiti?
+She didn't find her keys. = Non ha trovato le chiavi.
+
+### Esercizi
+? Il passato di `go` {went | goed | gone}
+? Il passato di `have` {had | haved | has}
+? Il passato di `see` {saw | seed | seen}
+? Yesterday I ___ home late. (arrivare) {got | get | getted} = Ieri sono arrivato a casa tardi.
+? Did you ___ to the beach? {go | went | goed} = Sei andato in spiaggia?
+? She didn't ___ breakfast. {have | had | has} = Non ha fatto colazione.
+> Siamo andati al cinema. → We went to the cinema.
+> Ho perso la mia borsa. → I lost my bag.
+~ What did you do last weekend? = Che cosa hai fatto lo scorso fine settimana?
+~ He brought some flowers for his mother. = Ha portato dei fiori a sua madre.
+@ We got a taxi to the airport. → Che cosa hanno fatto? {hanno preso un taxi | sono andati a piedi | hanno perso l'aereo} = Abbiamo preso un taxi per l'aeroporto.
+% I had a great time. = Mi sono divertito un sacco.
+! I goed to school. → I went to school. = Sono andato a scuola. // `go → went`.
+! Did you saw him? → Did you see him? = L'hai visto? // Dopo `did` la forma base.
+! I didn't had time. → I didn't have time. / I did not have time. = Non ho avuto tempo. // Dopo `didn't` la forma base.
+! I have saw the film yesterday. → I saw the film yesterday. = Ieri ho visto il film. // Con `yesterday`: past simple, senza `have`.
+& went | want
+
+### Traduci
+I went to London last month. = Il mese scorso sono andato a Londra.
+We saw your sister this morning. = Stamattina abbiamo visto tua sorella.
+He didn't get my email. = Non ha ricevuto la mia mail.
+Did you find your passport? = Hai trovato il passaporto?
+They had a good time in Spain. = In Spagna si sono divertiti.
+I lost my wallet on the bus. = Ho perso il portafoglio sull'autobus.
+
+### Parla
+- Di' dove sei andato ieri. → Yesterday I went to the supermarket.
+- Chiedi a un amico che cosa ha fatto ieri. → What did you do yesterday?
+- Di' che hai perso qualcosa. → I lost my keys.
+
+### Scrivi
+Racconta una giornata usando `go`, `have`, `get`, `see`, `do`.
+modello: Yesterday I got up at seven. I had breakfast and I went to work by bus. At lunch I saw an old friend and we had a coffee together. In the evening I got home late, so I didn't do much.
+controlla: Le forme `went, had, got, saw, did` sono giuste?
+controlla: Dopo `didn't` il verbo è alla forma base?
+
+## Giorno 58 | I verbi irregolari (2)
+obiettivo: Raccontare con gli altri verbi irregolari più usati.
+breve: `make → made` · `take → took` · `come → came` · `give → gave`
+breve: `buy → bought` · `think → thought` · `eat → ate` · `drink → drank`
+breve: Alcuni non cambiano: `put → put`; `read → read` (al passato si legge «red»).
+breve: Studiali a gruppi: `bought, brought, thought, caught`.
+extra: Apri «Verbi irregolari» tra gli strumenti e fai un giro di quiz.
+
+### Lezione
+#### Tre famiglie utili
+| Famiglia | Esempi |
+|---|---|
+| `-ought`, `-aught` | `bought, brought, thought, caught` |
+| `i → a` | `drank, sang, swam, sat` |
+| uguali | `put, read, cost` |
+
+---
+#### Da sapere a memoria
+| Base | Passato |
+|---|---|
+| `make`, `take`, `come` | `made`, `took`, `came` |
+| `give`, `say`, `tell` | `gave`, `said`, `told` |
+| `eat`, `sleep`, `write` | `ate`, `slept`, `wrote` |
+| `buy`, `meet`, `leave` | `bought`, `met`, `left` |
+
+---
+#### `make` o `do`?
+Attenzione: una torta, un caffè, la colazione si «fanno» con `make`: `I made a cake.`
+
+---
+#### Come studiarli
+Non tutti insieme: cinque al giorno, in una frase tua. `I bought a book. I read it. I liked it.`
+
+### Parole
+begin = cominciare [v; began, begun] | The film began at nine. = Il film è cominciato alle nove.
+break = rompere, rompersi [v; broke, broken] | I broke a glass. = Ho rotto un bicchiere.
+feel = sentirsi; sentire [v; felt, felt] | I felt very happy. = Mi sentivo molto felice.
+fly = volare, andare in aereo [v; flew, flown] | We flew to Madrid. = Siamo andati a Madrid in aereo.
+win = vincere [v; won, won] | Our team won the match. = La nostra squadra ha vinto la partita.
+fall = cadere [v; fell, fallen] | He fell off his bike. = È caduto dalla bici.
+build = costruire [v; built, built] | They built a new school. = Hanno costruito una scuola nuova.
+keep = tenere, conservare [v; kept, kept] | She kept all the photos. = Ha conservato tutte le foto.
+choose = scegliere [v; chose, chosen] | I chose the red one. = Ho scelto quello rosso.
+put = mettere [v; put, put] | Where did you put my glasses? = Dove hai messo i miei occhiali?
+
+### Dialogo | A bad morning | Una mattinata storta
+Chloe: You look tired. What happened? = Hai l'aria stanca. Che cosa è successo?
+Jack: I woke up late. = Mi sono svegliato tardi.
+Chloe: Did you have breakfast? = Hai fatto colazione?
+Jack: No, I didn't. I made a coffee, but I broke the cup. = No. Ho fatto il caffè, ma ho rotto la tazza.
+Chloe: Oh no! = Oh no!
+Jack: Then I ran to the station and I fell. = Poi sono corso in stazione e sono caduto.
+Chloe: Are you OK? = Tutto bene?
+Jack: Yes. But the train left without me. = Sì. Ma il treno è partito senza di me.
+Chloe: So how did you get here? = E allora come sei arrivato?
+Jack: My neighbour drove me here. = Mi ha portato il mio vicino in macchina.
+Chloe: Well, it's Saturday today. = Guarda che oggi è sabato.
+Jack: Is it? Oh no! = Davvero? Oh no!
+
+### Domande
+? Che cosa ha rotto Jack? {la tazza | un bicchiere | il telefono}
+? Che cosa è successo mentre correva? {è caduto | ha perso le chiavi | ha visto un amico}
+? Che giorno è? {sabato | lunedì | domenica}
+
+### Frasi
+I made a cake for her birthday. = Per il suo compleanno ho fatto una torta.
+He took the bus to the airport. = Ha preso l'autobus per l'aeroporto.
+They came to our house. = Sono venuti a casa nostra.
+I bought a new phone. = Ho comprato un telefono nuovo.
+She told me about her trip. = Mi ha raccontato del suo viaggio.
+We ate fish and drank wine. = Abbiamo mangiato pesce e bevuto vino.
+
+### Esercizi
+? Il passato di `buy` {bought | buyed | brought}
+? Il passato di `bring` {brought | bought | bringed}
+? Il passato di `think` {thought | thinked | taught}
+? Il passato di `eat` {ate | eated | eaten}
+? Il passato di `put` {put | puted | putted}
+? He ___ me a present. (dare) {gave | gived | given} = Mi ha fatto un regalo.
+? I ___ an email to my boss. (scrivere) {wrote | writed | written} = Ho scritto una mail al mio capo.
+> Ha bevuto un caffè. → He drank a coffee. / She drank a coffee. / He had a coffee. / She had a coffee.
+> Abbiamo vinto! → We won!
+~ I took a lot of photos in Rome. = A Roma ho fatto molte foto.
+~ Where did you put my keys? = Dove hai messo le mie chiavi?
+@ We flew to Paris and came back by train. → Come sono andati a Parigi? {in aereo | in treno | in macchina} = Siamo andati a Parigi in aereo e tornati in treno.
+% I thought it was Monday. = Pensavo che fosse lunedì.
+! She buyed a new bag. → She bought a new bag. = Ha comprato una borsa nuova. // `buy → bought`.
+! Did you took the bus? → Did you take the bus? = Hai preso l'autobus? // Dopo `did` la forma base.
+! I did a cake. → I made a cake. = Ho fatto una torta. // Si dice `make a cake`.
+! We comed home late. → We came home late. = Siamo tornati a casa tardi. // `come → came`.
+& bought | boat
+
+### Traduci
+I got up early and made breakfast. = Mi sono alzato presto e ho preparato la colazione.
+He said goodbye and left. = Ha salutato e se n'è andato.
+We met them at the station. = Li abbiamo incontrati in stazione.
+I slept very well last night. = Stanotte ho dormito benissimo.
+She told me your name. = Mi ha detto come ti chiami.
+The film began at eight. = Il film è cominciato alle otto.
+
+### Parla
+- Di' che cosa hai mangiato ieri sera. → I ate pasta and I drank some water.
+- Di' che cosa hai comprato la settimana scorsa. → Last week I bought a new bag.
+
+### Scrivi
+Racconta una giornata in cui è andato tutto storto.
+modello: Yesterday was terrible. I woke up late, I broke a cup and the bus didn't come. At work I lost my keys. In the evening I made a soup and it was terrible too!
+controlla: Hai usato almeno quattro verbi irregolari?
+controlla: Nelle negazioni hai scritto `didn't` + forma base?
+
+### Glossario
+back = indietro
+
+## Giorno 59 | Raccontare il fine settimana
+obiettivo: Raccontare il weekend con ordine e commentarlo.
+breve: `go out` uscire · `stay in` restare a casa.
+breve: `How was it?` – `It was relaxing / tiring / great.`
+breve: Come ti senti: `-ed` (`I'm tired`). Com'è la cosa: `-ing` (`It's tiring`).
+breve: Reagisci: `Really?` `That's great!` `Oh no!`
+extra: Lunedì racconta in inglese il tuo weekend a qualcuno, o allo specchio.
+
+### Lezione
+#### Uscire o restare
+| Fuori | In casa |
+|---|---|
+| `go out` | `stay in` |
+| `go for a walk` | `have a lie-in` |
+| `go to a nightclub` | `have friends round` |
+
+---
+#### `-ed` o `-ing`?
+| Come ti senti | Com'è la cosa |
+|---|---|
+| `tired` | `tiring` |
+| `bored` | `boring` |
+| `interested` | `interesting` |
+| `relaxed` | `relaxing` |
+
+`I'm bored.` = Mi annoio. · `I'm boring.` = Sono noioso! Occhio.
+
+---
+#### Reagire
+`Really?` `Did you?` `That's great!` `What a pity!` `Oh no!`
+
+---
+#### In ordine
+`On Saturday morning…` → `Then…` → `After that…` → `In the evening…`
+
+### Parole
+go out = uscire [v; went, gone] | We went out on Saturday night. = Sabato sera siamo usciti.
+stay in = restare a casa [v] | I stayed in and watched a film. = Sono rimasto a casa a guardare un film.
+relax = rilassarsi [v] | I relaxed all afternoon. = Mi sono rilassato tutto il pomeriggio.
+relaxing = rilassante [agg] | It was a very relaxing weekend. = È stato un weekend molto rilassante.
+tiring = faticoso, stancante [agg] | My week was very tiring. = La mia settimana è stata faticosa.
+lazy = pigro [agg] | I had a lazy Sunday. = Ho passato una domenica all'insegna della pigrizia.
+have a lie-in = dormire fino a tardi [espr] | On Sundays I have a lie-in. = La domenica dormo fino a tardi.
+go for a walk = fare una passeggiata [espr] | We went for a walk in the park. = Abbiamo fatto una passeggiata al parco.
+do the shopping = fare la spesa [espr] | I did the shopping on Saturday. = Sabato ho fatto la spesa.
+come round = venire a casa di qualcuno [v; came, come] | My friends came round for dinner. = I miei amici sono venuti a cena da me.
+tidy = riordinare [v] | I tidied my room. = Ho riordinato la mia camera.
+barbecue = grigliata [n] | We had a barbecue in the garden. = Abbiamo fatto una grigliata in giardino.
+picnic = picnic [n] | Let's have a picnic! = Facciamo un picnic!
+exhibition = mostra [n] | We saw an exhibition at the museum. = Abbiamo visto una mostra al museo.
+nightclub = discoteca [n] | They went to a nightclub. = Sono andati in discoteca.
+sleepy = assonnato [agg] | I felt very sleepy on Monday. = Lunedì avevo molto sonno.
+that's great = che bello [espr] | You won? That's great! = Hai vinto? Che bello!
+
+### Dialogo | Monday morning | Lunedì mattina
+Sophie: Hi, Ben! How was your weekend? = Ciao, Ben! Com'è andato il weekend?
+Ben: Quite good, thanks. And yours? = Abbastanza bene, grazie. E il tuo?
+Sophie: Really nice. On Saturday I went for a walk by the river. = Bellissimo. Sabato ho fatto una passeggiata lungo il fiume.
+Ben: With your boyfriend? = Con il tuo ragazzo?
+Sophie: Yes. And then some friends came round for a barbecue. = Sì. Poi sono venuti degli amici per una grigliata.
+Ben: That's great! = Che bello!
+Sophie: Did you go out? = Sei uscito?
+Ben: No, I stayed in. I did the shopping and I tidied my flat. = No, sono rimasto a casa. Ho fatto la spesa e riordinato.
+Sophie: Very relaxing! = Molto rilassante!
+Ben: Well, on Sunday I had a lie-in. It was a lazy weekend. = Be', domenica ho dormito fino a tardi. Un weekend pigro.
+
+### Domande
+? Dove ha passeggiato Sophie? {lungo il fiume | al parco | in centro}
+? Chi è andato a casa di Sophie? {degli amici, per una grigliata | i suoi genitori | Ben}
+? Che cosa ha fatto Ben sabato? {la spesa e riordinato casa | una passeggiata | una grigliata}
+
+### Frasi
+We went out on Friday night. = Venerdì sera siamo usciti.
+I stayed in because I was tired. = Sono rimasto a casa perché ero stanco.
+It was a really relaxing weekend. = È stato un weekend davvero rilassante.
+My parents came round for lunch. = I miei sono venuti a pranzo da me.
+On Sunday I had a lie-in. = Domenica ho dormito fino a tardi.
+We had a picnic in the countryside. = Abbiamo fatto un picnic in campagna.
+
+### Esercizi
+? I felt very ___ after the long walk. {tired | tiring | tire} = Ero stanchissimo dopo la lunga passeggiata.
+? The walk was very ___. {tiring | tired | tire} = La passeggiata è stata faticosa.
+? «Restare a casa» {stay in | go out | come round}
+? We ___ out for dinner. (uscire, passato) {went | goed | go} = Siamo usciti a cena.
+? My friends ___ round on Saturday. {came | comed | come} = Sabato sono venuti a casa mia.
+? «Fare la spesa» {do the shopping | make the shopping | go the shop}
+> Abbiamo fatto una passeggiata. → We went for a walk.
+> Sono rimasto a casa e ho guardato la tv. → I stayed in and watched TV.
+~ Did you go out on Saturday night? = Sei uscito sabato sera?
+~ We saw an interesting exhibition at the museum. = Abbiamo visto una mostra interessante al museo.
+@ I had a lie-in and then I did the shopping. → Che cosa ha fatto prima? {ha dormito fino a tardi | la spesa | una passeggiata} = Ho dormito fino a tardi e poi ho fatto la spesa.
+% How was your weekend? = Com'è andato il weekend?
+! I am very boring. (mi annoio) → I'm very bored. / I am very bored. = Mi annoio molto. // «Mi annoio» = `I'm bored`; `boring` vuol dire noioso.
+! We made a walk. → We went for a walk. = Abbiamo fatto una passeggiata. // `go for a walk`, non `make`.
+! Did you went out? → Did you go out? = Sei uscito? // Dopo `did` la forma base.
+! I stayed at home in the weekend. → I stayed at home at the weekend. = Nel weekend sono rimasto a casa. // «Nel weekend» = `at the weekend`.
+& tired | tried
+
+### Traduci
+What did you do at the weekend? = Che cosa hai fatto nel weekend?
+I didn't go out on Sunday. = Domenica non sono uscito.
+It was a tiring week. = È stata una settimana faticosa.
+She tidied the kitchen after lunch. = Ha riordinato la cucina dopo pranzo.
+We had a barbecue with our neighbours. = Abbiamo fatto una grigliata con i vicini.
+I went for a walk because it was sunny. = Ho fatto una passeggiata perché c'era il sole.
+
+### Parla
+- Racconta il tuo ultimo weekend in tre frasi. → On Saturday I went out. On Sunday I stayed in. It was relaxing.
+- Reagisci a una bella notizia. → That's great!
+
+### Scrivi
+Scrivi un messaggio a un amico sul tuo weekend.
+modello: Hi! My weekend was great. On Saturday I did the shopping and in the evening some friends came round. We cooked and played games. On Sunday I had a lie-in and then we went for a walk. It was very relaxing. And you?
+controlla: Hai raccontato in ordine (`then`, `after that`)?
+controlla: `-ed` o `-ing`: hai scelto bene (`tired` / `tiring`)?
+
+### Glossario
+interested = interessato
+relaxed = rilassato
+what a pity = che peccato
+tire = stancare
+
+## Giorno 60 | Biografie: nato, cresciuto, studiato
+obiettivo: Raccontare la vita di una persona.
+breve: `was born` è nato · `grew up` è cresciuto · `got married` si è sposato.
+breve: `in 1990`, `at the age of twenty`, `when he was ten`.
+breve: `become` diventare (`became`).
+breve: «Si è sposata con un medico» = `She got married to a doctor.`
+extra: Scrivi la biografia di una persona della tua famiglia in sei frasi.
+
+### Lezione
+#### Le tappe di una vita
+`was born` → `grew up` → `went to school` → `left school` → `graduated` → `got a job` → `got married` → `had children` → `retired`
+
+---
+#### Quando
+| Inglese | Italiano |
+|---|---|
+| `in 1990` | nel 1990 |
+| `at the age of twenty` | a vent'anni |
+| `when she was a child` | quando era bambina |
+| `two years later` | due anni dopo |
+
+---
+#### Sposarsi
+- `She got married.` = Si è sposata.
+- `She got married **to** Tom.` = Si è sposata **con** Tom.
+- `She married Tom.` = Ha sposato Tom.
+
+---
+#### Morire
+`He died in 2010.` (non `He is died`)
+
+### Parole
+grow up = crescere [v; grew, grown] | I grew up in a small town. = Sono cresciuto in una piccola città.
+leave school = finire la scuola [espr] | He left school at eighteen. = Ha finito la scuola a diciotto anni.
+graduate = laurearsi [v] | She graduated in 2015. = Si è laureata nel 2015.
+university degree = laurea [n] | He's got a university degree. = Ha la laurea.
+get a job = trovare lavoro [espr] | I got a job in a bank. = Ho trovato lavoro in banca.
+get married = sposarsi [v; got, got] | They got married in June. = Si sono sposati a giugno.
+have a baby = avere un figlio [espr] | They had a baby last year. = L'anno scorso hanno avuto un bambino.
+retire = andare in pensione [v] | My father retired two years ago. = Mio padre è andato in pensione due anni fa.
+die = morire [v] | My grandfather died in 2010. = Mio nonno è morto nel 2010.
+become = diventare [v; became, become] | She became a doctor. = È diventata medico.
+life = vita [n; pl. lives] | He had a long life. = Ha avuto una vita lunga.
+at the age of = all'età di [espr] | He died at the age of ninety. = È morto a novant'anni.
+later = più tardi, dopo [avv] | Two years later she moved to London. = Due anni dopo si è trasferita a Londra.
+famous = famoso [agg] | He is a famous writer. = È uno scrittore famoso.
+writer = scrittore, scrittrice [n] | My favourite writer is Italian. = Il mio scrittore preferito è italiano.
+painter = pittore, pittrice [n] | She was a famous painter. = Era una pittrice famosa.
+artist = artista [n] | He wanted to be an artist. = Voleva fare l'artista.
+scientist = scienziato, scienziata [n] | Her mother is a scientist. = Sua madre è una scienziata.
+successful = di successo [agg] | He became very successful. = È diventato un uomo di successo.
+story = storia, racconto [n] | It's a long story. = È una storia lunga.
+grandpa = nonno (affettuoso) [n] | Grandpa, tell me a story! = Nonno, raccontami una storia!
+
+### Dialogo | A family story | Una storia di famiglia
+Lucy: Grandpa, where did you grow up? = Nonno, dove sei cresciuto?
+Grandpa: I grew up in a village near Naples. = In un paese vicino a Napoli.
+Lucy: Did you go to university? = Hai fatto l'università?
+Grandpa: No, I didn't. I left school at fourteen. = No. Ho smesso di studiare a quattordici anni.
+Lucy: Fourteen! And what did you do? = A quattordici anni! E che cosa hai fatto?
+Grandpa: I worked in a bakery. = Ho lavorato in una panetteria.
+Lucy: When did you meet Grandma? = Quando hai conosciuto la nonna?
+Grandpa: I met her at a dance. We got married two years later. = L'ho conosciuta a un ballo. Ci siamo sposati due anni dopo.
+Lucy: Did you like your job? = Ti piaceva il tuo lavoro?
+Grandpa: I loved it. Later I opened my own shop. = Lo adoravo. Poi ho aperto un negozio tutto mio.
+
+### Domande
+? Dov'è cresciuto il nonno? {in un paese vicino a Napoli | a Londra | in un paese francese}
+? A che età ha lasciato la scuola? {a quattordici anni | a diciotto anni | a vent'anni}
+? Dove ha conosciuto la nonna? {a un ballo | a scuola | in panetteria}
+
+### Frasi
+I was born in 1985 and I grew up in Milan. = Sono nato nel 1985 e sono cresciuto a Milano.
+He left school at the age of sixteen. = Ha lasciato la scuola a sedici anni.
+She went to university and became a teacher. = Ha fatto l'università ed è diventata insegnante.
+They got married and had two children. = Si sono sposati e hanno avuto due figli.
+My grandmother died last year. = Mia nonna è morta l'anno scorso.
+He retired at sixty-five. = È andato in pensione a sessantacinque anni.
+
+### Esercizi
+? I ___ up in a small village. (crescere) {grew | growed | grown} = Sono cresciuto in un paesino.
+? She ___ married to Tom. {got | has | did} = Si è sposata con Tom.
+? He ___ a famous painter. (diventare) {became | become | becomed} = È diventato un pittore famoso.
+? She got married ___ an Italian. {to | with | by} = Si è sposata con un italiano.
+? «Andare in pensione» {retire | return | relax}
+? When ___ born? {were you | did you | you are} = Quando sei nato?
+> Mio padre è nato a Torino. → My father was born in Turin. / My dad was born in Turin.
+> Quando ti sei sposato? → When did you get married?
+~ I got a job when I was twenty. = Ho trovato lavoro a vent'anni.
+~ Her first book made her very famous. = Il suo primo libro l'ha resa molto famosa.
+@ He left school, worked for two years and then went to university. → Che cosa ha fatto subito dopo la scuola? {ha lavorato | ha fatto l'università | si è sposato} = Ha finito la scuola, ha lavorato due anni e poi ha fatto l'università.
+% She grew up in Scotland. = È cresciuta in Scozia.
+! He borned in 1990. → He was born in 1990. = È nato nel 1990. // «È nato» = `was born`.
+! She married with a doctor. → She married a doctor. / She got married to a doctor. = Ha sposato un medico. // `marry` qualcuno, oppure `get married to`.
+! He is died in 2010. → He died in 2010. = È morto nel 2010. // `die` al past simple, senza `is`.
+! She got married at the age of twenty years. → She got married at the age of twenty. = Si è sposata a vent'anni. // Dopo `the age of` solo il numero.
+& life | live
+
+### Traduci
+Where did you grow up? = Dove sei cresciuto?
+My sister got married last summer. = Mia sorella si è sposata l'estate scorsa.
+He became a doctor at the age of thirty. = È diventato medico a trent'anni.
+They had a baby two months ago. = Hanno avuto un bambino due mesi fa.
+She was a famous scientist. = Era una scienziata famosa.
+My grandfather retired when I was born. = Mio nonno è andato in pensione quando sono nato io.
+
+### Parla
+- Di' dove e quando sei nato. → I was born in Rome in 1990.
+- Di' dove sei cresciuto. → I grew up in a small town.
+- Chiedi a qualcuno quando si è sposato. → When did you get married?
+
+### Scrivi
+Scrivi la biografia (vera o inventata) di una persona.
+modello: Grace Taylor was born in 1970 in Scotland. She grew up in a small village. When she was eighteen, she left school and went to university in London. Later she became a writer. She got married in 2000 and had two children. Her books are very successful.
+controlla: Le date con `in` e le età con `at the age of`?
+controlla: I verbi irregolari (`grew`, `went`, `became`, `got`, `had`)?
+
+### Glossario
+naples = Napoli
+milan = Milano
+turin = Torino
+
+## Giorno 61 | Oggi e ieri: present simple e past simple
+obiettivo: Confrontare com'era la vita prima e com'è adesso.
+breve: **Oggi** → present simple: `I use the internet every day.`
+breve: **Prima** → past simple: `We didn't have smartphones.`
+breve: `before` prima · `nowadays` oggigiorno · `in the past` in passato.
+breve: `use` = usare (si legge «iuus»).
+extra: Chiedi a una persona più grande com'era la sua vita da giovane, e riassumila in inglese.
+
+### Lezione
+#### Ieri e oggi
+| Prima | Adesso |
+|---|---|
+| `in the past`, `years ago` | `nowadays`, `these days` |
+| past simple | present simple |
+| `We wrote letters.` | `We send emails.` |
+| `I didn't have a phone.` | `I don't have time.` |
+
+---
+#### Domande
+- `Did you have a computer?` = Avevi un computer?
+- `Do you have a computer?` = Hai un computer?
+
+---
+#### `have` e `have got`
+Al passato si usa solo `had`: `I had a dog.` (non `I had got`)
+
+### Parole
+before = prima; prima di [prep] | Before lunch I read my emails. = Prima di pranzo leggo le mail.
+nowadays = oggigiorno [avv] | Nowadays everybody has a mobile. = Oggigiorno tutti hanno il cellulare.
+in the past = in passato [espr] | In the past people wrote letters. = In passato la gente scriveva lettere.
+use = usare [v] | I use my phone every day. = Uso il telefono ogni giorno.
+change = cambiare [v] | My city changed a lot. = La mia città è cambiata molto.
+internet = internet [n] | I buy a lot of things on the internet. = Compro molte cose su internet.
+online = in rete, online [avv] | We buy tickets online. = Compriamo i biglietti online.
+email = mail, posta elettronica [n] | I send a lot of emails at work. = Al lavoro mando molte mail.
+newspaper = giornale [n] | My grandfather reads the newspaper. = Mio nonno legge il giornale.
+magazine = rivista [n] | She bought a magazine at the station. = Ha comprato una rivista in stazione.
+modern = moderno [agg] | Our office is very modern. = Il nostro ufficio è molto moderno.
+old-fashioned = antiquato, all'antica [agg] | My uncle is quite old-fashioned. = Mio zio è piuttosto all'antica.
+camera = macchina fotografica [n] | I had a very old camera. = Avevo una macchina fotografica vecchissima.
+screen = schermo [n] | My phone has a big screen. = Il mio telefono ha uno schermo grande.
+app = app [n] | I use an app to learn English. = Uso un'app per imparare l'inglese.
+video = video [n] | We watch videos online. = Guardiamo video in rete.
+channel = canale [n] | How many TV channels have you got? = Quanti canali hai?
+true = vero [agg] | That's true. = È vero.
+search = cercare (in rete) [v] | I searched for the address online. = Ho cercato l'indirizzo in rete.
+
+### Dialogo | Before the internet | Prima di internet
+Amy: Dad, how did you find places before the internet? = Papà, come trovavate i posti prima di internet?
+Dad: We used big maps. = Usavamo delle grandi cartine.
+Amy: And how did you call your friends? = E come chiamavate gli amici?
+Dad: From home, or from a phone box in the street. = Da casa, o da una cabina per strada.
+Amy: Did you have a TV? = Avevate la tv?
+Dad: Of course we did! But we only had two channels. = Certo! Ma avevamo solo due canali.
+Amy: Only two? Nowadays I've got hundreds! = Solo due? Oggi io ne ho centinaia!
+Dad: Yes, and you never watch them. You watch videos on your phone. = Sì, e non li guardi mai. Guardi i video sul telefono.
+Amy: That's true. = È vero.
+Dad: In the past we talked a lot at dinner. = Una volta a cena si parlava molto.
+
+### Domande
+? Che cosa usava il papà per trovare i posti? {le cartine | un'app | il telefono}
+? Quanti canali tv avevano? {due | cento | nessuno}
+? Come chiamava gli amici? {da casa o dalla cabina | con il cellulare | per mail}
+
+### Frasi
+Nowadays I buy a lot of things online. = Oggigiorno compro molto online.
+Ten years ago we didn't use this app. = Dieci anni fa non usavamo questa app.
+My town changed a lot. = Il mio paese è cambiato molto.
+Do you read a newspaper? = Leggi il giornale?
+Did you have a mobile at school? = A scuola avevi il cellulare?
+In the past people walked a lot. = In passato la gente camminava molto.
+
+### Esercizi
+? Nowadays people ___ the internet every day. {use | used | uses} = Oggi la gente usa internet ogni giorno.
+? Twenty years ago my father ___ a camera. {used | use | uses} = Vent'anni fa mio padre usava la macchina fotografica.
+? ___ you have a computer when you were a child? {Did | Do | Were} = Da bambino avevi il computer?
+? I usually ___ the bus, but yesterday I walked. {get | got | gets} = Di solito prendo l'autobus, ma ieri sono andato a piedi.
+? «All'antica» {old-fashioned | modern | old}
+> Mia nonna non usa internet. → My grandmother doesn't use the internet. / My grandma doesn't use the internet.
+> In passato non avevamo la tv. → In the past we didn't have a TV. / We didn't have a TV in the past.
+~ What did people do before mobile phones? = Che cosa faceva la gente prima dei cellulari?
+~ My job changed a lot last year. = L'anno scorso il mio lavoro è cambiato molto.
+@ Before, I read magazines; now I watch videos. → Che cosa fa adesso? {guarda video | legge riviste | legge il giornale} = Prima leggevo riviste; adesso guardo video.
+% Nowadays everybody has a phone. = Oggigiorno tutti hanno un telefono.
+! In the past we don't have computers. → In the past we didn't have computers. = In passato non avevamo computer. // Passato: `didn't`.
+! Nowadays people used the internet. → Nowadays people use the internet. = Oggi la gente usa internet. // Oggi: present simple.
+! I am use the internet every day. → I use the internet every day. = Uso internet ogni giorno. // Abitudine: present simple, senza `am`.
+! My father didn't used a computer. → My father didn't use a computer. / My father did not use a computer. = Mio padre non usava il computer. // Dopo `didn't` la forma base.
+& use | us
+
+### Traduci
+I use this app every day. = Uso questa app ogni giorno.
+We didn't use the internet at school. = A scuola non usavamo internet.
+How did you find your first job? = Come hai trovato il tuo primo lavoro?
+My grandfather reads a newspaper every morning. = Mio nonno legge il giornale ogni mattina.
+Do you have a TV in your bedroom? = Hai la tv in camera?
+That isn't true. = Non è vero.
+
+### Parla
+- Di' una cosa che fai oggi e dieci anni fa non facevi. → Nowadays I buy things online. Ten years ago I didn't.
+- Chiedi a tua nonna che cosa faceva da giovane. → Grandma, what did you do when you were young?
+
+### Scrivi
+Com'era la tua vita dieci anni fa e com'è adesso.
+modello: Ten years ago I was a student and I lived with my parents. I didn't have a car and I went to university by bus. Nowadays I work in an office and I live in a flat. I use my phone all the time.
+controlla: Present simple per oggi, past simple per prima?
+controlla: Nelle negazioni `didn't` + forma base?
+
+### Glossario
+paper = carta
+hundreds = centinaia
+
+## Giorno 62 | Le vacanze
+obiettivo: Parlare di una vacanza: prima, durante e dopo.
+breve: `go on holiday` andare in vacanza · `be on holiday` essere in vacanza.
+breve: `book` = prenotare (sì, come «libro»!).
+breve: `pack` = fare la valigia.
+breve: `luggage` non ha il plurale: `a lot of luggage`.
+extra: Descrivi ad alta voce una vacanza che ricordi bene, per due minuti.
+
+### Lezione
+#### Le frasi chiave
+| Inglese | Italiano |
+|---|---|
+| `go on holiday` | andare in vacanza |
+| `be on holiday` | essere in vacanza |
+| `book a flight` | prenotare un volo |
+| `pack your bags` | fare le valigie |
+| `go abroad` | andare all'estero |
+
+---
+#### Dove
+`at the seaside` al mare · `in the mountains` in montagna · `in the countryside` in campagna · `in a hotel`, `in a hostel`, `at a campsite`
+
+---
+#### Le domande sulle vacanze
+- `Where did you go?` · `Who did you go with?`
+- `What was the weather like?` · `Did you enjoy it?`
+
+### Parole
+go on holiday = andare in vacanza [v; went, gone; in America: go on vacation] | We went on holiday to Greece. = Siamo andati in vacanza in Grecia.
+book = prenotare [v] | I booked the hotel online. = Ho prenotato l'albergo online.
+pack = fare la valigia [v] | Did you pack your suitcase? = Hai fatto la valigia?
+luggage = bagagli [n; in America: baggage] | We had a lot of luggage. = Avevamo molti bagagli.
+backpack = zaino [n] | I travelled with a backpack. = Ho viaggiato con lo zaino.
+hostel = ostello [n] | We stayed in a cheap hostel. = Abbiamo alloggiato in un ostello economico.
+campsite = campeggio (il posto) [n] | The campsite was near the beach. = Il campeggio era vicino alla spiaggia.
+seaside = mare, località di mare [n] | We spent a week at the seaside. = Abbiamo passato una settimana al mare.
+sunscreen = crema solare [n] | Don't forget the sunscreen! = Non dimenticare la crema solare!
+sunburn = scottatura [n] | I got sunburn on the first day. = Il primo giorno mi sono scottato.
+guidebook = guida (il libro) [n] | I read it in the guidebook. = L'ho letto sulla guida.
+foreign = straniero [agg] | Do you speak any foreign languages? = Parli qualche lingua straniera?
+local = del posto, locale [agg] | We ate local food. = Abbiamo mangiato cibo del posto.
+typical = tipico [agg] | It's a typical English breakfast. = È una tipica colazione inglese.
+dish = piatto, pietanza [n] | This is a typical local dish. = È un piatto tipico.
+adventure = avventura [n] | The trip was a great adventure. = Il viaggio è stato una grande avventura.
+cottage = casetta (in campagna) [n] | They rented a cottage in the countryside. = Hanno affittato una casetta in campagna.
+weekend break = weekend fuori [n] | We had a weekend break in Paris. = Ci siamo concessi un weekend a Parigi.
+
+### Dialogo | Holiday photos | Le foto delle vacanze
+Mark: Look at these photos! = Guarda queste foto!
+Laura: Wow! Where did you go? = Wow! Dove siete andati?
+Mark: We went on holiday to Greece. = In vacanza in Grecia.
+Laura: Did you stay in a hotel? = Eravate in albergo?
+Mark: No, we stayed at a campsite near the sea. = No, in un campeggio vicino al mare.
+Laura: Did you take a lot of luggage? = Avevate molti bagagli?
+Mark: Only two backpacks. = Solo due zaini.
+Laura: What was the food like? = Com'era il cibo?
+Mark: Delicious! We tried all the local dishes. = Squisito! Abbiamo provato tutti i piatti tipici.
+Laura: Any problems? = Problemi?
+Mark: Only one: I forgot the sunscreen… = Uno solo: ho dimenticato la crema solare…
+
+### Domande
+? Dove sono andati? {in Grecia | in Spagna | in Italia}
+? Dove hanno dormito? {in campeggio | in albergo | in un ostello}
+? Che cosa ha dimenticato Mark? {la crema solare | lo zaino | il passaporto}
+
+### Frasi
+We went on holiday to the seaside. = Siamo andati in vacanza al mare.
+I booked the tickets two months ago. = Ho prenotato i biglietti due mesi fa.
+Have you got a lot of luggage? = Hai molti bagagli?
+We tried the local food. = Abbiamo provato il cibo locale.
+I got sunburn on the first day. = Il primo giorno mi sono scottato.
+What was the weather like? = Che tempo faceva?
+
+### Esercizi
+? We ___ on holiday last August. {went | go | goed} = Ad agosto siamo andati in vacanza.
+? I ___ on holiday now! (essere) {am | go | have} = Adesso sono in vacanza!
+? «Prenotare» {book | pack | rent}
+? We didn't have ___ luggage. {much | many | a} = Non avevamo molti bagagli.
+? «Una località di mare» {the seaside | the countryside | the mountains}
+? Did you ___ your suitcase? {pack | book | try} = Hai fatto la valigia?
+> Siamo andati in vacanza in Spagna. → We went on holiday to Spain.
+> Abbiamo alloggiato in un ostello. → We stayed in a hostel. / We stayed at a hostel.
+~ Did you try any local dishes? = Hai provato qualche piatto tipico?
+~ They rented a cottage for two weeks. = Hanno affittato una casetta per due settimane.
+@ We booked the flight, but we forgot the hotel! → Che cosa hanno dimenticato? {di prenotare l'albergo | di prenotare il volo | il passaporto} = Abbiamo prenotato il volo, ma ci siamo dimenticati dell'albergo!
+% I packed my bag last night. = Ieri sera ho fatto la borsa.
+! We went in holiday. → We went on holiday. = Siamo andati in vacanza. // `on holiday`.
+! We had many luggages. → We had a lot of luggage. = Avevamo molti bagagli. // `luggage` non ha il plurale.
+! I did a photo. → I took a photo. = Ho fatto una foto. // Si dice `take a photo`.
+! We booked for a hotel. → We booked a hotel. = Abbiamo prenotato un albergo. // `book` + la cosa, senza `for`.
+& pack | park
+
+### Traduci
+Where did you go on holiday? = Dove sei andato in vacanza?
+We booked a hotel near the beach. = Abbiamo prenotato un albergo vicino alla spiaggia.
+I travelled with a small backpack. = Ho viaggiato con uno zaino piccolo.
+The campsite was quiet and cheap. = Il campeggio era tranquillo ed economico.
+He doesn't speak any foreign languages. = Non parla nessuna lingua straniera.
+We had a great adventure. = Abbiamo vissuto una bella avventura.
+
+### Parla
+- Chiedi a un amico dov'è andato in vacanza. → Where did you go on holiday?
+- Di' due cose sulla tua ultima vacanza. → I went to the seaside. The weather was great.
+
+### Scrivi
+Racconta una vacanza che ricordi bene.
+modello: Last summer I went on holiday to Greece with two friends. We booked a small hotel near the beach. We swam every day and we ate local food. We visited some old villages too. The weather was hot and sunny. It was a wonderful holiday.
+controlla: Hai detto dove, con chi, che tempo faceva e com'è stato?
+controlla: Tutti i verbi sono al passato?
+
+### Glossario
+greece = Grecia
+
+## Giorno 63 | Ripasso · A terrible holiday
+obiettivo: Rivedere il passato leggendo il racconto di una vacanza andata male.
+
+### Lettura | A terrible holiday | Una vacanza terribile
+Last July we went on holiday to the seaside. = Lo scorso luglio siamo andati in vacanza al mare.
+The trip was a disaster from the first day. = Il viaggio è stato un disastro fin dal primo giorno.
+We got up at five, but we missed the train. = Ci siamo alzati alle cinque, ma abbiamo perso il treno.
+When we arrived at the hotel, our room wasn't ready. = Quando siamo arrivati in albergo, la camera non era pronta.
+The beach was crowded and the sea was cold. = La spiaggia era affollata e il mare freddo.
+On Monday my son lost his new shoes. = Lunedì mio figlio ha perso le scarpe nuove.
+On Tuesday it rained all day, so we stayed in our room. = Martedì ha piovuto tutto il giorno, perciò siamo rimasti in camera.
+We ate in a restaurant, but the food was terrible and very expensive. = Abbiamo mangiato al ristorante, ma il cibo era pessimo e carissimo.
+Then my wife lost her wallet. = Poi mia moglie ha perso il portafoglio.
+In the end we came home two days early. = Alla fine siamo tornati a casa due giorni prima.
+And at home it was sunny every day! = E a casa c'è stato il sole tutti i giorni!
+
+### Domande
+? Che cosa hanno perso il primo giorno? {il treno | le scarpe | il portafoglio}
+? Com'era la camera quando sono arrivati? {non era pronta | troppo piccola | sporca}
+? Che cosa ha perso la moglie? {il portafoglio | le chiavi | il passaporto}
+? Quando sono tornati a casa? {due giorni prima | una settimana dopo | il giorno previsto}
+
+### Scrivi
+Racconta una giornata o una vacanza andata male.
+modello: Last year we went to the mountains. It rained all the time and our car didn't work. We didn't have an umbrella and the hotel was terrible. In the end we came home early.
+controlla: I verbi irregolari sono corretti?
+controlla: Hai usato `so`, `because`, `but` per collegare le frasi?
+
+### Parla
+- Racconta una vacanza andata male. → We went to the seaside, but it rained every day.
+- Chiedi a un amico che cosa è successo. → What happened?
+
+### Glossario
+disaster = disastro

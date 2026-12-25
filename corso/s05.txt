@@ -1,0 +1,766 @@
+# Settimana 5 | Gusti e tempo libero
+
+## Giorno 29 | Like, love, hate
+obiettivo: Dire che cosa ti piace e che cosa no.
+breve: `I like pizza.` = Mi piace la pizza: il soggetto è **chi** prova il piacere.
+breve: Cose in generale senza `the`: `I love dogs.`
+breve: Dopo `like`, `love`, `hate` il verbo prende `-ing`: `I like cooking.`
+breve: `very much` e `a lot` vanno in fondo: `I like it a lot.`
+extra: Fai una lista di dieci cose che ti piacciono e cinque che non sopporti.
+
+### Lezione
+#### «Mi piace», al contrario
+In italiano il soggetto è la cosa che piace; in inglese è **la persona**:
+
+| Italiano | Inglese |
+|---|---|
+| Mi piace il gelato. | `I like ice cream.` |
+| Le piacciono i gatti. | `She likes cats.` |
+| Ti piace? | `Do you like it?` |
+
+---
+#### Senza `the`
+Quando parli di una cosa **in generale**, niente articolo:
+- `I love chocolate.` = Adoro il cioccolato.
+- `He hates Mondays.` = Odia i lunedì.
+
+---
+#### Con i verbi: `-ing`
+`I like **reading**.` · `She loves **dancing**.` · `I hate **getting** up early.`
+
+Attento all'ortografia: `cook → cooking`, `dance → dancing`, `swim → swimming`, `get → getting`.
+
+---
+#### Quanto ti piace
+`I love it` → `I really like it` → `I like it` → `I don't mind` (non mi dispiace) → `I don't like it` → `I hate it`
+
+### Parole
+like = piacere (mi piace) [v] | I like my flat. = Mi piace il mio appartamento.
+love = amare, adorare [v] | She loves her children. = Ama i suoi figli.
+hate = odiare, detestare [v] | I hate Mondays. = Odio i lunedì.
+enjoy = godersi, piacere (fare qualcosa) [v] | We enjoy walking in the park. = Ci piace camminare nel parco.
+prefer = preferire [v] | I prefer tea. = Preferisco il tè.
+don't mind = non mi dispiace [espr] | I don't mind cooking. = Cucinare non mi dispiace.
+a lot = molto [avv] | I like it a lot. = Mi piace molto.
+very much = moltissimo [avv] | Thank you very much. = Grazie mille.
+music = musica [n] | I love music. = Adoro la musica.
+food = cibo, cucina [n] | I love Italian food. = Adoro la cucina italiana.
+chocolate = cioccolato [n] | Do you like chocolate? = Ti piace il cioccolato?
+ice cream = gelato [n] | She loves ice cream. = Adora il gelato.
+animal = animale [n] | I love animals. = Adoro gli animali.
+reading = leggere, lettura [n] | Reading is my favourite thing. = Leggere è la cosa che preferisco.
+cooking = cucinare [n] | I hate cooking. = Odio cucinare.
+dancing = ballare [n] | My girlfriend loves dancing. = Alla mia ragazza piace ballare.
+travelling = viaggiare [n; in America: traveling] | We love travelling. = Adoriamo viaggiare.
+shopping = fare compere, shopping [n] | He hates shopping. = Detesta fare shopping.
+song = canzone [n] | This is my favourite song. = Questa è la mia canzone preferita.
+singer = cantante [n] | Who's your favourite singer? = Qual è il tuo cantante preferito?
+boring = noioso [agg] | This film is boring. = Questo film è noioso.
+interesting = interessante [agg] | This book is very interesting. = Questo libro è molto interessante.
+fun = divertente [agg] | Dancing is fun! = Ballare è divertente!
+kind of = tipo di [espr] | What kind of music do you like? = Che tipo di musica ti piace?
+
+### Dialogo | Do you like music? | Ti piace la musica?
+Julia: What kind of music do you like? = Che tipo di musica ti piace?
+Leo: I love rock music. And you? = Adoro il rock. E tu?
+Julia: I prefer jazz. = Io preferisco il jazz.
+Leo: Jazz? I don't like it very much. = Il jazz? Non mi piace molto.
+Julia: Do you like dancing? = Ti piace ballare?
+Leo: No, I hate dancing! = No, detesto ballare!
+Julia: Really? Dancing is fun! What do you enjoy? = Davvero? Ballare è divertente! E che cosa ti piace fare?
+Leo: I enjoy cooking. = Mi piace cucinare.
+Julia: Great! I love eating. = Perfetto! Io adoro mangiare.
+Leo: So dinner is at my house on Saturday. = Allora sabato si cena da me.
+
+### Domande
+? Che musica piace a Leo? {il rock | il jazz | nessuna}
+? Che cosa detesta Leo? {ballare | cucinare | mangiare}
+? Dove si cena sabato? {a casa di Leo | da Julia | al ristorante}
+
+### Frasi
+I like my job. = Mi piace il mio lavoro.
+She loves animals. = Adora gli animali.
+He hates getting up early. = Odia alzarsi presto.
+Do you like Italian food? = Ti piace la cucina italiana?
+I don't like this film very much. = Questo film non mi piace molto.
+What kind of books do you like? = Che tipo di libri ti piacciono?
+
+### Esercizi
+? «Mi piace la pizza.» {I like pizza. | Me like pizza. | The pizza likes me.}
+? «A lei piacciono i gatti.» {She likes cats. | She like cats. | Cats likes her.}
+? He loves ___. (cucinare) {cooking | cook | to cooking} = Adora cucinare.
+? I like ___. (i cani in generale) {dogs | the dogs | a dogs} = Mi piacciono i cani.
+? ___ you like it? {Do | Are | Is} = Ti piace?
+> Adoro la mia città. → I love my city.
+> Ti piace ballare? → Do you like dancing?
+~ My parents don't like shopping. = Ai miei genitori non piace fare shopping.
+~ I enjoy reading in the evening. = La sera mi piace leggere.
+@ I prefer tea. → Che cosa preferisce? {il tè | il caffè | il latte} = Preferisco il tè.
+% This song is boring. = Questa canzone è noiosa.
+! I like very much pizza. → I like pizza very much. / I really like pizza. = Mi piace molto la pizza. // `very much` va dopo l'oggetto, mai tra verbo e oggetto.
+! It likes me. → I like it. = Mi piace. // Il soggetto è chi prova il piacere.
+! I love the chocolate. → I love chocolate. = Adoro il cioccolato. // In generale: senza `the`.
+! She likes cook. → She likes cooking. = Le piace cucinare. // Dopo `like` il verbo con `-ing`.
+& hate | eight
+
+### Traduci
+I love Italian music. = Adoro la musica italiana.
+Do you like your job? = Ti piace il tuo lavoro?
+My brother hates cooking. = Mio fratello odia cucinare.
+We prefer walking. = Preferiamo camminare.
+I don't like this song very much. = Questa canzone non mi piace molto.
+What kind of films do you like? = Che tipo di film ti piacciono?
+
+### Parla
+- Di' una cosa che ti piace fare. → I like reading in bed.
+- Di' una cosa che odi. → I hate getting up early.
+- Chiedi a un amico che musica gli piace. → What kind of music do you like?
+
+### Scrivi
+Scrivi che cosa ti piace e che cosa non ti piace (6 frasi).
+modello: I love travelling and I really like Italian food. I enjoy walking in the park. I don't mind cooking. I don't like shopping very much and I hate getting up early.
+controlla: Dopo `like`, `love`, `hate` il verbo ha la `-ing`?
+controlla: Le cose in generale sono senza `the`?
+
+### Glossario
+rock = rock
+jazz = jazz
+pizza = pizza
+
+## Giorno 30 | Me, him, her, us, them
+obiettivo: Usare i pronomi dopo il verbo e dopo le preposizioni.
+breve: `I → me`, `he → him`, `she → her`, `we → us`, `they → them`.
+breve: L'oggetto va **dopo** il verbo: `I love you`, `Call me`.
+breve: Anche dopo le preposizioni: `with me`, `for them`.
+breve: Per cose e animali si usa `it`.
+extra: In ogni frase italiana con un nome, prova a sostituirlo con il pronome inglese: `Anna → her`.
+
+### Lezione
+#### Soggetto e oggetto
+
+| Soggetto | Oggetto | Possessivo |
+|---|---|---|
+| `I` | `me` | `my` |
+| `you` | `you` | `your` |
+| `he` | `him` | `his` |
+| `she` | `her` | `her` |
+| `it` | `it` | `its` |
+| `we` | `us` | `our` |
+| `they` | `them` | `their` |
+
+---
+#### Dove si mette
+Sempre **dopo** il verbo (l'italiano spesso lo mette prima):
+- Ti amo. → `I love **you**.`
+- Lo conosco. → `I know **him**.`
+- Chiamami. → `Call **me**.`
+
+---
+#### Dopo le preposizioni
+`with me` con me · `for her` per lei · `about them` di loro · `near us` vicino a noi
+
+> `her` vuol dire «la, le, lei» ma anche «suo» (di lei): `I know her. Her name is Eva.`
+
+### Parole
+me = me, mi [pron] | Help me, please. = Aiutami, per favore.
+him = lui, lo, gli [pron] | I know him. = Lo conosco.
+us = noi, ci [pron] | Come with us! = Vieni con noi!
+them = loro, li, le [pron] | I don't like them. = Non mi piacciono.
+call = chiamare, telefonare [v] | Call me tonight. = Chiamami stasera.
+tell = dire (a qualcuno), raccontare [v; told] | Tell me your name. = Dimmi come ti chiami.
+give = dare [v; gave, given] | Give me your phone number. = Dammi il tuo numero.
+show = mostrare, far vedere [v; showed, shown] | Show me the photos. = Fammi vedere le foto.
+send = mandare [v; sent] | Send me an email. = Mandami una mail.
+see = vedere [v; saw, seen] | I see her every day. = La vedo tutti i giorni.
+meet = incontrare, conoscere [v; met] | I meet my friends on Friday. = Vedo gli amici il venerdì.
+wait = aspettare [v] | Wait for me! = Aspettami!
+invite = invitare [v] | Do you want to invite him? = Vuoi invitarlo?
+visit = andare a trovare, visitare [v] | We visit them every month. = Andiamo a trovarli ogni mese.
+think = pensare [v; thought] | What do you think of her? = Che cosa pensi di lei?
+about = di, riguardo a; circa [prep] | Tell me about your family. = Parlami della tua famiglia.
+let's = facciamo, andiamo [espr] | Let's invite them! = Invitiamoli!
+without = senza [prep] | I never go without him. = Non vado mai senza di lui.
+message = messaggio [n] | I've got a message for you. = Ho un messaggio per te.
+tonight = stasera [avv] | Is the party tonight? = La festa è stasera?
+
+### Dialogo | A new neighbour | Un nuovo vicino
+Rose: Do you know our new neighbour? = Conosci il nostro nuovo vicino?
+Dan: No. Tell me about him. = No. Parlami di lui.
+Rose: His name is Carlos. He's from Spain. I see him every morning. = Si chiama Carlos. È spagnolo. Lo vedo tutte le mattine.
+Dan: Is he married? = È sposato?
+Rose: Yes, he is. His wife's name is Eva. = Sì. Sua moglie si chiama Eva.
+Dan: Do you know her too? = Conosci anche lei?
+Rose: Yes. They've got two children. I like them a lot. = Sì. Hanno due figli. Mi piacciono molto.
+Dan: Let's invite them! = Invitiamoli!
+Rose: Great idea. Give me your phone. I want to send them a message. = Ottima idea. Dammi il telefono. Voglio mandare loro un messaggio.
+
+### Domande
+? Da dove viene Carlos? {dalla Spagna | dall'Italia | dall'Inghilterra}
+? Come si chiama sua moglie? {Eva | Rose | Julia}
+? Che cosa vuole fare Rose? {mandare un messaggio ai vicini | telefonare a Dan | andare in Spagna}
+
+### Frasi
+Call me tonight. = Chiamami stasera.
+I love him. = Lo amo.
+Do you know them? = Li conosci?
+This present is for her. = Questo regalo è per lei.
+Come with us! = Vieni con noi!
+Tell me about your job. = Parlami del tuo lavoro.
+
+### Esercizi
+? I like Tom. I like ___. {him | he | his} = Mi piace Tom. Mi è simpatico.
+? This is Anna. Do you know ___? {her | she | hers} = Questa è Anna. La conosci?
+? We're here. Come with ___. {us | we | our} = Siamo qui. Vieni con noi.
+? My parents are great. I love ___. {them | they | their} = I miei sono fantastici. Li adoro.
+? Call ___, please! (me) {me | I | my} = Chiamami, per favore!
+> Aiutami, per favore. → Help me, please.
+> La vedo ogni giorno. → I see her every day.
+~ Give me your email address, please. = Dammi il tuo indirizzo mail, per favore.
+~ Do you want to visit us in July? = Vuoi venire a trovarci a luglio?
+@ Wait for them. → Chi bisogna aspettare? {loro | lui | lei} = Aspettali.
+% Tell me about him. = Parlami di lui.
+! I know he. → I know him. = Lo conosco. // Dopo il verbo: la forma oggetto.
+! Come with we. → Come with us. = Vieni con noi. // Dopo una preposizione: `us`.
+! I you love. → I love you. = Ti amo. // L'oggetto va dopo il verbo.
+! This is for she. → This is for her. = Questo è per lei. // `her`.
+& them | then
+
+### Traduci
+Do you know him? = Lo conosci?
+I want to call her tonight. = Stasera voglio chiamarla.
+Send me a message. = Mandami un messaggio.
+My grandparents are here. Do you want to meet them? = I miei nonni sono qui. Vuoi conoscerli?
+This email is for us. = Questa mail è per noi.
+Show us your photos. = Facci vedere le tue foto.
+
+### Parla
+- Chiedi a un amico di chiamarti stasera. → Call me tonight.
+- Chiedi se conosce il tuo vicino. → Do you know my neighbour?
+- Invita qualcuno a venire con voi. → Come with us!
+
+### Scrivi
+Scrivi un messaggio a un amico su una persona nuova, usando `him` o `her`.
+modello: Hi Marco! I've got a new colleague. Her name is Sara. I like her a lot. She's got a dog and she walks it in the park. Do you want to meet her? Call me! Anna
+controlla: Dopo i verbi e le preposizioni hai usato `me, him, her, us, them`?
+controlla: Per cose e animali hai usato `it`?
+
+## Giorno 31 | Can e can't: cosa sai fare
+obiettivo: Dire che cosa sai o non sai fare, e chiedere un favore.
+breve: `can` = sapere, potere; dopo, il verbo resta uguale: `I can swim`, `she can cook`.
+breve: Niente `-s`, niente `do`, niente `to`: `Can you drive?` – `Yes, I can.`
+breve: `can't` = non so, non posso.
+breve: Pronuncia: `can` è debole («kn»), `can't` è lunga («kaant»).
+extra: Fai l'elenco di ciò che sai e non sai fare: `I can…, but I can't…`
+
+### Lezione
+#### `can`
+
+| | Forma |
+|---|---|
+| affermativa | `I can swim.` `He can swim.` |
+| negativa | `I can't swim.` (`cannot`) |
+| domanda | `Can you swim?` – `Yes, I can.` / `No, I can't.` |
+
+Il verbo dopo `can` è sempre alla forma base.
+
+---
+#### Tre usi
+- **Saper fare**: `She can play the piano.`
+- **Potere**: `I can come tomorrow... on Friday.`
+- **Chiedere**: `Can you help me?` `Can I open the window?`
+
+---
+#### La pronuncia conta
+- `I can swim.` → `can` quasi non si sente: «ai kn SUIM».
+- `I can't swim.` → `can't` è lunga e forte: «ai KAANT SUIM».
+
+> In America `can't` suona con una `a` diversa: ascolta l'**accento**.
+
+---
+#### Quanto bene
+`very well` benissimo · `well` bene · `a little` un po' · `not at all` per niente
+
+### Parole
+can = potere, sapere [v] | I can swim. = So nuotare.
+can't = non potere, non sapere [v] | He can't drive. = Non sa guidare.
+well = bene [avv] | She speaks English very well. = Parla inglese molto bene.
+a little = un po' [avv] | I can cook a little. = So cucinare un po'.
+not at all = per niente [espr] | Can you ski? No, not at all! = Sai sciare? No, per niente!
+sing = cantare [v; sang, sung] | Can you sing? = Sai cantare?
+dance = ballare [v] | My dad can't dance. = Mio papà non sa ballare.
+draw = disegnare [v; drew, drawn] | Our daughter can draw very well. = Nostra figlia disegna benissimo.
+ride = andare (in bici, a cavallo) [v; rode, ridden] | Can you ride a bike? = Sai andare in bici?
+ski = sciare [v] | We can't ski. = Non sappiamo sciare.
+make = fare, preparare [v; made] | I can make great coffee. = So fare un ottimo caffè.
+piano = pianoforte [n] | She plays the piano every evening. = Suona il pianoforte tutte le sere.
+guitar = chitarra [n] | He can play the guitar. = Sa suonare la chitarra.
+horse = cavallo [n] | Can you ride a horse? = Sai andare a cavallo?
+open = aprire [v] | Can you open the window, please? = Puoi aprire la finestra, per favore?
+close = chiudere [v] | Can I close the door? = Posso chiudere la porta?
+repeat = ripetere [v] | Can you repeat that, please? = Può ripetere, per favore?
+slowly = lentamente, piano [avv] | Please speak slowly. = Parli lentamente, per favore.
+hear = sentire (udire) [v; heard] | Sorry, I can't hear you. = Scusa, non ti sento.
+
+### Dialogo | Can you cook? | Sai cucinare?
+Ben: Can you cook? = Sai cucinare?
+Sara: Yes, a little. Can you? = Sì, un po'. Tu?
+Ben: No, not at all! But I can make great coffee. = No, per niente! Ma so fare un ottimo caffè.
+Sara: Can you drive? = Sai guidare?
+Ben: Yes, I can. = Sì.
+Sara: Great! I can't drive. = Benissimo! Io no.
+Ben: Can you play an instrument? = Suoni uno strumento?
+Sara: Yes, I can play the guitar. = Sì, suono la chitarra.
+Ben: Can you play at night? = Puoi suonare di notte?
+Sara: No, I can't. The neighbours! = No. Ci sono i vicini!
+
+### Domande
+? Ben sa cucinare? {no, per niente | un po' | sì, molto bene}
+? Chi sa guidare? {Ben | Sara | tutti e due}
+? Che strumento suona Sara? {la chitarra | il pianoforte | nessuno}
+
+### Frasi
+I can speak a little English. = Parlo un po' d'inglese.
+She can't drive. = Non sa guidare.
+Can you help me, please? = Mi può aiutare, per favore?
+Can I open the window? = Posso aprire la finestra?
+Sorry, I can't hear you. = Scusa, non ti sento.
+He can sing very well. = Canta molto bene.
+
+### Esercizi
+? She can ___ very well. {swim | swims | to swim} = Nuota molto bene.
+? ___ you ride a bike? {Can | Do | Are} = Sai andare in bici?
+? I can't ___. {dance | to dance | dancing} = Non so ballare.
+? Can he drive? No, he ___. {can't | doesn't | isn't} = Sa guidare? No.
+? «Posso chiudere la porta?» {Can I close the door? | Do I can close the door? | I can close the door?}
+> Non so cucinare. → I can't cook. / I cannot cook.
+> Sai suonare il pianoforte? → Can you play the piano?
+~ Can you repeat the number, please? = Può ripetere il numero, per favore?
+~ My son can ride a bike. = Mio figlio sa andare in bici.
+@ I can't come tonight. → Stasera… {non può venire | può venire | non vuole venire} = Stasera non posso venire.
+@ She can speak three languages. → Quante lingue parla? {tre | due | tredici} = Parla tre lingue.
+% Can you speak slowly, please? = Può parlare lentamente, per favore?
+! She cans swim. → She can swim. = Sa nuotare. // `can` non prende la `-s`.
+! Do you can drive? → Can you drive? = Sai guidare? // La domanda si fa con `can`, senza `do`.
+! I can to cook. → I can cook. = So cucinare. // Dopo `can` niente `to`.
+! I don't can swim. → I can't swim. / I cannot swim. = Non so nuotare. // La negazione è `can't`.
+& can | can't
+
+### Traduci
+I can swim, but I can't ski. = So nuotare, ma non so sciare.
+Can you play the guitar? = Sai suonare la chitarra?
+My mother can draw very well. = Mia mamma disegna molto bene.
+Can I open the door? = Posso aprire la porta?
+Sorry, I can't come on Saturday. = Scusa, sabato non posso venire.
+He can speak a little Italian. = Parla un po' d'italiano.
+
+### Parla
+- Di' due cose che sai fare. → I can drive and I can cook.
+- Di' una cosa che non sai fare per niente. → I can't sing at all.
+- Chiedi a qualcuno di ripetere. → Can you repeat that, please?
+
+### Scrivi
+Scrivi un annuncio per trovare un coinquilino: di' che cosa sai fare.
+modello: Hi! I'm Sara. I'm a student. I can cook a little and I can drive, but I can't make coffee! I can play the guitar, but not at night. Can you cook? Call me!
+controlla: Dopo `can` il verbo è senza `to` e senza `-s`?
+controlla: Le domande cominciano con `Can`?
+
+### Glossario
+instrument = strumento
+
+## Giorno 32 | Sport e tempo libero
+obiettivo: Parlare di sport, passatempi e tempo libero.
+breve: `play` con gli sport con la palla: `play football`, `play tennis`.
+breve: `go` con quelli in `-ing`: `go swimming`, `go running`.
+breve: `do` con yoga e discipline: `do yoga`, `do judo`.
+breve: «Bravo in» = `good at`.
+extra: Cerca un video di 5 minuti sul tuo sport preferito, in inglese, e guardalo due volte.
+
+### Lezione
+#### `play`, `go`, `do`
+
+| `play` | `go` | `do` |
+|---|---|---|
+| `football` | `swimming` | `yoga` |
+| `tennis` | `running` | `judo` |
+| `basketball` | `cycling` | `karate` |
+
+Senza `the`: `I play football.` Con gli strumenti invece sì: `I play **the** guitar.`
+
+---
+#### Calcio
+In Gran Bretagna il calcio è `football`; in America si dice `soccer`, perché `football` è quello americano.
+
+---
+#### Tempo libero
+- `What do you do in your free time?` = Che cosa fai nel tempo libero?
+- `I'm good at tennis.` = Sono bravo a tennis.
+- `I'm not very good at cooking.` = Non sono molto bravo in cucina.
+
+### Parole
+sport = sport [n] | I love sport. = Adoro lo sport.
+football = calcio [n; in America: soccer] | He plays football on Sundays. = La domenica gioca a calcio.
+basketball = pallacanestro, basket [n] | My son plays basketball. = Mio figlio gioca a basket.
+volleyball = pallavolo [n] | We play volleyball on the beach. = Giochiamo a pallavolo in spiaggia.
+yoga = yoga [n] | She does yoga every morning. = Fa yoga tutte le mattine.
+team = squadra [n] | What's your favourite team? = Qual è la tua squadra preferita?
+match = partita [n] | There's a football match tonight. = Stasera c'è una partita di calcio.
+game = gioco [n] | This game is very fun. = Questo gioco è molto divertente.
+video game = videogioco [n] | My children love video games. = I miei figli adorano i videogiochi.
+free time = tempo libero [espr] | In my free time I read. = Nel tempo libero leggo.
+hobby = hobby, passatempo [n] | My hobby is cooking. = Il mio hobby è cucinare.
+good at = bravo in, bravo a [espr] | Are you good at tennis? = Sei bravo a tennis?
+go swimming = andare a nuotare [espr] | We go swimming on Fridays. = Il venerdì andiamo a nuotare.
+go running = andare a correre [espr] | He goes running in the morning. = La mattina va a correre.
+go cycling = andare in bici (per sport) [espr] | They go cycling at the weekend. = Nel fine settimana vanno in bici.
+concert = concerto [n] | We've got tickets for a concert. = Abbiamo i biglietti per un concerto.
+museum = museo [n] | This museum is very interesting. = Questo museo è molto interessante.
+theatre = teatro [n; in America: theater] | Do you go to the theatre? = Vai a teatro?
+photography = fotografia (l'arte) [n] | She enjoys photography. = Le piace la fotografia.
+collect = collezionare [v] | He collects old watches. = Colleziona vecchi orologi.
+
+### Dialogo | Free time | Il tempo libero
+Mia: What do you do in your free time? = Che cosa fai nel tempo libero?
+Nick: I play football on Saturdays. = Il sabato gioco a calcio.
+Mia: Are you good at it? = Sei bravo?
+Nick: Not really! But I love it. And you? = Non tanto! Ma mi piace un sacco. E tu?
+Mia: I do yoga and I go swimming. = Faccio yoga e vado a nuotare.
+Nick: Do you like team sports? = Ti piacciono gli sport di squadra?
+Mia: I prefer swimming. I'm not good at ball games. = Preferisco nuotare. Non sono brava con la palla.
+Nick: There's a match on TV tonight. Do you want to watch it? = Stasera c'è una partita in tv. Vuoi vederla?
+Mia: No, thank you. I've got tickets for a concert! = No, grazie. Ho i biglietti per un concerto!
+
+### Domande
+? Che sport fa Nick? {calcio | nuoto | yoga}
+? A Mia piacciono gli sport con la palla? {no, preferisce nuotare | sì, molto | solo il calcio}
+? Che cosa fa stasera Mia? {va a un concerto | guarda la partita | va a nuotare}
+
+### Frasi
+What do you do in your free time? = Che cosa fai nel tempo libero?
+I play basketball twice a week. = Gioco a basket due volte a settimana.
+She goes running in the morning. = La mattina va a correre.
+My grandmother does yoga. = Mia nonna fa yoga.
+Are you good at cooking? = Sei bravo a cucinare?
+There's a concert on Friday. = Venerdì c'è un concerto.
+
+### Esercizi
+? I ___ tennis. {play | go | do} = Gioco a tennis.
+? She ___ swimming. {goes | plays | does} = Va a nuotare.
+? We ___ yoga. {do | play | go} = Facciamo yoga.
+? He's very good ___ football. {at | in | on} = È molto bravo a calcio.
+? «Calcio» in inglese britannico {football | soccer | calcium}
+> nel tempo libero → in my free time
+> Il sabato vado in bici. → I go cycling on Saturdays. / On Saturdays I go cycling.
+~ My friends play video games every evening. = I miei amici giocano ai videogiochi tutte le sere.
+~ Do you often go to the theatre? = Vai spesso a teatro?
+@ He goes to concerts twice a month. → Quante volte va ai concerti? {due volte al mese | una volta al mese | due volte a settimana} = Va ai concerti due volte al mese.
+% What's your favourite team? = Qual è la tua squadra preferita?
+! I play swimming. → I go swimming. / I swim. = Vado a nuotare. // Con gli sport in `-ing`: `go`.
+! She goes yoga. → She does yoga. = Fa yoga. // Yoga e judo: `do`.
+! I'm good in English. → I'm good at English. / I am good at English. = Sono bravo in inglese. // «Bravo in» = `good at`.
+! He plays the football. → He plays football. = Gioca a calcio. // Gli sport senza `the` (gli strumenti sì: `the guitar`).
+& match | much
+
+### Traduci
+In my free time I play volleyball. = Nel tempo libero gioco a pallavolo.
+Do you like football? = Ti piace il calcio?
+He's good at drawing. = È bravo a disegnare.
+We don't often go to the museum. = Non andiamo spesso al museo.
+My sister goes cycling with her boyfriend. = Mia sorella va in bici con il suo ragazzo.
+There's a match tonight. = Stasera c'è una partita.
+
+### Parla
+- Rispondi: che cosa fai nel tempo libero? → I play tennis and I read.
+- Di' in che cosa sei bravo. → I'm good at cooking.
+- Proponi a un amico di guardare la partita. → Do you want to watch the match?
+
+### Scrivi
+Scrivi del tuo tempo libero: sport, hobby, uscite.
+modello: In my free time I go running twice a week. I play volleyball on Saturdays, but I'm not very good at it. I love music, so I often go to concerts with my friends. At home I read or I play video games.
+controlla: `play`, `go` o `do`: hai scelto quello giusto?
+controlla: Dopo `good` hai messo `at`?
+
+### Glossario
+beach = spiaggia
+judo = judo
+karate = karate
+
+## Giorno 33 | Le parole per fare domande
+obiettivo: Fare qualsiasi domanda: chi, che cosa, dove, quando, perché, come.
+breve: `what, where, when, who, why, how, which, whose`.
+breve: Ordine: parola + aiutante + soggetto + verbo: `Where do you work?`
+breve: Se `who` è il soggetto, niente `do`: `Who lives here?`
+breve: `Why…?` (perché?) → `Because…` (perché).
+extra: Prepara dieci domande per conoscere una persona nuova e rispondi tu.
+
+### Lezione
+#### Le parole interrogative
+
+| Parola | Significato |
+|---|---|
+| `what` | che cosa, che |
+| `where` | dove |
+| `when` | quando |
+| `who` | chi |
+| `why` | perché? |
+| `how` | come |
+| `which` | quale (tra poche scelte) |
+| `whose` | di chi |
+
+---
+#### L'ordine
+**parola + aiutante + soggetto + verbo**
+- `Where do you live?`
+- `What time does he get up?`
+- `Why are you late?`
+- `Who do you live with?` (la preposizione va **in fondo**)
+
+---
+#### Quando `who` è il soggetto
+Non serve `do`:
+- `Who lives here?` = Chi abita qui?
+- `Who do you know?` = Chi conosci?
+
+---
+#### Con `how`
+`how old` quanti anni · `how long` quanto tempo · `how far` quanto lontano · `how often` ogni quanto
+
+### Parole
+why = perché (nelle domande) [avv] | Why are you late? = Perché sei in ritardo?
+because = perché (nelle risposte) [cong] | I'm late because the train is late. = Sono in ritardo perché il treno è in ritardo.
+which = quale, che (tra poche scelte) [pron] | Which bag is yours? = Quale borsa è tua?
+who = chi [pron] | Who is that man? = Chi è quell'uomo?
+how long = quanto tempo [espr] | How long is the film? = Quanto dura il film?
+how far = quanto è lontano [espr] | How far is your school? = Quanto è lontana la tua scuola?
+far = lontano [agg] | Is your office far? = Il tuo ufficio è lontano?
+take = metterci (tempo); prendere [v; took, taken] | How long does it take? = Quanto ci vuole?
+ask = chiedere [v] | Can I ask you a question? = Posso farti una domanda?
+answer = rispondere [v] | Please answer my question. = Per favore rispondi alla mia domanda.
+remember = ricordare, ricordarsi [v] | Do you remember my name? = Ti ricordi come mi chiamo?
+forget = dimenticare [v; forgot, forgotten] | I often forget things. = Spesso dimentico le cose.
+learn = imparare [v; learnt] | I want to learn English. = Voglio imparare l'inglese.
+country = paese, nazione [n] | Which country are you from? = Da che paese vieni?
+town = città (piccola) [n] | My town is very small. = La mia città è molto piccola.
+street = via, strada [n] | Which street do you live in? = In che via abiti?
+address = indirizzo [n] | What's your address? = Qual è il tuo indirizzo?
+
+### Dialogo | Twenty questions | Venti domande
+Oscar: Where do you work? = Dove lavori?
+Grace: In a museum. = In un museo.
+Oscar: Which museum? = Quale museo?
+Grace: The city museum. = Il museo civico.
+Oscar: Why do you like it? = Perché ti piace?
+Grace: Because it's interesting and I love old things. = Perché è interessante e adoro le cose antiche.
+Oscar: How long does it take to go there? = Quanto ci metti ad arrivarci?
+Grace: It takes half an hour. = Ci vuole mezz'ora.
+Oscar: Who do you work with? = Con chi lavori?
+Grace: With an old man. He's great. But why do you ask so many questions? = Con un signore anziano. È fantastico. Ma perché fai tutte queste domande?
+Oscar: Because I'm a journalist! = Perché faccio il giornalista!
+
+### Domande
+? Dove lavora Grace? {in un museo | in una scuola | in un giornale}
+? Quanto ci mette per arrivarci? {mezz'ora | un'ora | dieci minuti}
+? Perché Oscar fa tante domande? {fa il giornalista | è un amico | vuole lavorare al museo}
+
+### Frasi
+Why are you here? = Perché sei qui?
+Because I want to learn English. = Perché voglio imparare l'inglese.
+Which is your favourite? = Qual è il tuo preferito?
+Who lives in that house? = Chi abita in quella casa?
+How long does it take? = Quanto ci vuole?
+Who do you live with? = Con chi vivi?
+
+### Esercizi
+? ___ do you live? In Rome. {Where | When | Who} = Dove abiti? A Roma.
+? ___ is your birthday? In May. {When | Where | What} = Quando è il tuo compleanno? A maggio.
+? ___ are you late? Because the bus is late. {Why | Because | Who} = Perché sei in ritardo? Perché l'autobus è in ritardo.
+? ___ lives here? Anna. {Who | Who does | Whose} = Chi abita qui? Anna.
+? ___ colour is your car? {What | Which of | How} = Di che colore è la tua macchina?
+? ___ is the film? Two hours. {How long | How far | How often} = Quanto dura il film? Due ore.
+> Chi è quella donna? → Who is that woman? / Who's that woman?
+> Perché studi inglese? → Why do you study English?
+~ Which street do you live in? = In che via abiti?
+~ How far is your office from here? = Quanto è lontano il tuo ufficio da qui?
+@ Because I like it. → A che domanda risponde? {a un «perché?» | a un «dove?» | a un «quando?»} = Perché mi piace.
+% Who do you work with? = Con chi lavori?
+! Why you are here? → Why are you here? = Perché sei qui? // Nella domanda `are` va prima di `you`.
+! Who does live here? → Who lives here? = Chi abita qui? // `who` è il soggetto: niente `do`.
+! With who do you live? → Who do you live with? = Con chi vivi? // La preposizione va in fondo.
+! Because are you late? → Why are you late? = Perché sei in ritardo? // Domanda: `why`; risposta: `because`.
+& where | were
+
+### Traduci
+Where do your parents live? = Dove abitano i tuoi genitori?
+Why do you like him? = Perché ti piace?
+Because he's very nice. = Perché è molto simpatico.
+Which bag do you want? = Quale borsa vuoi?
+Who plays the piano? = Chi suona il pianoforte?
+How long does it take? It takes an hour. = Quanto ci vuole? Ci vuole un'ora.
+
+### Parla
+- Chiedi a una persona da che paese viene. → Which country are you from?
+- Chiedi perché studia inglese. → Why do you study English?
+- Chiedi quanto ci vuole. → How long does it take?
+
+### Scrivi
+Scrivi un'intervista di 6 domande a una persona famosa.
+modello: Where do you live? Who do you live with? Why do you like your job? What do you do in your free time? Which is your favourite song? How often do you go to the gym?
+controlla: Parola interrogativa, poi `do`, `does` o `are`, poi il soggetto?
+controlla: Con `who` soggetto niente `do`?
+
+### Glossario
+journalist = giornalista
+great = fantastico
+
+## Giorno 34 | Would you like...? Offrire e invitare
+obiettivo: Offrire, invitare, accettare e rifiutare con gentilezza.
+breve: `Would you like a coffee?` = Vuoi un caffè? (gentile).
+breve: `I'd like…` = vorrei…
+breve: Con un verbo: `Would you like **to** come?`
+breve: Sì: `Yes, please.` / `I'd love to!` No: `No, thank you.` / `I'm afraid I can't.`
+extra: Immagina di invitare un amico: prepara l'invito e due risposte, un sì e un no.
+
+### Lezione
+#### Più gentile di `want`
+- `Do you want a coffee?` = Vuoi un caffè? (tra amici)
+- `Would you like a coffee?` = Gradisci un caffè?
+- `I'd like a tea, please.` = Vorrei un tè, per favore.
+
+`I'd like` = `I would like`.
+
+---
+#### Invitare
+`Would you like **to** come to the party?` – `I'd love to!`
+Dopo `would like` un verbo vuole `to`.
+
+---
+#### Proporre
+- `Let's go to the cinema!` = Andiamo al cinema!
+- `How about Saturday?` = Che ne dici di sabato?
+
+---
+#### Rispondere
+| Sì | No (con gentilezza) |
+|---|---|
+| `Yes, please.` | `No, thank you.` |
+| `I'd love to!` | `I'm afraid I can't.` |
+| `Sounds good!` | `Maybe another time.` |
+
+### Parole
+would like = vorrebbe, gradirebbe [espr] | Would you like a coffee? = Vuoi un caffè?
+I'd like = vorrei [espr] | I'd like a tea, please. = Vorrei un tè, per favore.
+I'd love to = molto volentieri [espr] | Dinner on Friday? I'd love to! = Cena venerdì? Molto volentieri!
+how about = che ne dici di [espr] | How about Saturday? = Che ne dici di sabato?
+of course = certo, naturalmente [espr] | Of course you can come. = Certo che puoi venire.
+yes, please = sì, grazie [espr] | A tea? Yes, please. = Un tè? Sì, grazie.
+I'm afraid = mi dispiace, temo [espr] | I'm afraid I can't. = Mi dispiace, non posso.
+sounds good = ottima idea [espr] | Pizza tonight? Sounds good! = Pizza stasera? Ottima idea!
+tomorrow = domani [avv] | Are you free tomorrow? = Sei libero domani?
+this evening = questa sera [espr] | Let's cook together this evening. = Stasera cuciniamo insieme.
+maybe = forse, magari [avv] | Maybe on Sunday. = Magari domenica.
+another = un altro [det] | Another coffee? = Un altro caffè?
+join = unirsi a [v] | Would you like to join us? = Vuoi unirti a noi?
+stay = restare, rimanere [v] | Would you like to stay for dinner? = Vuoi restare a cena?
+invitation = invito [n] | Thank you for the invitation! = Grazie per l'invito!
+lovely = delizioso, molto bello [agg] | That's a lovely idea. = È proprio una bella idea.
+
+### Dialogo | An invitation | Un invito
+Lucy: Hi, Tom. Are you free tomorrow evening? = Ciao, Tom. Sei libero domani sera?
+Tom: I think so. Why? = Credo di sì. Perché?
+Lucy: Would you like to come to dinner? = Ti va di venire a cena?
+Tom: I'd love to! Thank you. = Molto volentieri! Grazie.
+Lucy: Great. Do you like pasta? = Perfetto. Ti piace la pasta?
+Tom: Of course! = Certo!
+Lucy: Would you like to invite a friend? = Vuoi invitare un amico?
+Tom: Maybe my sister. Can she come? = Magari mia sorella. Può venire?
+Lucy: Yes, of course. See you at eight. = Certo. Ci vediamo alle otto.
+Tom: Great, see you! = Perfetto, a domani!
+
+### Domande
+? Quando è la cena? {domani sera | stasera | sabato}
+? Chi vorrebbe portare Tom? {sua sorella | un amico | la sua ragazza}
+? A che ora si vedono? {alle otto | alle sette | alle nove}
+
+### Frasi
+Would you like a tea? = Vuoi un tè?
+I'd like a coffee, please. = Vorrei un caffè, per favore.
+Would you like to go for a walk? = Ti va di fare una passeggiata?
+Let's watch a film. = Guardiamo un film.
+How about Saturday evening? = Che ne dici di sabato sera?
+I'm afraid I can't. = Mi spiace, non posso.
+
+### Esercizi
+? ___ you like a coffee? {Would | Do | Are} = Vuoi un caffè?
+? Would you like ___ with us? {to come | come | coming} = Vuoi venire con noi?
+? «Vorrei un tè.» {I'd like a tea. | I like a tea. | I'd want a tea.}
+? Per rifiutare con gentilezza {I'm afraid I can't. | No, I don't. | I don't want.}
+? Let's ___ to the park. {go | to go | going} = Andiamo al parco.
+> Vorrei un biglietto, per favore. → I'd like a ticket, please. / I would like a ticket, please.
+> Che ne dici di domani? → How about tomorrow?
+~ Would you like to stay for dinner? = Ti va di restare a cena?
+~ Thank you for your lovely invitation. = Grazie per il tuo gentile invito.
+@ Sounds good! → Che cosa vuol dire? {ottima idea! | che rumore! | non mi va} = Ottima idea!
+% Maybe another time. = Magari un'altra volta.
+! Would you like a coffee? Yes, I like. → Yes, please. = Vuoi un caffè? Sì, grazie. // Per accettare un'offerta: `Yes, please.`
+! Would you like come with us? → Would you like to come with us? = Ti va di venire con noi? // Serve `to`.
+! Let's to go! → Let's go! = Andiamo! // Dopo `let's` il verbo senza `to`.
+! I would like go home. → I would like to go home. / I'd like to go home. = Vorrei tornare a casa. // `would like to` + verbo.
+& like | lake
+
+### Traduci
+Would you like a tea or a coffee? = Vuoi un tè o un caffè?
+I'd like to visit London. = Vorrei visitare Londra.
+Would you like to dance? = Ti va di ballare?
+Let's play tennis tomorrow. = Domani giochiamo a tennis.
+I'm afraid I can't come. = Mi dispiace, non posso venire.
+Of course you can. = Certo che puoi.
+
+### Parla
+- Offri un caffè a un ospite. → Would you like a coffee?
+- Invita un amico al cinema. → Would you like to go to the cinema?
+- Rifiuta un invito con gentilezza. → I'm afraid I can't. Maybe another time.
+
+### Scrivi
+Scrivi un messaggio per invitare un amico a una festa.
+modello: Hi Sara! Would you like to come to my party on Saturday? It's at my flat at eight o'clock. There's pizza and music. Can you come? Let me know! Anna
+controlla: `Would you like to` + verbo?
+controlla: L'invito dice giorno, ora e posto?
+
+### Glossario
+so = così
+pasta = pasta
+
+## Giorno 35 | Ripasso · Free time
+obiettivo: Rivedere gusti, abilità e inviti leggendo una piccola storia.
+
+### Lettura | Marta and Luca | Marta e Luca
+Marta is twenty-six. She works in a bank, but she doesn't love her job. = Marta ha ventisei anni. Lavora in banca, ma non ama il suo lavoro.
+Her free time is very important. = Il tempo libero per lei è molto importante.
+She loves dancing: she goes to a dance school on Tuesdays and Thursdays. = Adora ballare: va a scuola di ballo il martedì e il giovedì.
+She can dance salsa and tango very well. = Balla benissimo salsa e tango.
+Her brother Luca hates dancing. He prefers sport. = Suo fratello Luca odia ballare. Preferisce lo sport.
+He plays basketball in a team and he goes cycling at the weekend. = Gioca a basket in una squadra e nel fine settimana va in bici.
+He can't cook at all, so Marta often cooks for him. = Non sa cucinare per niente, così spesso Marta cucina per lui.
+On Sundays they sometimes visit their grandparents. = La domenica a volte vanno a trovare i nonni.
+Their grandmother always says: "Would you like to stay for lunch?" = La nonna dice sempre: «Volete restare a pranzo?»
+And they always say yes, because her food is great! = E loro dicono sempre di sì, perché cucina benissimo!
+
+### Domande
+? Dove lavora Marta? {in banca | in una scuola di ballo | in palestra}
+? Che cosa non sa fare Luca? {cucinare | giocare a basket | andare in bici}
+? Chi vanno a trovare la domenica? {i nonni | i genitori | gli amici}
+? Perché restano a pranzo? {perché la nonna cucina benissimo | perché hanno sempre fame | perché è domenica}
+
+### Scrivi
+Scrivi del tempo libero di un amico: che cosa gli piace, che cosa sa fare.
+modello: My friend Paolo likes music and he can play the piano very well. He doesn't like sport, but he enjoys walking. On Saturdays he often goes to concerts.
+controlla: La `-s` alla terza persona (`he likes`, ma `he can`)?
+controlla: `-ing` dopo `like` ed `enjoy`?
+
+### Parla
+- Di' che cosa ti piace fare e che cosa sai fare. → I like cooking and I can dance a little.
+- Invita un amico a fare una cosa insieme. → Would you like to go cycling on Sunday?
+
+### Glossario
+important = importante
+salsa = salsa (ballo)
+tango = tango

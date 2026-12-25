@@ -1,0 +1,756 @@
+# Settimana 6 | Mangiare e comprare
+
+## Giorno 36 | Cibo e bevande
+obiettivo: Nominare cibi e bevande e dire che cosa mangi.
+breve: Alcune cose si contano (`an apple`, `two eggs`), altre no (`bread`, `water`, `rice`).
+breve: I pasti senza articolo: `breakfast, lunch, dinner`.
+breve: `What's for dinner?` = Che c'è per cena?
+extra: Apri il frigorifero e nomina in inglese tutto quello che vedi.
+
+### Lezione
+#### I pasti
+`breakfast` colazione · `lunch` pranzo · `dinner` cena
+
+- `I have breakfast at seven.`
+- `What's for dinner?` = Che c'è per cena?
+
+---
+#### Contare o non contare
+| Si conta | Non si conta |
+|---|---|
+| `an apple`, `two apples` | `bread` |
+| `an egg`, `six eggs` | `water`, `milk` |
+| `a tomato`, `tomatoes` | `rice`, `cheese` |
+
+> Con le cose che non si contano niente `a` e niente plurale: non `a bread`, non `two breads`.
+
+---
+#### Trappole a tavola
+- `chips` (britannico) = patatine **fritte**; in America si dicono `fries`, e `chips` sono le patatine in busta.
+- `biscuit` (britannico) = biscotto; in America `cookie`.
+- `pepperoni` in America è un salame piccante, non un peperone!
+
+### Parole
+breakfast = colazione [n] | Breakfast is at eight. = La colazione è alle otto.
+lunch = pranzo [n] | Lunch is ready! = Il pranzo è pronto!
+dinner = cena [n] | What's for dinner? = Che c'è per cena?
+good = buono, bravo [agg] | Italian cheese is very good. = Il formaggio italiano è molto buono.
+bread = pane [n] | I like bread and butter. = Mi piacciono pane e burro.
+butter = burro [n] | The butter is in the fridge. = Il burro è in frigo.
+cheese = formaggio [n] | I love cheese. = Adoro il formaggio.
+egg = uovo [n] | I have eggs for breakfast. = A colazione mangio le uova.
+chicken = pollo [n] | We often eat chicken. = Mangiamo spesso il pollo.
+fish = pesce [n; pl. fish] | She doesn't like fish. = Non le piace il pesce.
+rice = riso [n] | Rice with vegetables. = Riso con le verdure.
+vegetables = verdure [n; plurale] | Do you like vegetables? = Ti piacciono le verdure?
+salad = insalata [n] | I'd like a salad. = Vorrei un'insalata.
+fruit = frutta [n] | I eat fruit every day. = Mangio frutta tutti i giorni.
+apple = mela [n] | Would you like an apple? = Vuoi una mela?
+orange = arancia [n] | He has an orange for lunch. = A pranzo mangia un'arancia.
+tomato = pomodoro [n; pl. tomatoes] | Tomato salad is my favourite. = L'insalata di pomodori è la mia preferita.
+potato = patata [n; pl. potatoes] | Potatoes are cheap. = Le patate costano poco.
+water = acqua [n] | I drink water with my meals. = Bevo acqua ai pasti.
+juice = succo [n] | I drink orange juice in the morning. = La mattina bevo succo d'arancia.
+sugar = zucchero [n] | No sugar in my coffee, please. = Niente zucchero nel caffè, per favore.
+biscuit = biscotto [n; in America: cookie] | A tea and a biscuit. = Un tè e un biscotto.
+chips = patatine fritte [n; plurale; in America: fries] | Fish and chips, please. = Pesce e patatine, per favore.
+wash = lavare [v] | Can you wash the tomatoes? = Puoi lavare i pomodori?
+
+### Dialogo | What's for dinner? | Che c'è per cena?
+Kate: I'm hungry. What's for dinner? = Ho fame. Che c'è per cena?
+Tom: Chicken and salad. = Pollo e insalata.
+Kate: But I don't eat chicken! I'm vegetarian. = Ma io non mangio il pollo! Sono vegetariana.
+Tom: Really? Since when? = Davvero? Da quando?
+Kate: Since Monday! Have we got eggs? = Da lunedì! Abbiamo le uova?
+Tom: Yes, we have. And cheese and tomatoes. = Sì. E anche formaggio e pomodori.
+Kate: Great. An omelette! = Perfetto. Una frittata!
+Tom: Can you make an omelette? = Sai fare la frittata?
+Kate: Of course I can. Can you wash the salad? = Certo. Puoi lavare l'insalata?
+Tom: OK. And for dessert? = Va bene. E per dolce?
+Kate: Fruit. Or biscuits! = Frutta. O biscotti!
+
+### Domande
+? Perché Kate non vuole il pollo? {è vegetariana | non ha fame | preferisce il pesce}
+? Che cosa cucina Kate? {una frittata | una zuppa | il riso}
+? Che cosa deve fare Tom? {lavare l'insalata | fare la spesa | cucinare il pollo}
+
+### Frasi
+What's for dinner? = Che c'è per cena?
+I don't eat meat. = Non mangio carne.
+I have bread and butter for breakfast. = A colazione mangio pane e burro.
+Do you like fish? = Ti piace il pesce?
+She eats fruit every day. = Mangia frutta tutti i giorni.
+I'd like an orange juice. = Vorrei un succo d'arancia.
+
+### Esercizi
+? «Pane» {bread | butter | breakfast}
+? «Patatine fritte» (britannico) {chips | crisps | fried potatos}
+? I eat ___ apple every day. {an | a | some a} = Mangio una mela al giorno.
+? ___ is very good. (il formaggio) {Cheese | A cheese | The cheeses} = Il formaggio è buonissimo.
+? Il plurale di «tomato» {tomatoes | tomatos | tomatoies}
+> Ho sete. → I'm thirsty. / I am thirsty.
+> uovo → egg / an egg
+~ I don't like vegetables very much. = Le verdure non mi piacciono molto.
+~ What do you have for breakfast? = Che cosa mangi a colazione?
+@ I'd like a salad with tomatoes. → Che cosa vuole? {un'insalata con pomodori | una zuppa di pomodoro | un panino} = Vorrei un'insalata con i pomodori.
+% Have we got bread? = Abbiamo il pane?
+! I eat a bread. → I eat bread. = Mangio il pane. // `bread` non si conta: niente `a`.
+! The breakfast is at eight. → Breakfast is at eight. = La colazione è alle otto. // I pasti senza `the`.
+! I like the fruit. → I like fruit. = Mi piace la frutta. // In generale: senza `the`.
+! The vegetables is good. → The vegetables are good. = Le verdure sono buone. // `vegetables` è plurale.
+& chip | cheap
+
+### Traduci
+I drink orange juice in the morning. = La mattina bevo succo d'arancia.
+We don't often eat fish. = Non mangiamo spesso il pesce.
+Do you like cheese? = Ti piace il formaggio?
+There are eggs in the fridge. = Nel frigo ci sono le uova.
+Can you wash the salad, please? = Puoi lavare l'insalata, per favore?
+I'm hungry. What's for lunch? = Ho fame. Che c'è per pranzo?
+
+### Parla
+- Di' che cosa mangi a colazione. → I have coffee, bread and jam.
+- Di' un cibo che non ti piace. → I don't like fish.
+- Offri un frutto a un amico. → Would you like an apple?
+
+### Scrivi
+Scrivi che cosa mangi e bevi in un giorno.
+modello: For breakfast I usually have coffee with milk and bread and butter. At lunch I eat a salad or a sandwich. In the evening we have chicken or fish with vegetables. I drink water, but I love orange juice too.
+controlla: I pasti senza `the`?
+controlla: Le cose che non si contano senza `a`?
+
+### Glossario
+jam = marmellata
+omelette = frittata
+vegetarian = vegetariano
+dessert = dolce
+since = da
+meals = pasti
+sandwich = panino
+crisps = patatine in busta
+pepperoni = salame piccante
+
+## Giorno 37 | Some e any
+obiettivo: Parlare di quantità non precise: del, dei, delle, un po' di.
+breve: `some` nelle frasi affermative: `I've got some eggs.`
+breve: `any` nelle domande e nelle negazioni: `Have you got any bread?` `There isn't any milk.`
+breve: Quando offri o chiedi qualcosa, `some`: `Would you like some tea?`
+breve: Per contare: `a bottle of water`, `a cup of tea`.
+extra: Scrivi la lista della spesa in inglese, con le quantità: `a bottle of…`, `two packets of…`.
+
+### Lezione
+#### `some` e `any`
+
+| Frase | Parola | Esempio |
+|---|---|---|
+| affermativa | `some` | `There's some milk.` |
+| negativa | `any` | `There isn't any milk.` |
+| domanda | `any` | `Is there any milk?` |
+
+Con le cose che si contano: `some eggs`, `any eggs`.
+
+---
+#### Offrire e chiedere
+Se la domanda è un'offerta o una richiesta, si usa `some`:
+- `Would you like some coffee?`
+- `Can I have some water, please?`
+
+---
+#### Contare ciò che non si conta
+`a bottle of water` · `a glass of milk` · `a cup of tea` · `a slice of bread` · `a kilo of apples` · `a packet of biscuits`
+
+### Parole
+some = del, dei, delle, un po' di [det] | There's some milk in the fridge. = C'è del latte in frigo.
+any = del, dei (in domande); nessuno (in negazioni) [det] | Have you got any eggs? = Hai delle uova?
+buy = comprare [v; bought] | I buy bread every day. = Compro il pane tutti i giorni.
+bottle = bottiglia [n] | A bottle of water, please. = Una bottiglia d'acqua, per favore.
+cup = tazza [n] | Would you like a cup of tea? = Vuoi una tazza di tè?
+slice = fetta [n] | Two slices of bread. = Due fette di pane.
+packet = pacchetto, confezione [n] | A packet of biscuits, please. = Un pacco di biscotti, per favore.
+kilo = chilo [n] | A kilo of apples. = Un chilo di mele.
+can = lattina, barattolo [n] | A can of tomatoes. = Un barattolo di pomodori.
+piece = pezzo [n] | Would you like a piece of cake? = Vuoi un pezzo di torta?
+cake = torta [n] | This chocolate cake is very good. = Questa torta al cioccolato è buonissima.
+salt = sale [n] | We haven't got any salt. = Non abbiamo sale.
+pepper = pepe; peperone [n] | Salt and pepper. = Sale e pepe.
+oil = olio [n] | Italian olive oil is very good. = L'olio d'oliva italiano è ottimo.
+onion = cipolla [n] | There aren't any onions. = Non ci sono cipolle.
+garlic = aglio [n] | Is there any garlic? = C'è dell'aglio?
+flour = farina [n] | We need some flour for the cake. = Ci serve della farina per la torta.
+jam = marmellata [n] | Some bread and jam? = Un po' di pane e marmellata?
+honey = miele [n] | Honey in my tea, please. = Miele nel tè, per favore.
+shopping list = lista della spesa [espr] | Have you got the shopping list? = Hai la lista della spesa?
+
+### Dialogo | The shopping list | La lista della spesa
+Mum: Have we got any eggs? = Abbiamo delle uova?
+Ben: Yes, we've got some. = Sì, ne abbiamo.
+Mum: Is there any milk? = C'è del latte?
+Ben: No, there isn't any. = No, non ce n'è.
+Mum: OK, we need some milk. And bread? = Va bene, ci serve il latte. E il pane?
+Ben: There's some bread, but there isn't any butter. = Il pane c'è, ma non c'è burro.
+Mum: Let's buy two packets of butter. And some biscuits for your dad. = Compriamo due panetti di burro. E dei biscotti per tuo papà.
+Ben: Yes! And some chocolate for me. = Sì! E un po' di cioccolato per me.
+Mum: No chocolate. A kilo of apples. = Niente cioccolato. Un chilo di mele.
+Ben: Oh, Mum! = Oh, mamma!
+
+### Domande
+? Che cosa manca? {il latte e il burro | le uova e il pane | i biscotti e le mele}
+? Che cosa vuole Ben? {del cioccolato | dei biscotti per il papà | le mele}
+? Quante mele comprano? {un chilo | due | tre}
+
+### Frasi
+I'd like some water, please. = Vorrei dell'acqua, per favore.
+Have you got any brothers? = Hai fratelli?
+There aren't any eggs. = Non ci sono uova.
+Would you like some cake? = Vuoi un po' di torta?
+We need a bottle of oil. = Ci serve una bottiglia d'olio.
+Can I have a glass of water? = Posso avere un bicchiere d'acqua?
+
+### Esercizi
+? There's ___ milk in the fridge. {some | any | a} = C'è del latte in frigo.
+? Have you got ___ onions? {any | a | an} = Hai delle cipolle?
+? We haven't got ___ sugar. {any | some | a} = Non abbiamo zucchero.
+? Would you like ___ tea? {some | any | a} = Vuoi un po' di tè?
+? A ___ of water. {bottle | slice | piece} = Una bottiglia d'acqua.
+> Un chilo di pomodori, per favore. → A kilo of tomatoes, please.
+> Non c'è pane. → There isn't any bread. / There is no bread. / There's no bread.
+~ Is there any orange juice in the fridge? = C'è del succo d'arancia in frigo?
+~ We need a packet of biscuits. = Ci serve un pacco di biscotti.
+@ There aren't any potatoes. → Ci sono patate? {no, nessuna | sì, alcune | sì, un chilo} = Non ci sono patate.
+% Would you like a cup of tea? = Vuoi una tazza di tè?
+! Have you got some milk? → Have you got any milk? = Hai del latte? // Nelle domande: `any` (nelle offerte invece `some`).
+! There isn't some sugar. → There isn't any sugar. / There is no sugar. = Non c'è zucchero. // Nelle negazioni: `any`.
+! Can I have a flour? → Can I have some flour? = Posso avere un po' di farina? // `flour` non si conta.
+! We haven't got no eggs. → We haven't got any eggs. / We've got no eggs. = Non abbiamo uova. // Una sola negazione.
+& pepper | paper
+
+### Traduci
+There's some cheese on the table. = C'è del formaggio sul tavolo.
+Have you got any children? = Hai figli?
+I haven't got any problems. = Non ho problemi.
+We need some onions and some garlic. = Ci servono cipolle e aglio.
+Would you like a piece of cake? = Vuoi un pezzo di torta?
+Is there any salt? = C'è del sale?
+
+### Parla
+- Chiedi se c'è del latte. → Is there any milk?
+- Offri del tè a un ospite. → Would you like some tea?
+- Chiedi una bottiglia d'acqua. → Can I have a bottle of water, please?
+
+### Scrivi
+Scrivi che cosa c'è in cucina e che cosa manca.
+modello: We've got some eggs and some cheese, but we haven't got any bread. There isn't any milk. We need a bottle of oil, a kilo of apples and a packet of biscuits.
+controlla: `some` nelle affermative, `any` nelle negative?
+controlla: Le cose che non si contano senza `a`?
+
+### Glossario
+olive = oliva
+
+## Giorno 38 | How much, how many, a lot of
+obiettivo: Chiedere quanto e dire tanto, poco, troppo, abbastanza.
+breve: `how much` con le cose che non si contano, `how many` con quelle che si contano.
+breve: `a lot of` = molto, molti: va bene con tutto.
+breve: `much` e `many` soprattutto in domande e negazioni.
+breve: `a few` (alcuni), `a little` (un po').
+extra: Guardati in giro e fai domande: `How much water do I drink? How many books are there?`
+
+### Lezione
+#### Quanto?
+- `How **much** milk is there?` = Quanto latte c'è?
+- `How **many** eggs are there?` = Quante uova ci sono?
+
+---
+#### Tanto e poco
+
+| | Si conta | Non si conta |
+|---|---|---|
+| tanto | `a lot of`, `many` | `a lot of`, `much` |
+| un po' | `a few` | `a little` |
+| troppo | `too many` | `too much` |
+
+`enough` = abbastanza · `only` = solo
+
+---
+#### Dove usare `much` e `many`
+Nelle frasi affermative si preferisce `a lot of`: `I've got a lot of friends.`
+`much` e `many` stanno bene nelle domande e nelle negazioni: `I haven't got much time.`
+
+### Parole
+how much = quanto, quanta [espr] | How much milk is there? = Quanto latte c'è?
+much = molto, molta (cose che non si contano) [det] | There isn't much time. = Non c'è molto tempo.
+many = molti, molte [det] | Have you got many friends? = Hai molti amici?
+a lot of = un sacco di, molto [espr] | She drinks a lot of coffee. = Beve molto caffè.
+a few = alcuni, qualche [espr] | I've got a few questions. = Ho qualche domanda.
+enough = abbastanza [det] | We've got enough chairs. = Abbiamo abbastanza sedie.
+too much = troppo, troppa [espr] | There's too much sugar in my tea. = C'è troppo zucchero nel mio tè.
+too many = troppi, troppe [espr] | There are too many people here. = Qui c'è troppa gente.
+only = solo, soltanto [avv] | I've only got one egg. = Ho solo un uovo.
+more = più, ancora [det] | Would you like some more cake? = Vuoi ancora un po' di torta?
+all = tutto, tutti [det] | All my friends are here. = Tutti i miei amici sono qui.
+nothing = niente, nulla [pron] | There's nothing in the fridge. = Non c'è niente in frigo.
+something = qualcosa [pron] | I'd like something to eat. = Vorrei qualcosa da mangiare.
+market = mercato [n] | I buy fruit at the market. = Compro la frutta al mercato.
+supermarket = supermercato [n] | The supermarket is closed on Sundays. = Il supermercato è chiuso la domenica.
+healthy = sano [agg] | Fruit is very healthy. = La frutta fa molto bene.
+recipe = ricetta [n] | This is my grandmother's recipe. = Questa è la ricetta di mia nonna.
+
+### Dialogo | An apple cake | Una torta di mele
+Amy: Let's make a cake! = Facciamo una torta!
+Leo: Good idea. How many eggs have we got? = Buona idea. Quante uova abbiamo?
+Amy: We've got a lot of eggs. = Ne abbiamo tante.
+Leo: How much flour is there? = Quanta farina c'è?
+Amy: There isn't much. Is it enough? = Non molta. Basta?
+Leo: No, it isn't. We need more flour. = No. Serve altra farina.
+Amy: And how much sugar? = E quanto zucchero?
+Leo: Only a little. Too much sugar isn't healthy. = Solo un po'. Troppo zucchero non fa bene.
+Amy: There are a few apples too. = Ci sono anche alcune mele.
+Leo: Great. An apple cake! Let's buy some flour at the supermarket. = Perfetto. Una torta di mele! Compriamo la farina al supermercato.
+
+### Domande
+? Quante uova hanno? {tante | poche | nessuna}
+? Che cosa manca? {la farina | le uova | le mele}
+? Che torta fanno? {una torta di mele | una torta al cioccolato | una torta al formaggio}
+
+### Frasi
+How much is there? = Quanto ce n'è?
+How many people are there? = Quante persone ci sono?
+There isn't much bread. = Non c'è molto pane.
+I've got a lot of work. = Ho molto lavoro.
+We've only got a few apples. = Abbiamo solo poche mele.
+That's enough, thank you. = Basta così, grazie.
+
+### Esercizi
+? How ___ milk is there? {much | many | lot} = Quanto latte c'è?
+? How ___ chairs are there? {many | much | a lot} = Quante sedie ci sono?
+? She's got ___ friends. {a lot of | a lot | much} = Ha molti amici.
+? There are only ___ biscuits. {a few | a little | much} = Ci sono solo pochi biscotti.
+? There's ___ salt in this soup. {too much | too many | enough of} = C'è troppo sale in questa zuppa.
+> Quanto zucchero vuoi? → How much sugar do you want? / How much sugar would you like?
+> Ci sono troppe persone. → There are too many people.
+~ Have we got enough bread for dinner? = Abbiamo abbastanza pane per cena?
+~ My father drinks a lot of tea. = Mio padre beve molto tè.
+@ I've only got a few minutes. → Quanto tempo ha? {pochi minuti | molto tempo | un'ora} = Ho solo pochi minuti.
+% How many brothers have you got? = Quanti fratelli hai?
+! How much apples are there? → How many apples are there? = Quante mele ci sono? // Le mele si contano: `many`.
+! I've got much friends. → I've got a lot of friends. / I've got many friends. / I have got a lot of friends. = Ho molti amici. // Nelle affermative: `a lot of`.
+! There is too many sugar. → There is too much sugar. / There's too much sugar. = C'è troppo zucchero. // `sugar` non si conta: `much`.
+! Have you got a little biscuits? → Have you got a few biscuits? = Hai un po' di biscotti? // `a few` con le cose che si contano.
+& many | money
+
+### Traduci
+How many bottles are there? = Quante bottiglie ci sono?
+There isn't much milk. = Non c'è molto latte.
+We've got a lot of time. = Abbiamo molto tempo.
+I only want a little. = Ne voglio solo un po'.
+That's too much! = È troppo!
+There are a few eggs in the fridge. = Nel frigo ci sono alcune uova.
+
+### Parla
+- Di' quanto caffè bevi. → I drink a lot of coffee.
+- Chiedi quante persone ci sono. → How many people are there?
+- Di' che basta così. → That's enough, thank you.
+
+### Scrivi
+Scrivi della tua alimentazione: che cosa mangi molto, poco, troppo.
+modello: I eat a lot of fruit and vegetables. I don't eat much meat. I only drink a little wine. I think I eat too much bread!
+controlla: `much` con le cose che non si contano, `many` con quelle che si contano?
+controlla: `a few` o `a little`?
+
+### Glossario
+soup = zuppa
+wine = vino
+
+## Giorno 39 | Al bar
+obiettivo: Ordinare da bere e qualcosa da mangiare.
+breve: `Can I have…?` / `I'd like…` = Posso avere…? / Vorrei…
+breve: `Anything else?` – `No, that's all, thank you.`
+breve: `Here or to take away?` = Qui o da portare via?
+breve: `the bill` = il conto.
+extra: Immagina di essere in un bar a Londra: ordina ad alta voce due volte, con parole diverse.
+
+### Lezione
+#### Ordinare
+| Tu | Il barista |
+|---|---|
+| `Can I have a coffee, please?` | `What would you like?` |
+| `I'd like a sandwich.` | `Anything else?` |
+| `To take away, please.` | `Here or to take away?` |
+
+> `Give me a coffee` suona scortese: meglio sempre `Can I have…, please?`
+
+---
+#### Il caffè
+- `a black coffee` = caffè senza latte
+- `a white coffee` = caffè con latte
+- `a latte` = caffellatte
+
+Attento: se chiedi `a latte` non ti danno un bicchiere di latte (`a glass of milk`)!
+
+---
+#### Pagare
+`How much is it?` – `It's three pounds.`
+`Can I pay by card?` · `I pay in cash.`
+
+### Parole
+can I have…? = posso avere…? [espr] | Can I have a coffee, please? = Posso avere un caffè, per favore?
+anything else? = altro? [espr] | Anything else? No, thank you. = Altro? No, grazie.
+that's all = è tutto [espr] | That's all, thanks. = È tutto, grazie.
+to take away = da portare via [espr; in America: to go] | A coffee to take away. = Un caffè da portare via.
+bill = conto [n; in America: check] | Can I have the bill, please? = Posso avere il conto, per favore?
+pay = pagare [v; paid] | Can I pay by card? = Posso pagare con la carta?
+card = carta (per pagare) [n] | I haven't got my card. = Non ho la carta.
+by = con (una carta), in (autobus, treno) [prep] | Can I pay by card? = Posso pagare con la carta?
+cash = contanti [n] | We only take cash. = Accettiamo solo contanti.
+pound = sterlina [n] | It's three pounds. = Sono tre sterline.
+barista = barista [n] | The barista is very nice. = Il barista è molto gentile.
+menu = menu, listino [n] | Can I see the menu? = Posso vedere il menu?
+white coffee = caffè con latte [espr] | Two white coffees, please. = Due caffè con latte, per favore.
+black coffee = caffè senza latte [espr] | A black coffee for me. = Un caffè senza latte per me.
+sparkling water = acqua frizzante [espr] | A bottle of sparkling water. = Una bottiglia di acqua frizzante.
+still water = acqua naturale [espr] | Still water, please. = Acqua naturale, per favore.
+ham = prosciutto [n] | A ham and cheese sandwich. = Un panino prosciutto e formaggio.
+sandwich = panino, tramezzino [n] | I have a sandwich at lunch. = A pranzo mangio un panino.
+soup = zuppa, minestra [n] | Tomato soup with bread. = Zuppa di pomodoro con pane.
+banana = banana [n] | A banana and a yoghurt. = Una banana e uno yogurt.
+yoghurt = yogurt [n; in America: yogurt] | I have a yoghurt for breakfast. = A colazione mangio uno yogurt.
+sit = sedersi [v; sat] | You can sit here. = Può sedersi qui.
+
+### Dialogo | At a coffee shop | Al bar
+Barista: Hello! What would you like? = Salve! Cosa desidera?
+Sara: Can I have a white coffee, please? = Posso avere un caffè con latte, per favore?
+Barista: Here or to take away? = Qui o da portare via?
+Sara: Here, please. = Qui, grazie.
+Barista: Anything else? = Altro?
+Sara: Yes, a ham and cheese sandwich. How much is it? = Sì, un panino prosciutto e formaggio. Quant'è?
+Barista: That's seven pounds fifty. = Sono sette sterline e cinquanta.
+Sara: Can I pay by card? = Posso pagare con la carta?
+Barista: I'm sorry, only cash today. = Mi dispiace, oggi solo contanti.
+Sara: Oh! Let me see… I've got ten pounds. = Oh! Vediamo… Ho dieci sterline.
+Barista: Great, thank you. You can sit here. = Perfetto, grazie. Può sedersi qui.
+
+### Domande
+? Che cosa prende Sara? {un caffè con latte e un panino | un tè e un biscotto | un caffè senza latte}
+? Come paga? {in contanti | con la carta | non paga}
+? Quanto spende? {£7.50 | £10 | £5.70}
+
+### Frasi
+Can I have a bottle of still water? = Posso avere una bottiglia di acqua naturale?
+A coffee to take away, please. = Un caffè da portare via, per favore.
+That's all, thank you. = È tutto, grazie.
+Can I have the bill, please? = Mi porta il conto, per favore?
+Can I pay by card? = Posso pagare con la carta?
+What would you like? = Che cosa desidera?
+
+### Esercizi
+? «Il conto, per favore.» {Can I have the bill, please? | Can I have the count, please? | Can I have the account, please?}
+? Caffè senza latte {black coffee | white coffee | latte}
+? In un bar inglese, `a latte` è… {un caffellatte | un bicchiere di latte | un latte macchiato freddo}
+? ___ or to take away? {Here | There | Now} = Qui o da portare via?
+? Anything ___? {else | other | another} = Altro?
+> È tutto, grazie. → That's all, thank you. / That's all, thanks.
+> acqua frizzante → sparkling water
+~ Can I have a tea with milk, please? = Posso avere un tè con latte, per favore?
+~ Would you like anything else to drink? = Vuole qualcos'altro da bere?
+@ Two black coffees, please. → Che cosa ordina? {due caffè senza latte | due caffè con latte | un caffè senza latte} = Due caffè senza latte, per favore.
+% That's five pounds. = Sono cinque sterline.
+! I pay with card. → I pay by card. = Pago con la carta. // «Con la carta» = `by card`; «in contanti» = `in cash`.
+! Give me a coffee. → Can I have a coffee, please? / I'd like a coffee, please. = Mi fa un caffè? // L'imperativo suona scortese.
+! How much they are? → How much are they? = Quanto costano? // Nella domanda il verbo va prima.
+! Can I have the count? → Can I have the bill? = Mi porta il conto? // `count` vuol dire «contare».
+& bill | beer
+
+### Traduci
+Can I have a coffee with milk, please? = Posso avere un caffè con latte, per favore?
+I'd like a tomato soup. = Vorrei una zuppa di pomodoro.
+Anything else? = Altro?
+How much is the sandwich? = Quanto costa il panino?
+Can I pay in cash? = Posso pagare in contanti?
+Would you like to sit here? = Vuole sedersi qui?
+
+### Parla
+- Ordina un caffè da portare via. → A coffee to take away, please.
+- Chiedi il conto. → Can I have the bill, please?
+- Chiedi se puoi pagare con la carta. → Can I pay by card?
+
+### Scrivi
+Scrivi un dialogo al bar: tu ordini e paghi.
+modello: Hello! Can I have a white coffee and a piece of cake, please? Here, please. That's all, thank you. How much is it? Can I pay by card?
+controlla: Hai usato `please` e `thank you`?
+controlla: Hai ordinato con `Can I have…` o `I'd like…` (non con l'imperativo)?
+
+### Glossario
+count = contare
+beer = birra
+latte = caffellatte
+
+## Giorno 40 | Al ristorante
+obiettivo: Chiedere un tavolo, ordinare un pasto e ringraziare.
+breve: `a table for two` = un tavolo per due.
+breve: `starter` antipasto · `main course` piatto principale · `dessert` dolce.
+breve: `Are you ready to order?` – `I'd like…, please.`
+breve: `delicious` = squisito.
+extra: Cerca il menu di un ristorante inglese e scegli che cosa ordineresti, ad alta voce.
+
+### Lezione
+#### Arrivare
+- `Have you got a table for two?`
+- `I've got a reservation for eight o'clock.`
+
+---
+#### Il menu
+Non ci sono «primo» e «secondo»: c'è lo `starter` (antipasto), il `main course` (il piatto principale) e il `dessert`.
+
+`I'd like the chicken, please.` · `For me, the fish.` · `Can I have the salad without onions?`
+
+---
+#### Cottura e conto
+`rare` al sangue · `medium` media · `well done` ben cotta
+`Can we have the bill, please?` In Gran Bretagna la mancia (`tip`) è circa il 10%, spesso già nel conto.
+
+### Parole
+table for two = un tavolo per due [espr] | A table for two, please. = Un tavolo per due, per favore.
+reservation = prenotazione [n] | I've got a reservation for eight o'clock. = Ho una prenotazione per le otto.
+order = ordinare [v] | Are you ready to order? = È pronto per ordinare?
+starter = antipasto [n] | For a starter I'd like the soup. = Come antipasto vorrei la zuppa.
+main course = piatto principale [espr] | Chicken is a main course. = Il pollo è un piatto principale.
+dessert = dolce, dessert [n] | Would you like a dessert? = Vuole un dolce?
+steak = bistecca [n] | I'd like a steak with chips. = Vorrei una bistecca con patatine.
+well done = ben cotto [espr] | Well done, please. = Ben cotta, per favore.
+wine = vino [n] | A glass of red wine. = Un bicchiere di vino rosso.
+beer = birra [n] | Two beers, please. = Due birre, per favore.
+knife = coltello [n; pl. knives] | Can I have a knife, please? = Posso avere un coltello, per favore?
+fork = forchetta [n] | There isn't a fork. = Manca la forchetta.
+spoon = cucchiaio [n] | A spoon for the soup. = Un cucchiaio per la zuppa.
+plate = piatto (l'oggetto) [n] | The plates are hot. = I piatti sono caldi.
+napkin = tovagliolo [n] | Can we have some napkins? = Possiamo avere dei tovaglioli?
+delicious = squisito, buonissimo [agg] | This soup is delicious! = Questa zuppa è squisita!
+tip = mancia [n] | We usually leave a tip. = Di solito lasciamo la mancia.
+vegetarian = vegetariano [agg] | Have you got vegetarian food? = Avete piatti vegetariani?
+waitress = cameriera [n] | The waitress is very nice. = La cameriera è molto gentile.
+
+### Dialogo | A table for two | Un tavolo per due
+Waiter: Good evening. Have you got a reservation? = Buonasera. Avete prenotato?
+Anna: Yes, a table for two. My name's Rossi. = Sì, un tavolo per due. Mi chiamo Rossi.
+Waiter: This way, please. Here's the menu. = Prego, da questa parte. Ecco il menu.
+Waiter: Are you ready to order? = Siete pronti per ordinare?
+Anna: Yes. For a starter I'd like the tomato soup. = Sì. Come antipasto vorrei la zuppa di pomodoro.
+Mark: I'd like the salad, and then the steak. = Io l'insalata, e poi la bistecca.
+Waiter: How would you like your steak? = Come la vuole la bistecca?
+Mark: Well done, please. = Ben cotta, per favore.
+Anna: The fish for me, please. Have you got sparkling water? = Per me il pesce. Avete l'acqua frizzante?
+Waiter: Of course. And would you like some wine? = Certo. E gradite del vino?
+Mark: Yes, a glass of red wine, please. = Sì, un bicchiere di rosso, per favore.
+
+### Domande
+? Che cosa prende Anna come antipasto? {la zuppa di pomodoro | l'insalata | il pesce}
+? Come vuole la bistecca Mark? {ben cotta | al sangue | media}
+? Che cosa bevono? {acqua frizzante e vino rosso | due birre | solo acqua naturale}
+
+### Frasi
+Have you got a table for two? = Avete un tavolo per due?
+Are you ready to order? = Siete pronti per ordinare?
+I'd like the chicken without onions. = Vorrei il pollo senza cipolle.
+This cake is delicious. = Questa torta è squisita.
+Can we have the bill, please? = Possiamo avere il conto, per favore?
+Is there a vegetarian main course? = C'è un piatto principale vegetariano?
+
+### Esercizi
+? «Antipasto» {starter | before | entry}
+? «Dolce» (a fine pasto) {dessert | sweet plate | cake plate}
+? «La mancia» {tip | top | bill}
+? ___ you ready to order? {Are | Do | Have} = Siete pronti per ordinare?
+? Can I have a ___ for my soup? {spoon | fork | knife} = Posso avere un cucchiaio per la zuppa?
+> un tavolo per quattro → a table for four
+> La bistecca ben cotta, per favore. → The steak well done, please. / Well done, please.
+~ Can we have a bottle of sparkling water? = Possiamo avere una bottiglia d'acqua frizzante?
+~ I've got a reservation for this evening. = Ho una prenotazione per stasera.
+@ Would you like a dessert? → Che cosa offre il cameriere? {un dolce | il conto | il vino} = Gradite un dolce?
+% The soup is delicious. = La zuppa è squisita.
+! I'm ready for order. → I'm ready to order. / I am ready to order. = Sono pronto per ordinare. // «Pronto a fare» = `ready to` + verbo.
+! We are two. (entrando al ristorante) → A table for two, please. = Siamo in due. // Si chiede `a table for two`.
+! I'd like a steak well cooked. → I'd like a steak well done. / I'd like my steak well done. = Vorrei la bistecca ben cotta. // «Ben cotta» = `well done`.
+! Can I have a knive? → Can I have a knife? = Posso avere un coltello? // Singolare `knife`, plurale `knives`.
+& dessert | desert
+
+### Traduci
+Have you got a reservation? = Ha una prenotazione?
+I'd like fish and vegetables. = Vorrei pesce e verdure.
+There isn't a knife. = Manca il coltello.
+Can we have two beers, please? = Possiamo avere due birre, per favore?
+The food is delicious. = Il cibo è squisito.
+Would you like a dessert? = Vuole un dolce?
+
+### Parla
+- Chiedi un tavolo per due. → A table for two, please.
+- Ordina il pollo senza cipolle. → Can I have the chicken without onions, please?
+- Di' che il cibo è squisito. → This food is delicious!
+
+### Scrivi
+Scrivi l'ordine completo per te e un amico.
+modello: We'd like a table for two, please. For a starter I'd like soup and my friend would like a salad. Then the fish for me and a steak, well done, for him. A bottle of water, please.
+controlla: Antipasto, piatto principale e bevande: hai ordinato tutto?
+controlla: Hai usato `I'd like` / `would like` per essere gentile?
+
+### Glossario
+this way = da questa parte
+desert = deserto
+rare = al sangue
+medium = media cottura
+
+## Giorno 41 | Soldi e prezzi
+obiettivo: Chiedere quanto costa, capire i prezzi e pagare.
+breve: `How much is it?` / `How much are they?`
+breve: `£4.99` = `four pounds ninety-nine`.
+breve: `two hundred`, `three thousand` (senza `s`).
+breve: `change` = il resto, gli spiccioli; `one` al posto di un nome già detto.
+extra: Leggi ad alta voce in inglese i prezzi che vedi oggi.
+
+### Lezione
+#### Leggere i prezzi
+
+| Prezzo | Si dice |
+|---|---|
+| `£3.50` | `three pounds fifty` / `three fifty` |
+| `75p` | `seventy-five pence` |
+| `€20` | `twenty euros` |
+| `$1,200` | `twelve hundred dollars` / `one thousand two hundred` |
+
+---
+#### In negozio
+- `Can I help you?` = Posso aiutarla?
+- `How much is this T-shirt?` – `It's ten pounds.`
+- `I'd like the blue **one**.` = Vorrei quella blu.
+
+`one` (plurale `ones`) evita di ripetere il nome.
+
+---
+#### Parole che cambiano
+`cost` costare · `pay` pagare · `buy` comprare · `sell` vendere · `spend` spendere
+
+### Parole
+money = soldi [n] | I haven't got much money. = Non ho molti soldi.
+price = prezzo [n] | The price is very good. = Il prezzo è ottimo.
+cost = costare [v; cost] | How much does it cost? = Quanto costa?
+penny = penny (centesimo di sterlina) [n; pl. pence] | It's fifty pence. = Sono cinquanta pence.
+euro = euro [n] | Ten euros, please. = Dieci euro, per favore.
+dollar = dollaro [n] | It costs a hundred dollars. = Costa cento dollari.
+thousand = mille [num] | A thousand pounds! = Mille sterline!
+note = banconota [n] | I've got a twenty-pound note. = Ho una banconota da venti sterline.
+coin = moneta [n] | I haven't got any coins. = Non ho monete.
+change = resto, spiccioli [n] | Here's your change. = Ecco il suo resto.
+credit card = carta di credito [espr] | Can I pay by credit card? = Posso pagare con la carta di credito?
+receipt = scontrino, ricevuta [n] | Would you like your receipt? = Vuole lo scontrino?
+sell = vendere [v; sold] | Do you sell umbrellas? = Vendete ombrelli?
+spend = spendere [v; spent] | I spend too much money. = Spendo troppi soldi.
+sale = saldi [n] | There's a sale at that shop. = In quel negozio ci sono i saldi.
+one = quello, uno (al posto di un nome) [pron] | I'd like the blue one. = Vorrei quello blu.
+can I help you? = posso aiutarla? [espr] | Good morning. Can I help you? = Buongiorno. Posso aiutarla?
+
+### Dialogo | An umbrella | Un ombrello
+Assistant: Good afternoon. Can I help you? = Buon pomeriggio. Posso aiutarla?
+Paul: Yes, how much is that umbrella? = Sì, quanto costa quell'ombrello?
+Assistant: Which one? The black one? = Quale? Quello nero?
+Paul: No, the red one. = No, quello rosso.
+Assistant: It's twelve pounds fifty. = Costa dodici sterline e cinquanta.
+Paul: Hmm. Is there a sale? = Mmm. Ci sono i saldi?
+Assistant: Yes! Two umbrellas for twenty pounds. = Sì! Due ombrelli a venti sterline.
+Paul: But I only need one. = Ma me ne serve solo uno.
+Assistant: Are you sure? This is England! = Sicuro? Siamo in Inghilterra!
+Paul: OK, two, please. Can I pay by card? = Va bene, due. Posso pagare con la carta?
+Assistant: Of course. Here's your receipt. = Certo. Ecco lo scontrino.
+
+### Domande
+? Quale ombrello sceglie Paul? {quello rosso | quello nero | quello blu}
+? Quanto costa un ombrello? {£12.50 | £20 | £2}
+? Quanti ne compra alla fine? {due | uno | nessuno}
+
+### Frasi
+How much is this? = Quanto costa questo?
+How much are these shoes? = Quanto costano queste scarpe?
+It's twenty-five pounds. = Sono venticinque sterline.
+I'd like the green one. = Vorrei quello verde.
+Here's your change. = Ecco il resto.
+I'm sorry, I haven't got any change. = Mi spiace, non ho spiccioli.
+
+### Esercizi
+? `£3.50` {three pounds fifty | three fifty pounds | fifty three pounds}
+? `75p` {seventy-five pence | seventy-five pennies | seventy-five pounds}
+? `200` {two hundred | two hundreds | two hundred of}
+? How much ___ these? {are | is | cost} = Quanto costano questi?
+? How much ___ it cost? {does | is | do} = Quanto costa?
+> mille euro → a thousand euros / one thousand euros
+> Quanto costa questa giacca? → How much is this jacket? / How much does this jacket cost?
+~ I spend a lot of money on food. = Spendo molti soldi per il cibo.
+~ The new shoes cost eighty pounds. = Le scarpe nuove costano ottanta sterline.
+@ It's fourteen pounds. → Quanto costa? {£14 | £40 | £4} = Costa quattordici sterline.
+@ That's sixteen ninety-nine. → Quanto costa? {16,99 | 60,99 | 16,90} = Sono sedici e novantanove.
+% Would you like your receipt? = Vuole lo scontrino?
+! How much cost it? → How much does it cost? / How much is it? = Quanto costa? // Nella domanda serve `does`.
+! It costs two hundreds pounds. → It costs two hundred pounds. = Costa duecento sterline. // `hundred` senza `s`.
+! I'd like the blue. → I'd like the blue one. = Vorrei quello blu. // Dopo l'aggettivo serve `one`.
+! Here is your rest. → Here is your change. / Here's your change. = Ecco il resto. // Il resto dei soldi è `change`.
+& note | not
+
+### Traduci
+How much is the red one? = Quanto costa quello rosso?
+I haven't got any coins. = Non ho monete.
+This watch costs a thousand pounds. = Questo orologio costa mille sterline.
+We sell bikes. = Vendiamo biciclette.
+Can I help you? = Posso aiutarla?
+Is there a sale? = Ci sono i saldi?
+
+### Parla
+- Chiedi quanto costa una maglietta. → How much is this T-shirt?
+- Di' quale vuoi: quello nero. → I'd like the black one.
+- Leggi il prezzo £9.99. → Nine pounds ninety-nine.
+
+### Scrivi
+Scrivi un dialogo in un negozio: chiedi un prezzo, scegli, paga.
+modello: Excuse me, how much is this bag? Have you got a black one? I'd like the black one, please. Can I pay by card? Thank you, goodbye!
+controlla: `is` con una cosa, `are` con più cose?
+controlla: `one` / `ones` per non ripetere il nome?
+
+### Glossario
+hmm = mmm
+pennies = monetine da un penny
+good morning = buongiorno
+good afternoon = buon pomeriggio
+
+## Giorno 42 | Ripasso · Dinner with the Browns
+obiettivo: Rivedere cibo, quantità e soldi leggendo il racconto di una cena.
+
+### Lettura | Dinner with the Browns | A cena dai Brown
+On Saturday evening Giulia has dinner with the Browns, an English family. = Sabato sera Giulia cena dai Brown, una famiglia inglese.
+Mrs Brown is in the kitchen. = La signora Brown è in cucina.
+"Would you like something to drink, Giulia?" = «Vuoi qualcosa da bere, Giulia?»
+"Can I have some water, please?" = «Posso avere dell'acqua, per favore?»
+There's a lot of food on the table: roast chicken, potatoes and vegetables. = In tavola c'è molto cibo: pollo arrosto, patate e verdure.
+Giulia doesn't eat much meat, so she only has a little chicken. = Giulia non mangia molta carne, quindi prende solo un po' di pollo.
+"How many potatoes would you like?" = «Quante patate vuoi?»
+"Just a few, thank you." = «Solo alcune, grazie.»
+The dessert is apple pie. = Il dolce è la torta di mele.
+"This pie is delicious! Can I have the recipe?" = «Questa torta è squisita! Posso avere la ricetta?»
+"Of course. It's my grandmother's recipe." = «Certo. È la ricetta di mia nonna.»
+
+### Domande
+? Che cosa beve Giulia? {acqua | vino | tè}
+? Perché prende poco pollo? {non mangia molta carne | non ha fame | non le piace la cucina inglese}
+? Che dolce c'è? {torta di mele | gelato | biscotti}
+? Di chi è la ricetta? {della nonna della signora Brown | di Giulia | di un ristorante}
+
+### Scrivi
+Scrivi il menu di una cena a casa tua e la lista della spesa.
+modello: For dinner we've got pasta with tomatoes, then fish and salad, and ice cream. We need some tomatoes, a few onions, a bottle of oil and a lot of bread.
+controlla: `some`, `a few`, `a lot of`: hai scelto bene?
+controlla: I pasti senza `the`?
+
+### Parla
+- Offri da bere a un ospite. → Would you like something to drink?
+- Fai i complimenti a chi ha cucinato. → This is delicious! Can I have the recipe?
+
+### Glossario
+mrs = signora
+roast = arrosto
+just = solo
+pie = torta
+pasta = pasta

@@ -388,3 +388,34 @@ content = contenuto (content word = parola piena)
 mickey = (take the mickey = prendere in giro)
 native = nativo (native speaker = madrelingua)
 grab = prendere al volo
+chain = catena
+delivery = consegna
+dna = DNA
+economy = economia
+equally = in modo equo
+gig = lavoretto (gig economy = lavoro a chiamata)
+lifelong = per tutta la vita
+peer = pari (peer review = revisione tra pari)
+supply = fornitura (supply chain = catena di fornitura)
+well-known = noto, famoso
+atmosphere = atmosfera
+blog = blog
+con = contro (pros and cons = pro e contro)
+enjoyable = piacevole
+extended = ampliato
+pro = pro, punto a favore
+rhetorical = retorico
+incorrect = sbagliato
+partner = compagno
+subtitles = sottotitoli
+expand = ampliare, sviluppare
+conditional = condizionale
+direct = diretto
+false = falso
+indirect = indiretto
+modal = modale
+negative = negativo, negazione
+obliged = obbligato
+phrasal = composto (phrasal verb = verbo con particella)
+stative = di stato
+wishful = di desiderio (wishful thinking = illusione)

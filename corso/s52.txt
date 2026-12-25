@@ -1,0 +1,824 @@
+# Settimana 52 | Il punto finale
+
+## Giorno 358 | Tutti i tempi verbali
+obiettivo: Scegliere il tempo giusto tra presente, passato e futuro.
+breve: Chiediti quando succede e se è finito.
+breve: `for` + durata, `since` + momento.
+breve: Dopo `when`, `if`, `until` il presente, non `will`.
+breve: I verbi di stato non vanno in `-ing`.
+extra: Racconta la tua giornata passando per tre tempi diversi.
+
+### Lezione
+#### Il presente
+| Tempo | Esempio | Quando |
+|---|---|---|
+| present simple | `I work` | abitudini, fatti |
+| present continuous | `I'm working` | adesso, accordi |
+| present perfect | `I've worked` | fino a ora |
+| present perfect continuous | `I've been working` | durata |
+
+---
+#### Il passato
+| Tempo | Esempio | Quando |
+|---|---|---|
+| past simple | `I worked` | finito |
+| past continuous | `I was working` | in corso |
+| past perfect | `I had worked` | prima di un altro |
+
+---
+#### Il futuro
+| Forma | Quando |
+|---|---|
+| `will` | decisione presa sul momento, previsione |
+| `be going to` | intenzione |
+| present continuous | appuntamento già preso |
+| `will be working` | in corso in un momento futuro |
+| `will have worked` | finito entro un momento |
+
+> Prima del tempo scegli il momento: passato, presente o futuro. Poi chiediti se l'azione è finita.
+
+### Parole
+stative verb = verbo di stato [n] | "Know" is a stative verb. = «Know» è un verbo di stato.
+narrative = racconto, narrazione [n] | It's a clear narrative. = È un racconto chiaro.
+sequence = successione, ordine [n] | Put the events in sequence. = Metti gli eventi in ordine.
+ongoing = in corso [agg] | It's an ongoing project. = È un progetto in corso.
+habitual = abituale [agg] | It's a habitual action. = È un'azione abituale.
+duration = durata [n] | What's the duration of the course? = Qual è la durata del corso?
+time expression = espressione di tempo [n] | Look for the time expression. = Cerca l'espressione di tempo.
+all along = fin dall'inizio [avv] | I knew it all along. = Lo sapevo fin dall'inizio.
+shortly = tra poco, di lì a poco [avv] | We'll start shortly. = Cominceremo tra poco.
+timeline = linea del tempo [n] | Draw a timeline. = Disegna una linea del tempo.
+
+### Dialogo | The alibi | L'alibi
+Jo: Where were you at eight last night? = Dov'eri ieri sera alle otto?
+Tom: I was cooking. = Stavo cucinando.
+Jo: And at nine? = E alle nove?
+Tom: I'd already eaten. = Avevo già mangiato.
+Jo: The cake was gone at ten. Had you seen it? = Alle dieci la torta era sparita. L'avevi vista?
+Tom: I'd been looking at it since eight. = La guardavo dalle otto.
+Jo: Do you usually eat other people's cakes? = Di solito mangi le torte degli altri?
+Tom: I don't usually, no. = Di solito no.
+Jo: Then why have you got chocolate on your chin? = Allora perché hai il cioccolato sul mento?
+Tom: I've been testing it. For your safety. = Lo stavo controllando. Per la tua sicurezza.
+Jo: And will you be testing the biscuits too? = E controllerai anche i biscotti?
+Tom: I'll have tested them by Friday. = Entro venerdì li avrò controllati.
+
+### Domande
+? Che cosa stava facendo Tom alle otto? {cucinava | dormiva | leggeva}
+? Che cosa era sparito alle dieci? {la torta | il cellulare | il gatto}
+? Che cosa ha Tom sul mento? {del cioccolato | della farina | dell'inchiostro}
+
+### Frasi
+By the time I got there, they had already left. = Quando sono arrivato se n'erano già andati.
+This time tomorrow, I'll be flying to London. = Domani a quest'ora sarò in volo per Londra.
+I usually cycle to work, but today I'm taking the bus. = Di solito vado al lavoro in bici, ma oggi prendo l'autobus.
+She was reading when the phone rang. = Stava leggendo quando è suonato il telefono.
+We'll have finished by Friday. = Avremo finito entro venerdì.
+I've known her since we were children. = La conosco da quando eravamo bambini.
+
+### Esercizi
+? She ___ here since 2020. {has lived | lives | is living} = Vive qui dal 2020.
+? I ___ him yesterday. {saw | have seen | had seen} = L'ho visto ieri.
+? When I arrived, the film ___. {had started | has started | starts} = Quando sono arrivato il film era già iniziato.
+? Look! It ___. {is snowing | snows | has snow} = Guarda! Nevica.
+? I ___ what you mean. {know | am knowing | have been knowing} = So che cosa vuoi dire.
+? By next year, I ___ the course. {will have finished | will finish already | am finishing} = Entro l'anno prossimo avrò finito il corso.
+? «Verbo di stato» {stative verb | state verb | static noun}
+? «Durata» {duration | direction | decoration}
+> Da quanto tempo aspetti? → How long have you been waiting?
+> Stasera vedo Anna. → I'm seeing Anna tonight. / I'm meeting Anna tonight.
+~ I had never seen snow before that winter. = Non avevo mai visto la neve prima di quell'inverno.
+~ They were having dinner when we arrived. = Stavano cenando quando siamo arrivati.
+@ I've been to Rome. → Che cosa vuol dire? {ci sono stato e sono tornato | sto andando a Roma | abito a Roma} = Sono stato a Roma.
+% I've just finished, so I can help you now. = Ho appena finito, quindi ora posso aiutarti.
+! I am knowing him for years. → I have known him for years. / I've known him for years. = Lo conosco da anni. // `know` è un verbo di stato.
+! Yesterday I have bought a car. → Yesterday I bought a car. / I bought a car yesterday. = Ieri ho comprato una macchina. // `yesterday` vuole il `past simple`.
+! When I will arrive, I'll call you. → When I arrive, I'll call you. = Quando arrivo ti chiamo. // Dopo `when` il presente.
+! She is working here since May. → She has been working here since May. = Lavora qui da maggio. // `since` → `present perfect continuous`.
+& live | leave
+
+### Traduci
+I was sleeping when you called. = Dormivo quando hai chiamato.
+I'll be here tomorrow. = Domani sarò qui.
+We've just arrived. = Siamo appena arrivati.
+He never tells the truth. = Non dice mai la verità.
+She had already gone. = Se n'era già andata.
+What are you doing? = Che cosa stai facendo?
+
+### Parla
+- Racconta ieri usando tre tempi diversi. → I was walking home when it started to rain. I had forgotten my umbrella.
+- Di' i tuoi piani. → This weekend I'm visiting my parents.
+
+### Scrivi
+Scrivi un paragrafo sulla tua settimana usando almeno quattro tempi diversi.
+modello: This week I have been very busy. On Monday I was working late when my sister called. She had just bought a flat. I'm going to help her move on Saturday.
+controlla: Almeno quattro tempi diversi?
+controlla: Il tempo giusto con `since`, `when` e `yesterday`?
+
+### Glossario
+chocolate = cioccolato
+testing = controllando
+tested = controllato
+safety = sicurezza
+events = eventi
+action = azione
+draw = disegnare
+static = statico
+direction = direzione
+decoration = decorazione
+
+## Giorno 359 | Condizionali e wish
+obiettivo: Usare tutti i condizionali e i desideri con `wish`.
+breve: Dopo `if` mai `will` o `would`.
+breve: `if` + passato = ipotesi nel presente.
+breve: `if` + `had` = passato che non si può cambiare.
+breve: `wish` + passato = vorrei che fosse diverso.
+extra: Scrivi tre rimpianti (piccoli!) con `I wish I had`.
+
+### Lezione
+#### I condizionali
+| Tipo | Dopo `if` | Principale |
+|---|---|---|
+| zero | presente | presente |
+| primo | presente | `will` |
+| secondo | passato | `would` |
+| terzo | `had` + participio | `would have` |
+| misto | `had` + participio | `would` |
+
+---
+#### Con wish
+| Schema | Senso |
+|---|---|
+| `wish` + passato | vorrei che fosse diverso ora |
+| `wish` + `had` + participio | rimpianto |
+| `wish` + `would` | vorrei che qualcuno facesse |
+
+---
+#### Alternative a `if`
+`unless` = a meno che · `as long as` = purché
+
+`provided that` = a condizione che · `in case` = nel caso
+
+> `If only` è un `wish` più forte: `If only I had known!`
+
+### Parole
+zero conditional = periodo ipotetico zero (i fatti) [n] | Use the zero conditional for facts. = Usa il condizionale zero per i fatti.
+third conditional = periodo ipotetico del terzo tipo [n] | The third conditional is about the past. = Il terzo condizionale riguarda il passato.
+mixed conditional = periodo ipotetico misto [n] | Try a mixed conditional. = Prova un condizionale misto.
+if only = magari, se solo [espr] | If only I had more time! = Magari avessi più tempo!
+hypothetical = ipotetico [agg] | It's a hypothetical question. = È una domanda ipotetica.
+hindsight = senno di poi; in hindsight: col senno di poi [n] | With hindsight, it was a mistake. = Col senno di poi è stato un errore.
+wishful thinking = illusione (pensare che basti volerlo) [n] | That's just wishful thinking. = È solo un'illusione.
+as though = come se [cong] | It looks as though it'll rain. = Sembra che pioverà.
+unreal = irreale [agg] | It's an unreal situation. = È una situazione irreale.
+second conditional = periodo ipotetico del secondo tipo [n] | Use the second conditional for dreams. = Usa il secondo condizionale per i sogni.
+
+### Dialogo | The lottery | La lotteria
+Kim: If you won the lottery, what would you do? = Se vincessi la lotteria, che cosa faresti?
+Rob: I'd stop working. = Smetterei di lavorare.
+Kim: Did you buy a ticket? = Hai comprato un biglietto?
+Rob: No. = No.
+Kim: So you won't win unless somebody gives you one. = Allora non vincerai, a meno che qualcuno non te ne regali uno.
+Rob: It's still my plan. = Resta il mio piano.
+Kim: That's wishful thinking. = È un'illusione.
+Rob: If only I had your optimism. = Magari avessi il tuo ottimismo.
+Kim: If you had bought one last week, you might be rich now. = Se ne avessi comprato uno la settimana scorsa, ora potresti essere ricco.
+Rob: Please don't. I can't stand hindsight. = Ti prego, no. Non sopporto il senno di poi.
+Kim: Then buy one today, in case you're lucky. = Allora compralo oggi, nel caso tu sia fortunato.
+Rob: And if I'm not, I'll blame you. = E se non lo sono, darò la colpa a te.
+
+### Domande
+? Che cosa farebbe Rob se vincesse? {smetterebbe di lavorare | comprerebbe una casa | farebbe il giro del mondo}
+? Ha comprato un biglietto? {no | sì, uno | sì, due}
+? Che cosa non sopporta Rob? {il senno di poi | la fortuna | il lavoro}
+
+### Frasi
+If you don't water plants, they die. = Se non annaffi le piante, muoiono.
+If it snows tonight, the schools will close. = Se stanotte nevica, le scuole chiuderanno.
+If I were rich, I'd travel the world. = Se fossi ricco viaggerei per il mondo.
+If you had told me, I would have helped. = Se me l'avessi detto, ti avrei aiutato.
+If I had studied medicine, I'd be a doctor now. = Se avessi studiato medicina ora sarei medico.
+I wish I could play the piano. = Vorrei saper suonare il pianoforte.
+
+### Esercizi
+? If I ___ you, I'd go. {were | am | will be} = Se fossi in te ci andrei.
+? If she ___ earlier, she would have seen him. {had arrived | arrives | would arrive} = Se fosse arrivata prima l'avrebbe visto.
+? I wish you ___ smoking. {would stop | stop | will stop} = Vorrei che smettessi di fumare.
+? Unless you hurry, you ___ the train. {will miss | would miss | had missed} = Se non ti sbrighi perdi il treno.
+? You can borrow it as ___ as you bring it back. {long | soon | far} = Puoi prenderlo in prestito a patto che lo riporti.
+? Take an umbrella ___ it rains. {in case | unless | despite} = Porta un ombrello nel caso piova.
+? «Senno di poi» {hindsight | eyesight | highlight}
+? «Ipotetico» {hypothetical | historical | hysterical}
+? «Illusione» {wishful thinking | wishful waiting | thoughtful wishing}
+> Magari avessi più tempo! → If only I had more time! / I wish I had more time!
+> Se l'avessi saputo, non sarei andato. → If I had known, I wouldn't have gone. / If I'd known, I wouldn't have gone.
+~ Provided that it's sunny, we'll have a picnic. = A condizione che ci sia il sole, faremo un picnic.
+~ What would you do if you lost your job? = Che cosa faresti se perdessi il lavoro?
+@ She acts as though she owned the place. → Che cosa vuol dire? {si comporta da padrona | è la padrona | vuole comprare il posto} = Si comporta come se fosse la padrona.
+% If only I hadn't said that. = Magari non l'avessi detto.
+! If I would have money, I would buy it. → If I had money, I would buy it. = Se avessi i soldi lo comprerei. // Niente `would` dopo `if`.
+! If it will rain, we won't go. → If it rains, we won't go. = Se piove non andiamo. // Presente dopo `if`.
+! I wish I know the answer. → I wish I knew the answer. = Vorrei sapere la risposta. // `wish` + passato.
+! If I had seen you, I had said hello. → If I had seen you, I would have said hello. = Se ti avessi visto ti avrei salutato. // `would have` nella principale.
+& wish | which
+
+### Traduci
+If you want, I can help. = Se vuoi ti aiuto.
+What would you do? = Che cosa faresti?
+I wish I were taller. = Vorrei essere più alto.
+You should have come. = Saresti dovuto venire.
+Call me if you need anything. = Chiamami se ti serve qualcosa.
+It would be better to wait. = Sarebbe meglio aspettare.
+
+### Parla
+- Di' che cosa faresti con più tempo. → If I had more time, I'd learn the guitar.
+- Di' un rimpianto con «wish». → I wish I had started English sooner.
+
+### Scrivi
+Scrivi quattro frasi, una per tipo di condizionale.
+modello: If you press this button, the light comes on. If I have time, I'll call. If I lived near the sea, I would swim every day. If I had saved more, I would have bought a car.
+controlla: Il tempo giusto dopo `if`?
+controlla: `would` o `would have` nella principale?
+
+### Glossario
+medicine = medicina
+plants = piante
+optimism = ottimismo
+lucky = fortunato
+plan = piano
+press = premere
+button = bottone
+highlight = momento migliore
+hysterical = isterico
+
+## Giorno 360 | Passivo, causativo, discorso indiretto
+obiettivo: Parlare di chi subisce l'azione e riferire le parole altrui.
+breve: Passivo: `be` + participio.
+breve: `have something done` = farsi fare qualcosa.
+breve: Nel discorso indiretto il tempo di solito arretra.
+breve: Domanda indiretta: niente inversione.
+extra: Riferisci a voce una conversazione di oggi.
+
+### Lezione
+#### Il passivo
+| Attivo | Passivo |
+|---|---|
+| `They build houses` | `Houses are built` |
+| `Someone stole it` | `It was stolen` |
+| `They are fixing it` | `It's being fixed` |
+| `They have sold it` | `It has been sold` |
+
+`He is said to be rich.` · `It is thought that …`
+
+---
+#### Il causativo
+`I had my hair cut.` = mi sono fatto tagliare i capelli.
+
+`I'm getting the car repaired.` = sto facendo riparare la macchina.
+
+---
+#### Il discorso indiretto
+| Diretto | Indiretto |
+|---|---|
+| `"I'm tired."` | `She said she was tired.` |
+| `"I'll help."` | `He said he would help.` |
+| `"Where is it?"` | `She asked where it was.` |
+| `"Don't go!"` | `He told me not to go.` |
+
+> Nella domanda indiretta l'ordine è quello di un'affermazione: `where it was`, senza `do`.
+
+### Parole
+causative = causativo [agg] | It's a causative structure. = È una struttura causativa.
+reporting verb = verbo che introduce il discorso indiretto [n] | "Explain" is a reporting verb. = «Explain» è un verbo introduttivo.
+agent = chi compie l'azione (nel passivo) [n] | The agent follows "by". = L'agente segue «by».
+allege = sostenere senza prove [v; alleged] | They allege that he lied. = Sostengono che abbia mentito.
+direct speech = discorso diretto [n] | Put it into direct speech. = Mettilo al discorso diretto.
+indirect question = domanda indiretta [n] | "Do you know where it is?" is an indirect question. = È una domanda indiretta.
+backshift = arretramento dei tempi [n] | Use a backshift after "said". = Usa l'arretramento dopo «said».
+have something done = far fare qualcosa [espr] | I had something done to my hair. = Mi sono fatto fare qualcosa ai capelli.
+flee = fuggire [v; fled, fled] | He fled the country. = È fuggito dal paese.
+
+### Dialogo | The neighbour | Il vicino
+Meg: Did you hear? Mr Hall has had his car painted. = Hai saputo? Il signor Hall si è fatto verniciare la macchina.
+Dan: Who told you? = Chi te l'ha detto?
+Meg: Rita said she'd seen it. = Rita ha detto di averla vista.
+Dan: What colour is it? = Di che colore è?
+Meg: She said it was pink. = Ha detto che era rosa.
+Dan: Was it painted by a professional? = L'ha verniciata un professionista?
+Meg: It's said that his daughter did it. = Si dice che l'abbia fatto sua figlia.
+Dan: Did he ask her to? = Gliel'ha chiesto lui?
+Meg: He told her not to. = Le aveva detto di non farlo.
+Dan: So why is it pink? = E allora perché è rosa?
+Meg: I'm told she didn't hear him. = Mi dicono che non l'abbia sentito.
+Dan: Well, it's being talked about. = Beh, se ne parla.
+
+### Domande
+? Di che colore è la macchina? {rosa | rossa | blu}
+? Chi l'ha verniciata, a quanto si dice? {la figlia | un professionista | il signor Hall}
+? Che cosa le aveva detto il padre? {di non farlo | di farlo | di comprare la vernice}
+
+### Frasi
+The new bridge will be opened next month. = Il nuovo ponte sarà aperto il mese prossimo.
+I've had my eyes tested. = Mi sono fatto controllare la vista.
+She told me she would be late. = Mi ha detto che sarebbe arrivata tardi.
+He asked me where I had grown up. = Mi ha chiesto dove fossi cresciuto.
+It is thought that prices will rise. = Si pensa che i prezzi saliranno.
+The suspect is alleged to have fled. = Si sostiene che il sospettato sia fuggito.
+
+### Esercizi
+? The road ___ repaired at the moment. {is being | is been | being} = In questo momento la strada è in riparazione.
+? I ___ my hair cut yesterday. {had | made | did} = Ieri mi sono fatto tagliare i capelli.
+? She asked me where ___. {I worked | did I work | do I work} = Mi ha chiesto dove lavorassi.
+? He told me ___ late. {not to be | to not being | don't be} = Mi ha detto di non fare tardi.
+? The thief is ___ to have left by the window. {said | told | spoken} = Si dice che il ladro sia uscito dalla finestra.
+? «Domanda indiretta» {indirect question | direct question | wrong question}
+? «Farsi riparare qualcosa» {have something repaired | repair something | make something repair}
+? «Sostenere senza prove» {allege | alert | allow}
+> «I'm hungry», she said. → She said she was hungry. / She said that she was hungry.
+> Il ponte è stato costruito nel 1900. → The bridge was built in 1900.
+~ My phone has been stolen. = Mi hanno rubato il telefono.
+~ He asked if I was ready. = Ha chiesto se fossi pronto.
+@ I had my car stolen. → Che cosa vuol dire? {mi hanno rubato la macchina | ho rubato una macchina | ho fatto rubare la macchina} = Mi hanno rubato la macchina.
+% The results will be published next week. = I risultati saranno pubblicati la settimana prossima.
+! My bike was stole. → My bike was stolen. = Mi hanno rubato la bici. // Participio.
+! She said me that it was true. → She told me that it was true. = Mi ha detto che era vero. // `tell someone`.
+! He asked me what was I doing. → He asked me what I was doing. = Mi ha chiesto che cosa stessi facendo. // Senza inversione.
+! I cut my hair at the hairdresser. → I had my hair cut at the hairdresser's. = Mi sono fatto tagliare i capelli dal parrucchiere. // `have something done`.
+& sold | sole
+
+### Traduci
+This house was built in 1950. = Questa casa è stata costruita nel 1950.
+English is spoken all over the world. = L'inglese si parla in tutto il mondo.
+He said he was busy. = Ha detto che era occupato.
+She told me to sit down. = Mi ha detto di sedermi.
+I need to have my car checked. = Devo far controllare la macchina.
+We were invited to the party. = Siamo stati invitati alla festa.
+
+### Parla
+- Riferisci che cosa ti ha detto qualcuno. → My friend told me she was moving to Milan.
+- Di' che cosa ti sei fatto fare. → I had my hair cut on Saturday.
+
+### Scrivi
+Scrivi una notizia usando il passivo e il discorso indiretto.
+modello: A new library was opened yesterday. It is said to be the largest in the region. The mayor told reporters that he was very proud and that more money would be spent on books.
+controlla: Almeno due passivi?
+controlla: Un discorso indiretto con i tempi giusti?
+
+### Glossario
+pink = rosa
+follows = segue
+fixing = riparando
+fixed = riparato
+alert = avvisare
+sole = suola, sola
+tested = controllato
+spoken = parlato
+
+## Giorno 361 | I modali
+obiettivo: Esprimere obbligo, permesso, consiglio, possibilità e deduzioni.
+breve: Dopo un modale la forma base, senza `to`.
+breve: `mustn't` è diverso da `don't have to`.
+breve: Deduzioni: `must be`, `might be`, `can't be`.
+breve: Sul passato: modale + `have` + participio.
+extra: Guarda una foto e fai tre deduzioni a voce.
+
+### Lezione
+#### Che cosa dicono
+| Idea | Forme |
+|---|---|
+| obbligo | `must`, `have to` |
+| divieto | `mustn't`, `can't` |
+| non necessità | `don't have to`, `needn't` |
+| consiglio | `should`, `ought to` |
+| permesso | `can`, `may`, `be allowed to` |
+
+---
+#### Possibilità e certezza
+| Forma | Quanto sono sicuro |
+|---|---|
+| `must be` | quasi certo |
+| `may`, `might`, `could be` | possibile |
+| `can't be` | quasi impossibile |
+
+---
+#### Sul passato
+`must have` + participio: deve essere successo.
+
+`should have` + participio: rimprovero o rimpianto.
+
+`needn't have` = l'hai fatto, ma non serviva.
+
+> `be bound to` = è praticamente certo che: `It's bound to rain.`
+
+### Parole
+modal verb = verbo modale [n] | "Can" is a modal verb. = «Can» è un verbo modale.
+deduction = deduzione [n] | Make a deduction from the clues. = Fai una deduzione dagli indizi.
+certainty = certezza [n] | We can't say it with certainty. = Non possiamo dirlo con certezza.
+speculation = supposizione, voce non confermata [n] | It's only speculation. = È solo una supposizione.
+prohibition = divieto [n] | The sign shows a prohibition. = Il cartello indica un divieto.
+necessity = necessità [n] | Water is a necessity. = L'acqua è una necessità.
+be bound to = è sicuro che, finirà per [v; was, been] | It's bound to happen. = Succederà di sicuro.
+be obliged to = essere obbligato a [v; was, been] | You're not obliged to answer. = Non sei obbligato a rispondere.
+lack of = mancanza di [espr] | There's a lack of sleep in this house. = In questa casa manca il sonno.
+be forbidden to = essere vietato [v; was, been] | Students are forbidden to smoke. = Agli studenti è vietato fumare.
+
+### Dialogo | Who's at the door? | Chi è alla porta?
+Ann: Someone's knocking. = Qualcuno sta bussando.
+Sam: It might be the neighbour. = Potrebbe essere il vicino.
+Ann: At midnight? It can't be. = A mezzanotte? Non può essere.
+Sam: Then it must be a burglar. = Allora deve essere un ladro.
+Ann: Burglars don't knock. = I ladri non bussano.
+Sam: They may be polite ones. = Potrebbero essere quelli educati.
+Ann: You should open it. = Dovresti aprire.
+Sam: I'd rather you did. = Preferirei lo facessi tu.
+Ann: We don't have to open it at all. = Non dobbiamo per forza aprire.
+Sam: Listen, he says "pizza". = Senti, dice «pizza».
+Ann: Did you order one? = L'hai ordinata tu?
+Sam: I must have, in my sleep. = Devo averlo fatto, nel sonno.
+
+### Domande
+? A che ora bussano? {a mezzanotte | alle otto | a mezzogiorno}
+? Che cosa dice Ann dei ladri? {che non bussano | che sono gentili | che sono pericolosi}
+? Chi ha ordinato la pizza? {probabilmente Sam, nel sonno | Ann | il vicino}
+
+### Frasi
+You don't have to come if you're tired. = Non è necessario che tu venga se sei stanco.
+You mustn't park here. = Non si può parcheggiare qui.
+He must have missed the bus. = Deve aver perso l'autobus.
+She can't have finished already. = Non può avere già finito.
+You needn't have bought anything. = Non c'era bisogno che comprassi niente.
+There's bound to be some traffic. = Di sicuro ci sarà un po' di traffico.
+
+### Esercizi
+? The lights are on, so they ___ be at home. {must | can | need} = Le luci sono accese, quindi devono essere a casa.
+? You ___ smoke in the hospital. {mustn't | don't have to | needn't} = In ospedale è vietato fumare.
+? It's Sunday, so you ___ get up early. {don't have to | mustn't | can't} = È domenica, quindi non devi alzarti presto.
+? I can't find my keys. I ___ left them on the bus. {might have | can have | must to} = Non trovo le chiavi. Forse le ho lasciate sull'autobus.
+? You haven't eaten all day. You ___ be hungry! {must | can't | needn't} = Non hai mangiato tutto il giorno. Devi avere fame!
+? «Deduzione» {deduction | reduction | production}
+? «Divieto» {prohibition | permission | promotion}
+? «Certezza» {certainty | certificate | curiosity}
+> Devo andare. → I have to go. / I must go. / I've got to go.
+> Non avresti dovuto farlo. → You shouldn't have done that. / You shouldn't have done it.
+~ Might I ask you a question? = Posso farle una domanda?
+~ She is obliged to sign the form. = È obbligata a firmare il modulo.
+@ You can't be serious! → Che cosa vuol dire? {stai scherzando! | non sei serio | non puoi stare fermo} = Non puoi dire sul serio!
+% You should have seen his face. = Avresti dovuto vedere la sua faccia.
+! I must to leave. → I must leave. = Devo andare. // Dopo `must` la forma base.
+! She can to swim. → She can swim. = Sa nuotare. // Dopo `can` la forma base.
+! He must had forgotten. → He must have forgotten. = Deve essersi dimenticato. // `must have` + participio.
+! You don't must worry. → You mustn't worry. / You don't need to worry. = Non devi preoccuparti. // La negazione di `must` è `mustn't`.
+& must | most
+
+### Traduci
+Can I open the window? = Posso aprire la finestra?
+You should see a doctor. = Dovresti andare dal medico.
+He might be right. = Potrebbe avere ragione.
+It must be very expensive. = Deve essere molto caro.
+I couldn't sleep. = Non riuscivo a dormire.
+May I sit here? = Posso sedermi qui?
+
+### Parla
+- Fai tre deduzioni su una foto. → He must be a chef. She can't be his mother. They might be on holiday.
+- Dai un consiglio. → You should take a break.
+
+### Scrivi
+Scrivi le regole di casa tua usando i modali.
+modello: In our house you must take your shoes off. You mustn't smoke inside. You don't have to cook, but you should help with the washing-up.
+controlla: Un obbligo, un divieto e una non necessità?
+controlla: La forma base dopo il modale?
+
+### Glossario
+burglar = ladro
+midnight = mezzanotte
+reduction = riduzione
+production = produzione
+curiosity = curiosità
+washing-up = piatti da lavare
+traffic = traffico
+serious = serio
+
+## Giorno 362 | Phrasal verbs e collocazioni
+obiettivo: Usare i verbi con particella e gli abbinamenti naturali.
+breve: Separabile: il pronome va in mezzo (`turn it off`).
+breve: `make` o `do`? Impara gli abbinamenti.
+breve: `heavy rain`, non `strong rain`.
+breve: Un esempio tuo per ogni verbo.
+extra: Scegli tre phrasal verb e usali in tre messaggi veri.
+
+### Lezione
+#### I tipi
+| Tipo | Esempio |
+|---|---|
+| separabile | `turn it off` · `turn off the light` |
+| non separabile | `look after the baby` |
+| a tre parti | `put up with` |
+
+---
+#### Make o do
+| Con `make` | Con `do` |
+|---|---|
+| `make a decision` | `do homework` |
+| `make an effort` | `do the washing-up` |
+| `make a mistake` | `do research` |
+| `make a noise` | `do exercise` |
+
+---
+#### Altri abbinamenti
+`heavy rain`, `strong coffee`, `take part`, `pay attention`, `catch a cold`, `do someone a favour`.
+
+> Il significato cambia con la particella: `give up` = mollare, `give in` = cedere.
+
+### Parole
+phrasal verb = verbo con particella [n] | "Give up" is a phrasal verb. = «Give up» è un verbo con particella.
+collocation = abbinamento tipico di parole [n] | "Heavy rain" is a collocation. = «Heavy rain» è un abbinamento tipico.
+particle = particella (di un phrasal verb) [n] | The particle changes the meaning. = La particella cambia il significato.
+separable = separabile [agg] | "Turn off" is separable. = «Turn off» è separabile.
+fall behind = restare indietro [v; fell, fallen] | Don't fall behind with your work. = Non restare indietro col lavoro.
+catch up on = recuperare, aggiornarsi su [v; caught, caught] | I need to catch up on sleep. = Devo recuperare il sonno.
+draw up = stendere (un documento, un elenco) [v; drew, drawn] | Let's draw up a list. = Stendiamo un elenco.
+go about = procedere, affrontare (un compito) [v; went, gone] | How do I go about it? = Come devo procedere?
+hand over = consegnare, passare [v; handed] | Please hand over your keys. = Consegni le chiavi, per favore.
+set aside = mettere da parte [v; set, set] | Set aside an hour. = Metti da parte un'ora.
+mix up = confondere, scambiare [v; mixed] | I always mix them up. = Li confondo sempre.
+cut back on = ridurre [v; cut, cut] | I'm cutting back on sugar. = Sto riducendo lo zucchero.
+
+### Dialogo | The list | La lista
+Jo: I need to draw up a list for the weekend. = Devo stendere una lista per il fine settimana.
+Leo: What's on it? = Che cosa c'è?
+Jo: Catch up on emails, cut back on coffee, set aside an hour for the garden. = Rispondere alle email, ridurre il caffè, un'ora per il giardino.
+Leo: How do you go about cutting back on coffee? = Come si fa a ridurre il caffè?
+Jo: I have one cup fewer. = Bevo una tazza in meno.
+Leo: Out of how many? = Su quante?
+Jo: Twelve. = Dodici.
+Leo: You've mixed up coffee and water. = Hai confuso il caffè con l'acqua.
+Jo: Will you take part in the gardening? = Ci dai una mano col giardino?
+Leo: I'd rather hand over my part. = Preferisco cedere la mia parte.
+Jo: To whom? = A chi?
+Leo: To the person who drinks twelve coffees. = A chi beve dodici caffè.
+
+### Domande
+? Che cosa vuole ridurre Jo? {il caffè | l'acqua | il giardinaggio}
+? Quanti caffè beve? {dodici | due | uno}
+? Che cosa preferisce fare Leo? {passare la sua parte ad altri | aiutare in giardino | preparare il caffè}
+
+### Frasi
+She handed over the keys to the new tenant. = Ha consegnato le chiavi al nuovo inquilino.
+Let's set aside some time for it. = Mettiamo da parte un po' di tempo per questo.
+We're trying to cut back on plastic. = Stiamo cercando di ridurre la plastica.
+I always mix up their names. = Confondo sempre i loro nomi.
+How should I go about applying? = Come devo procedere per fare domanda?
+He fell behind with the rent. = È rimasto indietro con l'affitto.
+
+### Esercizi
+? Don't ___ behind with your studies. {fall | fail | feel} = Non restare indietro con lo studio.
+? I need to ___ up on the news. {catch | cut | keep} = Devo aggiornarmi sulle notizie.
+? He ___ a big mistake. {made | did | took} = Ha fatto un grosso errore.
+? Can you ___ me a favour? {do | make | give} = Mi puoi fare un favore?
+? The lawyer will draw ___ a contract. {up | out | in} = L'avvocato stenderà un contratto.
+? It's pouring: we have ___ rain. {heavy | strong | big} = Piove a dirotto.
+? «Abbinamento tipico di parole» {collocation | location | collection}
+? «Separabile» {separable | separate | several}
+> Spegni la luce (con `turn`). → Turn off the light. / Turn the light off.
+> Devo fare i compiti. → I have to do my homework. / I need to do my homework.
+~ I can't put up with the noise any longer. = Non sopporto più il rumore.
+~ Could you hand this form over to the manager? = Potrebbe consegnare questo modulo al direttore?
+@ They ran out of milk. → Che cosa vuol dire? {hanno finito il latte | sono corsi a comprare il latte | hanno rovesciato il latte} = Hanno finito il latte.
+% We need to make a decision by Friday. = Dobbiamo prendere una decisione entro venerdì.
+! I did a mistake. → I made a mistake. = Ho fatto un errore. // Si dice `make a mistake`.
+! Can you make me a favour? → Can you do me a favour? = Mi fai un favore? // Si dice `do a favour`.
+! Turn off it. → Turn it off. = Spegnilo. // Il pronome va in mezzo.
+! I'm looking for my keys since an hour. → I've been looking for my keys for an hour. = Cerco le chiavi da un'ora. // `present perfect continuous`.
+& set | sat
+
+### Traduci
+I woke up early. = Mi sono svegliato presto.
+Please fill in this form. = Per favore compili questo modulo.
+Can you look after my dog? = Puoi badare al mio cane?
+They called off the match. = Hanno annullato la partita.
+I'm looking forward to it. = Non vedo l'ora.
+We get on very well. = Andiamo molto d'accordo.
+
+### Parla
+- Di' che cosa vuoi ridurre. → I want to cut back on sugar.
+- Racconta una decisione. → Last year I made a big decision.
+
+### Scrivi
+Scrivi la tua lista di cose da fare con phrasal verb e abbinamenti.
+modello: This week I need to catch up on my emails and make an important phone call. I'd like to set aside some time to do some exercise and to cut back on coffee.
+controlla: Tre phrasal verb e due abbinamenti?
+controlla: La particella al posto giusto?
+
+### Glossario
+rent = affitto
+news = notizie
+favour = favore
+contract = contratto
+manager = direttore
+milk = latte
+location = posizione
+collection = raccolta
+several = diversi
+
+## Giorno 363 | Gli errori tipici degli italiani
+obiettivo: Riconoscere e correggere gli errori più frequenti.
+breve: Il soggetto è obbligatorio.
+breve: `be` per l'età, la fame, il freddo.
+breve: `people` è plurale.
+breve: Attenzione ai falsi amici.
+extra: Rileggi i tuoi messaggi in inglese e cerca un errore ricorrente.
+
+### Lezione
+#### Errori di grammatica
+| Sbagliato | Giusto |
+|---|---|
+| `I have 20 years` | `I'm 20` |
+| `Is raining` | `It's raining` |
+| `I'm agree` | `I agree` |
+| `The people is` | `People are` |
+
+---
+#### Falsi amici
+| Inglese | Vuol dire |
+|---|---|
+| `actually` | in realtà |
+| `eventually` | alla fine |
+| `library` | biblioteca |
+| `sensible` | assennato |
+| `parents` | genitori |
+
+---
+#### Ordine delle parole
+`I like pizza very much`, non `I like very much pizza`.
+
+`Do you like it?`: nelle domande serve `do`.
+
+> Traducendo parola per parola si perde quasi sempre qualcosa: pensa per frasi intere.
+
+### Parole
+false friend = falso amico [n] | "Actually" is a false friend. = «Actually» è un falso amico.
+interference = interferenza [n] | Italian interference causes mistakes. = L'interferenza dell'italiano causa errori.
+literally = alla lettera, letteralmente [avv] | Don't translate literally. = Non tradurre alla lettera.
+translate = tradurre [v; translated] | Can you translate this? = Puoi tradurre questo?
+double negative = doppia negazione [n] | Avoid the double negative. = Evita la doppia negazione.
+overuse = usare troppo [v; overused] | Don't overuse "very". = Non abusare di «very».
+uncountable = non numerabile [agg] | "Advice" is uncountable. = «Advice» non è numerabile.
+countable = numerabile [agg] | "Chair" is countable. = «Chair» è numerabile.
+librarian = bibliotecario [n] | Ask the librarian. = Chiedi al bibliotecario.
+
+### Dialogo | False friends | Falsi amici
+Sara: I'm very sensitive with money. = Sono molto sensibile con i soldi.
+Raj: Do you mean sensible? = Vuoi dire assennata?
+Sara: Yes. Actually, I'm a sensible person. = Sì. In realtà sono una persona assennata.
+Raj: "Actually" is right this time. = «Actually» stavolta è giusto.
+Sara: Eventually I will buy a car. = Prima o poi comprerò una macchina.
+Raj: Good. "Eventually" means "in the end". = Bene. «Eventually» vuol dire «alla fine».
+Sara: Not "maybe"? = Non «forse»?
+Raj: No. = No.
+Sara: Then I'm going to the library to buy a book. = Allora vado in libreria a comprare un libro.
+Raj: A library lends books. A bookshop sells them. = La biblioteca li presta. La libreria li vende.
+Sara: So the librarian won't sell me one? = Quindi il bibliotecario non me ne vende uno?
+Raj: He'd be very surprised. = Ne sarebbe molto sorpreso.
+
+### Domande
+? Che cosa voleva dire Sara con «sensitive»? {assennata | sensibile | ricca}
+? Che cosa vuol dire «eventually»? {alla fine | forse | in realtà}
+? Dove si comprano i libri? {in libreria | in biblioteca | al museo}
+
+### Frasi
+I'm actually quite shy. = In realtà sono piuttosto timido.
+He eventually found a job. = Alla fine ha trovato lavoro.
+People are very friendly here. = Qui la gente è molto cordiale.
+Don't translate word for word. = Non tradurre parola per parola.
+I need some advice, please. = Mi serve un consiglio, per favore.
+The news hasn't reached us yet. = La notizia non ci è ancora arrivata.
+
+### Esercizi
+? ___ is raining. {It | There | He} = Piove.
+? I ___ thirty. {am | have | make} = Ho trent'anni.
+? People ___ very kind here. {are | is | has} = La gente qui è molto gentile.
+? She is a very ___ girl: she cries easily. {sensitive | sensible | senseless} = È una ragazza molto sensibile.
+? I borrowed a book from the ___. {library | bookshop | librarian} = Ho preso un libro in prestito in biblioteca.
+? «Falso amico» {false friend | fake news | old friend}
+? «Interferenza» {interference | insurance | influence}
+? «Alla lettera» {literally | lately | lightly}
+? «Tradurre» {translate | transfer | transport}
+> Ho venticinque anni. → I'm twenty-five. / I am twenty-five. / I'm twenty-five years old.
+> Dipende da te. → It depends on you. / It's up to you.
+~ Both my parents are teachers. = I miei genitori sono entrambi insegnanti.
+~ I've been to Spain twice. = Sono stato in Spagna due volte.
+@ Actually, I'm from Naples. → Che cosa vuol dire «actually»? {in realtà | attualmente | alla fine} = In realtà sono di Napoli.
+% She told me an interesting piece of news. = Mi ha detto una notizia interessante.
+! I have 20 years. → I'm 20. / I am 20 years old. = Ho 20 anni. // In inglese si usa `be`.
+! Is a nice day. → It's a nice day. / It is a nice day. = È una bella giornata. // Il soggetto è obbligatorio.
+! He don't like it. → He doesn't like it. = Non gli piace. // Terza persona.
+! I like very much pizza. → I like pizza very much. = Mi piace molto la pizza. // L'avverbio dopo l'oggetto.
+& ship | sheep
+
+### Traduci
+It's very cold. = Fa molto freddo.
+I agree with you. = Sono d'accordo con te.
+The news is good. = La notizia è buona.
+There are many people. = C'è molta gente.
+She works as a teacher. = Fa l'insegnante.
+I don't understand anything. = Non capisco niente.
+
+### Parla
+- Di' tre errori che facevi. → I used to say "I have twenty years". Now I say "I'm twenty".
+- Spiega un falso amico. → "Library" means a place where you borrow books.
+
+### Scrivi
+Scrivi cinque errori tuoi e correggili.
+modello: I used to say "I am agree", but I should say "I agree". I used to forget the third person "s". I sometimes say "the life is beautiful" instead of "life is beautiful".
+controlla: Cinque errori e cinque correzioni?
+controlla: Una regola per ogni errore?
+
+### Glossario
+causes = causa
+sell = vendere
+senseless = insensato
+surprised = sorpreso
+fake news = notizie false
+insurance = assicurazione
+influence = influenza
+lately = ultimamente
+lightly = leggermente
+transfer = trasferire
+quite = piuttosto
+third person = terza persona
+
+## Giorno 364 | Ripasso · One year later
+obiettivo: Ripercorrere l'anno e fare l'ultimo test del modulo 13.
+
+### Lettura | One year later | Un anno dopo
+A year ago, Pietro could not have imagined standing in a London bookshop, asking for a novel in English. = Un anno fa Pietro non avrebbe potuto immaginarsi in una libreria di Londra a chiedere un romanzo in inglese.
+If he had given up in the autumn, he would never have got on that plane. = Se avesse mollato in autunno, non sarebbe mai salito su quell'aereo.
+He had been studying every evening after work, sometimes for ten minutes and sometimes for two hours. = Aveva studiato ogni sera dopo il lavoro, a volte dieci minuti e a volte due ore.
+When the bookseller asked what he liked, he said he had been reading crime stories lately. = Quando il libraio gli ha chiesto che cosa gli piacesse, ha detto che ultimamente leggeva gialli.
+The man was so enthusiastic that Pietro left with five books and a bag. = L'uomo era così entusiasta che Pietro è uscito con cinque libri e un sacchetto.
+That evening his sister rang and asked whether he had understood everything. = Quella sera sua sorella ha chiamato e ha chiesto se avesse capito tutto.
+"Not everything," he admitted, "but I understood enough to be talked into five books." = «Non tutto», ha ammesso, «ma abbastanza da farmene convincere a comprare cinque.»
+She said that she was proud of him and that he must have worked very hard. = Lei ha detto di essere orgogliosa di lui e che doveva aver lavorato sodo.
+He might have answered in Italian, but he did not; it did not occur to him. = Avrebbe potuto rispondere in italiano, ma non l'ha fatto: non gli è venuto in mente.
+Tomorrow he will be flying home, and next year he intends to read all five. = Domani volerà a casa, e l'anno prossimo intende leggerli tutti e cinque.
+
+### Domande
+? Dove si trova Pietro? {in una libreria di Londra | in una biblioteca di Roma | a casa}
+? Che cosa sarebbe successo se avesse mollato? {non sarebbe mai salito sull'aereo | avrebbe imparato prima | avrebbe comprato più libri}
+? Che cosa gli ha chiesto la sorella? {se avesse capito tutto | quando tornava | che cosa aveva comprato}
+? Che cosa intende fare l'anno prossimo? {leggere i cinque libri | studiare un'altra lingua | tornare a Londra}
+
+### Scrivi
+Scrivi il tuo «un anno dopo»: che cosa sai fare ora, che cosa è cambiato, che cosa farai.
+modello: A year ago I could not say much in English. Since then I have learned to talk about my work and my dreams. If I had not started, I would never have read this book. Next year I will be practising with a friend.
+controlla: Almeno tre tempi e un condizionale?
+controlla: Un obiettivo per l'anno prossimo?
+
+### Parla
+- Racconta il tuo anno in un minuto. → At the beginning I was shy. Little by little I started to speak. Now I can even tell jokes.
+- Di' il tuo prossimo obiettivo. → Next year I'd like to work in English.
+
+### Glossario
+bookseller = libraio
+autumn = autunno
+enthusiastic = entusiasta
+talked into = convinto a
+occur = venire in mente
+little by little = a poco a poco
+crime stories = gialli
+
+## Giorno 365 | Esame finale B2
+obiettivo: Mettere alla prova tutto quello che hai imparato in un anno.
+
+### Lettura | Congratulations | Congratulazioni
+Dear student, you have reached the last day of the course. = Caro studente, sei arrivato all'ultimo giorno del corso.
+A year ago you may have known only a handful of English words. = Un anno fa forse conoscevi solo una manciata di parole inglesi.
+Since then you have learnt thousands of them, along with the grammar that holds them together. = Da allora ne hai imparate migliaia, insieme alla grammatica che le tiene unite.
+Today you are going to take the final exam. = Oggi affronterai l'esame finale.
+It is made up of questions from the whole course, so do not be surprised if some of them look familiar. = È composto da domande di tutto il corso, quindi non stupirti se qualcuna ti sembrerà familiare.
+If you get one wrong, it simply means there is something worth revising. = Se ne sbagli una, vuol dire solo che c'è qualcosa che vale la pena ripassare.
+The exam is not the end of your English; it is the point from which you can start using it. = L'esame non è la fine del tuo inglese: è il punto da cui puoi cominciare a usarlo.
+Read a book, watch a film, talk to a stranger, and keep a little notebook of the words you like. = Leggi un libro, guarda un film, parla con uno sconosciuto e tieni un quadernino delle parole che ti piacciono.
+Whatever happens today, be proud of how far you have come. = Qualunque cosa succeda oggi, sii orgoglioso di quanta strada hai fatto.
+Good luck, and thank you for studying with us. = In bocca al lupo, e grazie per aver studiato con noi.
+
+### Domande
+? Che cosa dice la lettera dell'esame? {che le domande vengono da tutto il corso | che è solo sulla grammatica | che è facile}
+? Che cosa vuol dire sbagliare una domanda? {che c'è qualcosa da ripassare | che bisogna ricominciare | che il corso è finito}
+? Che cosa è l'esame? {il punto da cui cominciare a usare l'inglese | la fine dell'inglese | una gara}
+? Quale consiglio viene dato? {tenere un quadernino di parole | studiare tutta la notte | non leggere più}
+
+### Scrivi
+Scrivi una lettera di consigli a chi comincia il corso domani.
+modello: Dear new student, do not be afraid of mistakes. Study a little every day and revise what you have learnt. When I started I could hardly say hello, and now I can read a short story. You will get there too. Yours, a former beginner.
+controlla: Tre consigli concreti?
+controlla: Un racconto del tuo percorso con almeno due tempi?
+
+### Glossario
+holds = tiene
+familiar = familiare
+simply = semplicemente
+stranger = sconosciuto
+thousands = migliaia
+beginner = principiante
+hardly = a malapena

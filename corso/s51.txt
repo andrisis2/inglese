@@ -1,0 +1,803 @@
+# Settimana 51 | Allenamento da esame
+
+## Giorno 351 | Reading: capire un testo lungo
+obiettivo: Leggere in fretta e con metodo un testo lungo.
+breve: `skim` = scorrere per l'idea generale.
+breve: `scan` = cercare un dato preciso.
+breve: Leggi prima le domande.
+breve: La risposta di solito è detta con altre parole.
+extra: Prendi un articolo e riassumi ogni paragrafo in una riga.
+
+### Lezione
+#### Tre letture
+| Lettura | A che cosa serve |
+|---|---|
+| `skim` | l'idea generale |
+| `scan` | un dato preciso |
+| lettura attenta | le sfumature |
+
+---
+#### Strategia
+1. Titolo e prima riga di ogni paragrafo.
+2. Le domande, sottolineando le parole chiave.
+3. Il passo giusto, letto con attenzione.
+4. Controlla che l'opzione dica proprio quello.
+
+---
+#### Trappole
+Le risposte sbagliate usano spesso le parole del testo, ma cambiano il senso.
+
+> Una parola sconosciuta non è un disastro: indovina dal contesto e vai avanti.
+
+### Parole
+skim = scorrere (un testo) [v; skimmed] | Skim the text first. = Prima scorri il testo.
+scan = cercare un dato in un testo [v; scanned] | Scan the page for the date. = Cerca la data nella pagina.
+infer = dedurre [v; inferred] | We can infer that she's angry. = Possiamo dedurre che è arrabbiata.
+imply = sottintendere [v; implied] | What does the writer imply? = Che cosa sottintende l'autore?
+context = contesto [n] | Guess the word from the context. = Indovina la parola dal contesto.
+underline = sottolineare [v; underlined] | Underline the key words. = Sottolinea le parole chiave.
+distractor = opzione trabocchetto [n] | That answer is a distractor. = Quella risposta è un trabocchetto.
+narrow down = restringere (le scelte) [v; narrowed] | Narrow it down to two. = Restringi la scelta a due.
+attitude = atteggiamento [n] | What's the writer's attitude? = Qual è l'atteggiamento dell'autore?
+
+### Dialogo | Before the exam | Prima dell'esame
+Leo: There are forty questions and one hour. = Ci sono quaranta domande e un'ora.
+Sara: Skim the text first. = Prima scorri il testo.
+Leo: Then? = Poi?
+Sara: Read the questions and underline key words. = Leggi le domande e sottolinea le parole chiave.
+Leo: And if I don't know a word? = E se non conosco una parola?
+Sara: Guess from the context. = Indovina dal contesto.
+Leo: What if two answers look right? = E se due risposte sembrano giuste?
+Sara: One's a distractor. Narrow it down. = Una è un trabocchetto. Restringi.
+Leo: What if all four look wrong? = E se tutte e quattro sembrano sbagliate?
+Sara: Then you've read the wrong paragraph. = Allora hai letto il paragrafo sbagliato.
+Leo: That happened yesterday. = È successo ieri.
+Sara: Don't let it happen tomorrow. = Che non succeda domani.
+
+### Domande
+? Che cosa consiglia Sara per prima cosa? {scorrere il testo | rispondere subito | leggere ogni parola due volte}
+? Che cosa fare con una parola sconosciuta? {indovinarla dal contesto | cercarla sul telefono | saltare il testo}
+? Se tutte le risposte sembrano sbagliate, secondo Sara… {hai letto il paragrafo sbagliato | la domanda è sbagliata | devi andartene}
+
+### Frasi
+The writer implies that the plan will fail. = L'autore lascia intendere che il piano fallirà.
+We can infer this from the last paragraph. = Lo possiamo dedurre dall'ultimo paragrafo.
+According to the text, she left in the spring. = Secondo il testo, è partita in primavera.
+The writer's attitude is sceptical. = L'atteggiamento dell'autore è scettico.
+The question says the same thing in other words. = La domanda dice la stessa cosa con altre parole.
+Don't spend too long on one question. = Non perdere troppo tempo su una domanda.
+
+### Esercizi
+? First, ___ the text to get the general idea. {skim | skip | scream} = Prima scorri il testo per avere l'idea generale.
+? ___ the article for names and dates. {Scan | Scream | Search of} = Cerca nell'articolo nomi e date.
+? The author ___ that the city is changing. {implies | employs | applies} = L'autore lascia intendere che la città sta cambiando.
+? Try to ___ the meaning from the context. {guess | guest | guard} = Prova a indovinare il significato dal contesto.
+? Narrow the choices ___ to two. {down | off | out} = Riduci le scelte a due.
+? «Sottolineare» {underline | undertake | underpay}
+? «Dedurre» {infer | insist | invade}
+? «Contesto» {context | contest | content}
+? «Atteggiamento» {attitude | altitude | aptitude}
+> Che cosa sottintende l'autore? → What does the writer imply? / What is the writer implying?
+> Secondo il testo ha ragione. → According to the text, they are right. / According to the text, he's right. / According to the text, she's right.
+~ Read the questions before you read the text. = Leggi le domande prima di leggere il testo.
+~ The answer is usually in the same order as the text. = La risposta di solito segue l'ordine del testo.
+@ Read between the lines. → Che cosa vuol dire? {cogliere il senso non detto | saltare le righe | leggere molto veloce} = Leggi tra le righe.
+% You don't need to understand every word. = Non serve capire ogni parola.
+! I didn't understood the question. → I didn't understand the question. = Non ho capito la domanda. // Dopo `didn't` la forma base.
+! I was reading during two hours. → I was reading for two hours. = Ho letto per due ore. // La durata vuole `for`.
+! According to the writer's opinion, he's right. → In the writer's opinion, he's right. / According to the writer, he's right. = Secondo l'autore ha ragione. // `according to` + persona.
+! I need to read it other time. → I need to read it again. / I need to read it one more time. = Devo rileggerlo. // `again`.
+& scan | scam
+
+### Traduci
+I read the article quickly. = Ho letto l'articolo in fretta.
+I didn't understand that word. = Non ho capito quella parola.
+The answer is in the second paragraph. = La risposta è nel secondo paragrafo.
+Take your time. = Prenditi il tuo tempo.
+Let me read it again. = Fammelo rileggere.
+I've finished the first part. = Ho finito la prima parte.
+
+### Parla
+- Spiega come leggi un testo lungo. → First I skim it, then I read the questions and scan for the answers.
+- Di' come indovini una parola. → I look at the context and at the words around it.
+
+### Scrivi
+Scrivi il tuo metodo per un esame di lettura.
+modello: First, I skim the text to get the idea. Then I read the questions and underline the key words. If I don't know a word, I guess it from the context. Finally, I check that the answer says exactly what the text says.
+controlla: I passi in ordine?
+controlla: Almeno tre parole di oggi?
+
+### Glossario
+sceptical = scettico
+general = generale
+idea = idea
+happen = succedere
+spend = passare, spendere
+order = ordine
+skip = saltare
+skin = pelle
+scare = spaventare
+scarf = sciarpa
+employs = dà lavoro a
+applies = si applica
+guest = ospite
+gas = gas
+undertake = intraprendere
+underpay = sottopagare
+insist = insistere
+invade = invadere
+contest = gara
+altitude = altitudine
+aptitude = attitudine
+lines = righe
+scam = raggiro
+
+## Giorno 352 | Use of English: open cloze
+obiettivo: Trovare la parola grammaticale che manca.
+breve: Di solito manca una parola di grammatica.
+breve: Articoli, preposizioni, pronomi, ausiliari, congiunzioni.
+breve: Guarda la parola prima e quella dopo.
+breve: Una sola parola per spazio.
+extra: Cancella una parola su otto da un testo e riempi gli spazi domani.
+
+### Lezione
+#### Che cosa manca di solito
+| Categoria | Esempi |
+|---|---|
+| articoli e determinanti | `the`, `a`, `much`, `few` |
+| preposizioni | `in`, `of`, `for`, `at` |
+| pronomi | `it`, `which`, `whose` |
+| ausiliari e modali | `have`, `been`, `would` |
+| congiunzioni | `although`, `unless`, `whereas` |
+
+---
+#### Metodo
+1. Leggi tutta la frase.
+2. Capisci il ruolo della parola che manca.
+3. Scegli la parola e rileggi.
+
+---
+#### Indizi
+`look forward ___` → `to` · `not only … but ___` → `also`
+
+> Se la frase funziona anche senza la tua parola, non è quella giusta: lo spazio va riempito.
+
+### Parole
+preposition = preposizione [n] | "At" is a preposition. = «At» è una preposizione.
+pronoun = pronome [n] | A pronoun replaces a noun. = Il pronome sostituisce un nome.
+auxiliary = verbo ausiliare [n] | "Have" is often an auxiliary. = «Have» è spesso un ausiliare.
+conjunction = congiunzione [n] | "Although" is a conjunction. = «Although» è una congiunzione.
+linking word = parola di collegamento [n] | Use a linking word. = Usa un connettivo.
+determiner = determinante (come «the», «some») [n] | "Some" is a determiner. = «Some» è un determinante.
+fixed expression = espressione fissa [n] | "By heart" is a fixed expression. = «By heart» è un'espressione fissa.
+by heart = a memoria [avv] | I learnt it by heart. = L'ho imparato a memoria.
+word order = ordine delle parole [n] | Watch the word order. = Attento all'ordine delle parole.
+
+### Dialogo | The gap | Lo spazio
+Olga: Listen. "She's been waiting ___ an hour." = Ascolta. «Aspetta ___ un'ora.»
+Rob: For. = «Da».
+Olga: Easy. "He's good ___ maths." = Facile. «È bravo ___ matematica.»
+Rob: At. = «In».
+Olga: "I'd rather you ___ here." = «Preferirei che tu ___ qui.»
+Rob: Didn't smoke? = «Non fumassi»?
+Olga: There's one gap, not two words. = Lo spazio è uno, non due parole.
+Rob: Sat. = «Ti sedessi».
+Olga: Good. "___ it rains, we'll stay in." = Bene. «___ piove, restiamo in casa.»
+Rob: If. Or unless. = «Se». O «a meno che».
+Olga: Unless means the opposite. = «Unless» vuol dire il contrario.
+Rob: Unless I'm wrong. = A meno che non mi sbagli.
+
+### Domande
+? Che parola manca in «waiting ___ an hour»? {for | since | during}
+? Quante parole vanno in uno spazio? {una sola | due | quante si vuole}
+? Che cosa vuol dire «unless» secondo Olga? {il contrario di «if» | la stessa cosa di «if» | «perché»}
+
+### Frasi
+The longer you wait, the harder it gets. = Più aspetti, più diventa difficile.
+Not only is it cheap, but it's also useful. = Non solo costa poco, ma è anche utile.
+It's such a good idea that everyone agrees. = È un'idea così buona che tutti sono d'accordo.
+I'm not used to getting up so early. = Non sono abituato ad alzarmi così presto.
+There's no point in arguing about it. = Non ha senso litigare.
+The house, whose roof was damaged, is empty. = La casa, il cui tetto era danneggiato, è vuota.
+
+### Esercizi
+? I've known him ___ 2015. {since | for | from} = Lo conosco dal 2015.
+? She's afraid ___ flying. {of | from | for} = Ha paura di volare.
+? We'll go unless it ___. {rains | will rain | is rain} = Andremo a meno che non piova.
+? He speaks English as ___ as I do. {well | good | fine} = Parla inglese bene quanto me.
+? It was ___ a nice day that we walked. {such | so | very} = Era una giornata così bella che abbiamo camminato.
+? There's no point ___ worrying. {in | to | for} = Non ha senso preoccuparsi.
+? «Pronome» {pronoun | pronounce | proverb}
+? «Ausiliare» {auxiliary | authority | ambition}
+? «Congiunzione» {conjunction | conclusion | connection}
+> Non vedo l'ora di vederti. → I look forward to seeing you. / I'm looking forward to seeing you.
+> Se avessi saputo, sarei venuto. → If I had known, I would have come. / If I'd known, I'd have come.
+~ Both of my sisters live abroad. = Tutte e due le mie sorelle vivono all'estero.
+~ Neither of us had ever been there before. = Nessuno dei due ci era mai stato prima.
+@ By the time we arrived, they had gone. → Che cosa è successo prima? {loro se ne sono andati | noi siamo arrivati | niente} = Quando siamo arrivati se n'erano già andati.
+% The more you practise, the easier it gets. = Più ti eserciti, più diventa facile.
+! I've been here since two weeks. → I've been here for two weeks. = Sono qui da due settimane. // `for` + durata.
+! She's married with a doctor. → She's married to a doctor. = È sposata con un medico. // `married to`.
+! It depends from the price. → It depends on the price. = Dipende dal prezzo. // `depend on`.
+! He is good in playing chess. → He is good at playing chess. = È bravo a scacchi. // `good at`.
+& fill | feel
+
+### Traduci
+I'm interested in history. = Mi interessa la storia.
+He's waiting for the bus. = Aspetta l'autobus.
+It's made of wood. = È fatto di legno.
+I arrived at the station. = Sono arrivato alla stazione.
+She's good at drawing. = È brava a disegnare.
+We talked about you. = Abbiamo parlato di te.
+
+### Parla
+- Di' una frase con «not only … but also». → Not only is it cheap, but it's also good.
+- Di' una frase con «the more …, the more …». → The more I study, the more I like it.
+
+### Scrivi
+Scrivi quattro frasi usando quattro preposizioni diverse.
+modello: I'm interested in science. My sister is good at chess. We depend on the buses, and I'm looking forward to the holidays.
+controlla: Una preposizione giusta in ogni frase?
+controlla: Verbo, aggettivo e preposizione insieme?
+
+### Glossario
+heart = cuore
+fill in = riempire, compilare
+chess = scacchi
+practise = esercitarsi
+pronounce = pronunciare
+authority = autorità
+ambition = ambizione
+connection = collegamento
+roof = tetto
+wood = legno
+replaces = sostituisce
+
+## Giorno 353 | Use of English: word formation
+obiettivo: Trasformare una parola in un nome, un aggettivo o un avverbio.
+breve: `-tion`, `-ness`, `-ment`, `-ity` formano nomi.
+breve: `-ful`, `-less`, `-able`, `-ive` formano aggettivi.
+breve: `-ly` forma avverbi.
+breve: `un-`, `in-`, `im-`, `dis-` negano.
+extra: Scegli una radice e scrivi la sua famiglia di parole.
+
+### Lezione
+#### I suffissi
+| Forma | Esempio |
+|---|---|
+| nome | `improve` → `improvement` |
+| aggettivo | `care` → `careful` |
+| avverbio | `quick` → `quickly` |
+| verbo | `short` → `shorten` |
+
+---
+#### I prefissi negativi
+`happy` → `unhappy` · `possible` → `impossible`
+
+`correct` → `incorrect` · `agree` → `disagree`
+
+---
+#### Attenzione all'ortografia
+`happy` → `happiness` (la `y` diventa `i`)
+
+`decide` → `decision` · `strong` → `strength`
+
+> Prima chiediti che parte del discorso serve: nome, aggettivo, avverbio o verbo.
+
+### Parole
+root = radice [n] | Find the root of the word. = Trova la radice della parola.
+simplify = semplificare [v; simplified] | Can you simplify it? = Lo puoi semplificare?
+identify = riconoscere, individuare [v; identified] | Identify the part of speech. = Riconosci la parte del discorso.
+generosity = generosità [n] | Thank you for your generosity. = Grazie per la sua generosità.
+harmless = innocuo [agg] | The spider is harmless. = Il ragno è innocuo.
+meaningful = significativo [agg] | It was a meaningful talk. = È stato un discorso significativo.
+awareness = consapevolezza [n] | Raise awareness. = Aumentare la consapevolezza.
+reliability = affidabilità [n] | Reliability matters in a car. = In un'auto conta l'affidabilità.
+unpredictable = imprevedibile [agg] | The weather is unpredictable. = Il tempo è imprevedibile.
+helpless = impotente, indifeso [agg] | I felt helpless. = Mi sentivo impotente.
+
+### Dialogo | The word family | La famiglia di parole
+Ben: Give me the noun from "happy". = Dammi il nome da «happy».
+Clare: Happiness. = «Happiness».
+Ben: And from "decide"? = E da «decide»?
+Clare: Decision. = «Decision».
+Ben: From "strong"? = Da «strong»?
+Clare: Strongly? = «Strongly»?
+Ben: That's an adverb. I said noun: strength. = Quello è un avverbio. Ho detto nome: «strength».
+Clare: English is unhelpful. = L'inglese non aiuta.
+Ben: Unhelpful is very good. You added "un-". = «Unhelpful» è ottimo. Hai aggiunto «un-».
+Clare: I'm feeling a bit hopeful now. = Ora mi sento un po' fiduciosa.
+Ben: Hopefully you'll stay that way. = Speriamo che tu resti così.
+Clare: Stop showing off. = Smettila di esibirti.
+
+### Domande
+? Qual è il nome che viene da «strong»? {strength | strongly | stronger}
+? Che cosa aggiunge Clare per fare «unhelpful»? {un prefisso negativo | un suffisso | niente}
+? Che cosa dice Clare alla fine? {di smettere di esibirsi | grazie | che non ha capito}
+
+### Frasi
+We need to raise awareness of the problem. = Dobbiamo aumentare la consapevolezza sul problema.
+It was an unforgettable experience. = È stata un'esperienza indimenticabile.
+His explanation was completely misleading. = La sua spiegazione era del tutto fuorviante.
+She behaved irresponsibly. = Si è comportata in modo irresponsabile.
+The situation is becoming increasingly dangerous. = La situazione sta diventando sempre più pericolosa.
+It's an incredibly meaningful project. = È un progetto incredibilmente significativo.
+
+### Esercizi
+? The team made a good ___ (decide). {decision | decisive | decided} = La squadra ha preso una buona decisione.
+? His ___ (happy) was obvious. {happiness | happy | happily} = La sua felicità era evidente.
+? Please drive ___ (careful). {carefully | careless | careful} = Per favore guida con attenzione.
+? The road was too narrow, so they ___ it. {widened | wide | weighed} = La strada era troppo stretta, così l'hanno allargata.
+? The explanation was ___ (mislead). {misleading | misled | mislead} = La spiegazione era fuorviante.
+? Sorry, I ___ (understand) you. {misunderstood | misunderstand | misunderstanding} = Scusa, ti ho frainteso.
+? «Rafforzare» {strengthen | straighten | stretch}
+? «Innocuo» {harmless | harmful | homeless}
+? «Affidabilità» {reliability | relationship | reality}
+> Il contrario di «possible». → impossible
+> Il nome di «agree». → agreement
+~ Unfortunately, the trip was cancelled. = Purtroppo il viaggio è stato annullato.
+~ Their kindness was greatly appreciated. = La loro gentilezza è stata molto apprezzata.
+@ It was a real eye-opener. → Che cosa vuol dire? {mi ha fatto capire molto | mi ha svegliato presto | mi ha fatto male agli occhi} = È stata un'esperienza rivelatrice.
+% The government has introduced new regulations. = Il governo ha introdotto nuove regole.
+! It was a very impressionant view. → It was a very impressive view. = Era una vista impressionante. // Aggettivo in `-ive`.
+! He is very responsabile. → He is very responsible. = È molto responsabile. // Finisce in `-ible`.
+! I am interesting in art. → I am interested in art. = Mi interessa l'arte. // `-ed` per chi prova, `-ing` per la cosa.
+! This movie is very bored. → This movie is very boring. = Questo film è molto noioso. // La cosa è `boring`.
+& lose | loose
+
+### Traduci
+It's a beautiful place. = È un posto bellissimo.
+She sings beautifully. = Canta benissimo.
+We need to improve. = Dobbiamo migliorare.
+That's impossible. = È impossibile.
+I was disappointed. = Ero deluso.
+It's a useful tool. = È uno strumento utile.
+
+### Parla
+- Di' tre parole della stessa famiglia. → decide, decision, decisive
+- Usa un aggettivo in «-ful» in una frase. → It was a really meaningful evening.
+
+### Scrivi
+Scrivi un paragrafo con almeno cinque parole formate con suffissi o prefissi.
+modello: Unfortunately, the decision was not helpful. However, the meeting was meaningful: people showed real awareness, and hopefully we can strengthen the team.
+controlla: Almeno cinque parole derivate?
+controlla: L'ortografia dopo il suffisso è giusta?
+
+### Glossario
+obvious = evidente
+careless = sbadato
+straighten = raddrizzare
+stretch = allungare
+harmful = dannoso
+homeless = senzatetto
+disagreement = disaccordo
+regulations = regole
+introduced = introdotto
+showing off = esibirsi
+loose = allentato
+hopeful = fiducioso
+hopefully = si spera
+increasingly = sempre di più
+irresponsibly = in modo irresponsabile
+misleading = fuorviante
+decisive = decisivo
+behaved = si è comportato
+unhelpful = poco utile
+project = progetto
+greatly = molto
+incredibly = incredibilmente
+relationship = rapporto
+reality = realtà
+adverb = avverbio
+strongly = fortemente
+
+## Giorno 354 | Use of English: key word transformations
+obiettivo: Riscrivere una frase con una parola data.
+breve: Il senso deve restare identico.
+breve: La parola data non si modifica.
+breve: Di solito servono da due a cinque parole.
+breve: Controlla il tempo verbale.
+extra: Riscrivi cinque frasi tue in due modi diversi.
+
+### Lezione
+#### Schemi frequenti
+| Frase di partenza | Riscrittura |
+|---|---|
+| `I started a year ago` | `I've been … for a year` |
+| `It's too hot to sleep` | `It's so hot that …` |
+| `People say he's rich` | `He is said to be rich` |
+| `Don't do it!` | `I'd rather you didn't` |
+
+---
+#### Comparativi
+`not as … as` ↔ `less … than`
+
+---
+#### Come procedere
+1. Sottolinea il senso della prima frase.
+2. Guarda la parola data: che cosa richiede?
+3. Scrivi e ricontrolla il senso.
+
+> Se cambi il senso, hai perso il punto anche se la grammatica è perfetta.
+
+### Parole
+clause = proposizione, frase semplice [n] | It has two clauses. = Ha due proposizioni.
+tense = tempo verbale [n] | Which tense is it? = Che tempo verbale è?
+convert = convertire, trasformare [v; converted] | Convert it into a question. = Trasformala in domanda.
+passive = passivo [agg] | Use the passive voice. = Usa la forma passiva.
+reported speech = discorso indiretto [n] | Put it into reported speech. = Mettilo nel discorso indiretto.
+grammatical = grammaticale [agg] | It's a grammatical error. = È un errore di grammatica.
+inversion = inversione [n] | Never have I seen it: that's inversion. = «Never have I seen it»: è l'inversione.
+subjunctive = congiuntivo [n] | The subjunctive is rare in English. = Il congiuntivo in inglese è raro.
+swap = scambiare, sostituire [v; swapped] | Swap the two words. = Scambia le due parole.
+exception = eccezione [n] | There's always an exception. = C'è sempre un'eccezione.
+
+### Dialogo | The same thing | La stessa cosa
+Rita: "I haven't been to Rome for years." Use SINCE. = «Non vado a Roma da anni.» Usa SINCE.
+Dan: "It's years since I went to Rome." = «Sono anni che non vado a Roma.»
+Rita: Perfect. "He started work two hours ago." Use FOR. = Perfetto. «Ha cominciato a lavorare due ore fa.» Usa FOR.
+Dan: "He has been working for two hours." = «Lavora da due ore.»
+Rita: "I'm sorry I didn't call." Use WISH. = «Mi dispiace di non aver chiamato.» Usa WISH.
+Dan: "I wish I had called." = «Magari avessi chiamato.»
+Rita: Excellent. Did you wish you'd called? = Ottimo. Ti dispiace davvero di non aver chiamato?
+Dan: Very much. My mum hasn't forgiven me. = Moltissimo. La mamma non mi ha perdonato.
+Rita: Use FORGIVE. = Usa FORGIVE.
+Dan: That wasn't an exercise. = Non era un esercizio.
+Rita: It is now. = Adesso lo è.
+Dan: "If only she would forgive me." = «Se solo mi perdonasse.»
+
+### Domande
+? Che parola usa Dan per la prima riscrittura? {since | for | wish}
+? Che cosa rimpiange Dan? {di non aver chiamato | di aver lavorato troppo | di non essere andato a Roma}
+? Chi non lo ha ancora perdonato? {la mamma | Rita | il capo}
+
+### Frasi
+It's too cold to sit outside. = Fa troppo freddo per stare seduti fuori.
+It was so windy that we couldn't sit outside. = C'era così tanto vento che non potevamo stare fuori.
+I'd rather you didn't tell anyone. = Preferirei che non lo dicessi a nessuno.
+She is believed to have left. = Si crede che sia partita.
+He can't have seen us. = Non può averci visti.
+Were I you, I would accept. = Fossi in te, accetterei.
+
+### Esercizi
+> «I started a year ago» con FOR (`I've been studying …`). → I've been studying for a year. / I have been studying for a year.
+> «It's too difficult for me to do» con SO (`It's …`). → It's so difficult that I can't do it. / It is so difficult that I can't do it.
+> «People say he is very rich» con SAID (`He …`). → He is said to be very rich. / He's said to be very rich.
+> «I regret not studying more» con WISH (`I wish …`). → I wish I had studied more. / I wish I'd studied more.
+> «Somebody repaired my car» con HAD (`I …`). → I had my car repaired.
+> «The test was easier than I expected» con AS (`The test wasn't …`). → The test wasn't as difficult as I expected. / The test wasn't as hard as I expected.
+? «She's too young to drive» = She isn't old ___ to drive. {enough | yet | much}
+? «I'm sure he forgot» = He must have ___. {forgotten | forgot | forget}
+? «Perhaps she's at home» = She ___ be at home. {might | must have | should had}
+~ I'd rather you didn't smoke in here. = Preferirei che non fumassi qui.
+~ Not until later did I understand. = Solo più tardi ho capito.
+@ «I'd better go.» → Che cosa vuol dire? {è meglio che vada | preferirei andare | dovevo andare} = È meglio che vada.
+% It's the first time I've ever tried this. = È la prima volta che provo questa cosa.
+! It's the first time I try this. → It's the first time I've tried this. / It's the first time I have tried this. = È la prima volta che lo provo. // `present perfect`.
+! I'd rather to stay. → I'd rather stay. = Preferirei restare. // Niente `to`.
+! You'd better to hurry. → You'd better hurry. = Farai meglio a sbrigarti. // Niente `to`.
+! I wish I would know. → I wish I knew. = Vorrei saperlo. // `wish` + passato.
+& rule | role
+
+### Traduci
+I've been waiting for an hour. = Aspetto da un'ora.
+I started working here in May. = Ho cominciato a lavorare qui a maggio.
+We've known each other for ages. = Ci conosciamo da una vita.
+I wish I had more time. = Vorrei avere più tempo.
+You should have told me. = Avresti dovuto dirmelo.
+It's not as easy as it looks. = Non è facile come sembra.
+
+### Parla
+- Di' la stessa cosa in due modi. → I started a year ago. I've been studying for a year.
+- Riformula una richiesta. → Could you help me? Would you mind helping me?
+
+### Scrivi
+Riscrivi cinque frasi tue usando strutture diverse.
+modello: I have been studying English for a year. It is so interesting that I want to continue. I wish I had started earlier. My teacher is said to be very patient.
+controlla: Il senso è lo stesso?
+controlla: I tempi verbali sono giusti?
+
+### Glossario
+forgive = perdonare
+roles = ruoli
+role = ruolo
+outside = fuori
+perfect = perfetto
+exercise = esercizio
+error = errore
+subject = soggetto
+continue = continuare
+
+## Giorno 355 | Listening: strategie
+obiettivo: Ascoltare con un piano e non perdersi.
+breve: Leggi le domande prima di ascoltare.
+breve: Prevedi il tipo di parola che manca.
+breve: Se perdi un punto, vai avanti.
+breve: Gli appunti sono parole, non frasi.
+extra: Ascolta un notiziario breve e scrivi solo cinque parole chiave.
+
+### Lezione
+#### Prima, durante, dopo
+| Momento | Che cosa fare |
+|---|---|
+| prima | leggere e prevedere |
+| durante | annotare parole chiave |
+| dopo | controllare l'ortografia |
+
+---
+#### I trabocchetti
+Chi parla si corregge: `Let's meet on Friday. No, sorry, Saturday.`
+
+Senti la parola della risposta sbagliata, ma negata.
+
+---
+#### Parole che avvisano
+`however`, `actually`, `in fact`: spesso arriva la risposta vera.
+
+> Alla prova d'ascolto la concentrazione vale quanto il vocabolario.
+
+### Parole
+recording = registrazione [n] | Listen to the recording twice. = Ascolta la registrazione due volte.
+concentrate = concentrarsi [v; concentrated] | I can't concentrate. = Non riesco a concentrarmi.
+replay = riascoltare [v; replayed] | Replay the last part. = Riascolta l'ultima parte.
+transcript = trascrizione [n] | Check the transcript afterwards. = Controlla dopo la trascrizione.
+pick out = distinguere, cogliere [v; picked] | I picked out the numbers. = Ho colto i numeri.
+background noise = rumore di fondo [n] | There's too much background noise. = C'è troppo rumore di fondo.
+focus = concentrare l'attenzione [v; focused] | Focus on the key words. = Concentrati sulle parole chiave.
+make notes = prendere appunti [v; made, made] | Make notes while you listen. = Prendi appunti mentre ascolti.
+volume = volume [n] | Turn up the volume. = Alza il volume.
+subtitle = sottotitolo [n] | Watch it with English subtitles. = Guardalo con i sottotitoli in inglese.
+
+### Dialogo | The announcement | L'annuncio
+Rob: Did you catch that? = Hai capito?
+Meg: Something about platform nine. = Qualcosa sul binario nove.
+Rob: Or platform five. = O sul cinque.
+Meg: And the train was cancelled. = E il treno è stato cancellato.
+Rob: Or delayed. = O è in ritardo.
+Meg: There's too much background noise. = C'è troppo rumore di fondo.
+Rob: Focus on the key words. = Concentrati sulle parole chiave.
+Meg: "Sorry". = «Ci scusiamo».
+Rob: That's not very helpful. = Non aiuta molto.
+Meg: Then ask someone. = Allora chiedi a qualcuno.
+Rob: Excuse me, which platform for York? = Scusi, da che binario parte il treno per York?
+Meg: He says it's left. = Dice che è già partito.
+
+### Domande
+? Che problema hanno Rob e Meg? {il rumore di fondo | la mancanza del biglietto | la pioggia}
+? Che cosa suggerisce Meg? {di chiedere a qualcuno | di aspettare | di prendere un taxi}
+? Che cosa risponde la persona interrogata? {che il treno è partito | che il treno arriva | che il binario è chiuso}
+
+### Frasi
+I didn't quite catch what you said. = Non ho capito bene che cosa ha detto.
+Could you say that again, please? = Può ripeterlo, per favore?
+Let me just make sure I've got it right. = Mi faccia solo controllare di aver capito bene.
+It was hard to follow because of the accent. = Era difficile da seguire per via dell'accento.
+I got the gist, but not the details. = Ho capito il senso generale, ma non i dettagli.
+Would you mind speaking a bit more slowly? = Le dispiacerebbe parlare un po' più lentamente?
+
+### Esercizi
+? Sorry, I didn't ___ your name. {catch | cut | cost} = Scusi, non ho capito il suo nome.
+? Try to ___ on the main idea. {focus | force | forget} = Cerca di concentrarti sull'idea principale.
+? I can ___ out a few words. {pick | pack | peak} = Riesco a cogliere qualche parola.
+? Could you ___ the last sentence? {replay | reply | repair} = Può riascoltare l'ultima frase?
+? The train is due at five; ___, it's running late. {however | unless | although} = Il treno è previsto alle cinque; però è in ritardo.
+? «Trascrizione» {transcript | transport | translation}
+? «Accento» {accent | accident | access}
+? «Appunti» {notes | nests | noses}
+? «Rumore di fondo» {background noise | foreground noise | backyard noise}
+> Può parlare più piano? → Could you speak more slowly, please? / Could you speak more slowly?
+> Non ho capito. → I didn't catch that. / I didn't understand.
+~ Can you say that again, please? = Può ripetere, per favore?
+~ I missed the last part of the message. = Mi sono perso l'ultima parte del messaggio.
+@ I'm all ears. → Che cosa vuol dire? {sono tutto orecchi | mi fanno male le orecchie | non sento niente} = Sono tutto orecchi.
+% The next train to York leaves from platform five. = Il prossimo treno per York parte dal binario cinque.
+! Can you repeat me? → Can you repeat that? / Can you say that again? = Può ripetere? // `repeat that`.
+! I didn't hear nothing. → I didn't hear anything. / I heard nothing. = Non ho sentito niente. // Niente doppia negazione.
+! Explain me the word. → Explain the word to me. = Spiegami la parola. // `explain something to someone`.
+! He asked me that I spoke slowly. → He asked me to speak slowly. = Mi ha chiesto di parlare piano. // `ask someone to`.
+& hear | here
+
+### Traduci
+I can't hear you. = Non ti sento.
+Speak louder, please. = Parla più forte, per favore.
+What did he say? = Che cosa ha detto?
+I missed the first part. = Mi sono perso la prima parte.
+Listen carefully. = Ascolta con attenzione.
+I understood most of it. = Ho capito quasi tutto.
+
+### Parla
+- Chiedi di ripetere in due modi. → Sorry, could you say that again? Would you mind repeating it?
+- Di' che hai capito il senso generale. → I got the gist, but I missed some details.
+
+### Scrivi
+Scrivi il tuo metodo per ascoltare un esame.
+modello: Before listening, I read the questions and guess the kind of word. While I listen, I write key words only. If I miss something, I move on. Afterwards I check the spelling.
+controlla: Prima, durante e dopo?
+controlla: Frasi brevi e chiare?
+
+### Glossario
+announcement = annuncio
+afterwards = dopo
+platform = binario
+delayed = in ritardo
+louder = più forte
+translation = traduzione
+transport = trasporti
+access = accesso
+nests = nidi
+noses = nasi
+backyard = cortile
+kind = tipo
+force = forzare
+pack = fare le valigie
+peak = picco
+repair = riparare
+
+## Giorno 356 | Speaking: strategie
+obiettivo: Parlare con calma, anche quando non trovi la parola.
+breve: Prendi tempo con un'espressione utile.
+breve: Allunga le risposte: perché, esempio, contrasto.
+breve: Se non sai una parola, spiegala.
+breve: Coinvolgi l'altro: `What do you think?`
+extra: Parla due minuti su una foto, registrandoti.
+
+### Lezione
+#### Prendere tempo
+`That's a good question.` · `Let me think.` · `Well, …`
+
+---
+#### Allargare
+| Mossa | Frase |
+|---|---|
+| motivo | `The main reason is …` |
+| esempio | `For instance, …` |
+| contrasto | `Having said that, …` |
+
+---
+#### Quando manca la parola
+`It's a thing you use to …` · `It's a kind of …` · `I don't know the word, but …`
+
+---
+#### In coppia
+`What about you?` · `Do you agree?` · `That's a good point.`
+
+> Un errore detto con sicurezza pesa meno di un lungo silenzio.
+
+### Parole
+fluency = scioltezza nel parlare [n] | Fluency comes with practice. = La scioltezza viene con la pratica.
+hesitation = esitazione [n] | There was a moment of hesitation. = C'è stato un attimo di esitazione.
+self-correct = correggersi da soli [v; self-corrected] | It's good to self-correct. = È bene correggersi da soli.
+interact = interagire [v; interacted] | Interact with your partner. = Interagisci con il compagno.
+filler = riempitivo (nel parlare) [n] | "Well" is a common filler. = «Well» è un riempitivo comune.
+expand on = sviluppare, approfondire [v; expanded] | Can you expand on that? = Può approfondire?
+examiner = esaminatore [n] | The examiner was friendly. = L'esaminatore era cordiale.
+go blank = avere un vuoto di memoria [v; went, gone] | My mind went blank. = Ho avuto un vuoto di memoria.
+having said that = detto questo [espr] | Having said that, it's not perfect. = Detto questo, non è perfetto.
+get across = far capire, trasmettere [v; got, got] | I got my point across. = Sono riuscito a farmi capire.
+
+### Dialogo | The speaking test | La prova orale
+Examiner: Tell me about your hometown. = Mi parli della sua città.
+Jo: That's a good question. = Ottima domanda.
+Examiner: It's the first question. = È la prima domanda.
+Jo: Well, it's a small town near the sea. = Beh, è una cittadina vicino al mare.
+Examiner: What do you like about it? = Che cosa le piace?
+Jo: The main reason I like it is the fish market. = La ragione principale è il mercato del pesce.
+Examiner: Is there anything you don't like? = C'è qualcosa che non le piace?
+Jo: The smell of the fish market. = L'odore del mercato del pesce.
+Examiner: Interesting. = Interessante.
+Jo: Having said that, I get used to it. = Detto questo, ci si abitua.
+Examiner: How long have you lived there? = Da quanto ci vive?
+Jo: Long enough to like the smell. = Abbastanza da farmi piacere l'odore.
+
+### Domande
+? Che cosa piace a Jo della città? {il mercato del pesce | il museo | il parco}
+? Che cosa non le piace? {l'odore del mercato | il traffico | il freddo}
+? Come prende tempo Jo alla prima domanda? {dicendo che è un'ottima domanda | chiedendo di ripetere | restando in silenzio}
+
+### Frasi
+That's a difficult question to answer. = È una domanda a cui è difficile rispondere.
+I'm not quite sure, but I'd say it depends. = Non ne sono sicuro, ma direi che dipende.
+It's a kind of tool you use in the kitchen. = È una specie di attrezzo che si usa in cucina.
+What do you think about it? = Che cosa ne pensi?
+I see your point, but I'd add something. = Capisco il tuo punto, ma aggiungerei qualcosa.
+Shall we move on to the next one? = Passiamo alla prossima?
+
+### Esercizi
+? ___ me think for a second. {Let | Make | Leave} = Mi faccia pensare un attimo.
+? For ___, I often go cycling. {instance | example of | instant} = Per esempio, vado spesso in bici.
+? It's a ___ of tool you use for cooking. {kind | like | type of a} = È una specie di strumento che si usa in cucina.
+? Having ___ that, it's quite expensive. {said | told | spoken} = Detto questo, è piuttosto caro.
+? It's your ___ to speak. {turn | time of | round of} = Tocca a te parlare.
+? «Scioltezza» {fluency | frequency | flexibility}
+? «Esaminatore» {examiner | explorer | exporter}
+? «Interagire» {interact | interrupt | introduce}
+? «Esitazione» {hesitation | hospitality | invitation}
+> E tu? → What about you? / How about you?
+> Non conosco la parola, ma è una cosa per aprire le bottiglie. → I don't know the word, but it's something to open bottles with. / I don't know the word, but it's a thing you use to open bottles.
+~ To be honest, I've never thought about it. = A dire la verità non ci ho mai pensato.
+~ I'd agree with you up to a point. = Sarei d'accordo con te fino a un certo punto.
+@ The word is on the tip of my tongue. → Che cosa vuol dire? {ce l'ho sulla punta della lingua | ho la lingua secca | non voglio dirla} = Ce l'ho sulla punta della lingua.
+% Could you give me an example of that? = Mi può fare un esempio?
+! How do you call this? → What do you call this? = Come si chiama questo? // Si dice `What do you call`.
+! I am agree with you. → I agree with you. = Sono d'accordo con te. // Niente `am`.
+! In my opinion, I think it's good. → In my opinion, it's good. / I think it's good. = Secondo me è buono. // Non ripetere.
+! It's a long time that I don't see him. → I haven't seen him for a long time. / It's a long time since I saw him. = È da molto che non lo vedo. // `present perfect` o `since`.
+& turn | burn
+
+### Traduci
+Can you help me, please? = Puoi aiutarmi, per favore?
+It's your turn now. = Ora tocca a te.
+I'm not sure about that. = Non ne sono sicuro.
+What a good question! = Che bella domanda!
+I didn't mean that. = Non intendevo quello.
+Let's start again. = Ricominciamo.
+
+### Parla
+- Parla un minuto della tua città. → Well, it's a small town. The main reason I like it is the people.
+- Spiega un oggetto senza dire il nome. → It's a kind of tool. You use it to open bottles.
+
+### Scrivi
+Scrivi cinque frasi utili per la prova orale.
+modello: That's a good question. Let me think for a moment. The main reason is that it's cheaper. For instance, I often take the bus. What do you think about that?
+controlla: Una frase per prendere tempo, una per allargare?
+controlla: Una domanda all'altro?
+
+### Glossario
+tip = punta
+tongue = lingua (organo)
+smell = odore
+hometown = città natale
+examiners = esaminatori
+move on = passare avanti
+cycling = ciclismo
+frequency = frequenza
+flexibility = flessibilità
+explorer = esploratore
+exporter = esportatore
+introduce = presentare
+hospitality = ospitalità
+invitation = invito
+friendly = cordiale
+ever = mai
+second = secondo (attimo)
+partner = compagno
+
+## Giorno 357 | Ripasso · Exam day
+obiettivo: Rivedere le strategie leggendo il racconto di un giorno d'esame.
+
+### Lettura | Exam day | Il giorno dell'esame
+Pietro had not slept well, although he had gone to bed early. = Pietro non aveva dormito bene, pur essendo andato a letto presto.
+At breakfast he went through his list of linking words and forgot half of them. = A colazione ha ripassato la lista dei connettivi e ne ha dimenticati la metà.
+His sister told him that by now he knew far more than he thought. = Sua sorella gli ha detto che ormai sapeva molto più di quanto credesse.
+In the reading paper he skimmed the text first and felt calmer. = Nella prova di lettura ha prima scorso il testo e si è sentito più tranquillo.
+Two questions looked impossible, so he narrowed them down and moved on. = Due domande sembravano impossibili, così ha ristretto le scelte ed è andato avanti.
+During the listening test there was a lot of noise from the road, but he concentrated on the key words. = Durante l'ascolto c'era molto rumore dalla strada, ma si è concentrato sulle parole chiave.
+The speaking test was the part he had feared most. = La prova orale era la parte che temeva di più.
+When the examiner asked about his hometown, Pietro said, "That's a good question." = Quando l'esaminatore ha chiesto della sua città, Pietro ha detto: «Ottima domanda».
+The examiner smiled, because it was the first question. = L'esaminatore ha sorriso, perché era la prima domanda.
+After that, everything went more smoothly than he had expected. = Dopo, tutto è andato più liscio del previsto.
+He walked out into the afternoon sun feeling that, whatever the result, he had done his best. = È uscito nel sole del pomeriggio sentendo che, qualunque fosse il risultato, aveva fatto del suo meglio.
+
+### Domande
+? Come ha dormito Pietro? {male | benissimo | non ha dormito affatto}
+? Che cosa ha fatto con le domande difficili? {ha ristretto le scelte ed è andato avanti | le ha lasciate tutte | ha chiesto aiuto}
+? Che cosa c'era di disturbo durante l'ascolto? {il rumore della strada | un telefono | la pioggia}
+? Come si è sentito alla fine? {che aveva fatto del suo meglio | deluso | arrabbiato}
+
+### Scrivi
+Scrivi il racconto di un tuo giorno difficile, finito bene.
+modello: I had not slept well before my interview. At first I was nervous, but I took a deep breath and focused. Everything went better than I had expected, and I felt proud of myself.
+controlla: Il `past perfect` almeno una volta?
+controlla: Un inizio difficile e un finale?
+
+### Parla
+- Di' come ti prepari a un esame. → I read the questions first, I make notes and I don't panic.
+- Racconta il tuo momento più difficile nello studio. → The speaking test was what I feared most.
+
+### Glossario
+smoothly = liscio
+feared = temeva
+whatever = qualunque cosa
+went through = ha ripassato
+breakfast = colazione
+impossible = impossibile

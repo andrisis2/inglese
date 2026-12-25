@@ -15,11 +15,12 @@
 | 1-4 (modulo 1) | 1-28 | A1 |
 | 5-8 (modulo 2) | 29-56 | A1 |
 | 9-12 (modulo 3) | 57-84 | A2 |
+| 13-16 (modulo 4) | 85-112 | A2 |
 
-**Prossimo passo:** settimana 13 (`corso/s13.txt`, modulo 4: present perfect), seguendo il programma, poi in ordine fino alla 52.
+**Prossimo passo:** settimana 17 (`corso/s17.txt`, modulo 5: past continuous e condizionali), seguendo il programma, poi in ordine fino alla 52.
 L'obiettivo di ogni settimana è `python3 scripts/build.py --parole` con **0 avvisi** e nessuna parola «non ancora insegnata».
 Il build controlla anche l'ordine della grammatica: `going to`, comparativi, `should`, `have to`, present perfect (dal giorno 85),
-relative (dal 110)… non devono comparire prima della lezione che li spiega (`CANCELLI` e `CANCELLI_FRASI` in `scripts/build.py`).
+relative (dal 110), past continuous (113), primo condizionale (117), passivo, condizionali, `wish`, past perfect… non devono comparire prima della lezione che li spiega (`CANCELLI` e `CANCELLI_FRASI` in `scripts/build.py`).
 
 ## Dove sta cosa nell'app
 - Dati: `data/indice.json` (tutti i giorni), `data/mNN.json` (un file per modulo scritto), `data/extra.json`.

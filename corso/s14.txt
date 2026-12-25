@@ -1,0 +1,712 @@
+# Settimana 14 | Lavoro e studio
+
+## Giorno 92 | Che lavoro fai, esattamente?
+obiettivo: Descrivere il tuo lavoro e di che cosa ti occupi.
+breve: `work for` un'azienda · `work in` un settore · `work as` un ruolo.
+breve: `I'm responsible for…` = sono responsabile di…
+breve: `I deal with…` = mi occupo di…
+breve: Il mestiere vuole l'articolo: `I'm an architect.`
+extra: Presenta il tuo lavoro in inglese in trenta secondi, come a una festa.
+
+### Lezione
+#### Tre preposizioni
+| Struttura | Esempio |
+|---|---|
+| `work for` + azienda | `I work for Sun Travel.` |
+| `work in` + settore o luogo | `I work in a hospital.` |
+| `work as` + ruolo | `I work as a nurse.` |
+
+---
+#### Di che cosa ti occupi
+- `I'm responsible for the website.`
+- `I'm responsible for training new staff.` (dopo `for` la `-ing`)
+- `I deal with customers.`
+
+---
+#### Lavorare in proprio
+`I'm self-employed.` · `My father runs a small business.`
+
+---
+#### Che cosa fai di preciso?
+`What do you do exactly?`
+
+### Parole
+accountant = commercialista, contabile [n] | My mum is an accountant. = Mia mamma è commercialista.
+lawyer = avvocato [n] | You need a good lawyer. = Ti serve un buon avvocato.
+architect = architetto [n] | She wants to be an architect. = Vuole fare l'architetto.
+electrician = elettricista [n] | The electrician is coming today. = Oggi viene l'elettricista.
+plumber = idraulico [n] | I need a plumber. The sink is broken. = Mi serve un idraulico. Il lavandino è rotto.
+mechanic = meccanico [n] | My uncle is a mechanic. = Mio zio fa il meccanico.
+secretary = segretario, segretaria [n] | Ask the secretary. = Chieda alla segretaria.
+designer = grafico, designer [n] | He works as a designer. = Lavora come designer.
+programmer = programmatore [n] | She's a computer programmer. = Fa la programmatrice.
+software = software [n] | We sell software. = Vendiamo software.
+design = progettare, disegnare [v] | Who designed this building? = Chi ha progettato questo edificio?
+customer = cliente (di un negozio) [n] | The customer is always right. = Il cliente ha sempre ragione.
+client = cliente (di un professionista) [n] | I've got a meeting with a client. = Ho una riunione con un cliente.
+department = reparto, ufficio [n] | I work in the sales department. = Lavoro nell'ufficio vendite.
+website = sito internet [n] | Our website is new. = Il nostro sito è nuovo.
+staff = personale [n] | The staff are very helpful. = Il personale è molto disponibile.
+responsible for = responsabile di [espr] | She's responsible for the new staff. = È responsabile del personale nuovo.
+deal with = occuparsi di, avere a che fare con [v; dealt, dealt] | I deal with customers. = Mi occupo dei clienti.
+self-employed = libero professionista, in proprio [agg] | I'm self-employed. = Lavoro in proprio.
+run a business = gestire un'attività [v; ran, run] | My parents run a business. = I miei genitori gestiscono un'attività.
+sound = sembrare (a sentirlo) [v] | That sounds interesting. = Sembra interessante.
+
+### Dialogo | At a party | A una festa
+Kate: So, what do you do? = Allora, che lavoro fai?
+Paul: I work for a small software company. = Lavoro per una piccola azienda di software.
+Kate: What do you do exactly? = E che cosa fai di preciso?
+Paul: I'm a programmer. I build apps. = Faccio il programmatore. Creo app.
+Kate: That sounds interesting. = Sembra interessante.
+Paul: It is, but I also have to deal with our clients. = Lo è, ma devo anche occuparmi dei clienti.
+Kate: And do you like that? = E ti piace?
+Paul: Not always! What about you? = Non sempre! E tu?
+Kate: I'm self-employed. I'm an architect. = Lavoro in proprio. Faccio l'architetto.
+Paul: Wow! Have you designed any famous buildings? = Wow! Hai progettato qualche edificio famoso?
+Kate: Not yet! Only kitchens and bathrooms. = Non ancora! Solo cucine e bagni.
+
+### Domande
+? Che cosa fa Paul? {il programmatore | l'architetto | il commercialista}
+? Che cosa non gli piace sempre? {occuparsi dei clienti | creare app | lavorare di notte}
+? Che cosa ha progettato Kate finora? {solo cucine e bagni | edifici famosi | app}
+
+### Frasi
+What do you do exactly? = Che cosa fai di preciso?
+I work as a secretary. = Lavoro come segretaria.
+She's responsible for the new website. = È responsabile del nuovo sito.
+He deals with customers all day. = Ha a che fare con i clienti tutto il giorno.
+My father runs a small business. = Mio padre gestisce una piccola attività.
+Which department do you work in? = In che reparto lavori?
+
+### Esercizi
+? I work ___ a nurse. {as | like | for} = Lavoro come infermiere.
+? She works ___ a big bank. {for | as | like} = Lavora per una grande banca.
+? I'm responsible ___ the website. {for | of | to} = Sono responsabile del sito.
+? «Idraulico» {plumber | electrician | mechanic}
+? «Avvocato» {lawyer | accountant | architect}
+? I'm responsible for ___ the staff. {training | train | to train} = Mi occupo di formare il personale.
+> Faccio il commercialista. → I'm an accountant. / I am an accountant. / I work as an accountant.
+> Mi occupo dei clienti. → I deal with customers. / I deal with clients. / I deal with the customers. / I deal with the clients.
+~ What does your sister do exactly? = Che lavoro fa di preciso tua sorella?
+~ He has worked for the same company since 2015. = Lavora per la stessa azienda dal 2015.
+@ I'm self-employed. → Chi è il suo capo? {non ha un capo | il direttore | un cliente} = Lavoro in proprio.
+% She's a very good electrician. = È un'elettricista bravissima.
+! I work like a teacher. → I work as a teacher. = Lavoro come insegnante. // Il ruolo: `as`.
+! He's architect. → He's an architect. / He is an architect. = Fa l'architetto. // Il mestiere vuole `a / an`.
+! I'm responsible of the shop. → I'm responsible for the shop. / I am responsible for the shop. = Sono responsabile del negozio. // `responsible for`.
+! She works for ten years in that office. → She has worked in that office for ten years. / She's worked in that office for ten years. = Lavora in quell'ufficio da dieci anni. // Present perfect + `for`.
+& cheap | chip
+
+### Traduci
+I work for an Italian company. = Lavoro per un'azienda italiana.
+My brother is a mechanic. = Mio fratello fa il meccanico.
+Which department does she work in? = In che reparto lavora?
+We have to answer a lot of emails. = Dobbiamo rispondere a molte mail.
+Have you met the new secretary? = Hai conosciuto la nuova segretaria?
+He has designed our new website. = Ha progettato il nostro nuovo sito.
+
+### Parla
+- Di' che lavoro fai e di che cosa ti occupi. → I'm a teacher. I'm responsible for the young students.
+- Chiedi a qualcuno del suo lavoro. → What do you do exactly?
+
+### Scrivi
+Descrivi il tuo lavoro (o quello che vorresti fare).
+modello: I work as a designer for a small company. I'm responsible for our website and I also deal with clients. I usually work from nine to six. I've worked there for two years and I enjoy it very much.
+controlla: `as` per il ruolo, `for` per l'azienda?
+controlla: `responsible for` + nome o `-ing`?
+
+### Glossario
+sales = vendite
+sink = lavandino
+
+## Giorno 93 | Al telefono
+obiettivo: Rispondere al telefono, chiedere di qualcuno e lasciare un messaggio.
+breve: `Sara speaking.` = Sono Sara.
+breve: `Can I speak to Tom, please?`
+breve: `Who's calling?` · `Hold on, please.` · `I'll put you through.`
+breve: `I'll call back later.` = Richiamo più tardi.
+extra: Simula una telefonata con un amico, in inglese, senza guardarvi.
+
+### Lezione
+#### Rispondere
+| Chi risponde | Chi chiama |
+|---|---|
+| `Hello, Anna speaking.` | `Can I speak to Tom, please?` |
+| `Who's calling, please?` | `It's Paul.` |
+| `Hold on, please.` | `Thank you.` |
+
+---
+#### Se non c'è
+- `I'm afraid he isn't here.`
+- `His line is engaged.`
+- `Would you like to leave a message?`
+- `Can you ask him to call me back?`
+
+---
+#### Problemi
+`I've got no signal.` · `My battery is low.` · `Sorry, wrong number.`
+
+> Al telefono si dice `It's Paul`, non `I'm Paul`.
+
+### Parole
+speaking = sono io, parla… (al telefono) [espr] | Sara speaking. = Sono Sara.
+who's calling? = chi parla? [espr] | Who's calling, please? = Chi devo dire?
+hold on = restare in linea, aspettare [v; held, held] | Hold on a moment. = Un attimo.
+put through = passare (una telefonata) [v; put, put] | I'll put you through. = La metto in linea.
+call back = richiamare [v] | I'll call you back. = Ti richiamo.
+hang up = riattaccare [v; hung, hung] | She hung up on me! = Mi ha chiuso il telefono in faccia!
+call = telefonata, chiamata [n] | I've got a call for you. = C'è una telefonata per te.
+line = linea [n] | The line is very bad. = La linea è pessima.
+engaged = occupato (il telefono); fidanzato [agg] | His phone is engaged. = Il suo telefono è occupato.
+voicemail = segreteria telefonica [n] | I left a message on her voicemail. = Le ho lasciato un messaggio in segreteria.
+signal = segnale, campo [n] | There's no signal here. = Qui non c'è campo.
+battery = batteria [n] | My battery is almost empty. = Ho la batteria quasi scarica.
+charge = caricare (una batteria) [v] | I need to charge my phone. = Devo caricare il telefono.
+wrong number = numero sbagliato [espr] | Sorry, wrong number. = Scusi, ho sbagliato numero.
+miss a call = perdere una chiamata [v] | I've missed a call from Mum. = Mi sono perso una chiamata della mamma.
+
+### Dialogo | Can I speak to Mr Jones? | Posso parlare con il signor Jones?
+Secretary: Good morning, City Bank. Anna speaking. = Buongiorno, City Bank. Sono Anna.
+Tom: Good morning. Can I speak to Mr Jones, please? = Buongiorno. Posso parlare con il signor Jones?
+Secretary: Who's calling, please? = Chi devo dire?
+Tom: It's Tom Wilson, from Sun Travel. = Sono Tom Wilson, della Sun Travel.
+Secretary: Hold on, please. I'll put you through. = Resti in linea. Glielo passo.
+Secretary: I'm sorry, his line is engaged. Would you like to leave a message? = Mi dispiace, è occupato. Vuole lasciare un messaggio?
+Tom: Yes, please. Can you ask him to call me back? = Sì. Può chiedergli di richiamarmi?
+Secretary: Of course. What's your number? = Certo. Qual è il suo numero?
+Tom: It's oh seven double three, five eight nine. = 0733 589.
+Secretary: Thank you. I'll tell him. = Grazie. Glielo dico.
+
+### Domande
+? Con chi vuole parlare Tom? {con il signor Jones | con Anna | con il signor Wilson}
+? Perché non glielo passano? {la sua linea è occupata | è in ferie | ha sbagliato numero}
+? Che cosa chiede Tom alla fine? {di farlo richiamare | di richiamare lui | di mandare una mail}
+
+### Frasi
+Can I speak to Anna, please? = Posso parlare con Anna, per favore?
+I'm afraid he isn't here at the moment. = Mi dispiace, al momento non c'è.
+Hold on, I'll check. = Resta in linea, controllo.
+Can I call you back later? = Ti posso richiamare più tardi?
+Sorry, I think you've got the wrong number. = Scusi, credo che abbia sbagliato numero.
+I've got no signal in the train. = In treno non ho campo.
+
+### Esercizi
+? Hello, Paul ___. (al telefono) {speaking | speak | says} = Pronto, sono Paul.
+? Who's ___, please? {calling | call | phone} = Chi parla?
+? I'll ___ you through. {put | pass | give} = La metto in linea.
+? Can you call me ___? {back | again to | return} = Mi richiami?
+? «Segreteria telefonica» {voicemail | signal | battery}
+? «La linea è occupata.» {The line is engaged. | The line is full. | The line is closed.}
+> Posso parlare con la signora Smith, per favore? → Can I speak to Mrs Smith, please? / Could I speak to Mrs Smith, please?
+> Richiamo più tardi. → I'll call back later. / I will call back later.
+~ Can you ask him to call me back? = Può chiedergli di richiamarmi?
+~ I've got no signal here. = Qui non ho segnale.
+@ I'm afraid she's out. Can she call you back? → Che cosa propone? {di farti richiamare | di mandare una mail | di aspettare in linea} = Mi dispiace, è fuori. La faccio richiamare?
+% Sorry, I didn't catch your name. = Scusi, non ho capito il suo nome.
+! I call you back later. → I'll call you back later. / I will call you back later. = Ti richiamo dopo. // Decisione del momento: `will`.
+! Who is speaking to me? → Who's calling, please? = Chi parla? // Al telefono: `Who's calling?`
+! I'm Paul at the phone. → It's Paul. / Paul speaking. = Pronto, sono Paul. // `It's…` o `… speaking`.
+! Can you say him to call me? → Can you tell him to call me? / Can you ask him to call me? = Può dirgli di chiamarmi? // `tell / ask` + persona + `to`.
+& line | nine
+
+### Traduci
+Can I speak to Mr Smith, please? = Posso parlare con il signor Smith, per favore?
+He isn't here at the moment. = In questo momento non c'è.
+I'll call you back in five minutes. = Ti richiamo tra cinque minuti.
+Sorry, you've got the wrong number. = Scusi, ha sbagliato numero.
+I've missed your call. = Mi sono perso la tua chiamata.
+My phone battery is very low. = La batteria del mio telefono è quasi scarica.
+
+### Parla
+- Rispondi al telefono dell'ufficio. → Good morning, Sara speaking. Can I help you?
+- Chiedi di lasciare un messaggio. → Can I leave a message, please?
+
+### Scrivi
+Scrivi il dialogo di una telefonata: cerchi una persona che non c'è.
+modello: "Hello, Anna speaking." "Hello, can I speak to Paul, please?" "I'm sorry, he's out at the moment. Would you like to leave a message?" "Yes, please. Can you ask him to call me back?" "Of course."
+controlla: Le formule del telefono (`speaking`, `Who's calling?`, `Hold on`)?
+controlla: `I'll` per le decisioni del momento?
+
+## Giorno 94 | Le prime email
+obiettivo: Scrivere una mail semplice, formale o amichevole.
+breve: Formale: `Dear Mr Smith,` … `Kind regards`.
+breve: Amichevole: `Hi Anna,` … `Best wishes`, `See you soon`.
+breve: `I'm writing to…` = Le scrivo per…
+breve: `information` non ha plurale.
+extra: Scrivi in inglese una mail a te stesso tra un anno.
+
+### Lezione
+#### Il tono
+| Formale | Amichevole |
+|---|---|
+| `Dear Mrs Green,` | `Hi Sara,` |
+| `I'm writing to ask…` | `Just a quick note…` |
+| `Could you please…?` | `Can you…?` |
+| `Kind regards` | `Best wishes`, `Love` |
+
+---
+#### Frasi utili
+- `Thank you for your email.`
+- `Please find attached my CV.` = In allegato trova il curriculum.
+- `I look forward to hearing from you.` = Attendo sue notizie.
+
+---
+#### Occhio
+- `information`, mai `informations`.
+- `look forward to` + `-ing`.
+- Una mail non comincia con `Good morning dear`.
+
+### Parole
+subject = oggetto (di una mail); materia, argomento [n] | Write a subject for your email. = Scrivi l'oggetto della mail.
+attach = allegare [v] | I've attached the photo. = Ho allegato la foto.
+attachment = allegato [n] | Did you open the attachment? = Hai aperto l'allegato?
+forward = inoltrare [v] | Can you forward the email to me? = Mi inoltri la mail?
+inbox = posta in arrivo [n] | My inbox is full. = La mia posta in arrivo è piena.
+reply = risposta [n] | Thank you for your reply. = Grazie per la risposta.
+confirm = confermare [v] | Please confirm your booking. = La preghiamo di confermare la prenotazione.
+information = informazioni [n] | I need some information. = Mi servono delle informazioni.
+dear = caro, gentile [agg] | Dear Sir or Madam, = Egregi signori,
+kind regards = cordiali saluti [espr] | Kind regards, John = Cordiali saluti, John
+best wishes = un caro saluto [espr] | Best wishes, Anna = Un caro saluto, Anna
+I'm writing to = le scrivo per [espr] | I'm writing to book a room. = Le scrivo per prenotare una camera.
+look forward to = non vedere l'ora di, aspettare con piacere [v] | I look forward to seeing you. = Non vedo l'ora di vederti.
+as soon as possible = il prima possibile [espr] | Please reply as soon as possible. = Rispondi il prima possibile.
+CV = curriculum [n; in America: resume] | I've sent my CV to the company. = Ho mandato il curriculum all'azienda.
+what's up? = come va? (informale) [espr] | Hi Tom, what's up? = Ciao Tom, come va?
+
+### Dialogo | Is this email OK? | Va bene questa mail?
+Marta: Can you help me with this email to Mr Brown? = Mi aiuti con questa mail al signor Brown?
+Nick: Sure. Read it to me. = Certo. Leggimela.
+Marta: "Hi Brown! What's up? I want the report now." = «Ciao Brown! Come va? Voglio la relazione subito».
+Nick: No! Start with "Dear Mr Brown". = No! Comincia con «Gentile signor Brown».
+Marta: OK. And "I want the report now"? = Va bene. E «Voglio la relazione subito»?
+Nick: Write "Could you send me the report, please?" = Scrivi «Potrebbe mandarmi la relazione, per favore?»
+Marta: And at the end? "Bye bye"? = E alla fine? «Ciao ciao»?
+Nick: "Kind regards" is much better. = «Cordiali saluti» è molto meglio.
+Marta: Thank you. You're a star! = Grazie. Sei un mito!
+Nick: You're welcome. = Figurati.
+
+### Domande
+? A chi scrive Marta? {al signor Brown | a Nick | a un amico}
+? Come deve cominciare la mail? {Dear Mr Brown | Hi Brown | What's up?}
+? Che saluto finale consiglia Nick? {Kind regards | Bye bye | See you}
+
+### Frasi
+Thank you for your email. = Grazie per la sua mail.
+I'm writing to ask for some information. = Le scrivo per chiedere delle informazioni.
+Please find attached my CV. = In allegato trova il mio curriculum.
+Could you send me the prices, please? = Potrebbe mandarmi i prezzi, per favore?
+I look forward to hearing from you. = Resto in attesa di un suo riscontro.
+Can you reply as soon as possible? = Puoi rispondere il prima possibile?
+
+### Esercizi
+? ___ Mr Smith, (inizio formale) {Dear | Hi dear | Hello to} = Gentile signor Smith,
+? «Cordiali saluti» {Kind regards | Nice hello | Warm greetings}
+? I look forward to ___ from you. {hearing | hear | heard} = Attendo sue notizie.
+? «Allegato» {attachment | forward | subject}
+? «Oggetto» (di una mail) {subject | object | title}
+? Could you give me some ___? {information | informations | inform} = Potrebbe darmi delle informazioni?
+> Grazie per la tua mail. → Thank you for your email. / Thanks for your email.
+> Le scrivo per prenotare una camera. → I'm writing to book a room. / I am writing to book a room.
+~ Can you forward me the email from Anna? = Mi inoltri la mail di Anna?
+~ Please confirm the time of the meeting. = La prego di confermare l'orario della riunione.
+@ Please find attached the photos. → Che cosa c'è in allegato? {le foto | il curriculum | la relazione} = In allegato trova le foto.
+% I'll reply tomorrow morning. = Rispondo domani mattina.
+! I'm writing for ask information. → I'm writing to ask for information. / I am writing to ask for information. = Scrivo per chiedere informazioni. // Scopo: `to` + verbo.
+! I look forward to hear from you. → I look forward to hearing from you. = Attendo sue notizie. // `look forward to` + `-ing`.
+! Thank you for your informations. → Thank you for your information. / Thank you for the information. = Grazie per le informazioni. // `information` non ha plurale.
+! I attach you my CV. → I attach my CV. / I'm attaching my CV. / I am attaching my CV. / I've attached my CV. = Le allego il curriculum. // `attach` senza «a lei».
+& sent | send
+
+### Traduci
+I'm writing to confirm my reservation. = Le scrivo per confermare la mia prenotazione.
+Could you send me more information? = Potrebbe mandarmi altre informazioni?
+I've attached two photos. = Ho allegato due foto.
+Thank you for your reply. = Grazie per la sua risposta.
+See you soon. Best wishes, Anna = A presto. Un caro saluto, Anna
+Can you forward this email to Tom? = Puoi inoltrare questa mail a Tom?
+
+### Parla
+- Detta l'inizio di una mail formale. → Dear Mr Smith, thank you for your email.
+- Chiudi una mail a un amico. → See you soon. Best wishes.
+
+### Scrivi
+Scrivi a un albergo per chiedere informazioni.
+modello: Dear Sir or Madam, I'm writing to ask for some information about your hotel. We'd like to stay from the third to the seventh of May. Could you send me your prices for a double room? Is breakfast included? I look forward to hearing from you. Kind regards, Marta Rossi
+controlla: Inizio e fine adatti al tono?
+controlla: Richieste con `Could you…?`
+
+### Glossario
+quick = veloce, rapido
+love = un bacio (nei saluti)
+star = stella; (You're a star) sei un mito
+
+## Giorno 95 | A scuola e all'università
+obiettivo: Parlare di studi, materie, esami e voti.
+breve: `take an exam` sostenere · `pass` superare · `fail` essere bocciato.
+breve: Il voto è il `mark` (in America `grade`).
+breve: `revise` = ripassare.
+breve: `a degree in…` = una laurea in…
+extra: Racconta in inglese il tuo esame più difficile.
+
+### Lezione
+#### Le materie
+`maths` matematica · `history` storia · `geography` geografia · `science` scienze · `physics` fisica · `literature` letteratura · `art` arte
+
+> `maths` in Gran Bretagna, `math` in America.
+
+---
+#### Gli esami
+| Inglese | Italiano |
+|---|---|
+| `take an exam` | dare un esame |
+| `pass` | passarlo |
+| `fail` | essere bocciati |
+| `revise` | ripassare |
+
+---
+#### All'università
+`a lecture` una lezione · `an essay` un saggio, un tema · `a degree in history` una laurea in storia
+
+---
+#### Attenzione
+`I'm interested in science.` (io mi interesso) · `Science is interesting.` (la materia è interessante)
+
+### Parole
+school subject = materia scolastica [n] | What's your favourite school subject? = Qual è la tua materia preferita?
+maths = matematica [n; in America: math] | I'm not good at maths. = Non sono bravo in matematica.
+history = storia [n] | I love history. = Adoro la storia.
+geography = geografia [n] | Geography is easy. = La geografia è facile.
+science = scienze, scienza [n] | She studies science. = Studia scienze.
+physics = fisica [n] | Physics is difficult. = La fisica è difficile.
+literature = letteratura [n] | I study English literature. = Studio letteratura inglese.
+economics = economia [n] | He's got a degree in economics. = È laureato in economia.
+art = arte [n] | We've got art on Friday. = Il venerdì abbiamo arte.
+mark = voto [n; in America: grade] | I got a good mark. = Ho preso un bel voto.
+take an exam = dare un esame [v; took, taken] | I'm taking an exam tomorrow. = Domani do un esame.
+revise = ripassare [v] | I've revised for the test. = Ho ripassato per il test.
+lecture = lezione (universitaria), conferenza [n] | The lecture was very long. = La lezione è stata lunghissima.
+essay = saggio, tema [n] | I have to write an essay. = Devo scrivere un tema.
+pupil = alunno, alunna [n] | There are thirty pupils in this school. = In questa scuola ci sono trenta alunni.
+term = trimestre, quadrimestre [n] | The new term starts in January. = Il nuovo trimestre comincia a gennaio.
+driving test = esame di guida [n] | I passed my driving test! = Ho preso la patente!
+interested in = interessato a [espr] | Are you interested in art? = Ti interessa l'arte?
+
+### Dialogo | Exam week | La settimana degli esami
+Luca: You look worried. = Hai l'aria preoccupata.
+Giulia: I am! I'm taking three exams this week. = Lo sono! Questa settimana do tre esami.
+Luca: Which ones? = Quali?
+Giulia: Maths, history and English literature. = Matematica, storia e letteratura inglese.
+Luca: Have you revised? = Hai ripassato?
+Giulia: I've revised history, but I haven't done any maths yet. = Storia l'ho ripassata, ma di matematica non ho ancora fatto niente.
+Luca: Maths was my favourite subject. I can help you. = La matematica era la mia materia preferita. Ti posso aiutare.
+Giulia: Really? You're a star. = Davvero? Sei un mito.
+Luca: When's the maths exam? = Quand'è l'esame di matematica?
+Giulia: Tomorrow morning! = Domani mattina!
+Luca: Tomorrow?! Let's start now. = Domani?! Cominciamo subito.
+
+### Domande
+? Quanti esami ha Giulia questa settimana? {tre | due | uno}
+? Che cosa non ha ancora ripassato? {matematica | storia | letteratura}
+? Quando è l'esame di matematica? {domani mattina | la settimana prossima | venerdì}
+
+### Frasi
+What did you study at university? = Che cosa hai studiato all'università?
+I've got a degree in economics. = Sono laureato in economia.
+She's taking her driving test next week. = La settimana prossima fa l'esame di guida.
+He failed the exam, but he passed it the second time. = È stato bocciato, ma la seconda volta l'ha passato.
+I got a very good mark. = Ho preso un ottimo voto.
+We have to write an essay. = Dobbiamo scrivere un saggio.
+
+### Esercizi
+? I've got to ___ an exam on Friday. (sostenere) {take | make | get} = Venerdì devo dare un esame.
+? She ___ the test: ninety out of a hundred! {passed | failed | missed} = Ha superato il test: novanta su cento!
+? «Voto» {mark | vote | note}
+? «Ripassare» {revise | repeat | remember}
+? My favourite school ___ is science. {subject | argument | matter} = La mia materia preferita sono le scienze.
+? He's got a degree ___ physics. {in | of | on} = È laureato in fisica.
+> Devo studiare per l'esame. → I have to study for the exam. / I've got to study for the exam. / I must study for the exam.
+> Non ha superato l'esame. → He didn't pass the exam. / He failed the exam. / She didn't pass the exam. / She failed the exam. / He hasn't passed the exam. / She hasn't passed the exam.
+~ The lecture starts at nine o'clock. = La lezione comincia alle nove.
+~ Have you finished your history essay? = Hai finito il tema di storia?
+@ I've failed my driving test three times. → Ha la patente? {no, non ancora | sì, da tre anni | sì, da poco} = Sono stato bocciato tre volte all'esame di guida.
+% What's your favourite subject? = Qual è la tua materia preferita?
+! I've given an exam. → I've taken an exam. / I have taken an exam. = Ho dato un esame. // «Dare un esame» = `take an exam`.
+! I've got a good vote. → I've got a good mark. / I got a good mark. = Ho preso un bel voto. // A scuola il voto è `mark`.
+! She studies history since two years. → She has studied history for two years. / She's studied history for two years. = Studia storia da due anni. // Present perfect + `for`.
+! I'm very interesting in science. → I'm very interested in science. / I am very interested in science. = Mi interessano molto le scienze. // Chi si interessa: `interested`.
+& fail | fell
+
+### Traduci
+I study maths and physics. = Studio matematica e fisica.
+When is your next exam? = Quando hai il prossimo esame?
+He got a very bad mark. = Ha preso un brutto voto.
+I've never been good at maths. = Non sono mai stato bravo in matematica.
+We've just had our last lecture. = Abbiamo appena fatto l'ultima lezione.
+She's revising for her exams. = Sta ripassando per gli esami.
+
+### Parla
+- Di' quali materie ti piacevano a scuola. → My favourite subjects were history and English.
+- Chiedi a qualcuno che cosa ha studiato. → What did you study?
+
+### Scrivi
+Racconta i tuoi anni di scuola o di università.
+modello: At school my favourite subject was art, but I hated maths. I usually got good marks in English. After school I studied economics at university in Milan. I passed all my exams, but I failed my first driving test!
+controlla: `take`, `pass`, `fail` usati bene?
+controlla: Past simple per il passato finito?
+
+## Giorno 96 | Want to o enjoy -ing?
+obiettivo: Mettere insieme due verbi: con `to` o con `-ing`.
+breve: `want`, `would like`, `hope`, `decide`, `learn`, `need` + `to`.
+breve: `enjoy`, `finish`, `don't mind`, `can't stand` + `-ing`.
+breve: Dopo una preposizione (`good at`, `interested in`) la `-ing`.
+breve: `like doing` e `like to do` quasi uguali.
+extra: Di' tre cose che vuoi fare e tre che ti piace fare.
+
+### Lezione
+#### Con `to`
+| Verbo | Esempio |
+|---|---|
+| `want` | `I want to go.` |
+| `decide` | `We decided to stay.` |
+| `hope` | `I hope to see you.` |
+| `offer` | `She offered to help.` |
+| `refuse` | `He refused to pay.` |
+
+---
+#### Con `-ing`
+| Verbo | Esempio |
+|---|---|
+| `enjoy` | `I enjoy cooking.` |
+| `finish` | `Have you finished eating?` |
+| `avoid` | `Avoid driving at night.` |
+| `keep` | `It keeps raining.` |
+| `can't stand` | `I can't stand waiting.` |
+
+---
+#### Dopo una preposizione
+`I'm good at drawing.` · `I'm interested in working abroad.`
+
+### Parole
+offer = offrire, offrirsi [v] | He offered to drive. = Si è offerto di guidare.
+refuse = rifiutare, rifiutarsi [v] | She refused to answer. = Si è rifiutata di rispondere.
+manage = riuscire a [v] | I managed to finish it. = Sono riuscito a finirlo.
+plan = avere in programma [v] | We're planning to move. = Abbiamo in programma di trasferirci.
+avoid = evitare [v] | I avoid eating late. = Evito di mangiare tardi.
+imagine = immaginare [v] | I can't imagine living there. = Non riesco a immaginare di vivere lì.
+improve = migliorare [v] | I want to improve my English. = Voglio migliorare il mio inglese.
+practise = esercitarsi [v; in America: practice] | I practise speaking every day. = Mi esercito a parlare ogni giorno.
+keep doing = continuare a fare [v; kept, kept] | Keep trying! = Continua a provare!
+spend time = passare il tempo [v; spent, spent] | I spend a lot of time reading. = Passo molto tempo a leggere.
+can't stand = non sopportare [espr] | I can't stand waiting. = Non sopporto aspettare.
+be keen on = essere appassionato di [v; was, been] | I'm keen on photography. = Sono appassionato di fotografia.
+crazy about = pazzo per [espr] | She's crazy about football. = Va pazza per il calcio.
+grammar = grammatica [n] | English grammar isn't very difficult. = La grammatica inglese non è molto difficile.
+
+### Dialogo | What do you want to do? | Che cosa vuoi fare?
+Chiara: What do you want to do after university? = Che cosa vuoi fare dopo l'università?
+Davide: I'd like to work abroad. = Mi piacerebbe lavorare all'estero.
+Chiara: Where? = Dove?
+Davide: I'm planning to move to Canada. = Ho in programma di trasferirmi in Canada.
+Chiara: Canada! Don't you mind the cold? = In Canada! Non ti dà fastidio il freddo?
+Davide: Not at all. I enjoy skiing. And you? = Per niente. Mi piace sciare. E tu?
+Chiara: I want to open a bakery. = Voglio aprire una panetteria.
+Davide: Really? Can you make bread? = Davvero? Sai fare il pane?
+Chiara: I'm learning to make it. And I love getting up early! = Sto imparando a farlo. E adoro alzarmi presto!
+Davide: Really? I can't stand getting up early. = Davvero? Io non sopporto alzarmi presto.
+
+### Domande
+? Dove vuole trasferirsi Davide? {in Canada | in Australia | in Inghilterra}
+? Che cosa vuole aprire Chiara? {una panetteria | un bar | una scuola di sci}
+? Che cosa non sopporta Davide? {alzarsi presto | il freddo | sciare}
+
+### Frasi
+I want to learn to drive. = Voglio imparare a guidare.
+She enjoys working with children. = Le piace lavorare con i bambini.
+We've decided to sell the house. = Abbiamo deciso di vendere la casa.
+He has finished writing the report. = Ha finito di scrivere la relazione.
+I can't stand waiting in queues. = Non sopporto fare la coda.
+They're planning to move next year. = Hanno in programma di trasferirsi l'anno prossimo.
+
+### Esercizi
+? I want ___ a new language. {to learn | learning | learn} = Voglio imparare una lingua nuova.
+? She enjoys ___ in the sea. {swimming | to swim | swim} = Le piace nuotare al mare.
+? We've decided ___ at home. {to stay | staying | stay} = Abbiamo deciso di restare a casa.
+? Have you finished ___? {cooking | to cook | cook} = Hai finito di cucinare?
+? I don't mind ___ up early. {getting | to get | get} = Non mi dispiace alzarmi presto.
+? He offered ___ me. {to help | helping | help} = Si è offerto di aiutarmi.
+? «Non sopportare» {can't stand | can't stay | can't support}
+> Spero di vederti presto. → I hope to see you soon.
+> Continua a piovere. → It keeps raining. / It keeps on raining.
+~ I've always wanted to learn to dance. = Ho sempre voluto imparare a ballare.
+~ Would you like to come with us? = Ti va di venire con noi?
+@ He refused to pay the bill. → Ha pagato il conto? {no | sì | solo una parte} = Si è rifiutato di pagare il conto.
+% I'm interested in working abroad. = Mi interessa lavorare all'estero.
+! I enjoy to read. → I enjoy reading. = Mi piace leggere. // Dopo `enjoy` la `-ing`.
+! She wants learning Spanish. → She wants to learn Spanish. = Vuole imparare lo spagnolo. // `want` + `to`.
+! I've decided going by train. → I've decided to go by train. / I have decided to go by train. = Ho deciso di andare in treno. // `decide` + `to`.
+! He's good at to cook. → He's good at cooking. / He is good at cooking. = È bravo a cucinare. // Dopo una preposizione la `-ing`.
+& want | won't
+
+### Traduci
+I'd like to try Japanese food. = Mi piacerebbe provare la cucina giapponese.
+She doesn't want to go out tonight. = Stasera non vuole uscire.
+My father enjoys cooking for us. = A mio padre piace cucinare per noi.
+We're planning to have a party. = Abbiamo in programma di fare una festa.
+I've stopped smoking. = Ho smesso di fumare.
+Do you mind waiting a moment? = Le dispiace aspettare un attimo?
+
+### Parla
+- Di' due cose che vuoi fare quest'anno. → I want to travel and I want to learn to cook.
+- Di' una cosa che ti piace e una che non sopporti. → I enjoy walking, but I can't stand running.
+
+### Scrivi
+I tuoi obiettivi e i tuoi gusti: sei frasi con `to` e `-ing`.
+modello: I want to improve my English. I've decided to study every morning. I enjoy listening to songs in English. I can't stand doing grammar exercises! I'm planning to visit London next year. I'd love to meet new people there.
+controlla: `to` dopo `want`, `decide`, `plan`?
+controlla: `-ing` dopo `enjoy`, `can't stand` e le preposizioni?
+
+## Giorno 97 | Lo scopo: to + verbo
+obiettivo: Dire a che scopo fai qualcosa.
+breve: Scopo: `to` + verbo: `I went out to buy milk.`
+breve: Mai `for buy` né `for to buy`.
+breve: `for` + nome: `for lunch`, `for a coffee`.
+breve: `Why…?` – `To…` oppure `Because…`
+extra: Ogni volta che esci oggi, di' perché: «I'm going out to…».
+
+### Lezione
+#### `to` = per
+`I'm going to the shop **to** buy some bread.` = Vado al negozio **per** comprare il pane.
+
+---
+#### `for` o `to`?
+| `for` + nome | `to` + verbo |
+|---|---|
+| `for a coffee` | `to have a coffee` |
+| `for lunch` | `to eat` |
+| `for a walk` | `to walk` |
+
+---
+#### Rispondere a `Why?`
+- `Why did you go to the bank?` – `To get some money.`
+- oppure: `Because I needed some money.`
+
+---
+#### Commissioni
+`run errands` fare commissioni · `post a letter` spedire una lettera · `fill up` fare il pieno
+
+### Parole
+errand = commissione [n] | I've got some errands to run. = Ho delle commissioni da fare.
+into = in, dentro (verso un luogo) [prep] | I'm going into town. = Vado in centro.
+cash machine = bancomat [n; in America: ATM] | Is there a cash machine near here? = C'è un bancomat qui vicino?
+withdraw = prelevare [v; withdrew, withdrawn] | I withdrew fifty pounds. = Ho prelevato cinquanta sterline.
+post = spedire [v; in America: mail] | Can you post this letter? = Puoi spedire questa lettera?
+stamp = francobollo [n] | I need a stamp. = Mi serve un francobollo.
+envelope = busta [n] | Put it in an envelope. = Mettilo in una busta.
+dry cleaner's = lavanderia a secco [n] | I took my coat to the dry cleaner's. = Ho portato il cappotto in lavanderia.
+petrol = benzina [n; in America: gas] | Petrol is very expensive. = La benzina costa tantissimo.
+petrol station = distributore [n; in America: gas station] | Stop at the petrol station. = Fermati al distributore.
+fill up = fare il pieno [v] | I need to fill up. = Devo fare il pieno.
+repair = riparare [v] | They repaired my bike. = Mi hanno riparato la bici.
+renew = rinnovare [v] | I need to renew my passport. = Devo rinnovare il passaporto.
+drop off = lasciare, portare (qualcuno o qualcosa) [v] | I'll drop off the parcel. = Lascio io il pacco.
+
+### Dialogo | Errands | Le commissioni
+Mum: Where are you going? = Dove vai?
+Jack: I'm going into town to run some errands. = Vado in centro a fare commissioni.
+Mum: Can you go to the post office to send this parcel? = Puoi passare in posta a spedire questo pacco?
+Jack: Sure. I also need to go to the cash machine to get some money. = Certo. Devo anche passare al bancomat a prendere dei soldi.
+Mum: And can you stop at the dry cleaner's? = E puoi fermarti in lavanderia?
+Jack: Why? = Perché?
+Mum: To pick up my coat. = Per ritirare il mio cappotto.
+Jack: OK. Anything else? = Va bene. Altro?
+Mum: Yes: go to the petrol station to fill up the car! = Sì: vai al distributore a fare il pieno!
+Jack: Wow, I'm going to be very busy! = Caspita, avrò un bel da fare!
+
+### Domande
+? Perché Jack va in posta? {per spedire un pacco | per comprare francobolli | per prelevare}
+? Che cosa deve ritirare in lavanderia? {il cappotto della mamma | una camicia | un pacco}
+? Che cosa deve fare al distributore? {il pieno | comprare il latte | lavare la macchina}
+
+### Frasi
+I'm going to the shop to buy some bread. = Vado al negozio a comprare il pane.
+She studies every day to pass the exam. = Studia ogni giorno per superare l'esame.
+He's saving money to buy a car. = Risparmia per comprare una macchina.
+We went to the cafe for a coffee. = Siamo andati al bar per un caffè.
+I'm calling to ask a question. = Chiamo per fare una domanda.
+They stopped to have lunch. = Si sono fermati a pranzare.
+
+### Esercizi
+? I went to the bank ___ some money. {to get | for get | for getting} = Sono andato in banca a prendere dei soldi.
+? She went out ___ a walk. {for | to | of} = È uscita a fare una passeggiata.
+? He's learning English ___ a better job. {to get | for to get | for get} = Impara l'inglese per trovare un lavoro migliore.
+? «Spedire una lettera» {post a letter | buy a letter | read a letter}
+? «Prelevare» {withdraw | post | renew}
+? Why are you here? – ___ see the doctor. {To | For | Because} = Perché sei qui? – Per vedere il medico.
+? «Fare il pieno» {fill up | pick up | drop off}
+> Sono venuto per aiutarti. → I've come to help you. / I came to help you. / I have come to help you.
+> Uso il telefono per studiare. → I use my phone to study. / I use the phone to study.
+~ I need a stamp to send this postcard. = Mi serve un francobollo per spedire questa cartolina.
+~ She got up early to catch the train. = Si è alzata presto per prendere il treno.
+@ I'm going to the chemist's to get my medicine. → Perché va in farmacia? {per prendere le medicine | per un colloquio | per lavorare} = Vado in farmacia a ritirare le medicine.
+% He went out to post a letter. = È uscito per spedire una lettera.
+! I went there for buy a ticket. → I went there to buy a ticket. = Sono andato lì a comprare un biglietto. // Scopo: `to` + verbo.
+! I'm saving for to go on holiday. → I'm saving to go on holiday. / I am saving to go on holiday. = Risparmio per andare in vacanza. // Mai `for to`.
+! We stopped for have a drink. → We stopped for a drink. / We stopped to have a drink. = Ci siamo fermati a bere qualcosa. // `for` + nome, `to` + verbo.
+! She called for say thank you. → She called to say thank you. = Ha chiamato per ringraziare. // `to` + verbo.
+& fill | feel
+
+### Traduci
+I'm going out to buy a newspaper. = Esco a comprare il giornale.
+He went to Rome to see his friends. = È andato a Roma a trovare i suoi amici.
+We need money to pay the bill. = Ci servono soldi per pagare il conto.
+She's at the library to study. = È in biblioteca a studiare.
+Can I use your phone to call a taxi? = Posso usare il tuo telefono per chiamare un taxi?
+I'm calling to book a table. = Chiamo per prenotare un tavolo.
+
+### Parla
+- Di' perché studi l'inglese. → I'm studying English to travel and to find a better job.
+- Rispondi: «Why are you going to the supermarket?» → To buy some food for dinner.
+
+### Scrivi
+Scrivi le commissioni di oggi e il loro scopo.
+modello: Today I'm going to the post office to send a parcel. Then I'm going to the cash machine to get some money. After that I'm going to the chemist's to buy some plasters, and I'm going to stop at the cafe for a coffee.
+controlla: `to` + verbo per lo scopo?
+controlla: `for` solo davanti a un nome?
+
+## Giorno 98 | Ripasso · A job in a bookshop
+obiettivo: Rivedere lavoro e studio leggendo di un primo impiego.
+
+### Lettura | A job in a bookshop | Un lavoro in libreria
+Emma is twenty-three and she has just found a job in a bookshop. = Emma ha ventitré anni e ha appena trovato lavoro in una libreria.
+She studied literature at university, but she has never worked in a shop before. = All'università ha studiato letteratura, ma non ha mai lavorato in un negozio.
+She works from Tuesday to Saturday, and she has Mondays off. = Lavora dal martedì al sabato e il lunedì è libera.
+She's responsible for the children's books. = Si occupa dei libri per bambini.
+Every morning she has to open the boxes and put the new books on the shelves. = Ogni mattina deve aprire gli scatoloni e mettere i libri nuovi sugli scaffali.
+She also answers the phone and replies to emails from customers. = Risponde anche al telefono e alle mail dei clienti.
+Her boss, Mr Brown, is very nice. = Il suo capo, il signor Brown, è molto gentile.
+"You don't have to read all the books," he said, "but you should know them." = «Non devi leggerli tutti», ha detto, «ma dovresti conoscerli».
+Yesterday a little girl came in to ask for a book about dragons. = Ieri una bambina è entrata a chiedere un libro sui draghi.
+Emma found three, and the girl took all of them! = Emma ne ha trovati tre, e la bambina li ha presi tutti!
+Emma is tired in the evenings, but she enjoys working there very much. = La sera Emma è stanca, ma le piace molto lavorare lì.
+
+### Domande
+? Dove lavora Emma? {in una libreria | in una biblioteca | in una scuola}
+? Quale giorno della settimana è libera? {il lunedì | il sabato | il martedì}
+? Di quali libri si occupa? {dei libri per bambini | dei libri di storia | dei libri in inglese}
+? Che cosa cercava la bambina? {un libro sui draghi | un dizionario | una rivista}
+
+### Scrivi
+Racconta un tuo primo giorno di lavoro (vero o inventato).
+modello: My first job was in a cafe. I had to wear a black T-shirt and I was responsible for the coffee machine. I've never forgotten my first day: I broke two cups!
+controlla: `had to` per gli obblighi nel passato?
+controlla: `-ing` o `to` dopo il verbo?
+
+### Parla
+- Parla di un lavoro che hai fatto. → I've worked in a shop. I started when I was twenty.
+- Di' che cosa ti piace del tuo lavoro. → I enjoy meeting people.
+
+### Glossario
+little = piccolo
+dragon = drago

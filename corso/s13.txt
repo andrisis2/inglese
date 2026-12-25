@@ -1,0 +1,692 @@
+# Settimana 13 | Il present perfect
+
+## Giorno 85 | Have you ever…?
+obiettivo: Parlare di esperienze, senza dire quando.
+breve: `have / has` + participio passato: `I've seen`, `she's eaten`.
+breve: `Have you ever…?` = Hai mai…?
+breve: `I've never…` = Non ho mai…
+breve: Nei verbi regolari il participio è come il passato: `visited`, `tried`.
+extra: Chiedi a tre persone «Have you ever…?» e annota le risposte.
+
+### Lezione
+#### La forma
+| | Affermativa | Domanda |
+|---|---|---|
+| I, you, we, they | `I've seen` | `Have you seen?` |
+| he, she, it | `She's seen` | `Has she seen?` |
+
+`Yes, I have.` · `No, she hasn't.`
+
+---
+#### A che cosa serve
+Si parla di ciò che è successo **nella vita fino a ora**, senza dire quando.
+- `I've been to London.` = Sono stato a Londra (almeno una volta).
+- `Have you ever eaten snails?` = Hai mai mangiato lumache?
+
+---
+#### I participi irregolari
+| Base | Participio |
+|---|---|
+| `be` | `been` |
+| `see` | `seen` |
+| `eat` | `eaten` |
+| `fly` | `flown` |
+| `ride` | `ridden` |
+| `swim` | `swum` |
+
+### Parole
+ever = mai (nelle domande) [avv] | Have you ever been to Spain? = Sei mai stato in Spagna?
+experience = esperienza [n] | It was a great experience. = È stata un'esperienza bellissima.
+in my life = in vita mia [espr] | I've never seen a camel in my life. = Non ho mai visto un cammello in vita mia.
+helicopter = elicottero [n] | We saw a helicopter over the city. = Abbiamo visto un elicottero sopra la città.
+hot-air balloon = mongolfiera [n] | I'd love to fly in a hot-air balloon. = Mi piacerebbe tanto volare in mongolfiera.
+camel = cammello [n] | Have you ever ridden a camel? = Sei mai andato in groppa a un cammello?
+dolphin = delfino [n] | Dolphins are very clever. = I delfini sono molto intelligenti.
+snail = lumaca, chiocciola [n] | There's a snail on the door. = C'è una lumaca sulla porta.
+octopus = polpo [n] | I've never cooked octopus. = Non ho mai cucinato il polpo.
+sushi = sushi [n] | We had sushi for dinner. = A cena abbiamo mangiato sushi.
+Japanese = giapponese [agg] | She loves Japanese food. = Adora la cucina giapponese.
+jump = saltare [v] | The cat jumped on the table. = Il gatto è saltato sul tavolo.
+parachute = paracadute [n] | He's never jumped with a parachute. = Non ha mai saltato con il paracadute.
+go scuba diving = fare immersioni [v; went, gone] | We went scuba diving in Sardinia. = In Sardegna abbiamo fatto immersioni.
+go snorkelling = fare snorkeling [v; went, gone] | I went snorkelling on holiday. = In vacanza ho fatto snorkeling.
+celebrity = personaggio famoso [n] | Have you ever met a celebrity? = Hai mai conosciuto un personaggio famoso?
+
+### Dialogo | Have you ever…? | Hai mai…?
+Olivia: Have you ever flown in a helicopter? = Hai mai volato in elicottero?
+Harry: No, I haven't. Have you? = No. E tu?
+Olivia: Yes, I have. It was amazing! = Sì. È stato fantastico!
+Harry: I've never been in a helicopter, but I've been in a hot-air balloon. = Non sono mai salito su un elicottero, ma sono stato in mongolfiera.
+Olivia: Really? Where? = Davvero? Dove?
+Harry: In Spain, last summer. = In Spagna, l'estate scorsa.
+Olivia: Have you ever eaten snails? = Hai mai mangiato le lumache?
+Harry: Yes, in France. I liked them! = Sì, in Francia. Mi sono piaciute!
+Olivia: Yuck! I've never tried them. = Che schifo! Non le ho mai provate.
+Harry: You should! = Dovresti!
+
+### Domande
+? Chi ha volato in elicottero? {Olivia | Harry | tutti e due}
+? Dove è salito Harry su una mongolfiera? {in Spagna | in Francia | in Inghilterra}
+? Olivia ha mai mangiato le lumache? {no, mai | sì, in Francia | sì, in Spagna}
+
+### Frasi
+Have you ever been to London? = Sei mai stato a Londra?
+I've never seen snow. = Non ho mai visto la neve.
+She has visited ten countries. = Ha visitato dieci paesi.
+Have you ever ridden a horse? = Sei mai andato a cavallo?
+We've tried Japanese food. = Abbiamo provato la cucina giapponese.
+He's never driven a car. = Non ha mai guidato una macchina.
+
+### Esercizi
+? Have you ever ___ to Paris? {been | be | was} = Sei mai stato a Parigi?
+? I've never ___ sushi. {eaten | ate | eat} = Non ho mai mangiato sushi.
+? She ___ never ridden a camel. {has | have | is} = Non è mai andata in groppa a un cammello.
+? Il participio di `see` {seen | saw | seed}
+? Il participio di `swim` {swum | swam | swimmed}
+? Il participio di `fly` {flown | flew | flied}
+? Have you ever met a celebrity? – Yes, I ___. {have | did | am} = Hai mai conosciuto un personaggio famoso? – Sì.
+> Sei mai stato in Inghilterra? → Have you ever been to England?
+> Non ho mai assaggiato il polpo. → I've never tried octopus. / I have never tried octopus. / I've never eaten octopus. / I have never eaten octopus.
+~ Have you ever swum with dolphins? = Hai mai nuotato con i delfini?
+~ My parents have never flown. = I miei genitori non hanno mai preso l'aereo.
+@ I've never been skiing. → Che cosa vuol dire? {non ha mai sciato | ha sciato ieri | scia spesso} = Non sono mai andato a sciare.
+% Have you ever seen a camel? = Hai mai visto un cammello?
+! I have never went there. → I have never been there. / I've never been there. = Non ci sono mai stato. // Serve il participio.
+! Have you ever ate snails? → Have you ever eaten snails? = Hai mai mangiato le lumache? // `eat → eaten`.
+! Did you ever been to Rome? → Have you ever been to Rome? = Sei mai stato a Roma? // Present perfect: `Have you…?`
+! She have never seen the sea. → She has never seen the sea. / She's never seen the sea. = Non ha mai visto il mare. // Terza persona: `has`.
+& swum | swim
+
+### Traduci
+Have you ever eaten Japanese food? = Hai mai mangiato cibo giapponese?
+I've never seen that film. = Non ho mai visto quel film.
+She's visited London twice. = Ha visitato Londra due volte.
+We've never flown in a helicopter. = Non abbiamo mai volato in elicottero.
+Has he ever worked in a restaurant? = Ha mai lavorato in un ristorante?
+I've never met a celebrity. = Non ho mai conosciuto un personaggio famoso.
+
+### Parla
+- Chiedi a un amico se è mai stato in Inghilterra. → Have you ever been to England?
+- Di' una cosa che non hai mai fatto. → I've never ridden a camel.
+
+### Scrivi
+Scrivi cinque cose che hai fatto o non hai mai fatto in vita tua.
+modello: I've been to Spain and France. I've eaten sushi, but I've never tried snails. I've swum in the sea at night. I've never flown in a helicopter, but I'd love to.
+controlla: `have / has` + participio passato?
+controlla: Nessuna data (`yesterday`, `last year`)?
+
+### Glossario
+yuck = che schifo
+
+## Giorno 86 | Been o gone?
+obiettivo: Distinguere chi è andato ed è tornato (`been`) da chi è ancora via (`gone`).
+breve: `She's been to Rome.` è andata e tornata.
+breve: `She's gone to Rome.` è partita: ora è lì o in viaggio.
+breve: Participi irregolari: `taken`, `given`, `written`, `broken`.
+breve: `He's gone home.` = È andato a casa (qui non c'è).
+extra: Lascia in giro per casa un biglietto in inglese con `I've gone to…`.
+
+### Lezione
+#### `been` o `gone`
+| Frase | Dov'è adesso? |
+|---|---|
+| `Tom has been to the bank.` | è già tornato |
+| `Tom has gone to the bank.` | è ancora in banca |
+
+---
+#### Altri participi irregolari
+| Base | Passato | Participio |
+|---|---|---|
+| `take` | `took` | `taken` |
+| `give` | `gave` | `given` |
+| `write` | `wrote` | `written` |
+| `break` | `broke` | `broken` |
+| `come` | `came` | `come` |
+
+---
+#### Attenzione a `'s`
+`She's gone` = `She has gone` · `She's happy` = `She is happy`
+
+### Parole
+away = via, fuori (non qui) [avv] | My boss is away this week. = Questa settimana il mio capo è via.
+be back = essere di ritorno [v; was, been] | I'll be back at six. = Torno alle sei.
+pop out = uscire un attimo [v] | She's popped out to buy some milk. = È uscita un attimo a comprare il latte.
+business trip = viaggio di lavoro [n] | He's on a business trip. = È in viaggio di lavoro.
+on business = per lavoro [espr] | Are you here on business? = È qui per lavoro?
+honeymoon = viaggio di nozze [n] | They've gone on their honeymoon. = Sono partiti per il viaggio di nozze.
+postman = postino [n] | The postman has just arrived. = È appena arrivato il postino.
+parcel = pacco [n] | There's a parcel for you. = C'è un pacco per te.
+leave a message = lasciare un messaggio [v; left, left] | Would you like to leave a message? = Vuole lasciare un messaggio?
+practice = allenamento, pratica [n] | He's gone to football practice. = È andato agli allenamenti di calcio.
+water the plants = annaffiare le piante [v] | Can you water the plants? = Puoi annaffiare le piante?
+leave a note = lasciare un biglietto [v; left, left] | I'll leave a note on the table. = Lascio un biglietto sul tavolo.
+
+### Dialogo | Where is everybody? | Dove sono tutti?
+Nina: Hi, Dad! Where's Mum? = Ciao, papà! Dov'è la mamma?
+Dad: She's gone to the shops. = È andata a fare spese.
+Nina: And Leo? = E Leo?
+Dad: He's gone to football practice. = È andato agli allenamenti di calcio.
+Nina: Has Grandma been here today? = Oggi è passata la nonna?
+Dad: Yes, she has. She's brought some apples. = Sì. Ha portato delle mele.
+Nina: Great! And where have you been? = Bene! E tu dove sei stato?
+Dad: Me? I've been to the gym. = Io? Sono stato in palestra.
+Nina: You? The gym? = Tu? In palestra?
+Dad: Yes! And the cat has gone out, so let's have lunch in peace. = Sì! E il gatto è uscito, quindi pranziamo in pace.
+
+### Domande
+? Dov'è la mamma? {è uscita a fare spese | è tornata dal negozio | è in palestra}
+? La nonna adesso è lì? {no, è passata ed è andata | sì, è in cucina | non è venuta}
+? Dove è stato il papà? {in palestra | al mercato | al lavoro}
+
+### Frasi
+Anna has gone to the bank. = Anna è andata in banca.
+I've been to the bank. Here's the money. = Sono stato in banca. Ecco i soldi.
+They've gone on holiday. = Sono partiti per le vacanze.
+Where have you been? = Dove sei stato?
+My boss is away. He's gone to a conference. = Il mio capo è via. È andato a un convegno.
+She'll be back in ten minutes. = Torna tra dieci minuti.
+
+### Esercizi
+? Paul isn't here. He's ___ to London. {gone | been | went} = Paul non c'è. È andato a Londra.
+? I've ___ to London three times. {been | gone | was} = Sono stato a Londra tre volte.
+? Il participio di `take` {taken | took | taked}
+? Il participio di `write` {written | wrote | writed}
+? Il participio di `give` {given | gave | gived}
+? «Viaggio di nozze» {honeymoon | business trip | holiday trip}
+? Where's Tom? He's ___ out. {popped | pop | popping} = Dov'è Tom? È uscito un attimo.
+> La mamma è andata al supermercato. → Mum has gone to the supermarket. / Mum's gone to the supermarket. / My mum has gone to the supermarket. / My mum's gone to the supermarket.
+> Sono stato dal medico: sto bene. → I've been to the doctor: I'm fine. / I have been to the doctor: I'm fine. / I've been to the doctor. I'm fine. / I've been to the doctor's. I'm fine.
+~ Would you like to leave a message? = Vuole lasciare un messaggio?
+~ Have you ever been away on business? = Sei mai stato via per lavoro?
+@ Sara has gone to Scotland. → Dov'è Sara adesso? {in Scozia | è tornata a casa | non è mai partita} = Sara è andata in Scozia.
+% I'll be back in an hour. = Torno tra un'ora.
+! He has been to the office, so he isn't here. → He has gone to the office, so he isn't here. / He's gone to the office, so he isn't here. = È andato in ufficio, quindi non c'è. // È ancora via: `gone`.
+! I've gone to Paris twice. → I've been to Paris twice. / I have been to Paris twice. = Sono stato a Parigi due volte. // Sono tornato: `been`.
+! She has took my pen. → She has taken my pen. / She's taken my pen. = Ha preso la mia penna. // Participio: `taken`.
+! Have you wrote to him? → Have you written to him? = Gli hai scritto? // `write → written`.
+& gone | goal
+
+### Traduci
+Where has your sister gone? = Dov'è andata tua sorella?
+I've been to the post office. = Sono stato in posta.
+They've gone home. = Sono andati a casa.
+The postman has brought a parcel. = Il postino ha portato un pacco.
+She's away on a business trip. = È via per un viaggio di lavoro.
+We've never been to America. = Non siamo mai stati in America.
+
+### Parla
+- Di' che un collega è uscito un attimo. → He's popped out. He'll be back soon.
+- Di' dove sei stato oggi. → I've been to the gym.
+
+### Scrivi
+Lascia un biglietto a chi torna a casa: che cosa hai fatto e dove sei andato.
+modello: Hi! I've fed the cat and watered the plants. I've been to the supermarket and bought some milk. Now I've gone to the gym. I'll be back at eight. Marco
+controlla: `gone` se sei ancora fuori, `been` se sei andato e tornato?
+controlla: I participi irregolari sono giusti?
+
+### Glossario
+in peace = in pace
+
+## Giorno 87 | Just, already, yet
+obiettivo: Dire se hai appena fatto, già fatto o non ancora fatto qualcosa.
+breve: `just` = appena: `I've just arrived.`
+breve: `already` = già: `I've already eaten.`
+breve: `yet` = ancora (negazioni) o già (domande), in fondo.
+breve: `just` e `already` stanno tra `have` e il participio.
+extra: Controlla la tua lista di oggi e dilla in inglese con `already` e `yet`.
+
+### Lezione
+#### Tre parole
+| Parola | Posto | Esempio |
+|---|---|---|
+| `just` | prima del participio | `She's just left.` |
+| `already` | prima del participio | `I've already paid.` |
+| `yet` | in fondo | `I haven't paid yet.` |
+
+---
+#### `yet` nelle domande
+`Have you finished yet?` = Hai già finito? (mi aspetto di sì, o quasi)
+
+---
+#### `never` ed `ever`
+Anche loro stanno prima del participio: `I've never tried it.` `Have you ever tried it?`
+
+> In inglese americano si sente spesso `I already ate`. In Gran Bretagna si preferisce il present perfect.
+
+### Parole
+just = appena [avv] | I've just had a coffee. = Ho appena preso un caffè.
+already = già [avv] | She's already gone. = È già andata via.
+yet = ancora, già (in domande e negazioni) [avv] | I haven't finished yet. = Non ho ancora finito.
+not yet = non ancora [espr] | Have you eaten? – Not yet. = Hai mangiato? – Non ancora.
+to-do list = lista delle cose da fare [n] | My to-do list is very long. = La mia lista delle cose da fare è lunghissima.
+task = compito, incarico [n] | I've got a few small tasks. = Ho qualche piccolo compito.
+deadline = scadenza [n] | The deadline is Friday. = La scadenza è venerdì.
+report = relazione, rapporto [n] | I've written the report. = Ho scritto la relazione.
+reply = rispondere [v] | Have you replied to the email? = Hai risposto alla mail?
+print = stampare [v] | Can you print the report? = Puoi stampare la relazione?
+dishwasher = lavastoviglie [n] | Have you emptied the dishwasher? = Hai svuotato la lavastoviglie?
+empty = svuotare [v] | Can you empty the dishwasher? = Puoi svuotare la lavastoviglie?
+excellent = ottimo, eccellente [agg] | The food was excellent. = Il cibo era ottimo.
+
+### Dialogo | The to-do list | La lista delle cose da fare
+Boss: Have you sent the report yet? = Hai già mandato la relazione?
+Amy: Yes, I've just sent it. = Sì, l'ho appena mandata.
+Boss: Good. Have you replied to Mr Brown? = Bene. Hai risposto al signor Brown?
+Amy: No, I haven't replied to him yet. = No, non gli ho ancora risposto.
+Boss: And the meeting room? = E la sala riunioni?
+Amy: I've already booked it. = L'ho già prenotata.
+Boss: Excellent. Have you had lunch yet? = Ottimo. Hai già pranzato?
+Amy: Not yet! I've only had a coffee. = Non ancora! Ho preso solo un caffè.
+Boss: Go and eat something! = Va' a mangiare qualcosa!
+Amy: Thanks. What a busy day! = Grazie. Che giornata piena!
+
+### Domande
+? Che cosa ha appena fatto Amy? {ha mandato la relazione | ha pranzato | ha risposto al signor Brown}
+? La sala riunioni è prenotata? {sì, già da prima | no, non ancora | la sta prenotando il capo}
+? Che cosa ha preso Amy finora? {solo un caffè | un panino | niente}
+
+### Frasi
+I've just got home. = Sono appena arrivato a casa.
+She's already finished. = Ha già finito.
+Have you done your homework yet? = Hai già fatto i compiti?
+We haven't seen that film yet. = Non abbiamo ancora visto quel film.
+He's just left. = È appena uscito.
+I've already paid the bill. = Ho già pagato il conto.
+
+### Esercizi
+? I've ___ arrived. (appena) {just | yet | ever} = Sono appena arrivato.
+? Have you finished ___? {yet | just | never} = Hai già finito?
+? She hasn't called ___. {yet | already | just} = Non ha ancora chiamato.
+? I've ___ seen it. (già) {already | yet | ago} = L'ho già visto.
+? Dove va `just`? {I've just eaten. | I just have eaten. | I've eaten just.}
+? «Scadenza» {deadline | task | report}
+> Non ho ancora finito. → I haven't finished yet. / I have not finished yet.
+> Ho appena fatto il caffè. → I've just made some coffee. / I have just made some coffee. / I've just made coffee. / I've just made the coffee.
+~ Have you replied to the email yet? = Hai già risposto alla mail?
+~ We've already booked our holiday. = Abbiamo già prenotato le vacanze.
+@ I haven't had breakfast yet. → Ha fatto colazione? {no, non ancora | sì, da poco | sì, da un'ora} = Non ho ancora fatto colazione.
+% He's just gone out. = È appena uscito.
+! I've yet finished. → I've already finished. / I have already finished. = Ho già finito. // Nelle affermative `already`.
+! I didn't finish yet. → I haven't finished yet. / I have not finished yet. = Non ho ancora finito. // In inglese britannico con `yet` si usa il present perfect.
+! She just has arrived. → She has just arrived. / She's just arrived. = È appena arrivata. // `just` dopo `have / has`.
+! Have you already eaten yet? → Have you eaten yet? / Have you already eaten? = Hai già mangiato? // O `already` o `yet`, non tutti e due.
+& just | juice
+
+### Traduci
+I've already read this book. = Ho già letto questo libro.
+She hasn't arrived yet. = Non è ancora arrivata.
+Have you paid the bill yet? = Hai già pagato il conto?
+We've just moved house. = Abbiamo appena traslocato.
+I've just seen your brother. = Ho appena visto tuo fratello.
+He has never sent me an email. = Non mi ha mai mandato una mail.
+
+### Parla
+- Di' che cosa hai appena fatto. → I've just had a coffee.
+- Chiedi a un amico se ha già mangiato. → Have you eaten yet?
+
+### Scrivi
+Che cosa hai già fatto oggi e che cosa non ancora?
+modello: Today I've already been to work and I've answered ten emails. I've just had lunch. I haven't done the shopping yet and I haven't called my mum yet.
+controlla: `already` e `just` prima del participio, `yet` alla fine?
+controlla: Nessun momento finito (`yesterday`)?
+
+### Glossario
+mr = signor
+
+## Giorno 88 | For e since: how long?
+obiettivo: Dire da quanto tempo dura una situazione.
+breve: `for` + durata: `for two years`, `for a week`.
+breve: `since` + inizio: `since 2020`, `since Monday`.
+breve: `How long have you…?` = Da quanto tempo…?
+breve: In italiano «vivo qui **da**…», in inglese present perfect.
+extra: Rispondi a voce alta a: How long have you had your phone? Your job? Your best friend?
+
+### Lezione
+#### `for` o `since`
+| `for` (durata) | `since` (punto d'inizio) |
+|---|---|
+| `for five minutes` | `since nine o'clock` |
+| `for three weeks` | `since April` |
+| `for a long time` | `since I was a child` |
+
+---
+#### Dal passato a ora
+`I've lived here for two years.` = Abito qui da due anni (e ci abito ancora).
+
+Non si dice `I live here for two years`.
+
+---
+#### La domanda
+`How long have you known him?` = Da quanto lo conosci?
+
+---
+#### Con `be`
+`I've been a teacher for ten years.` = Insegno da dieci anni.
+
+### Parole
+since = da (un momento preciso) [prep] | I've been here since eight. = Sono qui dalle otto.
+for ages = da una vita [espr] | I haven't seen him for ages. = Non lo vedo da una vita.
+since then = da allora [espr] | We haven't spoken since then. = Da allora non ci siamo più parlati.
+all my life = da tutta la vita [espr] | I've lived here all my life. = Vivo qui da sempre.
+each other = l'un l'altro, ci, vi, si [pron] | We've known each other for years. = Ci conosciamo da anni.
+alone = da solo [avv] | He lives alone. = Vive da solo.
+flatmate = coinquilino [n; in America: roommate] | My flatmate is Spanish. = Il mio coinquilino è spagnolo.
+member = socio, membro [n] | Are you a member of this gym? = Sei iscritto a questa palestra?
+sports club = circolo sportivo [n] | I joined a sports club. = Mi sono iscritto a un circolo sportivo.
+marriage = matrimonio (la vita da sposati) [n] | They had a happy marriage. = Hanno avuto un matrimonio felice.
+move in = andare ad abitare, trasferirsi [v] | We moved in last week. = Ci siamo trasferiti la settimana scorsa.
+get to know = fare conoscenza con [v; got, got] | I'm getting to know my neighbours. = Sto conoscendo i miei vicini.
+
+### Dialogo | Old friends | Vecchi amici
+Sofia: Is Jack your flatmate? = Jack è il tuo coinquilino?
+Kate: Yes, he is. We've lived together for three years. = Sì. Abitiamo insieme da tre anni.
+Sofia: How long have you known each other? = Da quanto vi conoscete?
+Kate: Since we were children. = Da quando eravamo bambini.
+Sofia: So you've been friends for twenty years! = Allora siete amici da vent'anni!
+Kate: Yes! And you? Have you got a flatmate? = Sì! E tu? Hai un coinquilino?
+Sofia: No, I haven't. I've lived alone since June. = No. Vivo da sola da giugno.
+Kate: And before that? = E prima?
+Sofia: I lived with my parents for a long time. = Ho vissuto a lungo con i miei.
+Kate: Well, I've had the same flatmate for too long! = Be', io ho lo stesso coinquilino da troppo tempo!
+
+### Domande
+? Da quanto Kate e Jack abitano insieme? {da tre anni | da vent'anni | da giugno}
+? Da quando si conoscono? {da quando erano bambini | da tre anni | da poco}
+? Sofia da quando vive da sola? {da giugno | da tre anni | da sempre}
+
+### Frasi
+I've lived here for two years. = Abito qui da due anni.
+She's worked at the bank since 2019. = Lavora in banca dal 2019.
+How long have you had your car? = Da quanto tempo hai la macchina?
+We've known each other since school. = Ci conosciamo dai tempi della scuola.
+He's been a doctor for ten years. = Fa il medico da dieci anni.
+I haven't seen her for ages. = Non la vedo da una vita.
+
+### Esercizi
+? I've lived here ___ five years. {for | since | from} = Abito qui da cinque anni.
+? She's been ill ___ Monday. {since | for | from} = È malata da lunedì.
+? How ___ have you had your dog? {long | much | time} = Da quanto tempo hai il cane?
+? We've been married ___ 2015. {since | for | in} = Siamo sposati dal 2015.
+? I ___ here for a year. (e ci lavoro ancora) {have worked | am working | work} = Lavoro qui da un anno.
+? «Da una vita» {for ages | since ages | from ages}
+> Studio inglese da tre mesi. → I've studied English for three months. / I have studied English for three months.
+> La conosco da quando ero bambino. → I've known her since I was a child. / I have known her since I was a child.
+~ How long have you known your best friend? = Da quanto conosci il tuo migliore amico?
+~ I haven't eaten meat since January. = Non mangio carne da gennaio.
+@ He's had that car for ten years. → Ha ancora la macchina? {sì | no, l'ha venduta | non si sa} = Ha quella macchina da dieci anni.
+% We've been friends since school. = Siamo amici dai tempi della scuola.
+! I live here for three years. → I've lived here for three years. / I have lived here for three years. = Abito qui da tre anni. // Dal passato a ora: present perfect.
+! She's worked here since two years. → She's worked here for two years. / She has worked here for two years. = Lavora qui da due anni. // Una durata: `for`.
+! How long do you know him? → How long have you known him? = Da quanto lo conosci? // `How long` + present perfect.
+! I've been here since two hours. → I've been here for two hours. / I have been here for two hours. = Sono qui da due ore. // `for` + durata.
+& live | leave
+
+### Traduci
+I've had this phone for a year. = Ho questo telefono da un anno.
+He has been here since nine o'clock. = È qui dalle nove.
+How long have you lived in this city? = Da quanto tempo vivi in questa città?
+They haven't spoken since then. = Da allora non si parlano.
+I've wanted to visit London all my life. = È tutta la vita che voglio visitare Londra.
+She hasn't driven for ages. = Non guida da una vita.
+
+### Parla
+- Di' da quanto tempo vivi nella tua città. → I've lived in my city for ten years.
+- Chiedi a qualcuno da quanto lavora lì. → How long have you worked here?
+
+### Scrivi
+Di' da quanto tempo fai o hai cinque cose.
+modello: I've lived in Bologna since 2018. I've had my job for two years. I've known my best friend since primary school. I've studied English for three months and I haven't eaten meat since January.
+controlla: `for` + durata, `since` + inizio?
+controlla: Present perfect, non presente?
+
+### Glossario
+primary school = scuola elementare
+
+## Giorno 89 | Present perfect o past simple?
+obiettivo: Scegliere tra un «ho fatto» legato a ora e uno con un quando.
+breve: Momento finito (`yesterday`, `in 2010`, `ago`) → **past simple**.
+breve: Senza un quando, o ancora legato a ora → **present perfect**.
+breve: Prima `Have you ever…?`, poi i dettagli: `When did you go?`
+breve: In italiano «ho visto» vale per tutti e due: attento!
+extra: Racconta un'esperienza: prima con il present perfect, poi i dettagli al past simple.
+
+### Lezione
+#### La differenza
+| Present perfect | Past simple |
+|---|---|
+| `I've seen that film.` | `I saw it last week.` |
+| `She has won a prize.` | `She won it in 2020.` |
+| non si dice quando | si dice quando |
+
+---
+#### Le parole spia
+- **Past simple:** `yesterday`, `last week`, `in 2015`, `two days ago`, `when I was ten`
+- **Present perfect:** `ever`, `never`, `just`, `already`, `yet`, `since`, `so far`
+
+---
+#### Nella conversazione
+`Have you ever been to Paris?` – `Yes, I have.`
+`When did you go?` – `I went in May.`
+
+---
+#### Risultato adesso
+`I've lost my keys.` = non le ho ancora: sono fuori casa adesso.
+
+### Parole
+so far = finora [espr] | I've written two emails so far. = Finora ho scritto due mail.
+competition = gara, concorso [n] | She won the competition. = Ha vinto la gara.
+prize = premio [n] | He got first prize. = Ha vinto il primo premio.
+medal = medaglia [n] | She has won three medals. = Ha vinto tre medaglie.
+champion = campione [n] | He's the world champion. = È il campione del mondo.
+race = corsa, gara [n] | The race starts at ten. = La gara comincia alle dieci.
+marathon = maratona [n] | Have you ever run a marathon? = Hai mai corso una maratona?
+train = allenarsi [v] | I train twice a week. = Mi alleno due volte a settimana.
+score = segnare (un punto, un gol) [v] | He scored two goals. = Ha segnato due gol.
+record = record, primato [n] | It's a new world record. = È un nuovo record del mondo.
+proud = orgoglioso [agg] | I'm very proud of you. = Sono molto orgoglioso di te.
+nervous = agitato, nervoso [agg] | I was nervous before the exam. = Ero agitato prima dell'esame.
+achievement = traguardo, conquista [n] | It was a great achievement. = È stato un bel traguardo.
+
+### Dialogo | The marathon | La maratona
+Ben: Have you ever run a marathon? = Hai mai corso una maratona?
+Lucy: Yes, I have. I've run two. = Sì. Ne ho corse due.
+Ben: Wow! When was the first one? = Wow! Quando è stata la prima?
+Lucy: I ran it in London in 2019. = L'ho corsa a Londra nel 2019.
+Ben: Did you train a lot? = Ti sei allenata molto?
+Lucy: Yes, for six months. I was very nervous. = Sì, per sei mesi. Ero agitatissima.
+Ben: Did you finish it? = L'hai finita?
+Lucy: Of course! And I got a medal. = Certo! E ho preso una medaglia.
+Ben: Have you ever won a prize? = Hai mai vinto un premio?
+Lucy: No, I haven't. But I'm very proud! = No. Ma sono molto orgogliosa!
+
+### Domande
+? Quante maratone ha corso Lucy? {due | una | sei}
+? Dove ha corso la prima? {a Londra | a Roma | a Parigi}
+? Ha mai vinto un premio? {no, mai | sì, una medaglia d'oro | sì, nel 2019}
+
+### Frasi
+I've seen that film. I saw it last week. = Quel film l'ho visto. L'ho visto la settimana scorsa.
+Have you ever won a prize? = Hai mai vinto un premio?
+She won a medal in 2020. = Ha vinto una medaglia nel 2020.
+I lost my keys and I haven't found them yet. = Ho perso le chiavi e non le ho ancora trovate.
+He has broken his leg. = Si è rotto una gamba.
+He broke his leg in March. = A marzo si è rotto una gamba.
+
+### Esercizi
+? I ___ to London last year. {went | have been | have gone} = L'anno scorso sono andato a Londra.
+? ___ you ever run a marathon? {Have | Did | Are} = Hai mai corso una maratona?
+? When ___ you get your medal? {did | have | are} = Quando hai preso la medaglia?
+? Look, she can't walk! She ___ her leg. {has broken | break | have broken} = Guarda, non riesce a camminare! Si è rotta una gamba.
+? I ___ my homework an hour ago. {finished | have finished | finishes} = Ho finito i compiti un'ora fa.
+? We ___ in Rome since 2018. {have lived | lived | live} = Viviamo a Roma dal 2018.
+? «Premio» {prize | price | medal}
+> Ieri ho visto un bel film. → I saw a good film yesterday. / Yesterday I saw a good film.
+> Non ho mai vinto niente. → I've never won anything. / I have never won anything.
+~ Did you go to the match on Saturday? = Sabato sei andato alla partita?
+~ I've been to Japan twice in my life. = Sono stato in Giappone due volte in vita mia.
+@ I've lost my wallet. → Il portafoglio ce l'ha adesso? {no, non l'ha ritrovato | sì, l'ha ritrovato | non l'ha mai avuto} = Ho perso il portafoglio.
+% When did you arrive? = Quando sei arrivato?
+! I have seen her yesterday. → I saw her yesterday. = L'ho vista ieri. // Con `yesterday`: past simple.
+! When have you been to Paris? → When did you go to Paris? / When were you in Paris? = Quando sei stato a Parigi? // `When` vuole il past simple.
+! Did you ever be to England? → Have you ever been to England? = Sei mai stato in Inghilterra? // Esperienza: present perfect.
+! I've bought this car two years ago. → I bought this car two years ago. = Ho comprato questa macchina due anni fa. // Con `ago`: past simple.
+& prize | price
+
+### Traduci
+Have you ever ridden a horse? = Sei mai andato a cavallo?
+I rode a horse when I was a child. = Da bambino sono andato a cavallo.
+She has won two races this year. = Quest'anno ha vinto due gare.
+They won the match last night. = Ieri sera hanno vinto la partita.
+We haven't had lunch yet. = Non abbiamo ancora pranzato.
+He trained every day last month. = Il mese scorso si è allenato tutti i giorni.
+
+### Parla
+- Racconta un'esperienza e quando è successa. → I've been to London. I went there in 2022.
+- Chiedi i dettagli a un amico. → When did you go? Did you like it?
+
+### Scrivi
+Racconta un traguardo di cui sei orgoglioso.
+modello: I've run one marathon in my life. I ran it in Rome in 2021. I trained for six months and I was very nervous. I finished it in four hours! I got a medal and I've kept it on my desk since then.
+controlla: Present perfect per l'esperienza, past simple per i dettagli?
+controlla: Con `in 2021` e `ago` il past simple?
+
+## Giorno 90 | Raccontare i viaggi
+obiettivo: Raccontare i viaggi della tua vita.
+breve: Il bilancio: `I've been to six countries.`
+breve: I dettagli: `I went there in May.`
+breve: `It's the best trip I've ever had.` = il più bello che abbia mai fatto.
+breve: `so far` = finora.
+extra: Guarda le foto di un viaggio e raccontalo in inglese per due minuti.
+
+### Lezione
+#### Il più… che abbia mai…
+`It's the most beautiful place I've ever seen.`
+
+In italiano il congiuntivo («che abbia mai visto»), in inglese il present perfect con `ever`.
+
+---
+#### Bilancio e dettagli
+- `I've visited Japan.` (bilancio)
+- `We climbed a volcano and we saw a temple.` (dettagli)
+
+---
+#### Domande da viaggiatori
+`Which countries have you visited?` · `What's the best trip you've ever had?` · `Where haven't you been yet?`
+
+### Parole
+tour = giro, visita guidata [n] | We booked a tour of the city. = Abbiamo prenotato una visita guidata della città.
+tour guide = guida turistica [n] | Our tour guide was very funny. = La nostra guida era molto simpatica.
+cruise = crociera [n] | They went on a cruise. = Sono andati in crociera.
+volcano = vulcano [n] | We climbed a volcano. = Siamo saliti su un vulcano.
+temple = tempio [n] | The temple is very old. = Il tempio è antichissimo.
+pyramid = piramide [n] | Have you seen the pyramids? = Hai visto le piramidi?
+coast = costa [n] | We drove along the coast. = Abbiamo percorso la costa in macchina.
+sunset = tramonto [n] | What a beautiful sunset! = Che bel tramonto!
+sunrise = alba [n] | We got up to see the sunrise. = Ci siamo alzati per vedere l'alba.
+safari = safari [n] | I've always wanted to go on a safari. = Ho sempre voluto fare un safari.
+unforgettable = indimenticabile [agg] | It was an unforgettable day. = È stata una giornata indimenticabile.
+jet lag = jet lag [n] | I've got terrible jet lag. = Ho un jet lag tremendo.
+go backpacking = girare con lo zaino [v; went, gone] | She went backpacking in Asia. = Ha girato l'Asia con lo zaino.
+
+### Dialogo | A traveller | Un viaggiatore
+Host: You've visited more than thirty countries. Which is your favourite? = Hai visitato più di trenta paesi. Qual è il tuo preferito?
+Marco: It's difficult! I've had some unforgettable trips. = È difficile! Ho fatto viaggi indimenticabili.
+Host: What's the most amazing place you've ever seen? = Qual è il posto più straordinario che hai mai visto?
+Marco: I think it's a volcano in Japan. I climbed it in 2018. = Credo un vulcano in Giappone. Ci sono salito nel 2018.
+Host: Have you ever been to Egypt? = Sei mai stato in Egitto?
+Marco: Yes, I have. I saw the pyramids at sunset. = Sì. Ho visto le piramidi al tramonto.
+Host: And where haven't you been yet? = E dove non sei ancora stato?
+Marco: I've never been to Australia. = Non sono mai stato in Australia.
+Host: Are you going to go? = Ci andrai?
+Marco: Yes! I've already bought my ticket. = Sì! Ho già comprato il biglietto.
+
+### Domande
+? Quanti paesi ha visitato Marco? {più di trenta | dodici | tre}
+? Dove ha visto le piramidi? {in Egitto | in Giappone | in Australia}
+? Che cosa ha già fatto per l'Australia? {ha comprato il biglietto | ha prenotato l'albergo | ci è andato}
+
+### Frasi
+It's the best trip I've ever had. = È il viaggio più bello che abbia mai fatto.
+I've been to ten countries so far. = Finora sono stato in dieci paesi.
+We saw a beautiful sunset on the coast. = Abbiamo visto un bellissimo tramonto sulla costa.
+Have you ever been on a cruise? = Sei mai stato in crociera?
+I went backpacking when I was twenty. = A vent'anni ho girato con lo zaino.
+I've never had jet lag. = Non ho mai avuto il jet lag.
+
+### Esercizi
+? It's the most beautiful place I've ___ seen. {ever | never | yet} = È il posto più bello che abbia mai visto.
+? Have you ever ___ on a cruise? {been | gone | go} = Sei mai stato in crociera?
+? We ___ the pyramids last year. {saw | have seen | seen} = L'anno scorso abbiamo visto le piramidi.
+? «Alba» {sunrise | sunset | sunburn}
+? «Guida turistica» (la persona) {tour guide | guidebook | tourist}
+? I've visited five countries ___ far. {so | as | too} = Finora ho visitato cinque paesi.
+? «Costa» {coast | cost | coat}
+> Non siamo mai stati in Asia. → We've never been to Asia. / We have never been to Asia.
+> Il tramonto era bellissimo. → The sunset was beautiful. / The sunset was very beautiful. / The sunset was lovely.
+~ What's the best holiday you've ever had? = Qual è la vacanza più bella che hai mai fatto?
+~ The tour guide told us about the temple. = La guida ci ha raccontato del tempio.
+@ I've been on a safari once, in Kenya. → Quante volte ha fatto un safari? {una | due | mai} = Ho fatto un safari una volta, in Kenya.
+% Have you ever climbed a volcano? = Sei mai salito su un vulcano?
+! It's the best meal I ever have eaten. → It's the best meal I've ever eaten. / It is the best meal I have ever eaten. = È il pasto migliore che abbia mai mangiato. // `have ever` + participio.
+! I've visited Spain in 2020. → I visited Spain in 2020. = Ho visitato la Spagna nel 2020. // Con una data: past simple.
+! We are in Italy since Monday. → We've been in Italy since Monday. / We have been in Italy since Monday. = Siamo in Italia da lunedì. // Da un momento fino a ora: present perfect.
+! Have you seen ever a volcano? → Have you ever seen a volcano? = Hai mai visto un vulcano? // `ever` prima del participio.
+& coast | cost
+
+### Traduci
+I've seen the sunrise from the mountain. = Ho visto l'alba dalla montagna.
+We've booked a cruise for next summer. = Abbiamo prenotato una crociera per l'estate prossima.
+I went to Japan, but I didn't see any volcanoes. = Sono andato in Giappone, ma non ho visto nessun vulcano.
+She has never been abroad. = Non è mai stata all'estero.
+We've been on two tours this week. = Questa settimana abbiamo fatto due visite guidate.
+Did you have jet lag? = Hai avuto il jet lag?
+
+### Parla
+- Di' il posto più bello che hai visto. → The most beautiful place I've ever seen is Venice.
+- Chiedi a un amico del suo viaggio migliore. → What's the best trip you've ever had?
+
+### Scrivi
+Racconta i viaggi della tua vita.
+modello: I've visited six countries so far. The best trip I've ever had was to Scotland. We went there in 2022. We saw beautiful lakes and old castles, and the people were very nice. I've never been to Asia, but I'd love to go.
+controlla: Present perfect per il bilancio, past simple per i dettagli?
+controlla: `the best… I've ever…`?
+
+### Glossario
+egypt = Egitto
+kenya = Kenya
+asia = Asia
+
+## Giorno 91 | Ripasso · Around the world
+obiettivo: Rivedere il present perfect leggendo di una grande viaggiatrice.
+
+### Lettura | Around the world | In giro per il mondo
+Anna Rossi is thirty-two and she has visited forty countries. = Anna Rossi ha trentadue anni e ha visitato quaranta paesi.
+She started travelling when she was nineteen. = Ha cominciato a viaggiare a diciannove anni.
+Since then, she has been to five continents. = Da allora è stata in cinque continenti.
+She has climbed volcanoes, swum with dolphins and slept in a tent in the desert. = È salita su vulcani, ha nuotato con i delfini e dormito in tenda nel deserto.
+Has she had any problems? "Of course!" she says. "I've lost my passport twice and I've missed a lot of buses." = Ha avuto problemi? «Certo!», dice. «Ho perso il passaporto due volte e un sacco di autobus».
+Last year she went to Japan for the first time. = L'anno scorso è andata in Giappone per la prima volta.
+"It was the most amazing trip I've ever had," she says. = «È stato il viaggio più straordinario che abbia mai fatto», dice.
+She hasn't been to Antarctica yet. = In Antartide non è ancora stata.
+"I've already booked a boat for next winter!" = «Ho già prenotato una nave per il prossimo inverno!»
+She writes about her trips on the internet. = Racconta i suoi viaggi su internet.
+
+### Domande
+? Quanti paesi ha visitato Anna? {quaranta | trenta | quattordici}
+? Quando ha cominciato a viaggiare? {a diciannove anni | a trentadue anni | l'anno scorso}
+? Che cosa ha perso due volte? {il passaporto | il biglietto | la valigia}
+? Dove non è ancora stata? {in Antartide | in Giappone | nel deserto}
+
+### Scrivi
+Racconta le esperienze di una persona che ha viaggiato molto (vera o inventata).
+modello: My cousin Paola has travelled a lot. She has been to Africa and South America. She has never flown first class, but she has slept in many airports! Last year she went to Canada for two weeks.
+controlla: `has` alla terza persona?
+controlla: Participi giusti, e `ago` / `last year` con il past simple?
+
+### Parla
+- Intervista un amico sui suoi viaggi. → How many countries have you visited?
+- Racconta un viaggio che hai fatto. → I went to Greece last summer.
+
+### Glossario
+antarctica = Antartide
+first class = prima classe

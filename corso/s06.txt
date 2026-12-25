@@ -35,6 +35,7 @@ breakfast = colazione [n] | Breakfast is at eight. = La colazione è alle otto.
 lunch = pranzo [n] | Lunch is ready! = Il pranzo è pronto!
 dinner = cena [n] | What's for dinner? = Che c'è per cena?
 good = buono, bravo [agg] | Italian cheese is very good. = Il formaggio italiano è molto buono.
+bad = cattivo, brutto [agg] | This is a bad film. = Questo è un brutto film.
 bread = pane [n] | I like bread and butter. = Mi piacciono pane e burro.
 butter = burro [n] | The butter is in the fridge. = Il burro è in frigo.
 cheese = formaggio [n] | I love cheese. = Adoro il formaggio.

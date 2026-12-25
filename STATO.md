@@ -19,8 +19,9 @@
 | 17-20 (modulo 5) | 113-140 | A2 |
 | 21-24 (modulo 6) | 141-168 | B1 |
 | 25-28 (modulo 7) | 169-196 | B1 |
+| 29-32 (modulo 8) | 197-224 | B1 |
 
-**Prossimo passo:** settimana 29 (`corso/s29.txt`, modulo 8: comunicare), seguendo il programma, poi in ordine fino alla 52.
+**Prossimo passo:** settimana 33 (`corso/s33.txt`, modulo 9), seguendo il programma, poi in ordine fino alla 52.
 Un verbo irregolare nuovo va aggiunto sia a `corso/verbi.txt` (la tabella dell’app) sia a `IRREGOLARI` in `scripts/build.py`.
 L'obiettivo di ogni settimana è `python3 scripts/build.py --parole` con **0 avvisi** e nessuna parola «non ancora insegnata».
 Il build controlla anche l'ordine della grammatica: `going to`, comparativi, `should`, `have to`, present perfect (dal giorno 85),

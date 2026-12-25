@@ -142,3 +142,6 @@ undertake | undertook | undertaken | intraprendere | B2
 misunderstand | misunderstood | misunderstood | capire male | B1
 rewrite | rewrote | rewritten | riscrivere | B1
 redo | redid | redone | rifare | B1
+overtake | overtook | overtaken | sorpassare | B1
+sublet | sublet | sublet | subaffittare | B2
+split | split | split | dividere, dividersi | B2

@@ -70,7 +70,7 @@ forbid forbade forbidden; forgive forgave forgiven; mistake mistook mistaken; ov
 spring sprang sprung; withdraw withdrew withdrawn; spin spun; shrink shrank shrunk; swell swollen; sting stung; arise arose arisen; overtake overtook overtaken; undergo underwent undergone; overhear overheard; mislead misled; broadcast; forecast; stink stank stunk; wind wound; shine shone; show showed shown; sew sewn; sow sown; mow mown;
 saw sawn; prove proven; lay laid; bet; burst; cast; knit; thrust; upset; kneel knelt; leap leapt; lean leant;
 creep crept; weep wept; sweep swept; kneel; grind ground; wring wrung; cling clung; fling flung; sling slung;
-misunderstand misunderstood; rewrite rewrote rewritten; redo redid redone
+misunderstand misunderstood; rewrite rewrote rewritten; redo redid redone; sublet sublet sublet
 """
 for _riga in _VERBI_IRR.split(';'):
     _p = _riga.split()

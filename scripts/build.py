@@ -549,7 +549,8 @@ def costruisci_giorno(path, sett, g, ipa):
             avviso(path, g['riga'], f'giorno {g["g"]}: «Scrivi» senza consegna o modello')
     gloss = OrderedDict()
     for n, riga in righe_piene(g, 'glossario'):
-        en, it = separa_it(riga)
+        en, _, it = riga.partition(' = ')       # nella traduzione può esserci un altro «=»
+        en, it = en.strip(), it.strip()
         if not it:
             avviso(path, n, 'glossario: manca «= italiano»')
             continue

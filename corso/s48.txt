@@ -1,0 +1,762 @@
+# Settimana 48 | Capire il parlato vero
+
+## Giorno 330 | Le parole si legano
+obiettivo: Riconoscere le parole quando si attaccano l'una all'altra.
+breve: Consonante + vocale: `turn off` suona come una parola sola.
+breve: `did you` suona quasi «didja».
+breve: La `t` fra due consonanti spesso sparisce: `next day`.
+breve: Non è pigrizia: è il ritmo dell'inglese.
+extra: Ascolta una canzone e segna dove le parole si attaccano.
+
+### Lezione
+#### Consonante e vocale
+`an apple` · `turn off` · `pick it up`
+
+La consonante finale passa all'inizio della parola dopo.
+
+---
+#### Suoni che spariscono
+| Scritto | Si sente |
+|---|---|
+| `next day` | nex day |
+| `most people` | mos people |
+| `you and me` | you n me |
+
+---
+#### Suoni che cambiano
+`did you` → didja · `would you` → wudja · `ten people` → tem people
+
+---
+#### Suoni che compaiono
+`go away` suona quasi «go wawei»; in inglese britannico `far away` fa sentire la `r`.
+
+> Prima di ripetere, ascolta tutta la frase come un pezzo unico.
+
+### Parole
+linking = legatura fra le parole; collegamento [n] | Linking makes speech sound smooth. = La legatura rende il parlato scorrevole.
+syllable = sillaba [n] | "Banana" has three syllables. = «Banana» ha tre sillabe.
+vowel = vocale [n] | "A" is a vowel. = «A» è una vocale.
+consonant = consonante [n] | "T" is a consonant. = «T» è una consonante.
+silent = muto, silenzioso [agg] | The "k" in "know" is silent. = La «k» di «know» è muta.
+blend = fondersi, mescolarsi [v; blended] | The two sounds blend together. = I due suoni si fondono.
+run together = attaccarsi nel parlare [v; ran, run] | The words run together. = Le parole si attaccano.
+native speaker = madrelingua [n] | Native speakers talk very fast. = I madrelingua parlano velocissimo.
+mumble = farfugliare [v; mumbled] | Stop mumbling! = Smettila di farfugliare!
+smooth = scorrevole, liscio [agg] | His English is very smooth. = Il suo inglese è molto scorrevole.
+
+### Dialogo | On the phone | Al telefono
+Clare: Whaddaya doing on Friday? = Che cosa fai venerdì?
+Dan: Sorry, what was that? = Scusa, che cosa hai detto?
+Clare: What are you doing on Friday? = Che cosa fai venerdì?
+Dan: Oh! Nothing. Why, do you want to come over? = Ah! Niente. Perché, vuoi venire da me?
+Clare: I was gonna ask you to help me move. = Volevo chiederti di aiutarmi a traslocare.
+Dan: Move what? = Traslocare che cosa?
+Clare: Everything. It's a big flat on the fifth floor. = Tutto. È un appartamento grande al quinto piano.
+Dan: Is there a lift? = C'è l'ascensore?
+Clare: Not any more. It's broken. = Non più. È rotto.
+Dan: Sorry, you're breaking up. I can't hear a thing. = Scusa, non prende. Non sento niente.
+Clare: I can hear you mumbling. = Ti sento farfugliare.
+Dan: Must be the linking. = Sarà la legatura.
+
+### Domande
+? Che cosa vuole Clare? {aiuto per traslocare | invitarlo a cena | una ripetizione}
+? A che piano è l'appartamento? {al quinto | al primo | al terzo}
+? Come si sottrae Dan? {finge che il telefono non prenda | dice che lavora | riattacca subito}
+
+### Frasi
+Can you turn it off? = Puoi spegnerlo?
+Pick it up and put it on the table. = Prendilo e mettilo sul tavolo.
+Would you like a cup of tea? = Ti va una tazza di tè?
+I'll see you next week. = Ci vediamo la settimana prossima.
+What did you say? = Che cosa hai detto?
+Come in and sit down. = Entra e siediti.
+
+### Esercizi
+? Quale lettera non si pronuncia in `know`? {k | n | w}
+? Quante sillabe ha `banana`? {tre | due | quattro}
+? Quale di queste è una vocale? {a | k | t}
+? In `turn off` la `n` si attacca… {alla parola dopo | alla parola prima | a niente}
+? `did you` detto in fretta suona quasi come… {una parola sola | due parole staccate | un silenzio}
+? «Farfugliare» {mumble | stumble | rumble}
+? «Legatura fra parole» {linking | liking | licking}
+? «Madrelingua» (la persona) {native speaker | native place | native land}
+> Parla troppo veloce, le parole si attaccano. → He speaks too fast, the words run together. / She speaks too fast, the words run together.
+> Puoi spegnerlo? → Can you turn it off? / Could you turn it off?
+~ Don't turn it up too loud. = Non alzarlo troppo.
+~ Could you give me a hand with this box? = Puoi darmi una mano con questa scatola?
+@ Would you mind if I sat here? → Che cosa chiede? {se si può sedere | se vuoi sederti | dov'è la sedia} = Ti dispiace se mi siedo qui?
+% Put it on the table and come over here. = Mettilo sul tavolo e vieni qui.
+! I can't hear nothing. → I can't hear anything. / I can hear nothing. = Non sento niente. // Niente doppia negazione.
+! Turn off it, please. → Turn it off, please. = Spegnilo, per favore. // Il pronome va in mezzo.
+! I'll see you the next week. → I'll see you next week. = Ci vediamo la settimana prossima. // Senza articolo.
+! Pick up it. → Pick it up. = Raccoglilo. // Il pronome va in mezzo.
+& sheet | seat
+
+### Traduci
+Can you help me with this? = Puoi aiutarmi con questo?
+Could you say it more slowly? = Puoi dirlo più piano?
+I didn't catch a word. = Non ho capito una parola.
+Pick up your shoes. = Raccogli le scarpe.
+Turn down the music. = Abbassa la musica.
+What are you doing tonight? = Che cosa fai stasera?
+
+### Parla
+- Di' tre frasi legando le parole. → Turn it off. Pick it up. Put it on.
+- Chiedi di ripetere più lentamente. → Sorry, could you say that again more slowly?
+
+### Scrivi
+Scrivi tre frasi in cui le parole si legano, poi dille ad alta voce.
+modello: Turn it off. Pick it up. Put it on the table.
+controlla: La consonante finale passa alla parola dopo?
+controlla: Dette ad alta voce, sembrano un pezzo unico?
+
+### Glossario
+whaddaya = che cosa fai (parlato)
+didja = hai (parlato)
+wudja = potresti (parlato)
+breaking up = che salta (la linea)
+gonna = going to (parlato)
+banana = banana
+come over = venire a trovare
+lift = ascensore; dare un passaggio
+licking = leccare
+stumble = inciampare
+rumble = brontolare
+tongue = lingua
+
+## Giorno 331 | Le forme deboli
+obiettivo: Sentire le parole piccole che si accorciano.
+breve: Le parole grammaticali si dicono deboli: `to`, `of`, `and`, `can`.
+breve: La vocale debole più comune è lo schwa.
+breve: Si accentano nomi, verbi, aggettivi.
+breve: Se le dici forti, suona un'enfasi.
+extra: Ascolta una frase e scrivi solo le parole che senti forti.
+
+### Lezione
+#### Forte e debole
+| Parola | Forte | Debole |
+|---|---|---|
+| `to` | tuː | tə |
+| `for` | fɔː | fə |
+| `of` | ɒv | əv |
+| `and` | ænd | ən |
+| `can` | kæn | kən |
+
+---
+#### Il ritmo
+In inglese contano le parole piene: `I want to go to the shop for some bread.`
+
+Si sentono `want`, `go`, `shop`, `bread`.
+
+---
+#### Quando tornano forti
+A fine frase: `Who are you talking to?`
+
+Per contrasto: `I said to him, not from him.`
+
+> Capire le forme deboli serve più per ascoltare che per parlare.
+
+### Parole
+weak form = forma debole [n] | "Of" usually has a weak form. = «Of» ha di solito una forma debole.
+strong form = forma forte [n] | At the end, we use the strong form. = In fondo alla frase si usa la forma forte.
+schwa = schwa (la vocale indistinta) [n] | The schwa is the most common sound. = Lo schwa è il suono più comune.
+unstressed = non accentato [agg] | The word is unstressed. = La parola non è accentata.
+swallow = ingoiare, deglutire; mangiarsi (le parole) [v; swallowed] | He swallows his words. = Si mangia le parole.
+fade = sfumare, affievolirsi [v; faded] | The sound faded away. = Il suono si è affievolito.
+stress = accentare, mettere l'accento su [v; stressed] | Stress the first syllable. = Accenta la prima sillaba.
+content word = parola piena [n] | Content words are stressed. = Le parole piene sono accentate.
+contrast = contrasto [n] | We use it for contrast. = La usiamo per fare contrasto.
+pronounce = pronunciare [v; pronounced] | How do you pronounce this? = Come si pronuncia?
+
+### Dialogo | The bread | Il pane
+Meg: Can you get some bread from the shop? = Puoi prendere del pane al negozio?
+Leo: Sure. A loaf of brown? = Certo. Una pagnotta di pane integrale?
+Meg: And a bottle of milk and a box of eggs. = E una bottiglia di latte e una confezione di uova.
+Leo: Sorry, was that a box of legs? = Scusa, hai detto una scatola di gambe?
+Meg: Eggs! = Uova!
+Leo: You swallowed the word. = Ti sei mangiata la parola.
+Meg: I didn't. I said it with a weak form. = No. L'ho detta con una forma debole.
+Leo: A weak egg. = Un uovo debole.
+Meg: A strong egg. Two strong eggs. = Un uovo forte. Due uova forti.
+Leo: And what's the schwa? = E lo schwa che cos'è?
+Meg: The little sound in "a loaf of bread". = Il suonino di «a loaf of bread».
+Leo: I'll get the loaf of schwa too. = Allora prendo anche una pagnotta di schwa.
+
+### Domande
+? Che cosa deve comprare Leo? {pane, latte e uova | carne e verdura | solo gambe}
+? Che cosa capisce Leo al posto di «eggs»? {legs | pegs | eyes}
+? Che cos'è lo schwa? {il suono debole più comune | un tipo di pane | una parola piena}
+
+### Frasi
+Can you get me a glass of water? = Puoi prendermi un bicchiere d'acqua?
+I want to go for a walk. = Voglio andare a fare una passeggiata.
+It's time for a cup of coffee. = È ora di una tazza di caffè.
+We were at home all day. = Siamo stati a casa tutto il giorno.
+I can see them from here. = Li vedo da qui.
+There's a lot of work to do. = C'è molto lavoro da fare.
+
+### Esercizi
+? Quale di queste è di solito debole? {of | egg | bread}
+? Il suono debole più comune è… {lo schwa | la s | la r}
+? In `I want to go`, quali sono forti? {want e go | I e to | to e I}
+? A fine frase, `to` è… {forte | debole | muto}
+? Si accentano di solito… {nomi e verbi | articoli | preposizioni}
+? «Non accentato» {unstressed | unhappy | unchanged}
+? «Affievolirsi» {fade | feed | fail}
+? «Mangiarsi le parole» {swallow | follow | swim}
+> Puoi portarmi un bicchiere d'acqua? → Can you get me a glass of water? / Can you bring me a glass of water? / Could you get me a glass of water?
+> Come si pronuncia questa parola? → How do you pronounce this word? / How do you say this word?
+~ We were looking for a bottle of milk. = Cercavamo una bottiglia di latte.
+~ He can speak and understand it very well. = Lo parla e lo capisce molto bene.
+@ Who are you talking to? → Di che cosa si parla? {con chi stai parlando | di che cosa parli | a che ora parli} = Con chi stai parlando?
+% I'd like a cup of tea and a piece of cake. = Vorrei una tazza di tè e una fetta di torta.
+! I want go to home. → I want to go home. = Voglio andare a casa. // `want to`, e `home` senza `to`.
+! It's a book of my brother. → It's my brother's book. = È il libro di mio fratello. // Per il possesso si usa `'s`.
+! Can you to hear me? → Can you hear me? = Mi senti? // Dopo `can`, forma base.
+! How is pronounced this word? → How is this word pronounced? / How do you pronounce this word? = Come si pronuncia questa parola? // Ordine della domanda.
+& fade | feed
+
+### Traduci
+I need a bit of help. = Mi serve un po' di aiuto.
+We went for a drive. = Siamo andati a fare un giro in macchina.
+It's from my parents. = È da parte dei miei genitori.
+I can't hear you. = Non ti sento.
+Give it to me. = Dammelo.
+There are lots of people here. = Qui c'è molta gente.
+
+### Parla
+- Di' una frase mettendo l'accento sulle parole piene. → I want to GO to the SHOP for some BREAD.
+- Dai un ordine con forme deboli. → A loaf of bread and a bottle of milk, please.
+
+### Scrivi
+Scrivi una lista della spesa parlata.
+modello: A loaf of bread, a bottle of milk and a box of eggs. I want to make a cake for my sister. Can you get some flour from the shop?
+controlla: Almeno tre parole con forma debole?
+controlla: Quali parole avresti accentato?
+
+### Glossario
+loaf = pagnotta
+pegs = mollette
+brown = marrone; integrale (pane)
+flour = farina
+feed = dare da mangiare
+piece = fetta, pezzo
+
+## Giorno 332 | Intonazione e cortesia
+obiettivo: Usare la voce per sembrare gentile e sincero.
+breve: Domanda sì/no: la voce sale.
+breve: Domanda con `what`, `where`: la voce scende.
+breve: `It's nice, but …` con la voce che scende e risale: riserva.
+breve: Una voce piatta suona fredda.
+extra: Di' `thank you` in tre modi diversi e senti la differenza.
+
+### Lezione
+#### La voce sale o scende
+| Frase | Voce |
+|---|---|
+| `Are you ready?` | sale |
+| `Where do you live?` | scende |
+| `I like it.` | scende |
+| `It's OK, but…` | scende e risale |
+
+---
+#### Le domande di conferma
+Voce che sale: chiedi davvero. `You're Tom, aren't you?`
+
+Voce che scende: aspetti un sì. `It's cold, isn't it?`
+
+---
+#### La cortesia
+`Could you open the window?` detto piatto suona come un ordine. Alza un po' la voce all'inizio.
+
+> Il tono conta più delle parole: un `thanks` piatto può suonare sarcastico.
+
+### Parole
+intonation = intonazione [n] | Watch your intonation. = Attento all'intonazione.
+tone = tono [n] | I don't like your tone. = Non mi piace il tuo tono.
+sincere = sincero [agg] | He sounded sincere. = Sembrava sincero.
+sarcastic = sarcastico [agg] | Don't be sarcastic. = Non essere sarcastico.
+abrupt = brusco [agg] | His reply was abrupt. = La sua risposta è stata brusca.
+emphasis = enfasi [n] | Put the emphasis on the first word. = Metti l'enfasi sulla prima parola.
+greet = salutare [v; greeted] | He greeted me warmly. = Mi ha salutato calorosamente.
+warmly = calorosamente [avv] | She thanked us warmly. = Ci ha ringraziati di cuore.
+
+### Dialogo | The present | Il regalo
+Nina: I've made you a jumper. = Ti ho fatto un maglione.
+Ben: Oh. Thank you. = Oh. Grazie.
+Nina: That sounded flat. = Sembrava un po' moscio.
+Ben: No, thank you! It's very nice. = No, grazie! È bellissimo.
+Nina: "It's very nice, but..." = «È bellissimo, ma…»
+Ben: I didn't say "but". = Non ho detto «ma».
+Nina: Your voice did. = L'ha detto la tua voce.
+Ben: It's a little long. = È un po' lungo.
+Nina: It's for winter. It covers your knees. = È per l'inverno. Ti copre le ginocchia.
+Ben: That's thoughtful, isn't it? = È un pensiero gentile, vero?
+Nina: You're being sarcastic. = Stai facendo il sarcastico.
+Ben: No. I'm cold already. I'll put it on now. = No. Ho già freddo. Me lo metto subito.
+
+### Domande
+? Che cosa ha fatto Nina? {un maglione | una sciarpa | una torta}
+? Che cosa rivela la voce di Ben? {un «ma» non detto | che è felicissimo | che ha sonno}
+? Che cosa fa Ben alla fine? {si mette il maglione | lo restituisce | lo regala}
+
+### Frasi
+Where did you put it? = Dove l'hai messo?
+You're coming, aren't you? = Vieni, vero?
+It's a lovely day, isn't it? = Che bella giornata, vero?
+That's really thoughtful of you. = È un pensiero molto carino.
+I'm sorry, I didn't mean to sound rude. = Scusa, non volevo sembrare scortese.
+Could you open the window, please? = Potresti aprire la finestra, per favore?
+
+### Esercizi
+? In una domanda con `where` di solito la voce… {scende | sale | non cambia}
+? Una voce che scende e risale spesso indica… {una riserva | una gioia piena | un saluto}
+? `It's cold, isn't it?` detto con voce che scende significa… {che ti aspetti un sì | che non lo sai | che hai caldo}
+? `Are you ready?` di solito… {sale alla fine | scende alla fine | resta piatta}
+? Un `thanks` piatto può suonare… {sarcastico | caloroso | divertente}
+? «Intonazione» {intonation | information | intention}
+? «Brusco» {abrupt | absent | about}
+? «Sincero» {sincere | secure | silent}
+? «Salutare» {greet | grip | grow}
+> Potresti aprire la finestra, per favore? → Could you open the window, please? / Can you open the window, please?
+> Stai facendo il sarcastico? → Are you being sarcastic?
+~ Her voice sounded warm and cheerful. = La sua voce suonava calda e allegra.
+~ I didn't like the tone of his voice. = Non mi è piaciuto il tono della sua voce.
+@ That's just great. → Se detto con voce piatta, che cosa vuol dire? {che non è contento | che è felicissimo | che non ha capito} = Che meraviglia…
+% It's nice, but it isn't quite what I wanted. = È carino, ma non è proprio quello che volevo.
+! You're coming, are you not? → You're coming, aren't you? = Vieni, vero? // La forma normale è `aren't you`.
+! She sounds sincerely. → She sounds sincere. = Sembra sincera. // Dopo `sound`, aggettivo.
+! He greeted to me. → He greeted me. = Mi ha salutato. // `greet` senza `to`.
+! It was very kind from you. → It was very kind of you. = È stato molto gentile da parte tua. // `kind of you`.
+& tone | town
+
+### Traduci
+You're from Italy, aren't you? = Sei italiano, vero?
+What time is it? = Che ore sono?
+Thank you so much. = Grazie mille.
+I didn't mean that. = Non intendevo quello.
+She spoke very quietly. = Ha parlato molto piano.
+Is that all right? = Va bene così?
+
+### Parla
+- Fai due domande, una che sale e una che scende. → Are you free? Where do you live?
+- Ringrazia in modo caloroso. → Thank you so much. That's really kind of you!
+
+### Scrivi
+Spiega a un amico come si dice «grazie» senza sembrare freddo.
+modello: Say «Thank you so much!» with a cheerful voice. Put the emphasis on «so». A flat «thanks» can sound rude, or even sarcastic.
+controlla: Parli della voce che sale o scende?
+controlla: Un esempio con una frase in inglese?
+
+### Glossario
+jumper = maglione
+knees = ginocchia
+covers = copre
+thoughtful = premuroso
+warm = caldo
+
+## Giorno 333 | Accenti: britannico, americano, australiano
+obiettivo: Riconoscere tre accenti e le parole che cambiano.
+breve: In America la `r` si sente sempre.
+breve: In America `water` suona quasi «wadder».
+breve: In Australia `arvo` = pomeriggio.
+breve: Nessun accento è «quello giusto».
+extra: Ascolta lo stesso fatto raccontato da tre accenti diversi.
+
+### Lezione
+#### Britannico e americano
+| Britannico | Americano |
+|---|---|
+| `flat` | `apartment` |
+| `lift` | `elevator` |
+| `holiday` | `vacation` |
+| `trousers` | `pants` |
+| `biscuit` | `cookie` |
+
+---
+#### I suoni
+Americano: la `r` si sente sempre, `t` fra vocali suona come `d`.
+
+Britannico (standard): la `r` finale spesso non si sente.
+
+---
+#### Australiano
+`arvo` = afternoon · `brekkie` = breakfast · `barbie` = barbecue · `servo` = petrol station · `no worries` = di niente
+
+> Se vuoi ascoltare l'accento americano, cambia la voce nelle impostazioni dell'app, se il telefono ne ha una.
+
+### Parole
+dialect = dialetto [n] | They speak a local dialect. = Parlano un dialetto locale.
+broad = marcato (accento), ampio [agg] | He has a broad accent. = Ha un accento marcato.
+arvo = pomeriggio (australiano) [n] | See you this arvo. = Ci vediamo oggi pomeriggio.
+brekkie = colazione (australiano, informale) [n] | What's for brekkie? = Che cosa c'è per colazione?
+barbie = grigliata (australiano) [n] | We're having a barbie. = Facciamo una grigliata.
+servo = stazione di servizio (australiano) [n] | Stop at the servo. = Fermati alla stazione di servizio.
+heaps = un sacco (australiano) [avv] | I like it heaps. = Mi piace un sacco.
+no worries = figurati, nessun problema [espr] | No worries, mate. = Figurati, amico.
+thongs = infradito (australiano) [n; plurale] | Wear your thongs on the beach. = Metti le infradito in spiaggia.
+flip-flops = infradito [n; plurale] | I lost my flip-flops. = Ho perso le infradito.
+
+### Dialogo | Three colleagues | Tre colleghi
+Kim: Do you want to grab a coffee this arvo? = Ti va un caffè oggi pomeriggio?
+Sam: Sure, after I take the elevator down. = Certo, dopo che scendo con l'ascensore.
+Olga: You mean the lift. = Vuoi dire il «lift».
+Sam: I mean the thing that goes down. = Voglio dire la cosa che scende.
+Kim: No worries. Meet you at the servo. = Figurati. Ci vediamo alla stazione di servizio.
+Olga: There's no servo near the office. = Vicino all'ufficio non c'è nessuna stazione.
+Kim: The petrol station, then. = Il distributore, allora.
+Sam: Gas station. = La stazione di benzina.
+Olga: Petrol station. = Il distributore.
+Kim: Heaps of choice. = Un sacco di scelta.
+Sam: Let's say "the coffee shop". = Diciamo «il bar».
+Olga: Fine. But in a broad Italian accent. = Va bene. Ma con un marcato accento italiano.
+
+### Domande
+? Che cosa propone Kim? {un caffè nel pomeriggio | un pranzo | una grigliata}
+? Che cosa chiama Sam «elevator»? {l'ascensore | la stazione di servizio | la macchina del caffè}
+? Con quale espressione si mettono d'accordo? {coffee shop | servo | gas station}
+
+### Frasi
+We're going on vacation in July. = A luglio andiamo in vacanza.
+I'll meet you by the elevator. = Ci vediamo vicino all'ascensore.
+He speaks with a broad Scottish accent. = Parla con un forte accento scozzese.
+No worries, I'll do it later. = Figurati, lo faccio dopo.
+Do you fancy a barbie this weekend? = Ti va una grigliata questo fine settimana?
+Where's the nearest gas station? = Dov'è la stazione di servizio più vicina?
+
+### Esercizi
+? In inglese americano `flat` si dice… {apartment | elevator | vacation}
+? `Lift` in America è… {elevator | escalator | engine}
+? In Australia `brekkie` significa… {colazione | grigliata | pomeriggio}
+? `Arvo` è la parola australiana per… {pomeriggio | birra | amico}
+? In America la `r` finale… {si sente | non si sente | diventa `l`}
+? «Dialetto» {dialect | dialogue | diet}
+? «Accento marcato» {broad accent | broad band | heavy rain}
+? «Infradito» {flip-flops | flip charts | flat shoes}
+? «Figurati» (australiano) {no worries | no wonder | no way}
+> Andiamo in vacanza in luglio. → We're going on holiday in July. / We are going on holiday in July. / We're going on vacation in July.
+> Dov'è l'ascensore? → Where's the lift? / Where is the lift? / Where's the elevator?
+~ I found it hard to understand his dialect. = Ho fatto fatica a capire il suo dialetto.
+~ American and British English are not so different. = L'inglese americano e quello britannico non sono poi così diversi.
+@ We had a great barbie at the beach. → Che cosa hanno fatto? {una grigliata | una partita | una nuotata} = Abbiamo fatto una bella grigliata in spiaggia.
+% She comes from New York but speaks like a Londoner. = Viene da New York ma parla come un londinese.
+! I'm in vacation. → I'm on vacation. / I'm on holiday. = Sono in vacanza. // `on vacation`, `on holiday`.
+! He has an accent very strong. → He has a very strong accent. = Ha un accento molto forte. // L'aggettivo prima del nome.
+! We speak a lots of dialects. → We speak lots of dialects. / We speak a lot of dialects. = Parliamo molti dialetti. // `a lot of` o `lots of`.
+! She takes the lift to up. → She takes the lift up. = Sale in ascensore. // `up` senza `to`.
+& lift | left
+
+### Traduci
+Where's the bathroom? = Dov'è il bagno?
+I'm on holiday. = Sono in vacanza.
+This biscuit is delicious. = Questo biscotto è delizioso.
+He has a strong accent. = Ha un accento forte.
+I'd like a coffee this afternoon. = Vorrei un caffè oggi pomeriggio.
+Don't worry, it's fine. = Non preoccuparti, va bene così.
+
+### Parla
+- Di' la stessa cosa in due inglesi. → I live in a flat. I live in an apartment.
+- Saluta all'australiana. → No worries, mate. See you this arvo.
+
+### Scrivi
+Scrivi a un amico su una vacanza in Australia.
+modello: We had heaps of fun! We ate brekkie on the beach and had a barbie in the arvo. I wore thongs all week. The people were friendly and always said «no worries».
+controlla: Almeno tre parole australiane?
+controlla: Il significato è chiaro?
+
+### Glossario
+elevator = ascensore (americano)
+trousers = pantaloni
+pants = pantaloni (americano)
+biscuit = biscotto
+cookie = biscotto (americano)
+gas = benzina (americano)
+standard = standard
+accents = accenti
+scottish = scozzese
+londoner = londinese
+grab = prendere al volo
+
+## Giorno 334 | Gonna, wanna, kinda
+obiettivo: Capire le forme del parlato veloce.
+breve: `gonna` = going to.
+breve: `wanna` = want to, `gotta` = have got to.
+breve: `kinda` = kind of.
+breve: Si dicono, ma non si scrivono nei testi seri.
+extra: Cerca queste forme nel testo di una canzone.
+
+### Lezione
+#### Le forme
+| Parlato | Scritto |
+|---|---|
+| `gonna` | `going to` |
+| `wanna` | `want to` |
+| `gotta` | `have got to` |
+| `kinda` | `kind of` |
+| `lemme` | `let me` |
+
+---
+#### Dove si usano
+Nelle chiacchiere, nelle canzoni, nei messaggi fra amici.
+
+Mai in un'e-mail di lavoro o in un tema.
+
+---
+#### Attenzione
+`gonna` sostituisce `going to` solo con un verbo: `I'm gonna leave`, non `I'm gonna Rome`.
+
+> Devi capirle più che usarle.
+
+### Parole
+gonna = going to (parlato) [espr] | I'm gonna call you. = Ti chiamo.
+wanna = want to (parlato) [espr] | Do you wanna come? = Vuoi venire?
+gotta = devo, dobbiamo (parlato) [espr] | I gotta go. = Devo andare.
+kinda = un po', tipo (parlato) [avv] | It's kinda cold. = Fa un po' freddo.
+sorta = una specie di (parlato) [avv] | He's sorta shy. = È tipo timido.
+lemme = fammi (parlato) [espr] | Lemme see. = Fammi vedere.
+gimme = dammi (parlato) [espr] | Gimme a minute. = Dammi un minuto.
+dunno = non so (parlato) [espr] | I dunno. = Non lo so.
+ain't = non è, non ho (parlato, non standard) [espr] | It ain't fair. = Non è giusto.
+whatever = come vuoi, quello che è [inter] | "Whatever," she said. = «Vabbè», ha detto.
+
+### Dialogo | Friends texting | Amici che messaggiano
+Raj: wanna grab food tonight? = ti va di mangiare fuori stasera?
+Pietro: dunno. kinda tired. = non so. sono un po' stanco.
+Raj: c'mon, lemme pay. = dai, pago io.
+Pietro: you're gonna pay? = paghi tu?
+Raj: gimme a sec. checking my wallet. = un secondo. controllo il portafoglio.
+Pietro: and? = e allora?
+Raj: it's kinda empty. = è un po' vuoto.
+Pietro: then we gotta cook. = allora tocca cucinare.
+Raj: you ain't got food either. = neanche tu hai da mangiare.
+Pietro: I got rice. and a very old lemon. = ho del riso. e un limone molto vecchio.
+Raj: whatever. I'm coming. = vabbè. arrivo.
+Pietro: bring salt! = porta il sale!
+
+### Domande
+? Che cosa propone Raj? {di mangiare fuori | di andare al cinema | di studiare}
+? Che cosa scopre controllando il portafoglio? {che è quasi vuoto | che è pieno | che l'ha perso}
+? Che cosa deve portare? {il sale | il riso | il limone}
+
+### Frasi
+I'm gonna miss you. = Mi mancherai.
+I wanna try this one. = Voglio provare questo.
+We gotta hurry up. = Dobbiamo sbrigarci.
+That's kinda weird. = È un po' strano.
+Gimme your number. = Dammi il tuo numero.
+I dunno what to say. = Non so che dire.
+
+### Esercizi
+? `Gonna` è la forma parlata di… {going to | got a | gone to}
+? `Wanna` è la forma parlata di… {want to | went a | was a}
+? `Gotta` è la forma parlata di… {got to | get out | go to}
+? `Dunno` vuol dire… {don't know | done now | don't go}
+? `Lemme` vuol dire… {let me | lend me | leave me}
+? In un'e-mail di lavoro si scrive… {going to | gonna | wanna}
+? «Un po' (parlato)» {kinda | kindly | kind}
+? «Dammi (parlato)» {gimme | gotta | gimmick}
+? «Vabbè» {whatever | whenever | whoever}
+> Scrivi in forma standard: I'm gonna leave. → I'm going to leave. / I am going to leave.
+> Scrivi in forma standard: Lemme help you. → Let me help you.
+> Scrivi in forma standard: We gotta go. → We've got to go. / We have got to go. / We have to go.
+~ Do you want to give me a hand? = Mi dai una mano?
+~ I don't know whether it's true. = Non so se sia vero.
+@ I'm gonna head off. → Che cosa vuol dire? {me ne vado | mi fa male la testa | vado in testa} = Io vado.
+% It's gonna be a long night. = Sarà una lunga notte.
+! I'm gonna to the shop. → I'm going to the shop. = Vado al negozio. // `gonna` solo davanti a un verbo.
+! Dear Sir, I wanna complain. → Dear Sir, I want to complain. / Dear Sir, I wish to complain. = Egregio signore, desidero fare un reclamo. // Niente `wanna` in una lettera formale.
+! I don't gotta go. → I don't have to go. = Non devo andare. // `gotta` non si nega con `don't`.
+! He wanna stay. → He wants to stay. = Vuole restare. // Con `he`: `wants to`.
+& want | went
+
+### Traduci
+I'm going to call my mum. = Chiamo mia madre.
+Do you want to dance? = Vuoi ballare?
+I have to finish this. = Devo finire questo.
+It's a bit strange. = È un po' strano.
+Wait a second. = Aspetta un secondo.
+I'm not sure what you mean. = Non sono sicuro di che cosa intendi.
+
+### Parla
+- Di' la stessa cosa in due modi. → I'm going to sleep. I'm gonna sleep.
+- Rifiuta un invito fra amici. → Sorry, I'm kinda tired. I dunno, maybe tomorrow.
+
+### Scrivi
+Riscrivi in modo standard: «Hey, wanna come? We're gonna eat. Lemme know!»
+modello: Hi! Would you like to come? We are going to eat together. Please let me know.
+controlla: Nessuna forma del parlato?
+controlla: Il registro è quello giusto?
+
+### Glossario
+c'mon = dai
+wallet = portafoglio
+lemon = limone
+salt = sale
+weird = strano
+sec = secondo
+gimmick = trovata
+head off = andarsene
+
+## Giorno 335 | Slang e informalità
+obiettivo: Capire lo slang britannico più comune.
+breve: `knackered` = sfinito.
+breve: `quid` = sterlina.
+breve: `bloke` = un tizio.
+breve: Lo slang invecchia in fretta: usalo con prudenza.
+extra: Guarda una puntata di una serie britannica e segna due parole nuove.
+
+### Lezione
+#### Persone e cose
+| Slang | Italiano |
+|---|---|
+| `bloke` | tizio |
+| `mate` | amico |
+| `quid` | sterlina |
+| `cuppa` | tazza di tè |
+| `grub` | roba da mangiare |
+
+---
+#### Come si sta
+`knackered` sfinito · `skint` al verde · `chuffed` contento · `gutted` deluso
+
+---
+#### Il tono
+`take the mickey` = prendere in giro · `banter` = scambio di battute · `posh` = raffinato · `dodgy` = poco affidabile
+
+> Con un capo, niente slang. Con gli amici, con moderazione.
+
+### Parole
+knackered = sfinito (informale) [agg] | I'm absolutely knackered. = Sono distrutto.
+dodgy = losco, poco affidabile (informale) [agg] | That website looks dodgy. = Quel sito sembra poco affidabile.
+cheeky = sfacciato, impertinente [agg] | Don't be so cheeky! = Non fare lo sfacciato!
+bloke = tizio, tipo (informale) [n] | He's a nice bloke. = È un tipo simpatico.
+quid = sterlina (gergo) [n] | It cost twenty quid. = È costato venti sterline.
+cuppa = tazza di tè (informale) [n] | Fancy a cuppa? = Ti va un tè?
+banter = scambio di battute, prese in giro amichevoli [n] | It's only banter. = Stiamo solo scherzando.
+take the mickey = prendere in giro [v; took, taken] | Are you taking the mickey? = Mi stai prendendo in giro?
+posh = di classe, raffinato [agg] | It's a very posh restaurant. = È un ristorante molto raffinato.
+grub = roba da mangiare (informale) [n] | The grub here is great. = Qui si mangia bene.
+pinch = fregare, rubare (informale); pizzicare [v; pinched] | Someone pinched my bike. = Qualcuno mi ha fregato la bici.
+sorted = sistemato, a posto (informale) [agg] | Don't worry, it's sorted. = Tranquillo, è tutto a posto.
+
+### Dialogo | The pub | Al pub
+Rita: You look knackered. = Hai l'aria distrutta.
+Luca: Some bloke pinched my bike. = Un tizio mi ha fregato la bici.
+Rita: No! Did you see him? = No! L'hai visto?
+Luca: He was wearing a posh suit. = Indossava un completo elegante.
+Rita: A posh thief. = Un ladro raffinato.
+Luca: With a dodgy moustache. = Con dei baffi loschi.
+Rita: Are you taking the mickey? = Mi stai prendendo in giro?
+Luca: I wish. It cost me two hundred quid. = Magari. Mi è costata duecento sterline.
+Rita: Come on, have a cuppa and some grub. = Dai, prenditi un tè e mangia qualcosa.
+Luca: That would cheer me up. = Mi tirerebbe su.
+Rita: And we'll report it. It'll be sorted. = E facciamo la denuncia. Si sistema.
+Luca: If not, I'll buy a very ugly bike. = Se no, compro una bici bruttissima.
+
+### Domande
+? Che cosa è successo a Luca? {gli hanno rubato la bici | ha perso il lavoro | ha litigato con un amico}
+? Com'era vestito il ladro? {con un completo elegante | in tuta | in pigiama}
+? Che cosa promette Luca se non si sistema? {di comprare una bici bruttissima | di andare a piedi | di comprare una macchina}
+
+### Frasi
+I'm knackered after all that walking. = Sono distrutto dopo tutta quella camminata.
+It only cost a few quid. = È costato solo poche sterline.
+Stop taking the mickey. = Smettila di prendere in giro.
+That place is a bit dodgy. = Quel posto è un po' losco.
+Fancy a cuppa? = Ti va un tè?
+Don't worry, I've got it sorted. = Tranquillo, ho sistemato tutto.
+
+### Esercizi
+? After the run I was completely ___. {knackered | knitted | knocked} = Dopo la corsa ero completamente sfinito.
+? It cost me ten ___. {quid | kid | quit} = Mi è costata dieci sterline.
+? He's a nice ___. {bloke | block | broke} = È un bravo tipo.
+? That email looks ___. Don't open it. {dodgy | dozy | dirty} = Quell'e-mail sembra losca. Non aprirla.
+? Don't be ___ to your grandmother! {cheeky | cheap | chubby} = Non fare lo sfacciato con tua nonna!
+? «Raffinato» {posh | pushy | post}
+? «Prendere in giro» {take the mickey | take the biscuit | take the lead}
+? «Sistemato» {sorted | sold | sorry}
+? «Rubare (informale)» {pinch | pick | kick}
+> Mi stai prendendo in giro? → Are you taking the mickey? / Are you kidding me?
+> Ti va un tè? → Fancy a cuppa? / Do you fancy a cuppa? / Do you want a cup of tea?
+~ Someone has pinched my umbrella again. = Qualcuno mi ha fregato di nuovo l'ombrello.
+~ The food was great and the banter was even better. = Il cibo era ottimo e le battute ancora meglio.
+@ I'm skint until Friday. → Che cosa vuol dire? {sono al verde fino a venerdì | sono stanco | sono in ferie} = Sono al verde fino a venerdì.
+% That was a bit cheeky of you. = È stato un po' sfacciato da parte tua.
+! It cost ten quids. → It cost ten quid. = È costato dieci sterline. // `quid` non ha la `s`.
+! I'm very knackered. → I'm absolutely knackered. / I'm completely knackered. = Sono completamente sfinito. // Con gli aggettivi estremi: `absolutely`.
+! He is taking the mickey of me. → He is taking the mickey out of me. = Mi sta prendendo in giro. // `take the mickey out of`.
+! Someone pinch my bag yesterday. → Someone pinched my bag yesterday. = Ieri qualcuno mi ha rubato la borsa. // Passato.
+& quid | kid
+
+### Traduci
+I'm very tired. = Sono molto stanco.
+It costs five pounds. = Costa cinque sterline.
+He's a strange man. = È un uomo strano.
+Would you like some tea? = Gradisce del tè?
+Someone stole my phone. = Mi hanno rubato il telefono.
+It's a very expensive hotel. = È un albergo molto caro.
+
+### Parla
+- Racconta la tua giornata con due parole di slang. → I'm knackered and skint. Fancy a cuppa?
+- Di' che cosa fai per tirarti su. → A good cuppa and a chat with my mate.
+
+### Scrivi
+Scrivi un messaggio a un amico con un po' di slang.
+modello: Hiya mate! I'm knackered after work. Fancy a cuppa and some grub tonight? I'll pay, I'm not skint this week. Don't be cheeky about my cooking!
+controlla: Tre parole di slang?
+controlla: Lo useresti con il tuo capo?
+
+### Glossario
+suit = completo, abito
+thief = ladro
+moustache = baffi
+report = denunciare
+cheer me up = tirarmi su
+block = isolato
+knitted = fatto a maglia
+chubby = paffuto
+dozy = assonnato
+pushy = insistente
+kid = bambino
+quit = smettere
+kidding = scherzando
+
+## Giorno 336 | Ripasso · Say it like you mean it
+obiettivo: Rivedere il parlato vero leggendo un testo su come si ascolta e si parla.
+
+### Lettura | Say it like you mean it | Dillo come se lo pensassi davvero
+Most learners think that the hard part of English is the grammar. = La maggior parte di chi studia pensa che la parte difficile dell'inglese sia la grammatica.
+Then they meet a real person who says "Whaddaya wanna do?" and nothing they studied seems to help. = Poi incontra una persona vera che dice «Whaddaya wanna do?» e niente di quello che ha studiato sembra servire.
+The words are all there, but they have run together. = Le parole ci sono tutte, ma si sono attaccate.
+The small ones have gone weak, the vowels have turned into schwas and the speaker has dropped a few sounds on the way. = Quelle piccole si sono indebolite, le vocali sono diventate schwa e chi parla si è perso per strada qualche suono.
+This is not bad English; it is normal English. = Non è cattivo inglese: è l'inglese normale.
+What matters is that your ear learns to expect it. = Conta che l'orecchio impari ad aspettarselo.
+You do not need a perfect accent to be understood, whether you sound British, American, Australian or Italian. = Non serve un accento perfetto per farsi capire, che il tuo suono britannico, americano, australiano o italiano.
+You need the right rhythm and a voice that shows what you mean. = Serve il ritmo giusto e una voce che mostri quello che intendi.
+A friendly tone can save a clumsy sentence, whereas a flat voice can ruin a perfect one. = Un tono cordiale può salvare una frase goffa, mentre una voce piatta può rovinare una frase perfetta.
+So say it like you mean it. = Perciò dillo come se lo pensassi davvero.
+
+### Domande
+? Che cosa sorprende chi studia quando parla con una persona vera? {le parole attaccate e le forme deboli | la grammatica diversa | il vocabolario antico}
+? È un inglese sbagliato? {no, è l'inglese normale | sì, va corretto | solo in America}
+? Che cosa serve per farsi capire? {il ritmo giusto e una voce espressiva | un accento perfetto | molte parole difficili}
+? Che cosa può rovinare una frase perfetta? {una voce piatta | una parola di troppo | un accento italiano}
+
+### Scrivi
+Scrivi due frasi: una in forma standard e una come si direbbe parlando veloce.
+modello: Standard: What do you want to do? Fast speech: Whaddaya wanna do?
+controlla: Hai mostrato che cosa si accorcia?
+controlla: Sai quando non va usato?
+
+### Parla
+- Riassumi la lettura in tre frasi. → Real English is fast. Words run together. A friendly tone helps a lot.
+- Di' una frase in tre modi: piatta, allegra e gentile. → Thank you. Thank you so much! That's very kind of you.
+
+### Glossario
+learners = chi studia
+clumsy = goffo
+ear = orecchio
+expect = aspettarsi
+ruin = rovinare
+save = salvare
+Australian = australiano

@@ -1,0 +1,720 @@
+# Settimana 33 | Media
+
+## Giorno 225 | Leggere una notizia
+obiettivo: Capire i titoli e l'inizio di una notizia.
+breve: I titoli tagliano articoli e `be`: `Man found safe`.
+breve: Nei titoli il presente racconta il passato: `Dog saves owner`.
+breve: Nei titoli `to` indica il futuro: `Mayor to open park`.
+breve: La prima frase dice chi, che cosa, dove e quando.
+extra: Leggi tre titoli in inglese e riscrivili come frasi complete.
+
+### Lezione
+#### Il linguaggio dei titoli
+| Titolo | Frase completa |
+|---|---|
+| `Man found safe` | `A man has been found safe.` |
+| `Dog saves owner` | `A dog has saved its owner.` |
+| `Mayor to open park` | `The mayor is going to open a park.` |
+
+---
+#### L'inizio della notizia
+La prima frase dice chi, che cosa, dove e quando.
+
+`A school in York was closed yesterday after a fire.`
+
+---
+#### Le fonti
+`According to police, …`
+
+`A spokesperson said…`
+
+`Witnesses say…`
+
+> Nelle notizie si usa molto il passivo: `Two people were arrested.`
+
+### Parole
+reporter = cronista, inviato [n] | A reporter asked for an interview. = Un cronista ha chiesto un'intervista.
+breaking news = ultim'ora [n] | Here's some breaking news. = Ecco una notizia dell'ultim'ora.
+source = fonte [n] | A source told us the truth. = Una fonte ci ha detto la verità.
+investigation = indagine [n] | Police have started an investigation. = La polizia ha aperto un'indagine.
+survey = sondaggio [n] | In a recent survey, most people said no. = In un sondaggio recente, la maggioranza ha detto di no.
+protest = protesta [n] | There was a protest in the city centre. = C'è stata una protesta in centro.
+council = comune, consiglio comunale [n] | The council has closed the road. = Il comune ha chiuso la strada.
+suspect = sospettato [n] | The suspect ran away. = Il sospettato è scappato.
+broadcast = trasmettere [v; broadcast, broadcast] | They broadcast the match on the radio. = Trasmettono la partita alla radio.
+press = stampa [n] | The story was all over the press. = La notizia era su tutti i giornali.
+
+### Dialogo | Did you see the news? | Hai visto la notizia?
+Ann: Did you see the headline about our street? = Hai visto il titolo sulla nostra strada?
+Ben: "Man saved by dog in Park Road." = «Uomo salvato da un cane in Park Road.»
+Ann: That's Mr Brown from number twelve. = È il signor Brown, del numero dodici.
+Ben: What happened? = Che cosa è successo?
+Ann: According to the article, he fell in his garden at night. = Secondo l'articolo, è caduto in giardino di notte.
+Ben: And the dog called for help? = E il cane ha chiamato aiuto?
+Ann: It barked until the neighbours woke up. = Ha abbaiato finché i vicini non si sono svegliati.
+Ben: We're the neighbours. = I vicini siamo noi.
+Ann: Yes. And a reporter wants to speak to us. = Sì. E un cronista vuole parlare con noi.
+Ben: What are we going to say? = E che cosa diciamo?
+Ann: That we heard a dog and went back to sleep. = Che abbiamo sentito un cane e ci siamo riaddormentati.
+
+### Domande
+? Chi è stato salvato dal cane? {il vicino del numero dodici | Ben | un cronista}
+? Che cosa ha fatto il cane? {ha abbaiato finché i vicini si sono svegliati | ha chiamato la polizia | è andato a cercare un medico}
+? Che cosa avevano fatto Ann e Ben quella notte? {si erano riaddormentati | erano fuori casa | avevano chiamato aiuto}
+
+### Frasi
+According to police, nobody was injured. = Secondo la polizia non ci sono feriti.
+The road has been closed since yesterday. = La strada è chiusa da ieri.
+Witnesses say the driver didn't stop. = I testimoni dicono che l'autista non si è fermato.
+The council has announced a new plan. = Il comune ha annunciato un nuovo piano.
+There was a big protest outside the school. = C'è stata una grande protesta davanti alla scuola.
+The suspect was arrested last night. = Il sospettato è stato arrestato ieri sera.
+
+### Esercizi
+? Qual è la frase completa di «Man found safe»? {A man has been found safe. | A man has found a safe. | A man is looking for a safe.}
+? «Mayor to open park» parla di: {una cosa che succederà | una cosa già successa | un ordine dato al sindaco}
+? Two people ___ arrested after the protest. {were | have | did} = Due persone sono state arrestate dopo la protesta.
+? ___ to a spokesperson, the station will stay closed. {According | Agreeing | Speaking} = Secondo un portavoce, la stazione resterà chiusa.
+? The match was ___ live on TV. {broadcast | broadcasting | broadcasts} = La partita è stata trasmessa in diretta.
+? The police have started an ___. {investigation | information | invitation} = La polizia ha aperto un'indagine.
+? «Sondaggio» {survey | source | suspect}
+? «Fonte» {source | sauce | force}
+? «Comune, consiglio comunale» {council | castle | cousin}
+> Secondo il giornale, la scuola è chiusa. → According to the newspaper, the school is closed. / According to the paper, the school is closed.
+> Nessuno è rimasto ferito. → Nobody was injured. / No one was injured. / Nobody was hurt. / No one was hurt.
+~ Police have arrested a man after the fire. = La polizia ha arrestato un uomo dopo l'incendio.
+~ The reporter asked us what we had seen. = Il cronista ci ha chiesto che cosa avessimo visto.
+@ Dog saves owner. → Che cosa è successo? {un cane ha salvato il padrone | il padrone ha salvato il cane | il cane si è salvato da solo} = Cane salva il padrone.
+% Here is the latest news. = Ecco le ultime notizie.
+! According police, the road is closed. → According to police, the road is closed. / According to the police, the road is closed. = Secondo la polizia la strada è chiusa. // `according to`.
+! Two people was arrested. → Two people were arrested. = Due persone sono state arrestate. // Plurale: `were`.
+! The match broadcast live yesterday. → The match was broadcast live yesterday. = La partita è stata trasmessa in diretta ieri. // Passivo: `was` + participio.
+! Witnesses said they have saw nothing. → Witnesses said they had seen nothing. / Witnesses said that they had seen nothing. = I testimoni hanno detto di non aver visto niente.
+& news | knees
+
+### Traduci
+According to the article, it was an accident. = Secondo l'articolo è stato un incidente.
+Nobody was injured. | No one was injured. = Nessuno è rimasto ferito.
+The police are looking for the driver. = La polizia sta cercando l'autista.
+The road was closed for two hours. = La strada è rimasta chiusa per due ore.
+A witness saw everything. = Un testimone ha visto tutto.
+I read it in the newspaper. = L'ho letto sul giornale.
+
+### Parla
+- Racconta una notizia che hai letto di recente. → I read that a new park is going to open near the station.
+- Trasforma un titolo in una frase. → "Cat saved from roof": a cat has been saved from a roof.
+
+### Scrivi
+Scrivi una breve notizia: un titolo e quattro frasi.
+modello: Dog saves man in Park Road. A man of seventy was found safe in his garden on Tuesday night. According to neighbours, his dog barked until they woke up. The man said that the dog would get a special dinner.
+controlla: Nel titolo mancano gli articoli?
+controlla: Ci sono chi, che cosa, dove e quando?
+
+### Glossario
+live = in diretta
+recent = recente
+
+## Giorno 226 | I social
+obiettivo: Parlare di quello che si fa sui social.
+breve: `post`, `share`, `follow`, `block`.
+breve: `on social media`, senza articolo.
+breve: `go viral` = diventare virale.
+breve: `I can't stop scrolling.` = Non riesco a smettere di scrollare.
+extra: Descrivi in inglese l'ultima foto che hai pubblicato.
+
+### Lezione
+#### Le azioni di tutti i giorni
+| Inglese | Italiano |
+|---|---|
+| `post a photo` | pubblicare una foto |
+| `share` | condividere |
+| `follow` | seguire |
+| `leave a comment` | lasciare un commento |
+| `block` | bloccare |
+
+---
+#### Nomi che diventano verbi
+`like`: `She liked my photo.`
+
+`tag`: `He tagged me.`
+
+`message`: `I'll message you.`
+
+---
+#### Quanto tempo?
+`I spend two hours a day on my phone.`
+
+> Si dice `on social media`, senza articolo: `I saw it on social media.`
+
+### Parole
+comment = commento [n] | He left a rude comment. = Ha lasciato un commento maleducato.
+follower = follower, seguace [n] | She has two thousand followers. = Ha duemila follower.
+profile = profilo [n] | I've changed my profile picture. = Ho cambiato la foto del profilo.
+scroll = scorrere lo schermo [v] | I scrolled for an hour. = Ho scrollato per un'ora.
+go viral = diventare virale [v; went, gone] | The video went viral. = Il video è diventato virale.
+tag = taggare [v] | Don't tag me in that photo. = Non taggarmi in quella foto.
+block = bloccare (come nome: blocco, isolato) [v] | I blocked him. = L'ho bloccato.
+privacy = riservatezza, privacy [n] | Check your privacy settings. = Controlla le impostazioni della privacy.
+caption = didascalia [n] | The caption was very funny. = La didascalia era molto divertente.
+like = un «mi piace» [n] | My photo got three likes. = La mia foto ha avuto tre «mi piace».
+
+### Dialogo | Going viral | Diventare virale
+Sam: My video's gone viral! = Il mio video è diventato virale!
+Nina: Which video? = Quale video?
+Sam: The one with my grandmother dancing. = Quello con mia nonna che balla.
+Nina: How many views? = Quante visualizzazioni?
+Sam: Two million. She's got more followers than me. = Due milioni. Ha più follower di me.
+Nina: Did you ask her before you posted it? = Gliel'hai chiesto prima di pubblicarlo?
+Sam: Not exactly. = Non esattamente.
+Nina: Does she know? = Lo sa?
+Sam: She's just tagged me. = Mi ha appena taggato.
+Nina: What does the caption say? = Che cosa dice la didascalia?
+Sam: "My grandson needs a job." = «Mio nipote ha bisogno di un lavoro.»
+
+### Domande
+? Chi balla nel video? {la nonna di Sam | Nina | Sam}
+? Sam le ha chiesto il permesso? {no | sì | solo dopo}
+? Che cosa scrive la nonna? {che il nipote ha bisogno di un lavoro | che ama ballare | che toglierà il video}
+
+### Frasi
+I saw it on social media. = L'ho visto sui social.
+The video went viral in a few hours. = Il video è diventato virale in poche ore.
+Do you follow any famous people? = Segui qualche personaggio famoso?
+Think before you post. = Pensa prima di pubblicare.
+He spends hours scrolling. = Passa ore a scorrere lo schermo.
+I've changed my privacy settings. = Ho cambiato le impostazioni della privacy.
+
+### Esercizi
+? She posted a photo ___ her holiday. {of | about | on} = Ha pubblicato una foto delle vacanze.
+? I saw the news ___ social media. {on | in | at} = Ho visto la notizia sui social.
+? The video ___ viral in a few hours. {went | did | made} = Il video è diventato virale in poche ore.
+? He left a rude ___ under my photo. {comment | common | company} = Ha lasciato un commento maleducato sotto la mia foto.
+? You can ___ people who send you rude messages. {block | book | break} = Puoi bloccare chi ti manda messaggi maleducati.
+? I can't stop ___ at night. {scrolling | to scroll | scroll} = La sera non riesco a smettere di scrollare.
+? «Didascalia» {caption | captain | comment}
+? «Profilo» {profile | privacy | photo}
+? «Seguace» {follower | following | flower}
+> Non taggarmi, per favore. → Don't tag me, please. / Please don't tag me.
+> Quante ore passi sui social? → How many hours do you spend on social media? / How many hours a day do you spend on social media?
+~ She has more followers than her brother. = Ha più follower di suo fratello.
+~ I'm going to delete my account. = Cancellerò il mio account.
+@ Think twice before you share it. → Che cosa consiglia? {di pensarci bene prima di condividere | di condividere due volte | di non pensarci} = Pensaci bene prima di condividerlo.
+% Can you send me the link? = Mi mandi il link?
+! I saw it in the social media. → I saw it on social media. = L'ho visto sui social. // `on`, senza articolo.
+! He has posted it yesterday. → He posted it yesterday. = L'ha pubblicato ieri. // Con `yesterday`, passato semplice.
+! How many likes did your photo got? → How many likes did your photo get? = Quanti «mi piace» ha avuto la tua foto? // Dopo `did`, la forma base.
+! I'm used to check my phone all the time. → I'm used to checking my phone all the time. = Sono abituato a controllare il telefono di continuo. // `be used to` + `-ing`.
+& post | past
+
+### Traduci
+I saw it online. | I saw it on the internet. = L'ho visto in rete.
+Don't believe everything you read. = Non credere a tutto quello che leggi.
+He posts photos every day. = Pubblica foto ogni giorno.
+She shared my video. = Ha condiviso il mio video.
+Follow me. = Seguimi.
+How much time do you spend on your phone? = Quanto tempo passi al telefono?
+
+### Parla
+- Racconta come usi i social. → I post photos of my dog and I follow a few cooking pages.
+- Di' un vantaggio e un problema dei social. → You can keep in touch with friends, but you can waste a lot of time.
+
+### Scrivi
+Scrivi un post breve e due commenti di risposta.
+modello: Today I made my first lasagne! It looks terrible, but it tastes great. Comment one: Can I come for dinner? Comment two: Are you sure that's lasagne?
+controlla: Il tono è informale?
+controlla: Il passato per quello che hai fatto?
+
+### Glossario
+views = visualizzazioni
+lasagne = lasagne
+
+## Giorno 227 | La pubblicità
+obiettivo: Capire gli annunci e parlare di quello che si compra.
+breve: `advert`, `ad` = annuncio pubblicitario.
+breve: Gli slogan usano l'imperativo: `Try it today!`
+breve: `Buy one, get one free.` = prendi due, paghi uno.
+breve: `It's a bargain.` = è un affare.
+extra: Guarda una pubblicità e di' a chi si rivolge.
+
+### Lezione
+#### Le parole
+| Inglese | Italiano |
+|---|---|
+| `advert`, `ad` | annuncio pubblicitario |
+| `commercial` | spot in TV |
+| `billboard` | cartellone |
+| `brand` | marca |
+| `bargain` | affare |
+
+---
+#### La lingua degli annunci
+Imperativi: `Don't miss it!` · `Save money now!`
+
+Superlativi: `The best coffee in town.`
+
+Domande: `Tired of cooking?`
+
+---
+#### Occhio alle parole piccole
+`up to 50% off` = sconti fino al 50%: non tutto è scontato così.
+
+`from £10` = a partire da dieci sterline.
+
+### Parole
+advertise = fare pubblicità a [v] | They advertise on TV. = Fanno pubblicità in TV.
+advertising = pubblicità (in generale) [n] | They spend a lot on advertising. = Spendono molto in pubblicità.
+slogan = slogan [n] | The slogan is easy to remember. = Lo slogan è facile da ricordare.
+bargain = affare, occasione [n] | At ten pounds, it's a bargain. = A dieci sterline è un affare.
+billboard = cartellone pubblicitario [n] | There's a huge billboard outside. = Fuori c'è un cartellone enorme.
+commercial = spot pubblicitario [n] | I always miss the commercials. = Salto sempre gli spot.
+campaign = campagna [n] | The campaign was very successful. = La campagna ha avuto molto successo.
+target = rivolgersi a, avere come bersaglio [v] | The advert targets young people. = L'annuncio si rivolge ai giovani.
+influence = influenzare [v] | Adverts influence us. = La pubblicità ci influenza.
+awful = orribile, terribile [agg] | That advert is awful. = Quella pubblicità è orribile.
+
+### Dialogo | A bargain | Un affare
+Clare: Look what I bought! = Guarda che cosa ho comprato!
+Raj: A coffee machine? You don't drink coffee. = Una macchina del caffè? Non bevi caffè.
+Clare: It was a bargain. Half price! = Era un affare. A metà prezzo!
+Raj: Where did you see it? = Dove l'hai vista?
+Clare: On a billboard, on TV and on my phone, all day. = Su un cartellone, in TV e sul telefono, tutto il giorno.
+Raj: So you didn't choose it. It chose you. = Quindi non l'hai scelta tu. Ha scelto lei te.
+Clare: Nonsense. Adverts don't influence me. = Sciocchezze. La pubblicità non mi influenza.
+Raj: Then why are you singing the slogan? = E allora perché stai canticchiando lo slogan?
+Clare: Because it's catchy. Anyway, it was only fifty pounds. = Perché resta in testa. Comunque costava solo cinquanta sterline.
+Raj: And the cups? = E le tazze?
+Clare: Sold separately. = Vendute a parte.
+
+### Domande
+? Che cosa ha comprato Clare? {una macchina del caffè | un cartellone | delle tazze}
+? Perché l'ha comprata, secondo lei? {era un affare | beve molto caffè | gliel'ha consigliata Raj}
+? Che cosa si vende a parte? {le tazze | il caffè | lo slogan}
+
+### Frasi
+It's half price this week. = Questa settimana è a metà prezzo.
+Buy one, get one free. = Prendi due, paghi uno.
+They spend millions on advertising. = Spendono milioni in pubblicità.
+The advert is aimed at young people. = La pubblicità è rivolta ai giovani.
+Children are easily influenced by adverts. = I bambini si lasciano influenzare facilmente dalla pubblicità.
+Don't believe everything the adverts say. = Non credere a tutto quello che dice la pubblicità.
+
+### Esercizi
+? These shoes were only ten pounds. What a ___! {bargain | brand | billboard} = Che affare!
+? Sales: up ___ 50% off. {to | at | for} = Saldi: sconti fino al 50%.
+? They ___ their products online. {advertise | advert | advertising} = Fanno pubblicità ai loro prodotti in rete.
+? The film was interrupted by ___. {commercials | customers | comments} = Il film è stato interrotto dagli spot.
+? What ___ of phone have you got? {brand | mark | sign} = Che marca di telefono hai?
+? «Cartellone» {billboard | bargain | bill}
+? «Influenzare» {influence | inform | invite}
+? «Rivolgersi a» {target | threaten | tag}
+> È a metà prezzo. → It's half price. / It is half price. / It's at half price.
+> La pubblicità non mi influenza. → Advertising doesn't influence me. / Adverts don't influence me.
+~ Have you seen the new advert for that car? = Hai visto la nuova pubblicità di quella macchina?
+~ It's a great offer, but only until Friday. = È un'ottima offerta, ma solo fino a venerdì.
+@ Everything from £5. → Quanto costano le cose? {almeno cinque sterline | al massimo cinque sterline | tutte cinque sterline} = Tutto a partire da cinque sterline.
+% Don't miss our summer sale! = Non perdetevi i saldi estivi!
+! I saw it in a publicity. → I saw it in an advert. / I saw it in an ad. = L'ho visto in una pubblicità. // `publicity` è la notorietà; l'annuncio è `advert`.
+! It's a good occasion: only five pounds! → It's a good bargain: only five pounds! / It's a bargain: only five pounds! = È un affare: solo cinque sterline! // `occasion` è un'occasione speciale.
+! They make publicity to their shop. → They advertise their shop. = Fanno pubblicità al loro negozio. // `advertise`.
+! Buy one, take one free. → Buy one, get one free. = Prendi due, paghi uno. // `get one free`.
+& advert | adult
+
+### Traduci
+This shop has a sale. = In questo negozio ci sono i saldi.
+It's a real bargain. = È un vero affare.
+They advertise on TV. = Fanno pubblicità in TV.
+The slogan is very funny. = Lo slogan è molto divertente.
+Adverts don't make me buy things. = La pubblicità non mi fa comprare cose.
+It's too good to be true. = È troppo bello per essere vero.
+
+### Parla
+- Descrivi una pubblicità che ti è piaciuta. → There's an advert with a dog that does the shopping.
+- Di' se la pubblicità ti influenza. → I think adverts influence me more than I realise.
+
+### Scrivi
+Scrivi un annuncio per qualcosa che vuoi vendere o far conoscere.
+modello: Tired of walking? Try our amazing second-hand bikes! Half price this week only. Come and see us at the Saturday market. Don't miss it!
+controlla: C'è un imperativo?
+controlla: Ci sono il prezzo o lo sconto?
+
+### Glossario
+ad = annuncio pubblicitario
+nonsense = sciocchezze
+catchy = che resta in testa
+separately = a parte
+publicity = notorietà, attenzione dei media
+occasion = occasione speciale
+second-hand = di seconda mano, usato
+
+## Giorno 228 | So e such
+obiettivo: Dare forza a quello che si dice.
+breve: `so` + aggettivo: `so tired`.
+breve: `such` + (a) + aggettivo + nome: `such a nice day`.
+breve: `so much`, `so many`, `such a lot of`.
+breve: `so … that` = così … che.
+extra: Commenta tre cose di oggi con `so` o `such`.
+
+### Lezione
+#### So o such?
+| Costruzione | Esempio |
+|---|---|
+| `so` + aggettivo | `It's so cold!` |
+| `such a` + aggettivo + nome | `It's such a cold day!` |
+| `such` + plurale | `They're such nice people.` |
+| `such` + non numerabile | `It was such awful weather.` |
+
+---
+#### Quantità
+`so much money` · `so many people` · `such a lot of work`
+
+---
+#### La conseguenza
+`It was so hot that we couldn't sleep.`
+
+`It was such a good film that I saw it twice.`
+
+> «Così bello» è `so beautiful`; «un film così bello» è `such a beautiful film`.
+
+### Parole
+such = tale, così [det] | I've never seen such a mess. = Non ho mai visto un disordine simile.
+ridiculous = ridicolo, assurdo [agg] | The price is ridiculous. = Il prezzo è assurdo.
+hilarious = spassosissimo [agg] | The film was hilarious. = Il film era spassosissimo.
+stunning = mozzafiato [agg] | The view is stunning. = La vista è mozzafiato.
+exhausting = sfiancante [agg] | It was an exhausting day. = È stata una giornata sfiancante.
+filthy = lurido [agg] | Your boots are filthy. = I tuoi stivali sono luridi.
+boiling = rovente, caldissimo [agg] | It's boiling in here. = Qui dentro si bolle.
+enormous = enorme [agg] | They live in an enormous house. = Vivono in una casa enorme.
+
+### Dialogo | The holiday photos | Le foto delle vacanze
+Meg: Look at these. The view was so beautiful! = Guarda qui. Il panorama era così bello!
+Chris: Is that your hotel? It's such a big building. = È il vostro albergo? È un palazzo così grande.
+Meg: That's the car park. = Quello è il parcheggio.
+Chris: Oh. And here? Such blue water! = Ah. E qui? Che acqua blu!
+Meg: It was so cold that I couldn't feel my feet. = Era così fredda che non mi sentivo più i piedi.
+Chris: But you look so happy. = Però sembri così contenta.
+Meg: I was screaming. = Stavo urlando.
+Chris: What about the food? = E il cibo?
+Meg: We had such a lot of fish that I've started to dream about it. = Abbiamo mangiato così tanto pesce che ho cominciato a sognarlo.
+Chris: It sounds like such a relaxing week. = Sembra proprio una settimana rilassante.
+Meg: It was so relaxing that I need another holiday. = È stata così rilassante che mi serve un'altra vacanza.
+
+### Domande
+? Che cos'era l'edificio grande nella foto? {il parcheggio | l'albergo | un museo}
+? Com'era l'acqua? {freddissima | caldissima | sporca}
+? Che cosa hanno mangiato in abbondanza? {pesce | pizza | frutta}
+
+### Frasi
+I've never seen such a beautiful garden. = Non ho mai visto un giardino così bello.
+The film was so boring that I fell asleep. = Il film era così noioso che mi sono addormentato.
+They're such nice people. = Sono persone così gentili.
+Why did you buy so much food? = Perché hai comprato così tanto cibo?
+It was such awful weather that we stayed in. = Il tempo era così brutto che siamo rimasti in casa.
+There were so many people that we couldn't get in. = C'era così tanta gente che non siamo riusciti a entrare.
+
+### Esercizi
+? It was ___ cold that we lit the fire. {so | such | such a} = Faceva così freddo che abbiamo acceso il fuoco.
+? It's ___ nice day! {such a | so a | such} = Che bella giornata!
+? They've got ___ lovely children. {such | so | such a} = Hanno dei bambini così adorabili.
+? I've got ___ much work. {so | such | such a} = Ho così tanto lavoro.
+? We had ___ a good time. {such | so | very} = Ci siamo divertiti così tanto.
+? «Spassosissimo» {hilarious | horrible | healthy}
+? «Mozzafiato» {stunning | stuck | silly}
+? «Lurido» {filthy | thirsty | friendly}
+> È una storia così triste. → It's such a sad story. / It is such a sad story. / The story is so sad.
+> C'erano così tante macchine. → There were so many cars.
+~ The exam was so difficult that nobody passed. = L'esame era così difficile che nessuno l'ha superato.
+~ I don't know why you're so angry. = Non so perché sei così arrabbiato.
+@ It was such a long queue that we went home. → Che cosa hanno fatto? {se ne sono andati | hanno aspettato | sono entrati} = La coda era così lunga che siamo andati a casa.
+% What a ridiculous price! = Che prezzo assurdo!
+! It was a so nice day. → It was such a nice day. = Era una così bella giornata. // `such a` + aggettivo + nome.
+! It was such hot that we couldn't sleep. → It was so hot that we couldn't sleep. = Faceva così caldo che non riuscivamo a dormire. // `so` + aggettivo.
+! They have so nice house. → They have such a nice house. / Their house is so nice. = Hanno una casa così bella. // `such a` + nome.
+! There was such many people. → There were so many people. = C'era così tanta gente. // `so many`.
+& so | saw
+
+### Traduci
+You're so kind. = Sei così gentile.
+It's such a beautiful day. = È una giornata così bella.
+I was so tired that I went to bed. = Ero così stanco che sono andato a letto.
+Why are you so late? = Perché sei così in ritardo?
+He's got so many books. = Ha così tanti libri.
+It was such a good idea. = È stata un'idea così buona.
+
+### Parla
+- Descrivi un posto che ti ha colpito, con «so» e «such». → The Alps are so beautiful. It's such a stunning place.
+- Lamentati di una giornata. → It was such an exhausting day that I fell asleep on the sofa.
+
+### Scrivi
+Racconta un'esperienza usando «so … that» e «such … that».
+modello: Last summer we went to Rome. It was so hot that we spent every afternoon in a cafe. The ice cream was such a good idea that we had three a day. The museums were so crowded that we only saw one.
+controlla: `so` con l'aggettivo, `such` con il nome?
+controlla: Hai usato `that` per la conseguenza?
+
+### Glossario
+screaming = urlando
+
+## Giorno 229 | Although, however, because of, despite
+obiettivo: Collegare idee che si contrastano o si spiegano.
+breve: `although` + frase = anche se.
+breve: `despite` + nome o `-ing` = nonostante.
+breve: `because of` + nome = a causa di.
+breve: `However, …` apre una frase nuova che ribalta la precedente.
+extra: Unisci tre coppie di frasi della tua giornata.
+
+### Lezione
+#### Anche se, nonostante
+| Parola | Che cosa segue | Esempio |
+|---|---|---|
+| `although` | una frase | `although it was raining` |
+| `despite` | nome o `-ing` | `despite the rain` |
+| `in spite of` | nome o `-ing` | `in spite of the rain` |
+
+---
+#### La causa
+| Parola | Che cosa segue | Esempio |
+|---|---|---|
+| `because` | una frase | `because it rained` |
+| `because of` | un nome | `because of the rain` |
+
+---
+#### Il contrasto fra due frasi
+`It was expensive. However, we bought it.`
+
+`My brother loves sport, whereas I prefer reading.`
+
+> `despite of` non esiste: si dice `despite` oppure `in spite of`.
+
+### Parole
+despite = nonostante [prep] | We went out despite the rain. = Siamo usciti nonostante la pioggia.
+in spite of = nonostante [prep] | He came in spite of his cold. = È venuto nonostante il raffreddore.
+because of = a causa di [prep] | The match was cancelled because of the snow. = La partita è stata annullata per la neve.
+however = però, tuttavia [avv] | It's small. However, it's comfortable. = È piccolo. Però è comodo.
+whereas = mentre (invece) [cong] | She likes tea, whereas I like coffee. = A lei piace il tè, mentre a me il caffè.
+though = però (anche: anche se) [avv] | It was hard. I enjoyed it, though. = È stato difficile. Mi è piaciuto, però.
+therefore = perciò [avv] | He was ill and therefore stayed at home. = Stava male, perciò è rimasto a casa.
+as a result = di conseguenza [espr] | Prices went up. As a result, sales fell. = I prezzi sono saliti. Di conseguenza le vendite sono calate.
+nevertheless = ciò nonostante [avv] | It was risky. Nevertheless, we tried. = Era rischioso. Ciò nonostante ci abbiamo provato.
+due to = dovuto a, a causa di [prep] | The delay was due to fog. = Il ritardo è stato causato dalla nebbia.
+
+### Dialogo | The picnic | Il picnic
+Jo: Although it's raining, I think we should still have the picnic. = Anche se piove, secondo me il picnic dovremmo farlo lo stesso.
+Tom: Despite the thunder? = Nonostante i tuoni?
+Jo: It's only a bit of thunder. = È solo qualche tuono.
+Tom: The park is closed because of the storm. = Il parco è chiuso a causa del temporale.
+Jo: However, our living room is open. = Però il nostro soggiorno è aperto.
+Tom: You want a picnic on the carpet? = Vuoi fare un picnic sul tappeto?
+Jo: Why not? There are no wasps, whereas in the park there are hundreds. = Perché no? Non ci sono vespe, mentre al parco ce ne sono a centinaia.
+Tom: I hate sandwiches, though. = Io però odio i panini.
+Jo: You made them. = Li hai fatti tu.
+Tom: Nevertheless. = Ciò nonostante.
+
+### Domande
+? Perché il parco è chiuso? {per il temporale | per le vespe | perché è tardi}
+? Dove propone di fare il picnic Jo? {in soggiorno | in macchina | al ristorante}
+? Chi ha fatto i panini? {Tom | Jo | tutti e due}
+
+### Frasi
+Although he's rich, he lives in a small flat. = Anche se è ricco, vive in un appartamentino.
+Despite being tired, she went on working. = Nonostante fosse stanca, ha continuato a lavorare.
+The flight was delayed because of the fog. = Il volo è stato ritardato per la nebbia.
+The hotel was cheap. However, it was very noisy. = L'albergo costava poco. Però era molto rumoroso.
+In spite of the traffic, we arrived on time. = Nonostante il traffico, siamo arrivati puntuali.
+I like cities, whereas my wife prefers the country. = A me piacciono le città, mentre mia moglie preferisce la campagna.
+
+### Esercizi
+? ___ it was late, we went for a walk. {Although | Despite | Because of} = Anche se era tardi, siamo andati a fare una passeggiata.
+? ___ the rain, we went for a walk. {Despite | Although | However} = Nonostante la pioggia, siamo andati a fare una passeggiata.
+? We stayed in ___ the rain. {because of | because | despite of} = Siamo rimasti in casa per la pioggia.
+? She was ill. ___, she went to work. {However | Although | Despite} = Stava male. Però è andata al lavoro.
+? He got the job despite ___ no experience. {having | he has | to have} = Ha ottenuto il lavoro pur non avendo esperienza.
+? I get up early, ___ my husband doesn't. {whereas | despite | because of} = Io mi alzo presto, mentre mio marito no.
+? «Perciò» {therefore | however | whereas}
+? «Ciò nonostante» {nevertheless | as a result | because of}
+? «A causa di» {due to | thanks to | instead of}
+> Nonostante il freddo, ha nuotato. (lui) → Despite the cold, he swam. / In spite of the cold, he swam. / He swam despite the cold. / He swam in spite of the cold.
+> Anche se è caro, lo compro. → Although it's expensive, I'm going to buy it. / Although it's expensive, I'll buy it. / Even though it's expensive, I'll buy it. / I'll buy it, although it's expensive. / Although it's expensive, I'm buying it.
+~ We enjoyed the trip although the weather was awful. = La gita ci è piaciuta, anche se il tempo era orribile.
+~ Because of the strike, there are no buses. = Per via dello sciopero non ci sono autobus.
+@ The food was good. The service, however, was slow. → Com'era il servizio? {lento | ottimo | caro} = Il cibo era buono. Il servizio, però, era lento.
+% Despite everything, I'm happy. = Nonostante tutto, sono contento.
+! Despite of the noise, I slept well. → Despite the noise, I slept well. / In spite of the noise, I slept well. = Nonostante il rumore ho dormito bene. // `despite` senza `of`.
+! Although the rain, we went out. → Despite the rain, we went out. / In spite of the rain, we went out. / Although it was raining, we went out. = Nonostante la pioggia siamo usciti. // `although` vuole una frase.
+! We were late because the traffic. → We were late because of the traffic. = Siamo arrivati tardi per il traffico. // Davanti a un nome: `because of`.
+! He's very shy, despite he seems confident. → He's very shy, although he seems confident. / He's very shy, though he seems confident. = È molto timido, anche se sembra sicuro di sé. // Davanti a una frase: `although`.
+& though | through
+
+### Traduci
+Although I'm tired, I can't sleep. = Anche se sono stanco, non riesco a dormire.
+Despite the traffic, we arrived early. | In spite of the traffic, we arrived early. = Nonostante il traffico, siamo arrivati presto.
+The school is closed because of the snow. = La scuola è chiusa per la neve.
+It's a long way. However, we can walk. = È lontano. Però possiamo andare a piedi.
+She's tall, whereas her sister is short. = Lei è alta, mentre sua sorella è bassa.
+I like him, although he talks too much. = Mi è simpatico, anche se parla troppo.
+
+### Parla
+- Di' una cosa che fai anche se non ti piace. → Although I hate running, I go twice a week.
+- Confrontati con un'altra persona usando «whereas». → I'm quite quiet, whereas my brother never stops talking.
+
+### Scrivi
+Scrivi una breve recensione con un lato positivo e uno negativo.
+modello: Although the restaurant was full, we got a table. The pizza was excellent. However, the waiter was rather slow. Despite the wait, I would go back because of the desserts.
+controlla: Almeno tre fra `although`, `however`, `despite`, `because of`?
+controlla: Dopo `despite` c'è un nome o la `-ing`?
+
+### Glossario
+wasps = vespe
+risky = rischioso
+
+## Giorno 230 | Un'opinione ben costruita
+obiettivo: Presentare la propria idea con ordine.
+breve: Aprire: `In my view,…` · `As far as I'm concerned,…`
+breve: Due lati: `On the one hand…, on the other hand…`
+breve: Aggiungere: `What's more,…` · `Furthermore,…`
+breve: Chiudere: `To sum up,…`
+extra: Prendi un tema e parlane per un minuto seguendo le quattro parti.
+
+### Lezione
+#### Le quattro parti
+1. la tua idea
+2. due motivi, con un esempio
+3. l'altro punto di vista
+4. la conclusione
+
+---
+#### Le frasi utili
+| Per | Frase |
+|---|---|
+| dire l'idea | `In my view,…` |
+| aggiungere | `What's more,…` |
+| fare un esempio | `For instance,…` |
+| contrapporre | `On the other hand,…` |
+| chiudere | `To sum up,…` |
+
+---
+#### Ammorbidire
+`I tend to think that…`
+
+`It seems to me that…`
+
+`I'm not sure that's true.`
+
+### Parole
+as far as I'm concerned = per quanto mi riguarda [espr] | As far as I'm concerned, it's over. = Per quanto mi riguarda, è finita.
+on the one hand = da un lato [espr] | On the one hand, it's cheap. = Da un lato costa poco.
+what's more = per di più [espr] | It's ugly. What's more, it's expensive. = È brutto. Per di più è caro.
+furthermore = inoltre [avv] | Furthermore, it takes a long time. = Inoltre ci vuole molto tempo.
+for instance = per esempio [espr] | Some animals, for instance cats, sleep a lot. = Alcuni animali, per esempio i gatti, dormono molto.
+to sum up = riassumendo [espr] | To sum up, I like the idea. = Riassumendo, l'idea mi piace.
+advantage = vantaggio [n] | One advantage is the price. = Un vantaggio è il prezzo.
+drawback = inconveniente, lato negativo [n] | The only drawback is the noise. = L'unico lato negativo è il rumore.
+in favour of = a favore di [espr] | Are you in favour of the plan? = Sei a favore del piano?
+against = contro [prep] | I'm against the idea. = Sono contrario all'idea.
+distract = distrarre [v] | Phones distract students. = I telefoni distraggono gli studenti.
+
+### Dialogo | Cats or dogs? | Cani o gatti?
+Luca: In my view, cats are better than dogs. = Secondo me i gatti sono meglio dei cani.
+Pietro: Why? = Perché?
+Luca: For instance, you don't have to walk them. = Per esempio, non devi portarli a spasso.
+Pietro: On the one hand, that's true. On the other hand, they don't come when you call. = Da un lato è vero. Dall'altro, non vengono quando li chiami.
+Luca: That's an advantage. Furthermore, they're clean. = È un vantaggio. Inoltre sono puliti.
+Pietro: As far as I'm concerned, a dog is a friend and a cat is a lodger. = Per quanto mi riguarda, il cane è un amico e il gatto è un inquilino.
+Luca: A lodger who doesn't pay. = Un inquilino che non paga.
+Pietro: What's more, your cat is asleep on my coat. = E per di più il tuo gatto sta dormendo sul mio cappotto.
+Luca: To sum up, he likes you. = Riassumendo, gli stai simpatico.
+Pietro: The only drawback is that I don't like him. = L'unico inconveniente è che lui non sta simpatico a me.
+
+### Domande
+? Secondo Luca, qual è un vantaggio dei gatti? {non bisogna portarli a spasso | vengono quando li chiami | non dormono mai}
+? Che cos'è un gatto, per Pietro? {un inquilino | un amico | un ladro}
+? Dove sta dormendo il gatto? {sul cappotto di Pietro | sul letto | in una scatola}
+
+### Frasi
+In my view, the plan has two advantages. = Secondo me il piano ha due vantaggi.
+On the one hand it's cheap, on the other it's ugly. = Da una parte costa poco, dall'altra è brutto.
+What's more, it saves time. = In più fa risparmiare tempo.
+The main drawback is the cost. = Il principale lato negativo è il costo.
+To sum up, I'm in favour of the idea. = Riassumendo, sono favorevole all'idea.
+It seems to me that we need more time. = Mi pare che ci serva più tempo.
+
+### Esercizi
+? ___ far as I'm concerned, it's a good idea. {As | So | For} = Per quanto mi riguarda, è una buona idea.
+? On the one hand it's fast; on the other ___, it's dangerous. {hand | side | part} = Da una parte è veloce, dall'altra è pericoloso.
+? I'm ___ favour of the new law. {in | at | on} = Sono a favore della nuova legge.
+? Some sports, for ___, skiing, are expensive. {instance | sample | case} = Alcuni sport, per esempio lo sci, sono cari.
+? It's far. ___ more, there's no bus. {What's | That's | Which} = È lontano. Per di più non c'è l'autobus.
+? ___ sum up, both ideas are good. {To | For | In} = Riassumendo, tutte e due le idee sono buone.
+? «Inconveniente» {drawback | advantage | drainpipe}
+? «Inoltre» {furthermore | therefore | whereas}
+? «Distrarre» {distract | decorate | discount}
+> Secondo me è sbagliato. → In my opinion, it's wrong. / In my view, it's wrong. / I think it's wrong. / In my opinion, it is wrong.
+> Un vantaggio è che è gratis. → One advantage is that it's free. / One advantage is that it is free.
+~ There are arguments for and against. = Ci sono argomenti pro e contro.
+~ I can see your point, but I don't agree. = Capisco il tuo punto di vista, ma non sono d'accordo.
+@ I'm not sure that's true. → Che cosa sta facendo? {sta esprimendo un dubbio con garbo | sta dando ragione | sta cambiando argomento} = Non sono sicuro che sia vero.
+% On the other hand, it takes a long time. = D'altra parte, ci vuole molto tempo.
+! In my opinion, I think it's wrong. → In my opinion, it's wrong. / I think it's wrong. = Secondo me è sbagliato. // O `in my opinion` o `I think`.
+! I am agree with you. → I agree with you. = Sono d'accordo con te. // `agree` è un verbo.
+! According to me, it's too late. → In my opinion, it's too late. / I think it's too late. / In my view, it's too late. = Secondo me è troppo tardi. // `according to` si usa per gli altri.
+! The most advantage is the price. → The main advantage is the price. / The biggest advantage is the price. = Il vantaggio principale è il prezzo.
+& view | few
+
+### Traduci
+In my opinion, it's a good idea. | In my view, it's a good idea. = Secondo me è una buona idea.
+I agree with you. = Sono d'accordo con te.
+I don't agree with him. | I disagree with him. = Non sono d'accordo con lui.
+There are two advantages. = I vantaggi sono due.
+For example, you can work from home. | For instance, you can work from home. = Per esempio, si può lavorare da casa.
+Are you in favour of this plan? = Sei a favore di questo piano?
+
+### Parla
+- Di' la tua su cani e gatti, con due motivi. → In my view, dogs are better. For instance, they're friendly, and what's more, they make you walk.
+- Presenta un lato positivo e uno negativo della vita in città. → On the one hand there's a lot to do; on the other hand, it's noisy.
+
+### Scrivi
+Scrivi la tua opinione su un tema a scelta, in quattro parti.
+modello: In my view, everyone should learn to cook. For instance, it saves money, and what's more, it's fun. Some people say they haven't got time. However, a simple meal takes twenty minutes. To sum up, cooking is worth learning.
+controlla: C'è l'altro punto di vista?
+controlla: Hai chiuso con `To sum up`?
+
+### Glossario
+lodger = inquilino, pensionante
+ugly = brutto
+
+## Giorno 231 | Ripasso · Should phones be banned at school?
+obiettivo: Rivedere le parole dei media leggendo un articolo d'opinione.
+
+### Lettura | Should phones be banned at school? | I telefoni a scuola vanno vietati?
+A lot of schools have decided to ban phones, and parents don't always agree. = Molte scuole hanno deciso di vietare i telefoni, e non sempre i genitori sono d'accordo.
+On the one hand, phones distract pupils during lessons. = Da un lato i telefoni distraggono gli alunni durante le lezioni.
+A student who gets a notification stops listening. = Uno studente che riceve una notifica smette di ascoltare.
+What's more, some children are bullied online, even in the school toilets. = Per di più, alcuni ragazzi subiscono prepotenze in rete, perfino nei bagni della scuola.
+On the other hand, parents want to be able to contact their children. = Dall'altro, i genitori vogliono poter contattare i figli.
+Phones can also be useful for learning, for instance to look up a word. = I telefoni possono anche servire per imparare, per esempio per cercare una parola.
+Some teachers say that a ban is the wrong answer. = Secondo alcuni insegnanti il divieto è la risposta sbagliata.
+In their view, young people have to learn how to use technology. = Dal loro punto di vista, i giovani devono imparare a usare la tecnologia.
+However, it's hard to learn maths while you're watching a video. = Però è difficile imparare la matematica mentre si guarda un video.
+As far as I'm concerned, phones should stay in bags until the last bell. = Per quanto mi riguarda, i telefoni dovrebbero restare nello zaino fino all'ultima campanella.
+The rule should be the same for teachers, though. = La regola però dovrebbe valere anche per gli insegnanti.
+
+### Domande
+? Qual è un problema dei telefoni in classe? {distraggono gli alunni | costano troppo | si rompono}
+? Che cosa vogliono i genitori? {poter contattare i figli | usare i telefoni a scuola | vietare i compiti}
+? Che cosa dicono alcuni insegnanti? {che il divieto è la risposta sbagliata | che i telefoni vanno buttati | che i genitori non devono intervenire}
+? Che cosa propone chi scrive? {telefoni nello zaino, anche per gli insegnanti | telefoni liberi per tutti | niente telefoni a casa}
+
+### Scrivi
+Rispondi: i telefoni a scuola vanno vietati? Perché?
+modello: In my view, they should be banned in lessons but not at lunchtime. Phones distract pupils and some of them feel left out. However, parents need to be able to contact their children, so the school should have a number to call. To sum up, a simple rule is better than a total ban.
+controlla: Due motivi e un'obiezione?
+controlla: Hai usato `however`, `what's more` o `to sum up`?
+
+### Parla
+- Di' se sei d'accordo con chi scrive e perché. → I agree, because phones distract me too.
+- Riassumi i due punti di vista. → Some people want to ban phones because they distract pupils. Others say that pupils have to learn to use them.
+
+### Glossario
+bullied = vittima di prepotenze
+technology = tecnologia
+bell = campanella
+left out = escluso, escluso dal gruppo
+total = totale

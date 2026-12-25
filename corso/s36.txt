@@ -1,0 +1,786 @@
+# Settimana 36 | Cultura britannica e americana
+
+## Giorno 246 | England, Britain o UK?
+obiettivo: Chiamare paesi e persone con il nome giusto.
+breve: `the UK` = Inghilterra, Scozia, Galles e Irlanda del Nord.
+breve: `Great Britain` è l'isola: Inghilterra, Scozia e Galles.
+breve: `British` è di tutti; `English` solo degli inglesi.
+breve: Gli aggettivi di nazionalità hanno la maiuscola.
+extra: Disegna una cartina e scrivi i nomi in inglese.
+
+### Lezione
+#### Tre nomi, tre cose diverse
+| Nome | Che cosa comprende |
+|---|---|
+| `England` | solo l'Inghilterra |
+| `Great Britain` | Inghilterra, Scozia, Galles |
+| `the UK` | i tre più l'Irlanda del Nord |
+
+---
+#### Le persone
+| Paese | Aggettivo |
+|---|---|
+| Scotland | `Scottish` |
+| Wales | `Welsh` |
+| Ireland | `Irish` |
+| the UK | `British` |
+
+---
+#### Con o senza the
+`in England` · `in Wales`, ma `in the UK` · `in the United States`
+
+`the British`, `the Italians` = gli inglesi in generale, gli italiani.
+
+> Uno scozzese non è `English`: se non sei sicuro, di' `British`.
+
+### Parole
+Britain = Gran Bretagna [nome] | Britain is an island. = La Gran Bretagna è un'isola.
+the UK = il Regno Unito [nome] | She lives in the UK. = Vive nel Regno Unito.
+British = britannico [agg] | He's got a British passport. = Ha un passaporto britannico.
+Scottish = scozzese [agg] | My boss is Scottish. = Il mio capo è scozzese.
+Welsh = gallese [agg] | She speaks Welsh. = Parla gallese.
+Irish = irlandese [agg] | We listened to Irish music. = Abbiamo ascoltato musica irlandese.
+royal = reale [agg] | The royal family is on TV. = La famiglia reale è in TV.
+monarchy = monarchia [n] | Some people want to end the monarchy. = Alcuni vogliono abolire la monarchia.
+parliament = parlamento [n] | Parliament is in London. = Il parlamento è a Londra.
+county = contea [n] | Kent is a county in England. = Il Kent è una contea dell'Inghilterra.
+
+### Dialogo | Are you English? | Sei inglese?
+Luca: Are you English? = Sei inglese?
+Jo: No, I'm from Glasgow. = No, sono di Glasgow.
+Luca: So you're English? = Quindi sei inglese?
+Jo: I'm Scottish. It's different. = Sono scozzese. È diverso.
+Luca: But Scotland is in England. = Ma la Scozia è in Inghilterra.
+Jo: Say that again, more slowly, and then run. = Dillo un'altra volta, più piano, e poi scappa.
+Luca: Scotland is in the UK? = La Scozia è nel Regno Unito?
+Jo: Much better. = Molto meglio.
+Luca: And Ireland? = E l'Irlanda?
+Jo: Northern Ireland is in the UK. The rest of Ireland isn't. = L'Irlanda del Nord è nel Regno Unito. Il resto dell'Irlanda no.
+Luca: Can't you just all have the same name? = Non potete avere tutti lo stesso nome?
+Jo: Can't all Italians be from Rome? = E gli italiani non possono essere tutti di Roma?
+
+### Domande
+? Di dov'è Jo? {di Glasgow | di Londra | di Roma}
+? Secondo Jo, la Scozia è in Inghilterra? {no | sì | solo in parte}
+? Che cosa fa parte del Regno Unito? {l'Irlanda del Nord | tutta l'Irlanda | nessuna parte dell'Irlanda}
+
+### Frasi
+I'm not English, I'm Scottish. = Non sono inglese, sono scozzese.
+Britain is made up of three nations. = La Gran Bretagna è formata da tre nazioni.
+Have you ever been to Wales? = Sei mai stato in Galles?
+The British love talking about the weather. = Agli inglesi piace tanto parlare del tempo.
+London is the capital of the UK. = Londra è la capitale del Regno Unito.
+Northern Ireland is part of the United Kingdom. = L'Irlanda del Nord fa parte del Regno Unito.
+
+### Esercizi
+? London is the capital of ___. {the UK | UK | the Britain} = Londra è la capitale del Regno Unito.
+? She's from Cardiff, so she's ___. {Welsh | Wales | Irish} = È di Cardiff, quindi è gallese.
+? He's from Edinburgh: he's ___. {Scottish | Scotland | Scotch} = È di Edimburgo: è scozzese.
+? ___ is an island, with England, Scotland and Wales. {Great Britain | The UK | Ireland} = La Gran Bretagna è un'isola, con Inghilterra, Scozia e Galles.
+? I've got a ___ passport. {British | Britain | Brit} = Ho un passaporto britannico.
+? The King is the head of the ___ family. {royal | loyal | real} = Il re è il capo della famiglia reale.
+? «Parlamento» {parliament | apartment | department}
+? «Contea» {county | country | countryside}
+? «Monarchia» {monarchy | monument | memory}
+> Sono italiano. → I'm Italian. / I am Italian.
+> Sei mai stato nel Regno Unito? → Have you ever been to the UK? / Have you ever been to the United Kingdom?
+~ Is Scotland different from England? = La Scozia è diversa dall'Inghilterra?
+~ My grandmother was born in Ireland. = Mia nonna è nata in Irlanda.
+@ I'm a Londoner, born and bred. → Che cosa vuol dire? {è nato e cresciuto a Londra | lavora a Londra da poco | vorrebbe vivere a Londra} = Sono londinese doc.
+% They speak English with a Welsh accent. = Parlano inglese con accento gallese.
+! I'm going to the England. → I'm going to England. = Vado in Inghilterra. // I paesi senza `the`.
+! She is a Scottish. → She is Scottish. / She's Scottish. = È scozzese. // L'aggettivo va senza `a`.
+! He lives in UK. → He lives in the UK. = Vive nel Regno Unito. // `the UK`.
+! The England people are very polite. → English people are very polite. / The English are very polite. = Gli inglesi sono molto educati. // L'aggettivo è `English`.
+& England | English
+
+### Traduci
+I'm from Italy. = Vengo dall'Italia.
+He's Scottish, not English. = È scozzese, non inglese.
+My friend lives in Wales. = Il mio amico vive in Galles.
+Where exactly are you from? = Di dove sei di preciso?
+We visited Ireland last summer. = L'estate scorsa siamo andati in Irlanda.
+The UK isn't very big. = Il Regno Unito non è molto grande.
+
+### Parla
+- Spiega la differenza fra England, Britain e UK. → England is one country. Britain is the island. The UK includes Northern Ireland too.
+- Di' di dove sei. → I'm Italian. I'm from a small town near Turin.
+
+### Scrivi
+Presenta il tuo paese a uno straniero.
+modello: I'm Italian. Italy is in the south of Europe and it has twenty regions. Rome is the capital. The Italians love food, and every county, or rather every region, has its own dishes.
+controlla: Gli aggettivi di nazionalità con la maiuscola?
+controlla: `the` solo dove serve?
+
+### Glossario
+nations = nazioni
+United Kingdom = Regno Unito
+made up = formato, composto
+slowly = lentamente, piano
+passport = passaporto
+loyal = leale
+head = capo
+born and bred = nato e cresciuto
+Londoner = londinese
+own = proprio
+
+## Giorno 247 | British e American English
+obiettivo: Riconoscere le differenze principali fra le due varietà.
+breve: `flat` (GB) = `apartment` (USA).
+breve: `holiday` (GB) = `vacation` (USA).
+breve: `colour`, `centre` in Gran Bretagna; `color`, `center` negli USA.
+breve: Tutte e due le varietà sono corrette: basta non mescolarle.
+extra: Guarda un film americano e annota tre parole diverse.
+
+### Lezione
+#### Parole diverse
+| Britannico | Americano |
+|---|---|
+| `flat` | `apartment` |
+| `lift` | `elevator` |
+| `lorry` | `truck` |
+| `trousers` | `pants` |
+| `biscuit` | `cookie` |
+
+---
+#### Altre
+| Britannico | Americano |
+|---|---|
+| `film` | `movie` |
+| `rubbish` | `garbage`, `trash` |
+| `pavement` | `sidewalk` |
+| `autumn` | `fall` |
+
+---
+#### Grafia e grammatica
+`colour` / `color` · `centre` / `center` · `travelled` / `traveled`
+
+Negli USA: `I just ate.`; in Gran Bretagna: `I've just eaten.`
+
+> `pants` in Gran Bretagna vuol dire «mutande»: attento!
+
+### Parole
+vacation = vacanza (inglese americano) [n] | We're on vacation. = Siamo in vacanza.
+apartment = appartamento (inglese americano) [n] | She rents an apartment in New York. = Affitta un appartamento a New York.
+elevator = ascensore (inglese americano) [n] | Take the elevator. = Prendi l'ascensore.
+truck = camion (inglese americano) [n] | He drives a truck. = Guida un camion.
+movie = film (inglese americano) [n] | Let's watch a movie. = Guardiamoci un film.
+cookie = biscotto (inglese americano) [n] | Would you like a cookie? = Vuoi un biscotto?
+garbage = spazzatura (inglese americano) [n] | Take out the garbage. = Porta fuori la spazzatura.
+pants = pantaloni (USA); mutande (GB) [n; plurale] | He bought new pants. = Si è comprato dei pantaloni nuovi.
+spelling = ortografia, grafia [n] | American spelling is a bit different. = La grafia americana è un po' diversa.
+pronunciation = pronuncia [n] | His pronunciation is very clear. = La sua pronuncia è molto chiara.
+
+### Dialogo | Lost in translation | Persi nella traduzione
+Sam: Where's the elevator? = Dov'è l'ascensore?
+Rita: The lift? Round the corner. = L'ascensore? Dietro l'angolo.
+Sam: And can I leave my suitcase in your apartment? = E posso lasciare la valigia nel tuo appartamento?
+Rita: In my flat, yes. = Nel mio appartamento, sì.
+Sam: I love your pants. = Mi piacciono i tuoi pantaloni.
+Rita: Excuse me? = Scusa?
+Sam: Your pants. They're a great colour. = I pantaloni. Hanno un bellissimo colore.
+Rita: Oh, my trousers. Over here, pants are something else. = Ah, i miei «trousers». Qui «pants» è un'altra cosa.
+Sam: What else? = Che cosa?
+Rita: The thing you wear under them. = Quello che si porta sotto.
+Sam: In that case, I take it back. = In tal caso, ritiro tutto.
+
+### Domande
+? Che parola usa Rita per «elevator»? {lift | stairs | floor}
+? Perché Rita si stupisce? {in Gran Bretagna «pants» sono le mutande | Sam le chiede un prestito | non le piace il colore}
+? Sam dove vuole lasciare la valigia? {nell'appartamento di Rita | in albergo | in aeroporto}
+
+### Frasi
+Do you speak British or American English? = Parli inglese britannico o americano?
+What do Americans call a lift? = Come chiamano l'ascensore gli americani?
+They're on vacation in Florida. = Sono in vacanza in Florida.
+The spelling is different but the meaning is the same. = La grafia è diversa ma il significato è lo stesso.
+In American English, a film is called a movie. = In inglese americano il film si chiama «movie».
+Your pronunciation is getting much better. = La tua pronuncia sta migliorando molto.
+
+### Esercizi
+? In the USA, a flat is an ___. {apartment | appointment | accommodation} = Negli USA un «flat» è un «apartment».
+? In the USA, autumn is ___. {fall | fail | full} = Negli USA «autumn» è «fall».
+? In Britain, ___ are what you wear under your trousers. {pants | shorts | socks} = In Gran Bretagna le «pants» sono quello che si porta sotto i pantaloni.
+? The British write «colour», Americans write ___. {color | colour | cooler} = Gli inglesi scrivono «colour», gli americani «color».
+? Americans say «sidewalk», the British say ___. {pavement | payment | parking} = Gli americani dicono «sidewalk», gli inglesi «pavement».
+? A ___ is a truck in Britain. {lorry | lolly | lobby} = In Gran Bretagna un camion si dice «lorry».
+? «Film» in American English {movie | move | music}
+? «Spazzatura» in American English {garbage | garage | cabbage}
+? «Biscotto» in American English {cookie | cooker | cooking}
+> Preferisco l'inglese britannico. → I prefer British English.
+> La pronuncia è difficile. → The pronunciation is difficult. / Pronunciation is difficult. / The pronunciation is hard.
+~ Some words are spelt differently in the two countries. = Alcune parole si scrivono in modo diverso nei due paesi.
+~ I watched a movie on the plane. = Ho guardato un film in aereo.
+@ We're going on vacation. → Chi parla è probabilmente… {americano | inglese | italiano} = Andiamo in vacanza.
+% How do you pronounce this word? = Come si pronuncia questa parola?
+! How is pronounced this word? → How is this word pronounced? / How do you pronounce this word? = Come si pronuncia questa parola? // Nelle domande il soggetto viene prima del participio.
+! The British English is easier for me. → British English is easier for me. = L'inglese britannico mi è più facile. // Senza `the`.
+! She has a good pronounce. → She has good pronunciation. / She has a good pronunciation. / She's got good pronunciation. = Ha una buona pronuncia. // Il nome è `pronunciation`.
+! We went to vacation in July. → We went on vacation in July. / We went on holiday in July. = Siamo andati in vacanza a luglio. // `go on vacation`.
+& fall | full
+
+### Traduci
+I live in a flat. = Abito in un appartamento.
+Take the lift to the third floor. = Prendi l'ascensore fino al terzo piano.
+What a lovely colour! = Che bel colore!
+We're going to the cinema tonight. = Stasera andiamo al cinema.
+How do you spell your name? = Come si scrive il tuo nome?
+Americans speak faster. | American people speak faster. = Gli americani parlano più in fretta.
+
+### Parla
+- Di' quale varietà preferisci e perché. → I prefer British English because I like the accent.
+- Spiega due differenze. → Americans say «elevator» instead of «lift», and they spell «colour» without the u.
+
+### Scrivi
+Scrivi a un amico americano e usa le parole giuste per lui.
+modello: Hi Chris, I've found an apartment near the movie theater. There's an elevator, which is great with all my bags. Are you free on your vacation? Bring some of those cookies!
+controlla: Parole americane in tutto il messaggio?
+controlla: Niente miscugli (`flat` con `elevator`)?
+
+### Glossario
+round the corner = dietro l'angolo
+corner = angolo
+take out = portare fuori
+take it back = ritiro quello che ho detto
+call = chiamare
+differently = diversamente
+pronounce = pronunciare
+theater = teatro, cinema (USA)
+USA = Stati Uniti
+United States = Stati Uniti
+
+## Giorno 248 | Feste e tradizioni
+obiettivo: Raccontare le feste britanniche e quelle di casa tua.
+breve: `on Christmas Day`, ma `at Christmas`, `at Easter`.
+breve: Il passivo per le usanze: `Presents are opened in the morning.`
+breve: `It's traditional to …` = è tradizione …
+breve: `celebrate` = festeggiare.
+extra: Racconta in inglese la tua festa preferita.
+
+### Lezione
+#### Le feste principali
+| Festa | Quando |
+|---|---|
+| `Christmas Day` | 25 dicembre |
+| `Boxing Day` | 26 dicembre |
+| `New Year's Eve` | 31 dicembre |
+| `Bonfire Night` | 5 novembre |
+| `Halloween` | 31 ottobre |
+
+---
+#### Che cosa si fa
+`Crackers are pulled at Christmas dinner.`
+
+`Fireworks are set off on Bonfire Night.`
+
+`Children go from door to door at Halloween.`
+
+---
+#### In, on, at
+`at Christmas` · `at Easter` · `on New Year's Eve` · `in December`
+
+> `Happy Christmas` o `Merry Christmas`: tutti e due vanno bene.
+
+### Parole
+Easter = Pasqua [nome] | We visit our parents at Easter. = A Pasqua andiamo dai nostri genitori.
+Boxing Day = Santo Stefano [nome] | The shops open on Boxing Day. = A Santo Stefano i negozi sono aperti.
+New Year's Eve = la notte di Capodanno [nome] | What are you doing on New Year's Eve? = Che cosa fai la notte di Capodanno?
+tradition = tradizione [n] | It's an old family tradition. = È una vecchia tradizione di famiglia.
+fireworks = fuochi d'artificio [n; plurale] | The fireworks start at eight. = I fuochi d'artificio cominciano alle otto.
+turkey = tacchino [n] | We had turkey for lunch. = A pranzo abbiamo mangiato il tacchino.
+pudding = dolce, budino [n] | Would you like some pudding? = Vuoi il dolce?
+cracker = petardo di carta di Natale [n] | Pull a cracker with me. = Tira un petardo di carta con me.
+parade = sfilata, corteo [n] | The parade goes through the town. = La sfilata attraversa il paese.
+costume = costume, travestimento [n] | The children wore scary costumes. = I bambini avevano travestimenti paurosi.
+pumpkin = zucca [n] | We made a face in a pumpkin. = Abbiamo fatto una faccia in una zucca.
+pancake = crêpe, frittella [n] | We eat pancakes in February. = A febbraio si mangiano le crêpes.
+
+### Dialogo | Christmas with the family | Natale in famiglia
+Pietro: What happens at an English Christmas? = Che cosa si fa a un Natale inglese?
+Clare: We open the presents, we eat too much and we argue about a board game. = Apriamo i regali, mangiamo troppo e litighiamo per un gioco da tavolo.
+Pietro: Just like home. = Proprio come a casa mia.
+Clare: Then we pull crackers and wear paper hats. = Poi tiriamo i petardi di carta e ci mettiamo i cappelli di carta.
+Pietro: All of you? = Tutti?
+Clare: Even my grandfather, who was a judge. = Anche mio nonno, che faceva il giudice.
+Pietro: And after lunch? = E dopo pranzo?
+Clare: We watch the King's speech and fall asleep. = Guardiamo il discorso del re e ci addormentiamo.
+Pietro: What about the turkey? = E il tacchino?
+Clare: We eat it for a week. = Lo mangiamo per una settimana.
+Pietro: Now that's different. At my grandmother's, nothing lasts a week. = Questo sì che è diverso. Da mia nonna niente dura una settimana.
+
+### Domande
+? Che cosa si mettono in testa? {cappelli di carta | cappelli di lana | parrucche}
+? Che cosa faceva il nonno di Clare? {il giudice | il cuoco | il maestro}
+? Quanto dura il tacchino? {una settimana | un giorno | un mese}
+
+### Frasi
+It's a tradition in my family. = È una tradizione di famiglia.
+Presents are opened on Christmas morning. = I regali si aprono la mattina di Natale.
+There are fireworks at midnight on New Year's Eve. = A Capodanno a mezzanotte ci sono i fuochi d'artificio.
+What do you usually do at Easter? = Che cosa fai di solito a Pasqua?
+We celebrate with a big meal. = Festeggiamo con un gran pranzo.
+The streets are full of people in costume. = Le strade sono piene di gente in maschera.
+
+### Esercizi
+? We see all the family ___ Christmas. {at | on | to} = A Natale vediamo tutta la famiglia.
+? What are you doing ___ New Year's Eve? {on | at | in} = Che cosa fai la notte di Capodanno?
+? Presents ___ opened after breakfast. {are | have | do} = I regali si aprono dopo colazione.
+? Easter is usually ___ April. {in | on | at} = Pasqua di solito è in aprile.
+? Would you like some Christmas ___? {pudding | parade | pillow} = Vuoi un po' di dolce di Natale?
+? It's traditional ___ crackers. {to pull | pull | pulling of} = È tradizione tirare i petardi di carta.
+? «Fuochi d'artificio» {fireworks | fireplace | firewood}
+? «Travestimento» {costume | custom | customer}
+? «Zucca» {pumpkin | pudding | pancake}
+> Buon Natale! → Merry Christmas! / Happy Christmas!
+> A Pasqua andiamo al mare. → We go to the seaside at Easter. / We go to the sea at Easter. / At Easter we go to the seaside.
+~ Children dress up in costumes at Halloween. = Ad Halloween i bambini si travestono.
+~ We had a turkey that was big enough for ten people. = Avevamo un tacchino che bastava per dieci persone.
+@ Compliments of the season. → Che cosa si sta augurando? {buone feste | buon appetito | buon viaggio} = Auguri di buone feste.
+% There's a parade through the town centre. = C'è una sfilata per il centro.
+! We go to the mountains in Christmas. → We go to the mountains at Christmas. = A Natale andiamo in montagna. // `at Christmas`.
+! On Christmas Day we give us presents. → On Christmas Day we give each other presents. = A Natale ci facciamo i regali. // Fra noi: `each other`.
+! The presents is opened in the morning. → The presents are opened in the morning. = I regali si aprono la mattina. // Plurale: `are`.
+! What did you made at New Year? → What did you do at New Year? = Che cosa avete fatto a Capodanno? // `do`, e dopo `did` la forma base.
+& turkey | Turkish
+
+### Traduci
+Happy New Year! = Buon anno!
+We eat a lot at Christmas. = A Natale mangiamo tanto.
+Do you celebrate Easter? = Festeggi la Pasqua?
+It's an old tradition. = È un'antica tradizione.
+There are fireworks tonight. = Stasera ci sono i fuochi d'artificio.
+She gave me a lovely present. = Mi ha fatto un bel regalo.
+
+### Parla
+- Descrivi il tuo Natale. → We have a big lunch with my grandparents and we play cards.
+- Racconta una tradizione del tuo paese. → In my town there's a parade with a statue on the fifteenth of August.
+
+### Scrivi
+Descrivi una festa del tuo paese a un amico inglese.
+modello: In Italy, the most important summer holiday is on the fifteenth of August. People go to the sea or the mountains, and there's a big lunch. In the evening there are often fireworks. It's traditional to eat watermelon.
+controlla: Il passivo o `it's traditional to`?
+controlla: Le preposizioni giuste (`at`, `on`, `in`)?
+
+### Glossario
+set off = far esplodere, lanciare
+Halloween = Halloween
+merry = allegro (Merry Christmas = buon Natale)
+scary = pauroso
+traditional = tradizionale
+board game = gioco da tavolo
+hats = cappelli
+judge = giudice
+speech = discorso
+lasts = dura
+season = stagione, periodo
+compliments = auguri, complimenti
+statue = statua
+watermelon = anguria
+door to door = di porta in porta
+each other = a vicenda
+Turkish = turco
+
+## Giorno 249 | La small talk sul tempo
+obiettivo: Attaccare discorso con il tempo e le question tag.
+breve: `It's cold, isn't it?` = fa freddo, vero?
+breve: La coda ripete l'ausiliare al contrario: affermativa → coda negativa.
+breve: `You like tea, don't you?`
+breve: La risposta è breve: `Yes, it is.`
+extra: Attacca discorso con qualcuno usando il tempo (anche allo specchio).
+
+### Lezione
+#### La question tag
+| Frase | Coda |
+|---|---|
+| `It's cold,` | `isn't it?` |
+| `It isn't warm,` | `is it?` |
+| `You live here,` | `don't you?` |
+| `She didn't call,` | `did she?` |
+
+La coda usa l'ausiliare della frase; con il presente semplice usa `do`/`does`.
+
+---
+#### Altri ausiliari
+`You can drive, can't you?`
+
+`They've left, haven't they?`
+
+`We should go, shouldn't we?`
+
+---
+#### La risposta
+`Lovely day, isn't it?` → `Yes, beautiful.`
+
+Non serve un discorso: basta essere d'accordo.
+
+> In italiano basta «vero?»; in inglese la coda cambia con la frase.
+
+### Parole
+isn't it? = vero? (dopo una frase con «is») [espr] | It's hot today, isn't it? = Oggi fa caldo, vero?
+don't you? = vero? (dopo «you» al presente) [espr] | You live here, don't you? = Abiti qui, vero?
+small talk = chiacchiere di circostanza [n] | I'm not good at small talk. = Non sono bravo a fare due chiacchiere.
+drizzle = pioggerella [n] | It's only drizzle. = È solo una pioggerella.
+chilly = freschetto [agg] | It's a bit chilly tonight. = Stasera fa un po' freschetto.
+mild = mite [agg] | It's been a mild winter. = È stato un inverno mite.
+breeze = brezza, venticello [n] | There's a nice breeze. = C'è un bel venticello.
+overcast = coperto (cielo) [agg] | The sky is overcast. = Il cielo è coperto.
+soaked = fradicio [agg] | I got soaked on the way. = Mi sono inzuppato per strada.
+miserable = brutto, deprimente [agg] | What miserable weather! = Che tempo deprimente!
+
+### Dialogo | At the bus stop | Alla fermata
+Ann: Lovely day, isn't it? = Bella giornata, vero?
+Pietro: It's raining. = Sta piovendo.
+Ann: Well, it's only drizzle. = Be', è solo una pioggerella.
+Pietro: My shoes are full of water. = Ho le scarpe piene d'acqua.
+Ann: It's quite mild, though. = Però è abbastanza mite.
+Pietro: Yes. I suppose it is. = Sì. Suppongo di sì.
+Ann: You're not from here, are you? = Non è di qui, vero?
+Pietro: How did you know? = Come ha fatto a capirlo?
+Ann: You answered the question about the weather honestly. = Ha risposto sinceramente alla domanda sul tempo.
+Pietro: What was I supposed to say? = E che cosa dovevo dire?
+Ann: "Yes, isn't it?" Then we both look for the bus. = «Sì, vero?» Poi tutti e due cerchiamo l'autobus con gli occhi.
+
+### Domande
+? Com'è il tempo, in realtà? {piove un po' | c'è un sole splendido | nevica}
+? Da che cosa capisce che Pietro non è del posto? {ha risposto sinceramente sul tempo | ha un accento italiano | ha le scarpe bagnate}
+? Che cosa bisogna fare dopo aver dato ragione? {cercare l'autobus con gli occhi | aprire l'ombrello | presentarsi}
+
+### Frasi
+It's freezing this morning, isn't it? = Stamattina si gela, vero?
+You're not from round here, are you? = Non è di queste parti, vero?
+We've met before, haven't we? = Ci siamo già visti, vero?
+It didn't rain yesterday, did it? = Ieri non è piovuto, vero?
+You can feel the autumn, can't you? = Si sente l'autunno, vero?
+I got soaked on the way to work. = Mi sono inzuppato andando al lavoro.
+
+### Esercizi
+? It's very windy, ___? {isn't it | is it | doesn't it} = C'è molto vento, vero?
+? You like coffee, ___? {don't you | aren't you | like you} = Ti piace il caffè, vero?
+? She isn't coming, ___? {is she | isn't she | does she} = Non viene, vero?
+? They've sold the house, ___? {haven't they | don't they | aren't they} = Hanno venduto la casa, vero?
+? We can't park here, ___? {can we | can't we | do we} = Qui non si può parcheggiare, vero?
+? He went home early, ___? {didn't he | wasn't he | did he} = È andato a casa presto, vero?
+? «Freschetto» {chilly | cheap | clean}
+? «Cielo coperto» {overcast | overtime | overweight}
+? «Fradicio» {soaked | soft | sweet}
+> Fa freddo, vero? → It's cold, isn't it?
+> Tu sei italiano, vero? → You're Italian, aren't you? / You are Italian, aren't you?
+~ It's been a lovely summer, hasn't it? = È stata proprio una bella estate, vero?
+~ There's a nice breeze by the sea. = Al mare c'è un bel venticello.
+@ Nice weather for ducks. → Com'è il tempo? {piove | c'è il sole | nevica} = Bel tempo per le anatre.
+% Terrible weather we're having, aren't we? = Che tempo terribile, eh?
+! You are tired, no? → You're tired, aren't you? / You are tired, aren't you? = Sei stanco, vero? // La coda, non `no?`.
+! She works here, isn't it? → She works here, doesn't she? = Lavora qui, vero? // La coda segue il verbo: `doesn't she`.
+! It doesn't rain much, doesn't it? → It doesn't rain much, does it? = Non piove molto, vero? // Frase negativa, coda affermativa.
+! It makes very cold today. → It's very cold today. / It is very cold today. = Oggi fa molto freddo. // Il tempo con `be`.
+& soaked | soap
+
+### Traduci
+It's a beautiful day, isn't it? = È una bella giornata, vero?
+It's raining again. = Sta piovendo di nuovo.
+You speak English, don't you? = Parli inglese, vero?
+It's quite warm today. = Oggi fa abbastanza caldo.
+Don't forget your umbrella. = Non dimenticare l'ombrello.
+I hope it won't rain tomorrow. = Spero che domani non piova.
+
+### Parla
+- Fai due chiacchiere sul tempo. → Chilly this morning, isn't it? I hope it brightens up later.
+- Rispondi a «Lovely day, isn't it?». → Yes, beautiful. It's a nice change, isn't it?
+
+### Scrivi
+Scrivi un breve scambio fra due persone alla fermata, con tre question tag.
+modello: Cold, isn't it? Yes, freezing. The bus is late again, isn't it? It always is. You work at the hospital, don't you? Yes, how did you know? We've met before, haven't we?
+controlla: Coda negativa dopo frase affermativa, e viceversa?
+controlla: L'ausiliare giusto (`do`, `is`, `have`, `can`)?
+
+### Glossario
+suppose = supporre
+honestly = sinceramente
+ducks = anatre
+brightens up = si rasserena
+on the way = per strada
+
+## Giorno 250 | Cortesia e umorismo
+obiettivo: Essere cortesi all'inglese e capire l'ironia.
+breve: `Sorry to bother you, but …`
+breve: `I don't suppose you could …?` = non è che potresti …?
+breve: `Not bad` può voler dire «ottimo».
+breve: `It's a bit of a problem.` = è un bel problema.
+extra: Trasforma tre ordini in richieste gentili.
+
+### Lezione
+#### Chiedere con molto garbo
+| Diretto | All'inglese |
+|---|---|
+| `Open the window.` | `Would you mind opening the window?` |
+| `Help me.` | `I don't suppose you could help me?` |
+| `Move.` | `Sorry, could I just get past?` |
+
+---
+#### Dire di meno
+`It's not bad.` = è molto buono.
+
+`I'm a bit tired.` = sono distrutto.
+
+`We've had a slight problem.` = è un disastro.
+
+---
+#### L'ironia
+`Oh, great. Just what we needed.`
+
+`Lovely weather!` (quando diluvia)
+
+> Gli inglesi dicono `sorry` anche quando sei tu a pestare il loro piede.
+
+### Parole
+manners = buone maniere, educazione [n; plurale] | Where are your manners? = Dov'è l'educazione?
+sense of humour = senso dell'umorismo [n] | He has a great sense of humour. = Ha un gran senso dell'umorismo.
+irony = ironia [n] | Americans do understand irony. = Gli americani l'ironia la capiscono.
+sarcasm = sarcasmo [n] | I can't stand sarcasm. = Non sopporto il sarcasmo.
+understatement = dire meno del vero, eufemismo [n] | That's an understatement! = È dir poco!
+not bad = niente male [espr] | The meal was not bad at all. = Il pasto non era affatto male.
+pardon = come?, scusi? [inter] | Pardon? I didn't hear you. = Come? Non ho sentito.
+get past = passare [v; got, got] | Sorry, can I get past? = Scusi, posso passare?
+slight = leggero, piccolo [agg] | There's been a slight delay. = C'è stato un leggero ritardo.
+awkward = imbarazzante, scomodo [agg] | There was an awkward silence. = C'è stato un silenzio imbarazzante.
+
+### Dialogo | A slight problem | Un piccolo problema
+Raj: Sorry to bother you. = Scusa il disturbo.
+Meg: No problem. = Figurati.
+Raj: There's a slight problem in the kitchen. = C'è un piccolo problema in cucina.
+Meg: How slight? = Piccolo quanto?
+Raj: I don't suppose you've got a bucket, have you? = Non è che hai un secchio, vero?
+Meg: A bucket? = Un secchio?
+Raj: Or two. = O due.
+Meg: Raj, is there water on the floor? = Raj, c'è acqua per terra?
+Raj: A bit. = Un po'.
+Meg: How much is a bit? = Un po' quanto?
+Raj: The cat is using the bread board as a boat. = Il gatto usa il tagliere come barca.
+Meg: That isn't a slight problem! = Questo non è un piccolo problema!
+Raj: I didn't want to make a fuss. = Non volevo fare storie.
+
+### Domande
+? Che cosa chiede Raj? {un secchio | un martello | un ombrello}
+? Che cosa fa il gatto? {usa il tagliere come barca | beve l'acqua | dorme sul frigo}
+? Perché Raj ha minimizzato? {non voleva fare storie | non aveva visto l'acqua | voleva fare uno scherzo}
+
+### Frasi
+Sorry to bother you, but could you help me? = Scusi il disturbo, mi potrebbe aiutare?
+I don't suppose you've got a pen, have you? = Non è che hai una penna, vero?
+Would you mind closing the door? = Le dispiacerebbe chiudere la porta?
+It's not bad at all, actually. = In realtà non è niente male.
+That's a bit of an understatement. = È dir poco.
+I'm afraid there's been a slight mistake. = Temo che ci sia stato un piccolo errore.
+
+### Esercizi
+? Sorry to ___ you, but is this seat free? {bother | disturbing | annoyed} = Scusi il disturbo, è libero questo posto?
+? Would you mind ___ the window? {opening | to open | open} = Le dispiacerebbe aprire la finestra?
+? I don't suppose you could lend me a pound, ___? {could you | couldn't you | do you} = Non è che potresti prestarmi una sterlina?
+? Excuse me, can I ___ past? {get | go to | take} = Scusi, posso passare?
+? The film was ___ bad. I'd see it again. {not | no | none} = Il film non era male. Lo rivedrei.
+? «It's a bit chilly» detto mentre nevica è un esempio di… {understatement | overstatement | compliment}
+? «Senso dell'umorismo» {sense of humour | sense of direction | common sense}
+? «Buone maniere» {manners | matters | mansion}
+? «Imbarazzante» {awkward | awful | awake}
+> Mi dispiace disturbarti. → I'm sorry to bother you. / Sorry to bother you. / I am sorry to bother you.
+> Potresti abbassare la musica? → Could you turn the music down? / Could you turn down the music? / Can you turn the music down? / Would you mind turning the music down?
+~ I was wondering if you could give me a hand. = Mi chiedevo se potessi darmi una mano.
+~ He didn't get the joke. = Non ha capito la battuta.
+@ That's not ideal. → Che cosa intende probabilmente un inglese? {che va molto male | che va quasi bene | che è perfetto} = Non è l'ideale.
+% I'm terribly sorry to keep you waiting. = Mi scuso moltissimo per l'attesa.
+! Excuse me for the disturb. → Sorry to bother you. / Sorry for bothering you. = Scusi il disturbo. // Non esiste `the disturb`.
+! Would you mind to repeat? → Would you mind repeating that? / Would you mind repeating? = Le dispiace ripetere? // `mind` + `-ing`.
+! You have reason. → You're right. / You are right. = Hai ragione. // «Avere ragione» è `be right`.
+! I ask you excuse. → I'm sorry. / I am sorry. / I apologise. = Ti chiedo scusa. // `I'm sorry` o `I apologise`.
+& manners | matters
+
+### Traduci
+Can you help me, please? = Mi puoi aiutare, per favore?
+I'm really sorry. = Mi dispiace davvero.
+Would you like a cup of tea? = Vuoi una tazza di tè?
+It's not bad at all. = Non è affatto male.
+I didn't understand the joke. = Non ho capito la battuta.
+Could you say that again? = Potresti ripetere?
+
+### Parla
+- Chiedi un favore con molto garbo. → Sorry to bother you, but I don't suppose you could look after my cat?
+- Fai un commento ironico sul tempo. → Lovely weather for a picnic, isn't it?
+
+### Scrivi
+Scrivi un'e-mail a un vicino per chiedere un favore, all'inglese.
+modello: Hi Raj, sorry to bother you. I'm going away at the weekend and I don't suppose you could feed my cat, could you? It's not much work. I'd be really grateful. Thanks a million, Meg.
+controlla: Una formula di scusa prima della richiesta?
+controlla: Una question tag?
+
+### Glossario
+bucket = secchio
+bread board = tagliere
+boat = barca
+disturbing = che disturba
+annoyed = infastidito
+overstatement = esagerazione
+ideal = ideale
+grateful = grato
+terribly = terribilmente, moltissimo
+turn down = abbassare
+I suppose = suppongo
+
+## Giorno 251 | I primi modi di dire
+obiettivo: Capire e usare i primi modi di dire comuni.
+breve: `a piece of cake` = un gioco da ragazzi.
+breve: `break the ice` = rompere il ghiaccio.
+breve: `once in a blue moon` = una volta ogni morte di papa.
+breve: Non tradurre parola per parola: impara la frase intera.
+extra: Usa un modo di dire in una frase sulla tua giornata.
+
+### Lezione
+#### Cinque molto usati
+| Inglese | Italiano |
+|---|---|
+| `a piece of cake` | un gioco da ragazzi |
+| `under the weather` | un po' giù, poco bene |
+| `break the ice` | rompere il ghiaccio |
+| `over the moon` | al settimo cielo |
+| `spill the beans` | spifferare |
+
+---
+#### Altri tre
+`cost an arm and a leg` = costare un occhio della testa.
+
+`once in a blue moon` = rarissimamente.
+
+`It's raining cats and dogs.` = piove a catinelle.
+
+---
+#### Un consiglio
+Usane pochi, e in contesti informali. `It's raining cats and dogs` lo conoscono tutti, ma si sente di rado.
+
+> Il verbo cambia tempo, il resto della frase no: `She spilled the beans.`
+
+### Parole
+a piece of cake = un gioco da ragazzi [espr] | The test was a piece of cake. = La prova è stata una passeggiata.
+under the weather = poco bene, giù [espr] | I'm a bit under the weather. = Sono un po' giù.
+break the ice = rompere il ghiaccio [v; broke, broken] | A joke can break the ice. = Una battuta può rompere il ghiaccio.
+cost an arm and a leg = costare un occhio della testa [v; cost, cost] | The car cost an arm and a leg. = La macchina è costata un occhio della testa.
+once in a blue moon = una volta ogni morte di papa [espr] | We eat out once in a blue moon. = Mangiamo fuori una volta ogni morte di papa.
+over the moon = al settimo cielo [espr] | She's over the moon about the job. = È al settimo cielo per il lavoro.
+spill the beans = spifferare, svelare il segreto [v; spilt, spilt] | Who spilled the beans? = Chi ha spifferato?
+call it a day = smettere per oggi [v; called, called] | I'm tired. Let's call it a day. = Sono stanco. Per oggi basta.
+pull someone's leg = prendere in giro [v; pulled, pulled] | Are you pulling my leg? = Mi stai prendendo in giro?
+
+### Dialogo | The surprise party | La festa a sorpresa
+Leo: Kim's over the moon. = Kim è al settimo cielo.
+Nina: About what? = Per che cosa?
+Leo: The surprise party. = Per la festa a sorpresa.
+Nina: But the party's on Friday. = Ma la festa è venerdì.
+Leo: I know. = Lo so.
+Nina: Who spilled the beans? = Chi ha spifferato?
+Leo: I only asked what cake she liked, to break the ice. = Ho solo chiesto che torta le piaceva, per rompere il ghiaccio.
+Nina: You've known her for ten years. What ice? = La conosci da dieci anni. Quale ghiaccio?
+Leo: And then I asked if she was free on Friday at eight. = E poi le ho chiesto se venerdì alle otto era libera.
+Nina: At the place with the blue door, I suppose? = Nel posto con la porta blu, immagino?
+Leo: How did you know? = Come fai a saperlo?
+Nina: Let's call it a day, Leo. = Per oggi basta, Leo.
+
+### Domande
+? Perché Kim è al settimo cielo? {sa della festa a sorpresa | ha avuto un aumento | ha vinto un premio}
+? Quando è la festa? {venerdì | domenica | stasera}
+? Chi ha spifferato il segreto? {Leo | Nina | Kim}
+
+### Frasi
+Don't worry, it'll be a piece of cake. = Non preoccuparti, sarà un gioco da ragazzi.
+I'm feeling a bit under the weather today. = Oggi mi sento un po' giù.
+Flights cost an arm and a leg in August. = Ad agosto i voli costano un occhio della testa.
+My brother rings once in a blue moon. = Mio fratello telefona una volta ogni morte di papa.
+You're pulling my leg, aren't you? = Mi stai prendendo in giro, vero?
+It's late, let's call it a day. = È tardi, per oggi basta.
+
+### Esercizi
+? The exam was a piece of ___. {cake | cheese | bread} = L'esame è stato un gioco da ragazzi.
+? I'm feeling a bit under the ___. {weather | rain | sky} = Mi sento un po' giù.
+? She was over the ___ when she heard the news. {moon | sun | hill} = Era al settimo cielo quando ha saputo la notizia.
+? Games can help to break the ___. {ice | wall | silence} = I giochi aiutano a rompere il ghiaccio.
+? We go to the theatre once in a blue ___. {moon | month | mood} = Andiamo a teatro una volta ogni morte di papa.
+? A house in London costs an arm and a ___. {leg | head | foot} = Una casa a Londra costa un occhio della testa.
+? «Spifferare» {spill the beans | call it a day | break the ice}
+? «Prendere in giro» {pull someone's leg | give someone a hand | keep an eye on}
+? «Smettere per oggi» {call it a day | make my day | save the day}
+> Non mi prendere in giro. → Don't pull my leg. / Stop pulling my leg.
+> È stato un gioco da ragazzi. → It was a piece of cake.
+~ It's raining cats and dogs, so take an umbrella. = Piove a catinelle, quindi prendi l'ombrello.
+~ Who's going to tell him the truth? = Chi gli dirà la verità?
+@ Keep it under your hat. → Che cosa chiede? {di tenere il segreto | di mettersi il cappello | di non uscire} = Che resti fra noi.
+% Come on, spill the beans! = Dai, sputa il rospo!
+! The test was a cake piece. → The test was a piece of cake. = La prova è stata facilissima. // L'ordine è fisso.
+! I see my cousin every death of pope. → I see my cousin once in a blue moon. = Vedo mio cugino una volta ogni morte di papa. // Il modo di dire inglese è diverso.
+! It costs an eye of the head. → It costs an arm and a leg. = Costa un occhio della testa. // `an arm and a leg`.
+! Let's broke the ice. → Let's break the ice. = Rompiamo il ghiaccio. // Dopo `let's`, la forma base.
+& beans | bins
+
+### Traduci
+It's very easy. = È facilissimo.
+I'm not feeling very well. = Non mi sento molto bene.
+It was very expensive. = È costato moltissimo.
+I hardly ever go out. = Non esco quasi mai.
+Are you joking? = Stai scherzando?
+Let's stop for today. = Per oggi fermiamoci.
+
+### Parla
+- Racconta una cosa facile con un modo di dire. → Cooking pasta is a piece of cake.
+- Di' quando ti senti giù. → I feel a bit under the weather when it rains for a week.
+
+### Scrivi
+Racconta una giornata usando tre modi di dire.
+modello: This morning I felt a bit under the weather. My boss made a joke to break the ice, but nobody laughed. At six I decided to call it a day and go home.
+controlla: I modi di dire con le parole nell'ordine giusto?
+controlla: Il registro informale?
+
+### Glossario
+under your hat = per te, in segreto
+eye = occhio
+pope = papa
+month = mese
+flights = voli
+rings = telefona
+
+## Giorno 252 | Ripasso · An Italian in Manchester
+obiettivo: Rivedere la cultura britannica con il diario di un italiano a Manchester.
+
+### Lettura | An Italian in Manchester | Un italiano a Manchester
+I've been living in Manchester for eight months, and I'm still learning. = Vivo a Manchester da otto mesi e sto ancora imparando.
+The first thing I noticed was the weather: it isn't as bad as I expected, but it changes every ten minutes. = La prima cosa che ho notato è stato il tempo: non è brutto come mi aspettavo, ma cambia ogni dieci minuti.
+People don't say "How are you?". They say "You alright?", and they don't want an answer. = La gente non dice «Come stai?». Dice «You alright?», e non vuole una risposta.
+I once answered for five minutes, and the man is now avoiding me. = Una volta ho risposto per cinque minuti, e adesso quell'uomo mi evita.
+Everybody queues, even when there's only one person. = Tutti fanno la fila, anche quando c'è una persona sola.
+My neighbour apologised to me when I stepped on her foot. = La mia vicina mi ha chiesto scusa quando le ho pestato un piede.
+The food is better than its reputation, especially the Indian restaurants. = Il cibo è meglio della sua fama, soprattutto i ristoranti indiani.
+At work, "not bad" means excellent, and "interesting" means that they hate it. = Al lavoro «niente male» vuol dire eccellente, e «interessante» vuol dire che non gli piace per niente.
+On Friday the whole office goes to the pub, and each of us buys a round. = Il venerdì tutto l'ufficio va al pub, e ognuno di noi offre un giro.
+There are nine of us, so I've learnt to arrive early and leave politely. = Siamo in nove, perciò ho imparato ad arrivare presto e ad andarmene con garbo.
+I miss the sun and my mother's cooking. = Mi mancano il sole e la cucina di mia madre.
+But yesterday, without thinking, I said "Lovely day" in the rain. I suppose I'm settling in. = Ma ieri, senza pensarci, sotto la pioggia ho detto «Bella giornata». Mi sa che mi sto ambientando.
+
+### Domande
+? Da quanto tempo vive a Manchester? {da otto mesi | da otto anni | da due mesi}
+? Che cosa si aspettava dal tempo? {che fosse peggio | che fosse sempre bello | che nevicasse}
+? Che cosa vuol dire «interesting» al lavoro? {che non piace per niente | che piace molto | che è nuovo}
+? Che cosa succede il venerdì al pub? {ognuno offre un giro | paga il capo | ognuno paga per sé}
+
+### Scrivi
+Che cosa noterebbe uno straniero nel tuo paese? Scrivi il suo diario.
+modello: I've been living in Bologna for a year. The first thing I noticed was the noise in the evenings. Everybody talks with their hands, don't they? The food is wonderful, but I still can't drink coffee standing up.
+controlla: Il present perfect continuous per la durata?
+controlla: Una question tag o un modo di dire?
+
+### Parla
+- Racconta due differenze fra le abitudini inglesi e le tue. → In Italy people don't queue as carefully, and we don't buy rounds.
+- Di' se ti piacerebbe vivere in Gran Bretagna. → I'd like to try it for a year, although I'd miss the sun.
+
+### Glossario
+stepped on = ho pestato
+reputation = fama
+especially = soprattutto
+Indian = indiano
+standing up = in piedi
+settling in = mi sto ambientando
+alright = bene, a posto

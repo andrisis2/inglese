@@ -1,0 +1,750 @@
+# Settimana 44 | Enfasi e stile
+
+## Giorno 302 | It was John who, What I need is
+obiettivo: Mettere in risalto una parte della frase.
+breve: `It was Tom who paid.` = è stato Tom a pagare.
+breve: `What I need is a rest.` = quello che mi serve è riposare.
+breve: `The reason why …` = il motivo per cui.
+breve: `All I want is …` = voglio soltanto.
+extra: Di' che cosa ti serve davvero, in tre modi diversi.
+
+### Lezione
+#### Due modi di spezzare la frase
+| Schema | Esempio |
+|---|---|
+| `It is/was … who/that` | `It was Ann who rang.` |
+| `What … is/was` | `What I hate is waiting.` |
+
+---
+#### Altri inizi
+`The thing that … is` · `The reason why … is` · `All … is`
+
+---
+#### La differenza
+`Tom paid.` è neutro.
+
+`It was Tom who paid.` = è stato lui, non un altro.
+
+> Il soggetto `it` non si salta: `It's the noise that annoys me.`
+
+### Parole
+what I need is = quello che mi serve è [espr] | What I need is a holiday. = Quello che mi serve è una vacanza.
+the thing that = la cosa che [espr] | The thing that worries me is the price. = La cosa che mi preoccupa è il prezzo.
+the reason why = il motivo per cui [espr] | The reason why I left is simple. = Il motivo per cui me ne sono andato è semplice.
+all I want is = voglio soltanto [espr] | All I want is some peace. = Voglio soltanto un po' di pace.
+the point is = il punto è [espr] | The point is that we're late. = Il punto è che siamo in ritardo.
+the trouble is = il guaio è [espr] | The trouble is, I can't remember. = Il guaio è che non mi ricordo.
+precisely = esattamente, proprio [avv] | That's precisely what I mean. = È proprio quello che intendo.
+in fact = in effetti, anzi [espr] | It's cheap; in fact, it's free. = Costa poco; anzi, è gratis.
+above all = soprattutto [espr] | Above all, be honest. = Soprattutto sii sincero.
+emphasise = sottolineare [v; emphasised] | He emphasised the point. = Ha sottolineato il punto.
+
+### Dialogo | The printer | La stampante
+Ann: Who broke the printer? = Chi ha rotto la stampante?
+Dan: It wasn't me who broke it. = Non sono stato io a romperla.
+Ann: It was you who used it last. = Sei tu che l'hai usata per ultimo.
+Dan: What I did was press one button. = Quello che ho fatto è stato premere un tasto.
+Ann: Which button? = Quale tasto?
+Dan: The trouble is, I can't remember. = Il guaio è che non me lo ricordo.
+Ann: And the reason why it smells of coffee is a mystery, I suppose. = E il motivo per cui puzza di caffè è un mistero, immagino.
+Dan: All I did was put my cup on it. = Tutto quello che ho fatto è stato appoggiarci la tazza.
+Ann: On top of the paper? = Sopra la carta?
+Dan: Precisely where you usually put yours. = Esattamente dove di solito metti la tua.
+Ann: The point is, it's my printer. = Il punto è che la stampante è mia.
+Dan: In that case, what you need is a new one. = Allora quello che ti serve è una nuova.
+
+### Domande
+? Chi ha usato la stampante per ultimo? {Dan | Ann | il capo}
+? Che cosa ha appoggiato sulla stampante? {una tazza | un libro | un panino}
+? Di chi è la stampante? {di Ann | di Dan | dell'ufficio}
+
+### Frasi
+It was my sister who told me. = È stata mia sorella a dirmelo.
+What I need is a good night's sleep. = Quello che mi serve è una bella dormita.
+The reason why I'm calling is the invoice. = Il motivo per cui chiamo è la fattura.
+All I want is a quiet weekend. = Voglio soltanto un fine settimana tranquillo.
+It's the noise that bothers me most. = È il rumore che mi dà più fastidio.
+What I love about this city is its markets. = Quello che adoro di questa città sono i mercati.
+
+### Esercizi
+? It was Tom ___ paid. {who | which | what} = È stato Tom a pagare.
+? ___ I need is a holiday. {What | That | Which} = Quello che mi serve è una vacanza.
+? The reason ___ I'm here is simple. {why | because | for} = Il motivo per cui sono qui è semplice.
+? ___ I want is a bit of peace. {All | Whole | Every} = Voglio solo un po' di pace.
+? It's the price ___ worries me. {that | who | what} = È il prezzo che mi preoccupa.
+? «Soprattutto» {above all | after all | at all}
+? «Esattamente» {precisely | previously | probably}
+? «Il guaio è che» {the trouble is | the point is | that is to say}
+? «Sottolineare» {emphasise | estimate | engrave}
+> È stata Sara a rompere il vaso. → It was Sara who broke the vase. / It was Sara that broke the vase.
+> Quello che mi piace è la musica. → What I like is the music. / The thing I like is the music.
+~ The thing that surprised me was her reaction. = La cosa che mi ha sorpreso è stata la sua reazione.
+~ What happened was that the train broke down. = È successo che il treno si è guastato.
+@ It's you who should apologise. → Chi deve scusarsi? {tu, e nessun altro | nessuno | chi parla} = Sei tu che ti devi scusare.
+% What I really need is a cup of tea. = Quello che mi serve davvero è una tazza di tè.
+! It was Tom which called. → It was Tom who called. / It was Tom that called. = È stato Tom a chiamare. // Persona: `who` o `that`.
+! That I need is help. → What I need is help. = Quello che mi serve è aiuto. // «Quello che» si dice `what`.
+! The reason why I left is because I was ill. → The reason why I left is that I was ill. / The reason I left is that I was ill. = Me ne sono andato perché stavo male. // Dopo `the reason … is` va `that`.
+! Is the price that worries me. → It's the price that worries me. / It is the price that worries me. = È il prezzo che mi preoccupa. // Il soggetto `it` non si salta.
+& what | wet
+
+### Traduci
+It was me who called. = Sono stato io a chiamare.
+What I want is the truth. = Quello che voglio è la verità.
+That's the reason why I'm here. = È per questo che sono qui.
+All I said was "no". = Ho detto soltanto «no».
+It's the heat that I hate. = È il caldo che odio.
+The thing is, I'm busy. = Il fatto è che ho da fare.
+
+### Parla
+- Di' che cosa ti serve davvero. → What I need is a long holiday.
+- Correggi un'informazione sbagliata. → It wasn't on Monday that we met; it was on Tuesday.
+
+### Scrivi
+Scrivi che cosa ami della tua città con le frasi spezzate.
+modello: What I love about my town is the river. It's the people who make it special. The reason why I'd never leave is simple: all I need is here.
+controlla: Una frase con `It is … who` o `that`?
+controlla: Una frase con `What … is`?
+
+### Glossario
+button = tasto
+invoice = fattura
+reaction = reazione
+bothers = dà fastidio
+heat = caldo
+
+## Giorno 303 | L'inversione: Never have I
+obiettivo: Capire e usare l'inversione per dare enfasi.
+breve: Dopo `never`, `rarely`, `seldom` a inizio frase: ordine da domanda.
+breve: `Never have I seen such a mess.`
+breve: `Not only … but also …`
+breve: È enfatica e formale.
+extra: Scrivi una frase con `Not only` sulla tua città.
+
+### Lezione
+#### L'ordine da domanda
+| Inizio | Poi |
+|---|---|
+| `Never` | `have I seen …` |
+| `Rarely` | `does he …` |
+| `Not only` | `did she …` |
+| `Under no circumstances` | `should you …` |
+
+---
+#### Only e not until
+`Only when I arrived did I understand.`
+
+`Not until Monday did they reply.`
+
+---
+#### Quando si usa
+Nello scritto curato e nei discorsi. Parlando si dice `I've never seen …`.
+
+> Prima l'ausiliare, poi il soggetto: `Never had I…`, non `Never I had`.
+
+### Parole
+seldom = di rado [avv] | Seldom have I laughed so much. = Di rado ho riso tanto.
+rarely = raramente [avv] | He rarely complains. = Si lamenta raramente.
+not only = non solo [espr] | Not only is it cheap, it's also good. = Non solo costa poco, è anche buono.
+under no circumstances = in nessun caso [espr] | Under no circumstances should you open this door. = In nessun caso devi aprire questa porta.
+on no account = per nessun motivo [espr] | On no account must you touch it. = Non devi toccarlo per nessun motivo.
+only when = solo quando [espr] | Only when she left did I notice. = Solo quando se n'è andata me ne sono accorto.
+not until = solo a partire da, non prima di [espr] | Not until Friday did we hear. = Solo venerdì abbiamo saputo qualcosa.
+little did I know = non immaginavo certo [espr] | Little did I know what was coming. = Non immaginavo certo che cosa stava per succedere.
+never before = mai prima d'ora [espr] | Never before had I been so scared. = Non avevo mai avuto tanta paura.
+
+### Dialogo | The speech | Il discorso
+Clare: How was your speech? = Com'è andato il tuo discorso?
+Raj: Never have I been so nervous. = Non sono mai stato così nervoso.
+Clare: Did it go well? = È andato bene?
+Raj: Not only did I forget my notes, I forgot the bride's name. = Non solo ho dimenticato gli appunti, ho dimenticato il nome della sposa.
+Clare: Oh no. = Oh no.
+Raj: Only when the groom stood up did I realise I was at the wrong wedding. = Solo quando lo sposo si è alzato ho capito che ero al matrimonio sbagliato.
+Clare: Under no circumstances should you give another speech. = Per nessun motivo devi fare un altro discorso.
+Raj: Seldom have I agreed with you so much. = Di rado sono stato così d'accordo con te.
+Clare: What did the guests do? = E gli invitati che cosa hanno fatto?
+Raj: Rarely has a man received so much applause. = Raramente un uomo ha ricevuto tanti applausi.
+Clare: Why? = Perché?
+Raj: Little did I know that they couldn't stand the best man. = Non immaginavo certo che non sopportassero il testimone vero.
+
+### Domande
+? Che cosa ha dimenticato Raj, oltre agli appunti? {il nome della sposa | il regalo | il vestito}
+? Quando ha capito di essere al matrimonio sbagliato? {quando lo sposo si è alzato | all'arrivo | il giorno dopo}
+? Come hanno reagito gli invitati? {con molti applausi | con i fischi | in silenzio}
+
+### Frasi
+Never have I seen such a beautiful sunset. = Non ho mai visto un tramonto così bello.
+Rarely do we get the chance to talk. = Raramente abbiamo l'occasione di parlare.
+Not only is she clever, but she is also funny. = Non solo è intelligente, ma è anche spiritosa.
+Under no circumstances should you touch it. = In nessun caso devi toccarlo.
+Only when I got home did I see the stain. = Solo a casa ho visto la macchia.
+Little did they know that it was a trap. = Non immaginavano certo che fosse una trappola.
+
+### Esercizi
+? Never ___ I heard such a story. {have | has | am} = Non ho mai sentito una storia del genere.
+? Not only ___ he late, he was also rude. {was | did | has} = Non solo era in ritardo, è stato anche maleducato.
+? Seldom ___ she complain. {does | is | has} = Si lamenta di rado.
+? Only when I left ___ I realise how much I loved it. {did | had | was} = Solo quando me ne sono andato ho capito quanto lo amavo.
+? Under no ___ should you open the window. {circumstances | situation | reason} = In nessun caso devi aprire la finestra.
+? «Di rado» {seldom | sometimes | so far}
+? «Per nessun motivo» {on no account | on my own | on time}
+? «Non immaginavo certo» {little did I know | little by little | a little bit}
+? «Non solo» {not only | not yet | not really}
+> Non ho mai visto niente di simile. → Never have I seen anything like it. / Never have I seen anything like this. / I have never seen anything like it. / I've never seen anything like it.
+> Non solo è bello, costa anche poco. → Not only is it beautiful, it's also cheap. / Not only is it nice, it is also cheap. / Not only is it beautiful, but it's also cheap. / It's not only beautiful but also cheap.
+~ Only then did I understand what had happened. = Solo allora ho capito che cosa era successo.
+~ Rarely have we had such a good summer. = Raramente abbiamo avuto un'estate così bella.
+@ No sooner said than done. → Che cosa vuol dire? {detto fatto | se ne parla dopo | non è vero} = Detto fatto.
+% Never before had I felt so free. = Non mi ero mai sentito così libero.
+! Never I have seen it. → Never have I seen it. / I have never seen it. / I've never seen it. = Non l'ho mai visto. // Dopo `never` iniziale: ausiliare, poi soggetto.
+! Not only he sings, he dances. → Not only does he sing, he also dances. / Not only does he sing, he dances. = Non solo canta, balla anche. // Serve `does`.
+! Under no circumstances you should leave. → Under no circumstances should you leave. = Per nessun motivo devi andartene. // Inversione.
+! Only when he arrived I understood. → Only when he arrived did I understand. = Solo quando è arrivato ho capito. // Inversione con `did`.
+& never | nervous
+
+### Traduci
+I've never seen such a thing. = Non ho mai visto una cosa del genere.
+He rarely goes out. = Esce raramente.
+Not only is it far, it's also expensive. = Non solo è lontano, è anche caro.
+Only later did I find out the truth. = Solo più tardi ho scoperto la verità.
+You mustn't tell anyone. = Non devi dirlo a nessuno.
+I didn't understand until later. = Ho capito solo più tardi.
+
+### Parla
+- Racconta un'esperienza con enfasi. → Never have I eaten such good pasta.
+- Dai un avvertimento formale. → Under no circumstances should you leave your bag here.
+
+### Scrivi
+Scrivi l'inizio di un discorso con due inversioni.
+modello: Never have I been so proud of this school. Not only have our students passed their exams, but they have also raised money for the hospital. Rarely do we see such energy.
+controlla: Dopo l'avverbio, prima l'ausiliare?
+controlla: Il tono è formale?
+
+### Glossario
+bride = sposa
+groom = sposo
+applause = applausi
+best man = testimone dello sposo
+notes = banconote; appunti
+stain = macchia
+trap = trappola
+nonsense = sciocchezze
+raised money = raccolto fondi
+
+## Giorno 304 | Il do enfatico
+obiettivo: Insistere su quello che dici con do, does, did.
+breve: `I do like it.` = mi piace, eccome.
+breve: `She did warn you.` = ti aveva avvertito, sì.
+breve: Il verbo resta alla forma base.
+breve: `Do sit down.` = prego, accomodati.
+extra: Difendi una tua opinione con due frasi con `do`.
+
+### Lezione
+#### Come si fa
+| Tempo | Forma |
+|---|---|
+| presente | `do`, `does` + verbo base |
+| passato | `did` + verbo base |
+| invito | `Do` + verbo base |
+
+---
+#### A che cosa serve
+`I do understand, but…` = capisco davvero, però…
+
+`He did call.` = sì che ha chiamato.
+
+---
+#### La voce
+Il `do` si pronuncia forte: lì va l'accento.
+
+> Dopo `does` e `did` niente `-s` e niente passato: `He does know.`
+
+### Parole
+genuinely = sinceramente, davvero [avv] | I'm genuinely sorry. = Mi dispiace sinceramente.
+indeed = davvero, in effetti [avv] | Thank you very much indeed. = Grazie davvero di cuore.
+whatsoever = di nessun tipo, affatto [avv] | There's no doubt whatsoever. = Non c'è il minimo dubbio.
+in the slightest = minimamente [espr] | I'm not worried in the slightest. = Non sono minimamente preoccupato.
+do sit down = accomodati pure [espr] | Do sit down. = Prego, accomodati.
+do help yourself = serviti pure [espr] | Do help yourself to cake. = Serviti pure di torta.
+reassure = rassicurare [v; reassured] | Let me reassure you. = Lascia che ti rassicuri.
+truly = veramente, davvero [avv] | I'm truly grateful. = Sono veramente grato.
+
+### Dialogo | Dinner at Olga's | A cena da Olga
+Olga: Do come in! Do sit down. = Entra, entra! Accomodati.
+Sam: Thank you. It's kind of you to invite me. = Grazie. Sei gentile a invitarmi.
+Olga: I do love having visitors. = Adoro avere ospiti.
+Sam: Something smells interesting. = C'è un profumino interessante.
+Olga: It's fish pie. You do like fish, don't you? = È un pasticcio di pesce. Il pesce ti piace, vero?
+Sam: I do like the idea of it. = Mi piace l'idea.
+Olga: Do help yourself. = Serviti pure.
+Sam: I did have a very large lunch. = Guarda che ho pranzato tantissimo.
+Olga: Nonsense. You look thin. = Sciocchezze. Sei magro.
+Sam: I genuinely ate at two. = Ho mangiato alle due, sul serio.
+Olga: Then you must take some home. = Allora te ne porti a casa un po'.
+Sam: I did hope you wouldn't say that. = Speravo proprio che non lo dicessi.
+
+### Domande
+? Che cosa ha preparato Olga? {un pasticcio di pesce | una torta | un arrosto}
+? Che cosa dice Sam per non mangiare? {che ha pranzato tantissimo | che è allergico | che è in ritardo}
+? Che cosa propone Olga alla fine? {di portarne a casa un po' | di mangiare fuori | di fare il bis di dolce}
+
+### Frasi
+I do understand how you feel. = Capisco davvero come ti senti.
+She did tell you; I was there. = Te l'ha detto eccome: c'ero anch'io.
+He does try hard. = Si impegna davvero.
+Do have some more coffee. = Prendi pure dell'altro caffè.
+There's no reason whatsoever to worry. = Non c'è il minimo motivo di preoccuparsi.
+I'm not tired in the slightest. = Non sono minimamente stanco.
+
+### Esercizi
+? I ___ like your new jacket! {do | does | am} = La tua giacca nuova mi piace proprio!
+? She ___ call, but you were out. {did | does | was} = Ha telefonato eccome, ma non c'eri.
+? He does ___ a lot about cars. {know | knows | knowing} = Di macchine se ne intende davvero.
+? ___ sit down. You look exhausted. {Do | Does | Did} = Siediti, su. Hai l'aria sfinita.
+? I'm not worried in the ___. {slightest | smallest | lowest} = Non sono minimamente preoccupato.
+? «Di nessun tipo» {whatsoever | whenever | whoever}
+? «Rassicurare» {reassure | rehearse | reschedule}
+? «Davvero, in effetti» {indeed | instead | inside}
+? «Serviti pure» {do help yourself | do it yourself | do your best}
+> Ti avevo avvertito, eccome. → I did warn you. / I did tell you.
+> Mi piace proprio questa canzone. → I do like this song. / I do love this song. / I really like this song.
+~ We do hope you'll come again. = Speriamo proprio che tornerai.
+~ They did offer to help, to be fair. = Per la verità si sono offerti di aiutare.
+@ Do tell! → Che cosa vuol dire? {su, racconta! | non dirlo a nessuno | stai zitto} = Su, racconta!
+% I genuinely didn't know. = Davvero non lo sapevo.
+! She does knows the answer. → She does know the answer. = La risposta la sa eccome. // Dopo `does`, forma base.
+! I did went there. → I did go there. = Ci sono andato, eccome. // Dopo `did`, forma base.
+! Does come in, please. → Do come in, please. = Entra, prego. // Nell'invito: `do`.
+! I am do agree. → I do agree. = Sono proprio d'accordo. // `agree` è un verbo.
+& sit | set
+
+### Traduci
+I do like your house. = La tua casa mi piace proprio.
+She did try. = Ci ha provato davvero.
+Do come in. = Entra, prego.
+I'm really very sorry. = Mi dispiace davvero tanto.
+We did lock the door. = La porta l'abbiamo chiusa, sì.
+It does matter. = Importa eccome.
+
+### Parla
+- Insisti su un'opinione. → I do think the film was good, whatever you say.
+- Invita qualcuno con calore. → Do come in and sit down. Do help yourself.
+
+### Scrivi
+Scrivi un biglietto di ringraziamento caloroso.
+modello: Dear Olga, thank you very much indeed for dinner. I did enjoy it, and I do hope you'll come to us soon. It was truly unforgettable.
+controlla: Almeno due `do` o `did` enfatici?
+controlla: Il verbo alla forma base?
+
+### Glossario
+visitors = visitatori, ospiti
+thin = magro
+matter = importare, contare
+to be fair = per la verità
+whatever you say = qualunque cosa tu dica
+
+## Giorno 305 | Registro formale e informale
+obiettivo: Scegliere parole adatte a chi ti legge.
+breve: Stesso senso, parole diverse: `buy`, `purchase`.
+breve: Formale: frasi complete, niente contrazioni.
+breve: Informale: phrasal verbs e contrazioni.
+breve: Il saluto e la chiusura devono andare d'accordo.
+extra: Riscrivi un messaggio a un amico come se fosse per un capo.
+
+### Lezione
+#### Coppie
+| Informale | Formale |
+|---|---|
+| `buy` | `purchase` |
+| `ask` | `enquire` |
+| `help` | `assist` |
+| `need` | `require` |
+| `start` | `commence` |
+| `get` | `obtain` |
+
+---
+#### I segnali
+Informale: contrazioni, punti esclamativi, `loads of`, phrasal verbs.
+
+Formale: frasi complete, passivo, `I would be grateful if…`
+
+---
+#### Salutare
+`Hiya!` · `Cheers!` · `Kind regards,`
+
+> Un registro sbagliato stona più di un errore di grammatica.
+
+### Parole
+formal = formale [agg] | Use formal language. = Usa un linguaggio formale.
+informal = informale [agg] | It's an informal meeting. = È un incontro informale.
+purchase = acquistare [v; purchased] | You can purchase tickets online. = I biglietti si acquistano in rete.
+assist = aiutare, assistere [v] | How may I assist you? = In che cosa posso aiutarla?
+require = richiedere [v; required] | This job requires patience. = Questo lavoro richiede pazienza.
+commence = avere inizio [v; commenced] | The meeting will commence at nine. = La riunione avrà inizio alle nove.
+obtain = ottenere [v; obtained] | You can obtain a copy at reception. = Può ottenerne una copia alla reception.
+terminate = terminare, porre fine a [v; terminated] | This train terminates here. = Il treno termina la corsa qui.
+reside = risiedere [v; resided] | She resides abroad. = Risiede all'estero.
+slang = gergo [n] | "Quid" is slang for a pound. = «Quid» è gergo per sterlina.
+hiya = ehi, ciao (informale) [inter] | Hiya! How are things? = Ehi! Come va?
+
+### Dialogo | The email | L'e-mail
+Nina: Read me your email to the landlord. = Leggimi la tua e-mail al padrone di casa.
+Tom: "Hiya mate, the boiler's bust. Sort it out, cheers." = «Ehi bello, la caldaia è andata. Pensaci tu, grazie.»
+Nina: You can't send that. = Non puoi spedirla.
+Tom: What's wrong with it? = Che cos'ha che non va?
+Nina: Try "Dear Mr Hall, I regret to inform you that the boiler is not working." = Prova «Gentile signor Hall, sono spiacente di informarla che la caldaia non funziona».
+Tom: That sounds like a funeral. = Sembra un funerale.
+Nina: "I would be grateful if you could arrange a repair." = «Le sarei grata se volesse provvedere alla riparazione».
+Tom: He's my cousin. = È mio cugino.
+Nina: Why didn't you say? = E perché non l'hai detto?
+Tom: You didn't enquire. = Non ti sei informata.
+Nina: In that case, "Hiya" is perfect. = Allora «Ehi» va benissimo.
+
+### Domande
+? A chi scrive Tom? {al padrone di casa, che è suo cugino | al capo | a un'azienda}
+? Che cosa non funziona? {la caldaia | il frigorifero | il telefono}
+? Alla fine che cosa pensa Nina del primo messaggio? {che va bene, visto che è un parente | che va riscritto | che è offensivo}
+
+### Frasi
+I am writing to enquire about the vacancy. = Scrivo per avere informazioni sul posto vacante.
+We require a deposit of fifty pounds. = È richiesto un acconto di cinquanta sterline.
+The concert will commence at eight o'clock. = Il concerto avrà inizio alle otto.
+How may I assist you today? = In che cosa posso esserle utile oggi?
+Tickets may be purchased at the door. = I biglietti si possono acquistare all'ingresso.
+Passengers are requested to stay in their seats. = I passeggeri sono pregati di restare seduti.
+
+### Esercizi
+? Il modo formale di dire `buy` è… {purchase | promise | push}
+? Il modo formale di dire `help` è… {assist | attend | accept}
+? Il modo formale di dire `need` è… {require | reply | regret}
+? Il modo formale di dire `start` è… {commence | command | comment}
+? Il modo informale di dire `hello` è… {hiya | farewell | kind regards}
+? We ___ that you arrive early. {recommend | recommendation | recommends} = Consigliamo di arrivare in anticipo.
+? Guests are ___ to leave their keys at the desk. {requested | required of | asked for} = Gli ospiti sono pregati di lasciare le chiavi alla reception.
+? «Ottenere» {obtain | oppose | offer}
+? «Gergo» {slang | snack | slice}
+> Scrivo per chiedere informazioni. → I am writing to enquire. / I am writing to request information. / I am writing to ask for information.
+> Ci serve il suo indirizzo. (in modo formale) → We require your address.
+~ Please do not hesitate to contact us. = Non esiti a contattarci.
+~ I regret to inform you that the course is full. = Sono spiacente di informarla che il corso è al completo.
+@ Cheers, mate! → A chi lo diresti? {a un amico | al direttore di una banca | a un giudice} = Grazie, bello!
+% The office will remain closed until Monday. = L'ufficio resterà chiuso fino a lunedì.
+! Hiya Sir, I want the form. → Dear Sir, I would like the form. / Dear Sir, could you send me the form? = Egregio signore, vorrei il modulo. // Saluto e richiesta nello stesso registro.
+! We are needing your passport. → We require your passport. / We need your passport. = Ci serve il suo passaporto. // Niente `-ing`.
+! Could you send me informations? → Could you send me some information? = Potete mandarmi informazioni? // `information` non ha plurale.
+! I am agree to purchase. → I agree to purchase. / I agree to buy. = Accetto di acquistare. // `agree` è un verbo.
+& buy | pie
+
+### Traduci
+I'm writing to ask about the job. = Scrivo per chiedere del lavoro.
+Could you help me, please? = Potrebbe aiutarmi, per favore?
+We need more time. = Ci serve più tempo.
+The meeting starts at ten. = La riunione comincia alle dieci.
+Best wishes. = Un caro saluto.
+Let me know if you're free. = Fammi sapere se sei libero.
+
+### Parla
+- Chiedi la stessa cosa a un amico e a un impiegato. → Can you help me out? Would you be able to assist me, please?
+- Saluta in due modi. → Hiya! Good afternoon.
+
+### Scrivi
+Riscrivi in modo formale: `Hiya, I want a room. Cheers!`
+modello: Dear Sir or Madam, I am writing to enquire about booking a room. I would be grateful if you could confirm the price. I look forward to your reply. Kind regards,
+controlla: Niente contrazioni né gergo?
+controlla: Saluto e chiusura vanno d'accordo?
+
+### Glossario
+mate = amico, bello
+bust = rotto
+sort it out = sistemare la cosa
+regret = essere spiacente
+funeral = funerale
+arrange = organizzare
+deposit = acconto
+remain = restare
+hesitate = esitare
+best wishes = un caro saluto
+landlord = padrone di casa
+quid = sterlina (gergo)
+
+## Giorno 306 | Whereas, nevertheless, even though
+obiettivo: Mettere a contrasto due idee con precisione.
+breve: `whereas` = mentre invece.
+breve: `nevertheless`, `even so` = ciò nonostante.
+breve: `even though` + frase.
+breve: `despite` + nome o `-ing`.
+extra: Confronta due persone che conosci con `whereas`.
+
+### Lezione
+#### Dentro la frase o tra due frasi
+| Dentro la frase | Tra due frasi |
+|---|---|
+| `whereas`, `while` | `however` |
+| `even though`, `although` | `nevertheless`, `even so` |
+| `despite` + nome | `all the same` |
+
+---
+#### Tre modi di dire la stessa cosa
+`Even though it rained, we went.`
+
+`Despite the rain, we went.`
+
+`It rained. Nevertheless, we went.`
+
+---
+#### In fondo alla frase
+`I'd like to come. I can't, though.`
+
+> `despite of` non esiste: `despite` o `in spite of`.
+
+### Parole
+even so = anche così, comunque [avv] | It was raining. Even so, we went. = Pioveva. Siamo andati lo stesso.
+nonetheless = nondimeno [avv] | It's small; nonetheless, I love it. = È piccolo; nondimeno lo adoro.
+albeit = seppure (formale) [cong] | He came, albeit late. = È venuto, seppure in ritardo.
+then again = d'altronde [espr] | It's cheap. Then again, it's old. = Costa poco. D'altronde è vecchio.
+mind you = però, bada bene [espr] | He's rude. Mind you, he's tired. = È sgarbato. Però, bada, è stanco.
+all the same = lo stesso, comunque [espr] | Thanks all the same. = Grazie lo stesso.
+whereby = per cui, in base al quale (formale) [avv] | A system whereby everyone pays less. = Un sistema per cui tutti pagano meno.
+regardless = comunque, lo stesso [avv] | It was cold, but they swam regardless. = Faceva freddo, ma hanno nuotato comunque.
+regardless of = a prescindere da [prep] | Regardless of the price, I want it. = A prescindere dal prezzo, lo voglio.
+
+### Dialogo | The new flat | La casa nuova
+Rita: So, did you take the flat? = Allora, l'hai preso l'appartamento?
+Luca: Even though it's on the sixth floor? = Anche se è al sesto piano?
+Rita: Is there a lift? = C'è l'ascensore?
+Luca: No. Nevertheless, I signed. = No. Ciò nonostante ho firmato.
+Rita: Your old one was big, whereas this one… = Quello di prima era grande, mentre questo…
+Luca: Is cosy. = È accogliente.
+Rita: Cosy means small. = Accogliente vuol dire piccolo.
+Luca: Small, albeit sunny. = Piccolo, seppure luminoso.
+Rita: Despite the noise from the pub? = Nonostante il rumore del pub?
+Luca: Mind you, the pub is on the ground floor. = Però, bada, il pub è al piano terra.
+Rita: Six floors down. = Sei piani più giù.
+Luca: Even so, I can hear them singing. = Eppure li sento cantare.
+
+### Domande
+? A che piano è il nuovo appartamento? {al sesto | al primo | al piano terra}
+? C'è l'ascensore? {no | sì | è rotto}
+? Che cosa si sente dal pub? {gente che canta | la televisione | niente}
+
+### Frasi
+I'm tidy, whereas my brother is a mess. = Io sono ordinato, mentre mio fratello è un disastro.
+Even though I was tired, I couldn't sleep. = Anche se ero stanco, non riuscivo a dormire.
+Despite having no money, they were happy. = Pur non avendo soldi, erano felici.
+The job is hard; nevertheless, I enjoy it. = Il lavoro è duro; ciò nonostante mi piace.
+It's expensive. Then again, it's very good. = Costa caro. D'altronde è ottimo.
+We'll go regardless of the weather. = Andremo con qualsiasi tempo.
+
+### Esercizi
+? He is quiet, ___ his wife is very talkative. {whereas | despite | unless} = Lui è taciturno, mentre sua moglie è molto chiacchierona.
+? ___ the rain, we had a great time. {Despite | Although | Even though} = Nonostante la pioggia, ci siamo divertiti molto.
+? ___ it was late, nobody wanted to leave. {Even though | Despite | In spite of} = Anche se era tardi, nessuno voleva andare via.
+? It was hard. ___, we finished it. {Nevertheless | Whereas | Although} = Era difficile. Ciò nonostante l'abbiamo finito.
+? In spite ___ his age, he runs marathons. {of | to | for} = Malgrado l'età, corre le maratone.
+? «Seppure (formale)» {albeit | already | also}
+? «Lo stesso, comunque» {all the same | the same as | at the same time}
+? «A prescindere da» {regardless of | instead of | because of}
+? «D'altronde» {then again | once again | again and again}
+> Nonostante il prezzo, l'ho comprato. → Despite the price, I bought it. / In spite of the price, I bought it.
+> A me piace il mare, mentre lui preferisce la montagna. → I like the sea, whereas he prefers the mountains. / I like the sea, while he prefers the mountains.
+~ Although the food was cold, we didn't complain. = Anche se il cibo era freddo, non ci siamo lamentati.
+~ He went to work even though he felt ill. = È andato al lavoro anche se stava male.
+@ Thanks all the same. → Quando si dice? {quando qualcuno ha provato ad aiutarti senza riuscirci | quando ricevi un regalo | quando saluti al telefono} = Grazie lo stesso.
+% Even so, I think you should try. = Anche così, secondo me dovresti provare.
+! Despite of the noise, I slept. → Despite the noise, I slept. / In spite of the noise, I slept. = Nonostante il rumore, ho dormito. // `despite` senza `of`.
+! Even he is rich, he isn't happy. → Even though he is rich, he isn't happy. / Even if he is rich, he isn't happy. = Anche se è ricco, non è felice. // `even though`.
+! Although it was cold, but we swam. → Although it was cold, we swam. = Anche se faceva freddo, abbiamo nuotato. // Basta `although`.
+! Despite he was tired, he worked. → Despite being tired, he worked. / Although he was tired, he worked. = Anche se era stanco, ha lavorato. // `despite` + `-ing`.
+& though | those
+
+### Traduci
+Although it's small, it's comfortable. = Anche se è piccolo, è comodo.
+She's very shy, but he isn't. = Lei è molto timida, lui no.
+I was ill. Even so, I went. = Stavo male. Ci sono andato lo stesso.
+It's a good idea. However, it costs too much. = È una buona idea. Però costa troppo.
+Thanks anyway. = Grazie comunque.
+In spite of everything, we're friends. = Malgrado tutto siamo amici.
+
+### Parla
+- Confronta due persone. → My sister is very organised, whereas I lose everything.
+- Di' una cosa che fai nonostante tutto. → Even though I'm tired, I go running.
+
+### Scrivi
+Scrivi pregi e difetti di un posto usando i contrasti.
+modello: My town is quiet, whereas the city nearby is lively. Even though there are few jobs, many young people stay. Nevertheless, the buses are terrible. All the same, I wouldn't move.
+controlla: `despite` + nome o `-ing`, `even though` + frase?
+controlla: `nevertheless` all'inizio di una frase nuova?
+
+### Glossario
+talkative = chiacchierone
+marathons = maratone
+sixth = sesto
+cosy = accogliente
+sunny = soleggiato, luminoso
+lively = vivace
+nearby = vicina
+
+## Giorno 307 | Due to, consequently, therefore
+obiettivo: Spiegare cause ed effetti in modo ordinato.
+breve: `due to`, `owing to` + nome = a causa di.
+breve: `therefore`, `consequently` = perciò.
+breve: `lead to`, `result in` = portare a.
+breve: `stem from` = derivare da.
+extra: Spiega le cause di un problema della tua città.
+
+### Lezione
+#### Causa ed effetto
+| Per la causa | Per l'effetto |
+|---|---|
+| `due to`, `owing to` | `therefore` |
+| `because of` | `consequently` |
+| `on account of` | `as a result` |
+
+---
+#### Con i verbi
+`The rain led to floods.`
+
+`The problem stems from poor planning.`
+
+---
+#### Una sfumatura
+`thanks to` si usa per le cause buone, o per ironia.
+
+> `due to` vuole un nome: `due to the rain`, non `due to it rained`.
+
+### Parole
+owing to = a causa di [prep] | Owing to the strike, there are no trains. = A causa dello sciopero non ci sono treni.
+on account of = per via di [prep] | He stayed in on account of his cold. = È rimasto a casa per via del raffreddore.
+as a result of = in seguito a [prep] | As a result of the fire, the shop closed. = In seguito all'incendio il negozio ha chiuso.
+thanks to = grazie a [prep] | Thanks to you, we made it. = Grazie a te ce l'abbiamo fatta.
+lead to = portare a, causare [v; led, led] | Stress can lead to illness. = Lo stress può portare a malattie.
+result in = avere come risultato [v; resulted] | The error resulted in a delay. = L'errore ha causato un ritardo.
+stem from = derivare da [v; stemmed] | The problem stems from a lack of money. = Il problema nasce dalla mancanza di soldi.
+trigger = far scattare, scatenare [v; triggered] | The smoke triggered the alarm. = Il fumo ha fatto scattare l'allarme.
+bring about = provocare (un cambiamento) [v; brought, brought] | The law brought about big changes. = La legge ha portato grandi cambiamenti.
+factor = fattore [n] | Price was an important factor. = Il prezzo è stato un fattore importante.
+knock-on effect = effetto a catena [n] | The strike had a knock-on effect. = Lo sciopero ha avuto un effetto a catena.
+
+### Dialogo | Late again | Di nuovo in ritardo
+Olga: You're an hour late. = Hai un'ora di ritardo.
+Leo: It was due to circumstances. = È dipeso dalle circostanze.
+Olga: Which circumstances? = Quali circostanze?
+Leo: A cat triggered my alarm at four. = Un gatto mi ha fatto suonare la sveglia alle quattro.
+Olga: And? = E poi?
+Leo: That led to a short sleep at seven. = Questo ha portato a un pisolino alle sette.
+Olga: Which resulted in? = Che ha avuto come risultato?
+Leo: A missed bus, owing to the sleep. = Un autobus perso, per colpa del pisolino.
+Olga: So the cat brought about the whole thing. = Quindi è stato il gatto a provocare tutto.
+Leo: Indirectly. Thanks to him, I'm well rested. = Indirettamente. Grazie a lui sono riposato.
+Olga: Consequently, you can work late tonight. = Di conseguenza stasera puoi fermarti fino a tardi.
+Leo: There may be a knock-on effect. = Potrebbe esserci un effetto a catena.
+
+### Domande
+? Chi ha svegliato Leo alle quattro? {un gatto | il telefono | i lavori in strada}
+? Perché ha perso l'autobus? {si è riaddormentato | c'era sciopero | pioveva}
+? Che cosa gli tocca stasera? {lavorare fino a tardi | andare a letto presto | cercare il gatto}
+
+### Frasi
+The match was cancelled due to the weather. = La partita è stata annullata per il maltempo.
+Owing to a strike, there are no buses today. = A causa di uno sciopero oggi non ci sono autobus.
+The new road has led to more traffic. = La strada nuova ha portato più traffico.
+Prices went up and, consequently, sales fell. = I prezzi sono saliti e di conseguenza le vendite sono calate.
+Thanks to her advice, I got the job. = Grazie ai suoi consigli ho avuto il lavoro.
+His fear of water stems from an accident. = La sua paura dell'acqua nasce da un incidente.
+
+### Esercizi
+? The flight was delayed due ___ fog. {to | of | from} = Il volo è partito in ritardo per la nebbia.
+? The storm resulted ___ a power cut. {in | to | of} = Il temporale ha causato un blackout.
+? Poor planning led ___ chaos. {to | in | for} = La cattiva organizzazione ha portato al caos.
+? The problem stems ___ a lack of staff. {from | of | by} = Il problema nasce dalla mancanza di personale.
+? He failed; ___, he had to take the exam again. {therefore | whereas | although} = È stato bocciato, perciò ha dovuto rifare l'esame.
+? «Far scattare» {trigger | tremble | trust}
+? «Effetto a catena» {knock-on effect | point of view | sense of humour}
+? «Grazie a» {thanks to | owing | rather than}
+? «Fattore» {factor | factory | fiction}
+> La partita è stata annullata a causa della pioggia. → The match was cancelled because of the rain. / The match was cancelled due to the rain. / The match was cancelled owing to the rain.
+> Di conseguenza abbiamo perso il treno. → As a result, we missed the train. / Consequently, we missed the train.
+~ The accident was caused by a broken traffic light. = L'incidente è stato causato da un semaforo guasto.
+~ Owing to rising costs, we have increased our prices. = A causa dell'aumento dei costi abbiamo alzato i prezzi.
+@ One thing led to another. → Che cosa vuol dire? {da cosa nasce cosa | non è successo niente | è successo tutto insieme} = Da cosa nasce cosa.
+% The delay was due to a technical fault. = Il ritardo è stato causato da un guasto tecnico.
+! Due to it rained, we stayed in. → Because it rained, we stayed in. / Due to the rain, we stayed in. = Per la pioggia siamo rimasti a casa. // `due to` + nome.
+! The rain resulted to floods. → The rain resulted in floods. / The rain led to floods. = La pioggia ha causato allagamenti. // `result in`.
+! For this reason of, we left. → For this reason, we left. = Per questo motivo ce ne siamo andati. // `for this reason`.
+! Thanks of your help, I passed. → Thanks to your help, I passed. = Grazie al tuo aiuto sono stato promosso. // `thanks to`.
+& cause | course
+
+### Traduci
+The trains are late because of the snow. = I treni sono in ritardo per la neve.
+That led to a problem. = Questo ha portato a un problema.
+As a result, he lost his job. = Di conseguenza ha perso il lavoro.
+Thanks to the internet, we can work from home. = Grazie a internet possiamo lavorare da casa.
+Smoking causes illness. = Il fumo provoca malattie.
+That's why I left. = È per questo che me ne sono andato.
+
+### Parla
+- Spiega un ritardo con una catena di cause. → Due to the traffic, I missed the bus. As a result, I arrived late.
+- Parla delle cause di un problema. → Pollution stems from too many cars.
+
+### Scrivi
+Scrivi cause ed effetti di un problema.
+modello: Many young people leave our town owing to a lack of jobs. Consequently, some shops have closed. This has led to fewer services. Thanks to a new college, however, things may change.
+controlla: `due to` e `owing to` seguiti da un nome?
+controlla: Almeno un verbo di causa (`lead to`, `result in`, `stem from`)?
+
+### Glossario
+circumstances = circostanze
+rested = riposato
+indirectly = indirettamente
+lack = mancanza
+costs = costa; i costi
+technical = tecnico
+chaos = caos
+power cut = blackout
+planning = avere in programma; organizzazione
+internet = internet
+college = istituto superiore, college
+illness = malattia
+
+## Giorno 308 | Ripasso · Why we love stories
+obiettivo: Rivedere il modulo leggendo un testo sul perché amiamo le storie.
+
+### Lettura | Why we love stories | Perché amiamo le storie
+Never before have we had so many stories at our fingertips, yet we still ask for one more. = Non abbiamo mai avuto tante storie a portata di mano, eppure ne chiediamo ancora una.
+What makes a story work is not the plot alone. = A far funzionare una storia non è solo la trama.
+It is the person at the centre of it that keeps us reading. = È la persona che sta al centro a farci continuare a leggere.
+We want to know what she will do, whereas facts, however interesting, rarely keep us awake. = Vogliamo sapere che cosa farà, mentre i fatti, per quanto interessanti, di rado ci tengono svegli.
+Scientists say that the brain reacts to a good story as if the events were happening to us. = Gli scienziati dicono che il cervello reagisce a una buona storia come se i fatti capitassero a noi.
+That is why a film can make us cry, even though we know that the actors are paid. = Per questo un film ci può far piangere, anche se sappiamo che gli attori sono pagati.
+Not only do stories entertain us; they also teach us how other people think. = Le storie non solo ci divertono: ci insegnano anche come pensano gli altri.
+Having followed a stranger through three hundred pages, we find it harder to judge them. = Dopo aver seguito uno sconosciuto per trecento pagine, facciamo più fatica a giudicarlo.
+Children do ask for the same story night after night, which drives their parents mad. = I bambini la stessa storia la chiedono eccome sera dopo sera, il che fa impazzire i genitori.
+Nevertheless, they are doing something clever: they are learning how endings work. = Eppure fanno una cosa intelligente: imparano come funzionano i finali.
+Perhaps what we all want is to be told that it will turn out all right. = Forse quello che vogliamo tutti è sentirci dire che andrà a finire bene.
+
+### Domande
+? Che cosa ci fa continuare a leggere, secondo il testo? {la persona al centro della storia | i fatti | la lunghezza}
+? Come reagisce il cervello a una buona storia? {come se i fatti capitassero a noi | si addormenta | ignora le emozioni}
+? Perché i bambini chiedono sempre la stessa storia? {stanno imparando come funzionano i finali | non ne conoscono altre | per fare arrabbiare i genitori}
+? Che cosa succede dopo aver seguito uno sconosciuto per tante pagine? {è più difficile giudicarlo | lo dimentichiamo | lo troviamo antipatico}
+
+### Scrivi
+Scrivi perché ti piace, o non ti piace, un certo tipo di storie.
+modello: What I love about detective stories is the puzzle. Never have I guessed the ending, although I do try. The reason why I read them is simple: I want everything to make sense.
+controlla: Una frase spezzata o un'inversione?
+controlla: Un contrasto (`although`, `whereas`, `nevertheless`)?
+
+### Parla
+- Riassumi il testo in quattro frasi. → We love stories because we follow people. Our brains react as if it were real. Stories teach us how others think. Children learn about endings from them.
+- Racconta la storia che preferivi da bambino. → What I loved most was a story about a bear.
+
+### Glossario
+fingertips = a portata di mano
+alone = da sola
+brain = cervello
+events = eventi, fatti
+entertain = divertire
+drives their parents mad = fa impazzire i genitori
+judge = giudicare
+react = reagire
+reacts = reagisce

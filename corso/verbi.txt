@@ -147,4 +147,5 @@ sublet | sublet | sublet | subaffittare | B2
 oversleep | overslept | overslept | non svegliarsi in tempo | B2
 unwind | unwound | unwound | staccare, rilassarsi | B2
 proofread | proofread | proofread | rileggere per correggere | B2
+rebuild | rebuilt | rebuilt | ricostruire | B2
 split | split | split | dividere, dividersi | B2

@@ -1,0 +1,727 @@
+# Settimana 38 | Deduzioni
+
+## Giorno 260 | Must be, might be, can't be
+obiettivo: Fare deduzioni su quello che succede adesso.
+breve: `must be` = sarà di sicuro.
+breve: `can't be` = non può essere.
+breve: `might be`, `could be` = forse, può darsi.
+breve: Per dedurre in negativo si usa `can't`, non `mustn't`.
+extra: Guarda una persona e fai tre ipotesi su di lei.
+
+### Lezione
+#### Quanto ne sono sicuro
+| Certezza | Forma |
+|---|---|
+| sicuro di sì | `must be` |
+| forse | `might be`, `could be` |
+| sicuro di no | `can't be` |
+
+---
+#### Con la -ing
+`He must be sleeping.` = starà dormendo.
+
+`They might be waiting outside.` = forse aspettano fuori.
+
+---
+#### Reazioni
+`You must be joking!`
+
+`That can't be right.`
+
+> `mustn't` è un divieto («non devi»). La deduzione negativa è `can't`.
+
+### Parole
+obvious = ovvio, evidente [agg] | The answer is obvious. = La risposta è ovvia.
+obviously = ovviamente [avv] | Obviously, he didn't know. = Ovviamente non lo sapeva.
+clue = indizio [n] | Give me a clue. = Dammi un indizio.
+evidence = prove, indizi [n] | There's no evidence. = Non ci sono prove.
+assume = dare per scontato, presumere [v] | I assume you've heard. = Presumo che tu lo sappia.
+logical = logico [agg] | There's a logical explanation. = C'è una spiegazione logica.
+convinced = convinto [agg] | I'm not convinced. = Non sono convinto.
+no way = impossibile, ma dai [espr] | No way! That's amazing. = Ma dai! È incredibile.
+puzzle = enigma, rompicapo [n] | Her silence is a puzzle. = Il suo silenzio è un enigma.
+
+### Dialogo | The parcel | Il pacco
+Jo: There's a parcel on the doorstep. = C'è un pacco davanti alla porta.
+Sam: It must be for you. I haven't ordered anything. = Sarà per te. Io non ho ordinato niente.
+Jo: It can't be for me. It's got your name on it. = Per me non può essere. C'è il tuo nome.
+Sam: Then it might be from my mother. = Allora forse è di mia madre.
+Jo: It's ticking. = Fa tic tac.
+Sam: It can't be ticking. = Non è possibile che faccia tic tac.
+Jo: Listen. = Senti.
+Sam: Oh. That must be the clock I bought last month. = Ah. Dev'essere l'orologio che ho comprato il mese scorso.
+Jo: You said you hadn't ordered anything. = Hai detto che non avevi ordinato niente.
+Sam: I said that before it started ticking. = L'ho detto prima che si mettesse a ticchettare.
+
+### Domande
+? A chi è indirizzato il pacco? {a Sam | a Jo | alla madre di Sam}
+? Che cosa c'è dentro? {un orologio | un regalo della madre | un telefono}
+? Sam aveva ordinato qualcosa? {sì, e se n'era scordato | no, niente | sì, ieri}
+
+### Frasi
+You must be tired after the journey. = Sarai stanco dopo il viaggio.
+That can't be true. = Non può essere vero.
+She might be at the gym. = Può darsi che sia in palestra.
+He must be joking. = Starà scherzando.
+It could be a mistake. = Potrebbe essere un errore.
+They can't be hungry: they've just eaten. = Non possono avere fame: hanno appena mangiato.
+
+### Esercizi
+? He's been working all night. He ___ be exhausted. {must | can't | mustn't} = Ha lavorato tutta la notte. Sarà sfinito.
+? It ___ be Sara: she's in Australia. {can't | must | might} = Non può essere Sara: è in Australia.
+? I'm not sure where Dad is. He ___ be in the garden. {might | must | can't} = Non so dov'è papà. Forse è in giardino.
+? Listen, they're singing. Our neighbours ___ be having a party. {must | can't | mustn't} = Senti, cantano. I vicini staranno facendo una festa.
+? That ___ be right. I paid yesterday. {can't | mustn't | must} = Non può essere giusto. Ho pagato ieri.
+? «Indizio» {clue | club | clock}
+? «Prove» {evidence | event | advice}
+? «Dare per scontato» {assume | agree | accept}
+? «Ovviamente» {obviously | luckily | suddenly}
+> Dev'essere molto ricco. → He must be very rich. / He must be really rich.
+> Non può essere colpa mia. → It can't be my fault. / It cannot be my fault.
+~ There must be another way to do it. = Dev'esserci un altro modo per farlo.
+~ You can't be serious! = Non dirai sul serio!
+@ You must be kidding. → Che cosa esprime chi parla? {incredulità | accordo | tristezza} = Stai scherzando, spero.
+% It must be difficult for you. = Dev'essere difficile per te.
+! It mustn't be true. → It can't be true. = Non può essere vero. // Deduzione negativa: `can't`.
+! She must to be at work. → She must be at work. = Sarà al lavoro. // `must` senza `to`.
+! He can be at home, I'm not sure. → He might be at home, I'm not sure. / He could be at home, I'm not sure. = Forse è a casa, non sono sicuro. // Possibilità: `might` o `could`.
+! He must be sleep. → He must be sleeping. / He must be asleep. = Starà dormendo. // `be` + `-ing`.
+& must | most
+
+### Traduci
+You must be hungry. = Avrai fame.
+He can't be at school: it's Sunday. = Non può essere a scuola: è domenica.
+She might be busy. = Forse è impegnata.
+That must be the postman. = Dev'essere il postino.
+It could be my fault. = Potrebbe essere colpa mia.
+I'm not convinced. = Non sono convinto.
+
+### Parla
+- Fai tre ipotesi su una persona che vedi. → He must be a student. He might be waiting for someone. He can't be cold.
+- Reagisci a una notizia incredibile. → No way! That can't be true.
+
+### Scrivi
+Guarda fuori dalla finestra e fai ipotesi.
+modello: A man is standing outside the bakery. He must be waiting for someone, because he keeps looking at his watch. He can't be hungry, as he's just come out with a big bag. It might be his wife he's waiting for.
+controlla: `must`, `might`, `can't`: le tre sfumature?
+controlla: Una forma con `be` + `-ing`?
+
+### Glossario
+ticking = che ticchetta
+explanation = spiegazione
+kidding = scherzare
+as = poiché, dato che
+
+## Giorno 261 | Must have, might have, can't have
+obiettivo: Fare deduzioni su quello che è successo.
+breve: `must have` + participio = di sicuro è successo.
+breve: `might have` + participio = può darsi.
+breve: `can't have` + participio = non può essere successo.
+breve: `Someone must have left the door open.`
+extra: Trova una traccia in casa e spiega che cosa è successo.
+
+### Lezione
+#### Dedurre sul passato
+| Certezza | Forma |
+|---|---|
+| sicuro di sì | `must have` + participio |
+| forse | `might have`, `could have` |
+| sicuro di no | `can't have` |
+
+---
+#### Esempi
+`The ground is wet: it must have rained.`
+
+`He can't have heard us.`
+
+`She might have gone home.`
+
+---
+#### Con la -ing
+`You must have been sleeping.` = stavi di certo dormendo.
+
+> `should have` rimprovera; `must have` deduce. Non confonderli.
+
+### Parole
+burglar = ladro (d'appartamento) [n] | A burglar got in through the window. = Un ladro è entrato dalla finestra.
+burglary = furto in casa [n] | There was a burglary next door. = Nella casa accanto c'è stato un furto.
+footprint = impronta di piede [n] | There were footprints in the snow. = C'erano impronte nella neve.
+fingerprint = impronta digitale [n] | They found fingerprints on the glass. = Hanno trovato impronte sul bicchiere.
+detective = investigatore [n] | The detective asked a lot of questions. = L'investigatore ha fatto molte domande.
+case = caso; custodia (in case = nel caso) [n] | It's a difficult case. = È un caso difficile.
+theory = teoria [n] | I've got a theory. = Ho una teoria.
+suspect = sospettare [v] | I suspect he's lying. = Sospetto che menta.
+
+### Dialogo | Who ate the cake? | Chi ha mangiato la torta?
+Ann: Someone has eaten the birthday cake. = Qualcuno ha mangiato la torta di compleanno.
+Ben: It can't have been me. I've been at work. = Non posso essere stato io. Ero al lavoro.
+Ann: There are fingerprints on the plate. = Sul piatto ci sono delle impronte.
+Ben: It might have been the cat. = Può darsi che sia stato il gatto.
+Ann: The cat doesn't use a fork. = Il gatto non usa la forchetta.
+Ben: Then a burglar must have broken in. = Allora dev'essere entrato un ladro.
+Ann: A burglar who only took cake? = Un ladro che ha preso solo la torta?
+Ben: A hungry one. = Uno affamato.
+Ann: He left chocolate on your shirt. = Ti ha lasciato del cioccolato sulla camicia.
+Ben: He must have hugged me on the way out. = Mi avrà abbracciato uscendo.
+
+### Domande
+? Che cosa è sparito? {la torta di compleanno | il gatto | una forchetta}
+? Quale prova incastra Ben? {il cioccolato sulla camicia | la forchetta | le sue chiavi}
+? Di chi dà la colpa Ben per primo? {del gatto | di Ann | del postino}
+
+### Frasi
+Someone must have left the window open. = Qualcuno deve aver lasciato la finestra aperta.
+They can't have gone far. = Non possono essere andati lontano.
+I might have left my phone on the bus. = Forse ho lasciato il telefono sull'autobus.
+The thief must have known the house. = Il ladro doveva conoscere la casa.
+She can't have forgotten: I reminded her yesterday. = Non può essersene dimenticata: gliel'ho ricordato ieri.
+He could have taken the wrong bus. = Può aver preso l'autobus sbagliato.
+
+### Esercizi
+? The ground is wet. It ___ have rained. {must | can't | should} = Per terra è bagnato. Deve aver piovuto.
+? He ___ have sent the email: his computer was broken. {can't | must | should} = Non può aver spedito l'e-mail: il computer era rotto.
+? I'm not sure. She might ___ gone home. {have | has | had} = Non sono sicuro. Può darsi che sia andata a casa.
+? You've walked all day. You must have ___ very tired. {been | be | being} = Hai camminato tutto il giorno. Sarai stato stanchissimo.
+? The door was locked. The burglar can't have ___ in that way. {got | get | gets} = La porta era chiusa a chiave. Il ladro non può essere entrato di lì.
+? «Impronta digitale» {fingerprint | footprint | handwriting}
+? «Investigatore» {detective | director | dentist}
+? «Furto in casa» {burglary | burger | bakery}
+? «Sospettare» {suspect | expect | respect}
+> Devo aver perso le chiavi. → I must have lost my keys.
+> Non può essere stato lui. → It can't have been him. / It couldn't have been him.
+~ Somebody might have seen what happened. = Qualcuno potrebbe aver visto che cosa è successo.
+~ The police think he must have come through the garden. = La polizia pensa che sia passato dal giardino.
+@ You can't have looked very hard. → Che cosa intende chi parla? {che non hai cercato bene | che hai cercato troppo | che non dovevi cercare} = Non devi aver cercato molto bene.
+% We must have taken the wrong road. = Dobbiamo aver sbagliato strada.
+! He must have forgot. → He must have forgotten. = Se ne sarà dimenticato. // Participio: `forgotten`.
+! She mustn't have heard you. → She can't have heard you. / She might not have heard you. = Non può averti sentito. // Deduzione negativa: `can't have`.
+! It must has been a mistake. → It must have been a mistake. = Dev'essere stato un errore. // `must have`.
+! They can't have been there, isn't it? → They can't have been there, can they? = Non possono esserci stati, vero? // La coda usa `can`.
+& shirt | short
+
+### Traduci
+I must have left it at home. = Devo averlo lasciato a casa.
+He can't have done it. = Non può averlo fatto.
+They might have missed the train. = Forse hanno perso il treno.
+It must have been very expensive. = Dev'essere stato molto caro.
+You must have seen it. = L'avrai visto.
+She could have forgotten. = Può essersene dimenticata.
+
+### Parla
+- Spiega perché un amico non risponde al telefono. → He might have left it in the car. He can't have gone to bed: it's only eight.
+- Spiega che cosa è successo in cucina. → Someone must have made toast, because there are crumbs everywhere.
+
+### Scrivi
+Sei un investigatore: scrivi la tua teoria su un furto.
+modello: The burglar must have come through the kitchen window, because there are footprints under it. He can't have taken much: the jewellery is still here. He might have heard the dog and run away.
+controlla: `must have`, `can't have`, `might have`?
+controlla: Una prova per ogni deduzione?
+
+### Glossario
+hugged = abbracciato
+on the way out = uscendo
+crumbs = briciole
+toast = pane tostato
+next door = accanto
+
+## Giorno 262 | Descrivere e interpretare una foto
+obiettivo: Descrivere un'immagine e dire che cosa sembra.
+breve: `in the foreground`, `in the background`.
+breve: `It looks as if …` = sembra che …
+breve: `She seems to be …` = sembra che stia …
+breve: `look` + aggettivo, `look like` + nome.
+extra: Descrivi ad alta voce una foto del tuo telefono.
+
+### Lezione
+#### Le posizioni
+| Inglese | Italiano |
+|---|---|
+| `in the foreground` | in primo piano |
+| `in the background` | sullo sfondo |
+| `in the middle` | al centro |
+| `on the left`, `on the right` | a sinistra, a destra |
+
+---
+#### Interpretare
+`He looks tired.`
+
+`It looks like a wedding.`
+
+`It looks as if it's going to rain.`
+
+`They seem to be having fun.`
+
+---
+#### In quattro passi
+1. che cosa si vede 2. dove e quando 3. come stanno le persone 4. la tua ipotesi
+
+> `look` + aggettivo (`looks happy`), mai `looks like happy`.
+
+### Parole
+foreground = primo piano [n] | There's a dog in the foreground. = In primo piano c'è un cane.
+background = sfondo [n] | You can see mountains in the background. = Sullo sfondo si vedono le montagne.
+in the middle = al centro, in mezzo [espr] | The girl in the middle is my sister. = La ragazza al centro è mia sorella.
+look as if = sembrare che, avere l'aria di [v] | It looks as if they're celebrating. = Sembra che stiano festeggiando.
+expression = espressione [n] | He has a worried expression. = Ha un'espressione preoccupata.
+pose = posa [n] | They're standing in a funny pose. = Sono in una posa buffa.
+blurred = sfocato, mosso [agg] | The photo is a bit blurred. = La foto è un po' mossa.
+portrait = ritratto [n] | It's a family portrait. = È un ritratto di famiglia.
+grin = fare un gran sorriso [v; grinned, grinned] | The boy is grinning. = Il bambino fa un sorrisone.
+frown = aggrottare la fronte [v] | Why are you frowning? = Perché hai la fronte aggrottata?
+
+### Dialogo | The old photo | La vecchia foto
+Clare: Who's this in the photo? = Chi è questo nella foto?
+Rob: The one in the middle, frowning? = Quello in mezzo, imbronciato?
+Clare: Yes. He looks as if he's lost something. = Sì. Ha l'aria di aver perso qualcosa.
+Rob: That's me. I was six. = Sono io. Avevo sei anni.
+Clare: You don't look very happy. = Non hai l'aria molto contenta.
+Rob: My sister had just taken my ice cream. = Mia sorella mi aveva appena preso il gelato.
+Clare: Is that her in the background, grinning? = È lei sullo sfondo, con il sorrisone?
+Rob: With two ice creams. = Con due gelati.
+Clare: It must have been a hot day. = Dev'essere stata una giornata calda.
+Rob: It was. I haven't forgotten. = Sì. Non l'ho dimenticata.
+Clare: Or forgiven her. = E neanche perdonata.
+Rob: Not a bit. = Neanche un po'.
+
+### Domande
+? Dov'è Rob nella foto? {in mezzo, imbronciato | sullo sfondo, con due gelati | non c'è}
+? Che cosa aveva fatto la sorella? {gli aveva preso il gelato | gli aveva rotto un giocattolo | l'aveva fatto cadere}
+? Che giornata era? {calda | piovosa | fredda}
+
+### Frasi
+In the foreground there's a table with a cake on it. = In primo piano c'è un tavolo con sopra una torta.
+The woman on the left seems to be laughing. = La donna a sinistra sembra che rida.
+It looks as if the photo was taken at a wedding. = Sembra che la foto sia stata scattata a un matrimonio.
+They look like a family. = Sembrano una famiglia.
+The man at the back looks bored. = L'uomo in fondo ha l'aria annoiata.
+It must be summer, because everyone is wearing shorts. = Dev'essere estate, perché sono tutti in pantaloncini.
+
+### Esercizi
+? There are some hills ___ the background. {in | on | at} = Sullo sfondo ci sono delle colline.
+? He looks ___ he's been crying. {as if | like as | as} = Ha l'aria di aver pianto.
+? She looks ___ a teacher. {like | as | such} = Sembra un'insegnante.
+? They seem ___ a good time. {to be having | having | that they have} = Sembra che si stiano divertendo.
+? The boy looks ___. {worried | worry | worries} = Il ragazzo ha l'aria preoccupata.
+? «Sfocato» {blurred | boring | broken}
+? «Ritratto» {portrait | poster | passport}
+? «Aggrottare la fronte» {frown | grin | yawn}
+> Sullo sfondo c'è una chiesa. → There's a church in the background. / In the background there's a church. / There is a church in the background.
+> Sembrano molto felici. → They look very happy. / They seem very happy.
+~ The little girl in the middle is holding a balloon. = La bambina al centro tiene un palloncino.
+~ I think this must have been taken twenty years ago. = Secondo me è stata scattata vent'anni fa.
+@ It looks like rain. → Com'è il cielo? {promette pioggia | è sereno | nevica} = Sembra che voglia piovere.
+% The one on the right is my cousin. = Quello a destra è mio cugino.
+! He looks like tired. → He looks tired. = Ha l'aria stanca. // `look` + aggettivo, senza `like`.
+! It looks like if they're friends. → It looks as if they're friends. = Sembra che siano amici. // `as if`.
+! On the foreground there is a dog. → In the foreground there is a dog. / In the foreground there's a dog. = In primo piano c'è un cane. // `in the foreground`.
+! She seems be happy. → She seems to be happy. / She seems happy. = Sembra felice. // `seem to be`.
+& grin | green
+
+### Traduci
+This is a photo of my family. = Questa è una foto della mia famiglia.
+My father is on the left. = Mio padre è a sinistra.
+They're smiling. = Stanno sorridendo.
+It looks like a beach. = Sembra una spiaggia.
+She seems to be worried. = Sembra preoccupata.
+The photo is a bit dark. = La foto è un po' scura.
+
+### Parla
+- Descrivi una foto del tuo telefono. → In the foreground there's my dog. In the background you can see the sea.
+- Fai due ipotesi sulla foto. → It must have been taken in summer. The people look as if they're having fun.
+
+### Scrivi
+Descrivi una foto a chi non la può vedere.
+modello: This is a photo of a market. In the foreground there's a woman who is choosing fruit. She looks as if she can't decide. In the background you can see an old church. It must be Saturday, because it's so crowded.
+controlla: Le posizioni (`foreground`, `background`, `left`)?
+controlla: Almeno un'ipotesi con `must` o `look as if`?
+
+### Glossario
+holding = che tiene
+at the back = in fondo
+shorts = pantaloncini
+
+## Giorno 263 | Un piccolo mistero
+obiettivo: Ragionare sugli indizi e spiegare la propria teoria.
+breve: Prima gli indizi, poi le deduzioni.
+breve: `There's something strange about …` = c'è qualcosa di strano in …
+breve: `Why would anyone …?` = perché mai qualcuno …?
+breve: `It all makes sense.` = torna tutto.
+extra: Inventa un piccolo mistero e risolvilo in cinque frasi.
+
+### Lezione
+#### Dall'indizio alla deduzione
+| Indizio | Deduzione |
+|---|---|
+| `The plants are wet.` | `Someone must have watered them.` |
+| `The cat is fat today.` | `It might have eaten the fish.` |
+| `The car isn't here.` | `They can't be at home.` |
+
+---
+#### Mettere insieme
+`…, which means …` = il che vuol dire …
+
+`…, so …` = quindi …
+
+---
+#### Chiudere
+`It all makes sense now.`
+
+`Case closed.`
+
+> Un indizio solo non basta: `might` finché non hai la prova.
+
+### Parole
+mystery = mistero [n] | It's a total mystery. = È un vero mistero.
+suspicious = sospettoso; sospetto [agg] | There's something suspicious about him. = C'è qualcosa di sospetto in lui.
+alibi = alibi [n] | He's got a perfect alibi. = Ha un alibi di ferro.
+motive = movente [n] | What was the motive? = Qual era il movente?
+confess = confessare [v] | In the end she confessed. = Alla fine ha confessato.
+innocent = innocente [agg] | I'm innocent! = Sono innocente!
+vanish = sparire nel nulla [v] | The money has vanished. = I soldi sono spariti nel nulla.
+footsteps = passi (rumore) [n; plurale] | I heard footsteps upstairs. = Ho sentito dei passi di sopra.
+creak = scricchiolare, cigolare [v] | The stairs creak at night. = Di notte le scale scricchiolano.
+
+### Dialogo | The missing biscuits | I biscotti spariti
+Meg: My biscuits have vanished again. = I miei biscotti sono spariti di nuovo.
+Dan: How very strange. = Molto strano.
+Meg: You were in the kitchen last night. = Ieri notte eri in cucina.
+Dan: I was getting some water. = Prendevo un po' d'acqua.
+Meg: I heard footsteps, and then the cupboard creaked. = Ho sentito dei passi, poi ha cigolato la credenza.
+Dan: Some people keep water in cupboards. = C'è chi tiene l'acqua nelle credenze.
+Meg: And there are crumbs in your bed. = E ci sono le briciole nel tuo letto.
+Dan: Why were you looking in my bed? = E tu perché guardavi nel mio letto?
+Meg: I'm a detective. = Sono un'investigatrice.
+Dan: All right, I confess. But I had a motive. = Va bene, confesso. Ma avevo un movente.
+Meg: Which was? = E cioè?
+Dan: They were very good. = Erano buonissimi.
+
+### Domande
+? Che cosa è sparito? {i biscotti di Meg | l'acqua | la credenza}
+? Quale prova incastra Dan? {le briciole nel letto | un bicchiere d'acqua | le impronte}
+? Qual era il movente? {i biscotti erano buonissimi | aveva sete | voleva fare uno scherzo}
+
+### Frasi
+There's something strange about this story. = C'è qualcosa di strano in questa storia.
+The neighbours heard footsteps at midnight. = I vicini hanno sentito dei passi a mezzanotte.
+Why would anyone steal one shoe? = Perché mai qualcuno dovrebbe rubare una scarpa sola?
+Now it all makes sense. = Adesso torna tutto.
+He couldn't have done it: he was with me. = Non può essere stato lui: era con me.
+Nobody has confessed yet. = Nessuno ha ancora confessato.
+
+### Esercizi
+? The painting has vanished. Someone ___ have taken it. {must | can't | should} = Il quadro è sparito. Qualcuno deve averlo preso.
+? He's got an ___: he was at the cinema. {alibi | advice | answer} = Ha un alibi: era al cinema.
+? I heard footsteps and the door ___. {creaked | cooked | called} = Ho sentito dei passi e la porta ha cigolato.
+? She says she's ___, but I don't believe her. {innocent | interested | important} = Dice di essere innocente, ma non le credo.
+? What was the ___? Why did he do it? {motive | movie | menu} = Qual era il movente? Perché l'ha fatto?
+? «Sospetto» {suspicious | delicious | nervous}
+? «Sparire nel nulla» {vanish | finish | publish}
+? «Scricchiolare» {creak | cream | cry}
+? «Confessare» {confess | complain | collect}
+> È un mistero. → It's a mystery. / It is a mystery.
+> Deve esserci una spiegazione. → There must be an explanation.
+~ Somebody must have been in my room. = Qualcuno dev'essere stato nella mia stanza.
+~ The only thing that has vanished is a photo. = L'unica cosa sparita è una foto.
+@ His story doesn't add up. → Che cosa pensa chi parla? {che la storia non regge | che la storia è lunga | che la storia è bella} = La sua versione non torna.
+% I'm innocent, I tell you! = Sono innocente, ve lo dico io!
+! I heard somebody to walk upstairs. → I heard somebody walking upstairs. / I heard somebody walk upstairs. = Ho sentito qualcuno camminare di sopra. // Dopo `hear` + persona niente `to`.
+! It's a very strange thing, isn't? → It's a very strange thing, isn't it? = È una cosa molto strana, vero? // La coda è `isn't it?`.
+! The thief has vanished without to leave a trace. → The thief has vanished without leaving a trace. = Il ladro è sparito senza lasciare traccia. // `without` + `-ing`.
+! Nobody didn't see anything. → Nobody saw anything. = Nessuno ha visto niente. // Una sola negazione.
+& leave | live
+
+### Traduci
+Something strange is happening. = Sta succedendo qualcosa di strano.
+Who could have done it? = Chi può essere stato?
+He can't be the thief. = Non può essere lui il ladro.
+I heard a noise downstairs. = Ho sentito un rumore di sotto.
+She told the police everything. = Ha raccontato tutto alla polizia.
+We still don't know why. = Non sappiamo ancora perché.
+
+### Parla
+- Racconta un piccolo mistero di casa tua. → My socks vanish one at a time. The washing machine must be eating them.
+- Difenditi da un'accusa. → It can't have been me. I've got an alibi: I was asleep.
+
+### Scrivi
+Scrivi la soluzione di un piccolo mistero.
+modello: The cheese has vanished. The dog can't have taken it, because he was in the garden. My brother says he's innocent, but I heard footsteps at midnight. He must have been hungry. Case closed.
+controlla: Indizi e deduzioni in ordine?
+controlla: Il passato giusto in ogni frase?
+
+### Glossario
+cupboard = credenza, armadietto
+watered = annaffiato
+closed = chiuso
+trace = traccia
+add up = tornare, avere senso
+at a time = alla volta
+
+## Giorno 264 | Likely, bound to, sure to
+obiettivo: Dire quanto è probabile che succeda qualcosa.
+breve: `likely to` = è probabile che.
+breve: `bound to`, `sure to` = succederà quasi di certo.
+breve: `unlikely to` = è improbabile che.
+breve: `Chances are …` = facile che …
+extra: Fai tre previsioni sulla tua settimana.
+
+### Lezione
+#### La scala
+| Espressione | Probabilità |
+|---|---|
+| `bound to`, `sure to` | quasi certa |
+| `likely to` | alta |
+| `unlikely to` | bassa |
+
+---
+#### Le costruzioni
+| Struttura | Esempio |
+|---|---|
+| `be likely to` + verbo | `She's likely to be late.` |
+| `it's likely that` + frase | `It's likely that she'll be late.` |
+| `chances are` + frase | `Chances are she's forgotten.` |
+
+---
+#### Con highly
+`highly likely`, `highly unlikely`
+
+> In italiano «è probabile che venga»; in inglese si dice più spesso `He's likely to come.`
+
+### Parole
+bound to = destinato a (succederà di certo) [espr] | It's bound to rain. = Pioverà di sicuro.
+sure to = certo che (succederà) [espr] | You're sure to enjoy it. = Ti piacerà di certo.
+chances are = facile che [espr] | Chances are he's asleep. = Facile che stia dormendo.
+the odds are = ci sono buone probabilità [espr] | The odds are they'll win. = Ci sono buone probabilità che vincano.
+highly = molto, altamente [avv] | It's highly unlikely. = È molto improbabile.
+a long shot = un tentativo con poche speranze [espr] | It's a long shot, but I'll try. = Ci sono poche speranze, ma ci provo.
+promising = promettente [agg] | The first results are promising. = I primi risultati sono promettenti.
+inevitable = inevitabile [agg] | A delay was inevitable. = Un ritardo era inevitabile.
+possibility = possibilità [n] | There's a possibility of snow. = C'è la possibilità che nevichi.
+probability = probabilità [n] | The probability is very low. = La probabilità è molto bassa.
+
+### Dialogo | Will she come? | Verrà?
+Leo: Do you think Rita will come tonight? = Credi che Rita venga stasera?
+Jo: She's bound to. There's free food. = Di sicuro. Si mangia gratis.
+Leo: But she's likely to be late. = Però è probabile che arrivi tardi.
+Jo: Chances are she's still at work. = Facile che sia ancora al lavoro.
+Leo: Is she likely to bring her boyfriend? = È probabile che porti il ragazzo?
+Jo: Highly unlikely. = Altamente improbabile.
+Leo: Why? = Perché?
+Jo: He's become an ex. = È diventato un ex.
+Leo: Oh. Is there any possibility they'll get back together? = Ah. C'è qualche possibilità che tornino insieme?
+Jo: It's a long shot. = La vedo dura.
+Leo: I see. Is there any food left? = Capito. È rimasto da mangiare?
+Jo: You're bound to be disappointed. = Resterai deluso di sicuro.
+
+### Domande
+? Perché Rita verrà di sicuro? {c'è da mangiare gratis | ha promesso | abita vicino}
+? È probabile che porti il ragazzo? {no, si sono lasciati | sì, sempre | forse}
+? Che cosa succederà a Leo? {resterà deluso | mangerà tutto | cucinerà lui}
+
+### Frasi
+It's bound to happen sooner or later. = Prima o poi succederà di certo.
+Prices are likely to go up next year. = È probabile che l'anno prossimo i prezzi salgano.
+It's highly unlikely that they'll lose. = È molto improbabile che perdano.
+Chances are he's forgotten all about it. = Facile che se ne sia completamente dimenticato.
+You're sure to like her. = Ti starà sicuramente simpatica.
+There's no possibility of getting a ticket now. = Ormai non c'è nessuna possibilità di trovare un biglietto.
+
+### Esercizi
+? She studies all the time: she's ___ to pass. {bound | like | probably} = Studia sempre: passerà di sicuro.
+? Is it likely ___ snow tonight? {to | that | for} = È probabile che stanotte nevichi?
+? They've lost every match, so they're ___ to win. {unlikely | likely | sure} = Hanno perso tutte le partite, quindi è improbabile che vincano.
+? The ___ are she's at home. {chances | chance | choices} = Facile che sia a casa.
+? It's ___ unlikely. {highly | high | height} = È altamente improbabile.
+? «Inevitabile» {inevitable | incredible | important}
+? «Promettente» {promising | promise | promotion}
+? «Un tentativo con poche speranze» {a long shot | a long walk | a short cut}
+? «Probabilità» {probability | privacy | profile}
+> È probabile che arrivi in ritardo. (lui) → He's likely to be late. / He is likely to be late. / He'll probably be late. / It's likely that he'll be late. / He's likely to arrive late.
+> A tua madre piacerà di sicuro. (il film) → Your mother is sure to like it. / Your mother's sure to like it. / Your mother is bound to like it. / Your mum is sure to like it. / Your mum is bound to like it.
+~ He's unlikely to change his mind now. = È improbabile che adesso cambi idea.
+~ With all that traffic, we're bound to miss the start. = Con tutto quel traffico perderemo di certo l'inizio.
+@ Don't hold your breath. → Che cosa vuol dire? {non contarci troppo | trattieni il respiro | fai in fretta} = Non ci contare.
+% The weather is likely to improve. = È probabile che il tempo migliori.
+! It's likely that she will comes. → It's likely that she'll come. / It is likely that she will come. = È probabile che venga. // `will` + forma base.
+! He is probably to win. → He is likely to win. / He'll probably win. = È probabile che vinca. // `likely to`, non `probably to`.
+! It's bound raining. → It's bound to rain. = Pioverà di sicuro. // `bound to` + verbo.
+! There is possibility to rain. → There is a possibility of rain. / There's a possibility of rain. / It might rain. = C'è la possibilità che piova. // `a possibility of`.
+& bound | found
+
+### Traduci
+It's likely to rain. = È probabile che piova.
+She's sure to be there. = Ci sarà di sicuro.
+It's very unlikely. = È molto improbabile.
+He'll probably call later. = Probabilmente chiamerà più tardi.
+It was inevitable. = Era inevitabile.
+I doubt it. = Ne dubito.
+
+### Parla
+- Prevedi il tuo fine settimana. → I'm likely to stay at home. My friends are bound to call.
+- Commenta una partita. → Our team is unlikely to win, but you never know.
+
+### Scrivi
+Scrivi delle previsioni sulla tua città.
+modello: Rents are likely to keep rising in my city. Some small shops are bound to close, and chances are that more offices will become flats. It's highly unlikely that the traffic will disappear.
+controlla: Tre gradi di probabilità?
+controlla: `likely to` + verbo senza errori?
+
+### Glossario
+ex = ex
+get back together = tornare insieme
+you never know = non si sa mai
+hold your breath = trattenere il respiro
+
+## Giorno 265 | Ipotesi sul futuro
+obiettivo: Ragionare su quello che potrebbe succedere e prepararsi.
+breve: `Supposing …?` = mettiamo che …?
+breve: `It depends on …` = dipende da …
+breve: `in case` = nel caso, per precauzione.
+breve: `unless` = a meno che.
+extra: Fai un piano di riserva per il prossimo viaggio.
+
+### Lezione
+#### Le condizioni
+| Parola | Significato |
+|---|---|
+| `unless` | a meno che |
+| `as long as`, `provided that` | purché |
+| `in case` | nel caso |
+| `whether` | se (o no) |
+
+---
+#### In case o if?
+`Take a jumper in case it gets cold.` = lo porti comunque, per sicurezza.
+
+`Take a jumper if it gets cold.` = lo prendi solo se fa freddo.
+
+---
+#### Il tempo dopo queste parole
+`I'll wait as long as you need.`
+
+> Dopo `in case`, `unless`, `as long as` si usa il presente anche per il futuro.
+
+### Parole
+supposing = mettiamo che [cong] | Supposing it rains, what will we do? = Mettiamo che piova, che cosa facciamo?
+depending on = a seconda di [prep] | Depending on the weather, we'll walk. = A seconda del tempo, andiamo a piedi.
+prediction = previsione, pronostico [n] | Her predictions are usually right. = Di solito ci prende.
+predict = prevedere [v] | Nobody can predict the future. = Nessuno può prevedere il futuro.
+scenario = scenario, ipotesi [n] | Let's think about every scenario. = Pensiamo a tutte le ipotesi.
+worst-case = peggiore (ipotesi) [agg] | In the worst-case scenario, we'll lose a day. = Nell'ipotesi peggiore perdiamo un giorno.
+best-case = migliore (ipotesi) [agg] | The best-case scenario is a short delay. = L'ipotesi migliore è un breve ritardo.
+backup plan = piano di riserva [n] | We need a backup plan. = Ci serve un piano di riserva.
+play it safe = non rischiare [v; played, played] | Let's play it safe and book now. = Non rischiamo e prenotiamo subito.
+touch wood = tocchiamo ferro [espr] | I've never been ill, touch wood. = Non sono mai stato male, tocchiamo ferro.
+
+### Dialogo | Planning a picnic | Il picnic in programma
+Nina: Supposing it rains on Saturday? = Mettiamo che sabato piova?
+Tom: It won't. = Non pioverà.
+Nina: Is that a prediction? = È una previsione?
+Tom: It's hope. = È speranza.
+Nina: We need a backup plan. = Ci serve un piano di riserva.
+Tom: Fine. In the worst-case scenario, we eat in the car. = Va bene. Nell'ipotesi peggiore mangiamo in macchina.
+Nina: And in the best case? = E nel caso migliore?
+Tom: We eat in the car with the windows open. = Mangiamo in macchina con i finestrini aperti.
+Nina: I'll come as long as there's cake. = Vengo purché ci sia la torta.
+Tom: That depends on who makes it. = Dipende da chi la fa.
+Nina: You're not making it, touch wood. = Tu non la fai, spero.
+
+### Domande
+? Dove mangeranno se piove? {in macchina | a casa di Nina | al ristorante}
+? A quale condizione viene Nina? {che ci sia la torta | che non piova | che cucini Tom}
+? Qual è la previsione di Tom? {che non pioverà | che pioverà | non ne fa}
+
+### Frasi
+Supposing you won the lottery, would you stop working? = Mettiamo che tu vinca alla lotteria: smetteresti di lavorare?
+I'll take an umbrella in case it rains. = Prendo l'ombrello nel caso piova.
+You can borrow it as long as you bring it back. = Puoi prenderlo purché lo riporti.
+It all depends on the weather. = Dipende tutto dal tempo.
+Nobody can predict what will happen. = Nessuno può prevedere che cosa succederà.
+We'd better have a backup plan. = È meglio avere un piano di riserva.
+
+### Esercizi
+? ___ you missed the train, what would you do? {Supposing | Unless | In case} = Mettiamo che tu perda il treno: che cosa faresti?
+? Write down the number ___ you forget it. {in case | supposing | as long as} = Scriviti il numero nel caso te lo dimentichi.
+? You can stay ___ you don't make any noise. {as long as | in case | unless} = Puoi restare purché tu non faccia rumore.
+? We'll go to the beach ___ it rains. {unless | provided that | in case} = Andiamo in spiaggia a meno che non piova.
+? It depends ___ how much it costs. {on | of | from} = Dipende da quanto costa.
+? I don't know ___ to go or stay. {whether | if | that} = Non so se andare o restare.
+? «Previsione» {prediction | prescription | pronunciation}
+? «Piano di riserva» {backup plan | business plan | floor plan}
+? «Non rischiare» {play it safe | play a game | play a part}
+> Dipende da te. → It depends on you.
+> Porta un maglione nel caso faccia freddo. → Take a jumper in case it gets cold. / Bring a jumper in case it gets cold. / Take a jumper in case it's cold. / Take a sweater in case it gets cold.
+~ Supposing they say no, what are we going to do? = Mettiamo che dicano di no: che cosa facciamo?
+~ Provided that the train is on time, we'll be there at six. = Purché il treno sia puntuale, arriviamo alle sei.
+@ Fingers crossed! → Quando si dice? {per augurarsi che vada bene | per chiedere silenzio | per salutare} = Incrociamo le dita!
+% I'll call you if there's any change. = Ti chiamo se ci sono novità.
+! I'll take a coat in case it will be cold. → I'll take a coat in case it's cold. / I'll take a coat in case it is cold. = Prendo il cappotto nel caso faccia freddo. // Dopo `in case`, il presente.
+! It depends of the price. → It depends on the price. = Dipende dal prezzo. // `depend on`.
+! You can go as long you finish first. → You can go as long as you finish first. = Puoi andare purché prima tu finisca. // `as long as`.
+! Unless you don't hurry, you'll be late. → Unless you hurry, you'll be late. = Se non ti sbrighi, farai tardi. // `unless` è già negativo.
+& hope | hop
+
+### Traduci
+It depends on the weather. = Dipende dal tempo.
+I'll come if I can. = Vengo se posso.
+Unless it rains, we'll walk. = Se non piove, andiamo a piedi.
+What would you do in my place? = Che cosa faresti al posto mio?
+Nobody knows what will happen. = Nessuno sa che cosa succederà.
+Let's hope for the best. = Speriamo bene.
+
+### Parla
+- Fai due ipotesi sul tuo futuro. → If I get a pay rise, I'll move. As long as I stay healthy, I'll keep running.
+- Prepara un piano di riserva per una gita. → If it rains, we'll visit a museum instead.
+
+### Scrivi
+Scrivi che cosa farete se le cose vanno male.
+modello: We're planning a trip to Scotland. Depending on the weather, we'll camp or stay in a hotel. We'll take waterproof jackets in case it rains. The worst-case scenario is a broken car, so we've got a backup plan.
+controlla: Almeno tre fra `in case`, `unless`, `as long as`?
+controlla: Dopo queste parole, il presente?
+
+### Glossario
+hope = speranza
+camp = campeggiare
+jackets = giacche, giubbotti
+
+## Giorno 266 | Ripasso · The empty house
+obiettivo: Rivedere le deduzioni leggendo il diario di un vicino curioso.
+
+### Lettura | The empty house | La casa vuota
+The house opposite has been empty since Saturday, or so I thought. = La casa di fronte è vuota da sabato, o almeno così credevo.
+The curtains are closed and the car is gone. = Le tende sono tirate e la macchina non c'è.
+My neighbours must have gone on holiday, I told myself. = I vicini saranno andati in vacanza, mi sono detto.
+Then, on Sunday night, I saw a light upstairs. = Poi, domenica sera, ho visto una luce al piano di sopra.
+It can't be them: they would have switched on the lights downstairs first. = Non possono essere loro: avrebbero acceso prima le luci di sotto.
+It might be a burglar with a torch. = Potrebbe essere un ladro con una torcia.
+On Monday there were footprints in the flower bed, small ones. = Lunedì c'erano delle impronte nell'aiuola, piccole.
+A very small burglar, then, or a child. = Un ladro molto piccolo, quindi, o un bambino.
+I was about to ring the police when the front door creaked open. = Stavo per chiamare la polizia quando la porta si è aperta cigolando.
+Out came my neighbour's mother, who is eighty-six, in her slippers. = È uscita la madre del mio vicino, che ha ottantasei anni, in pantofole.
+She had come to feed the cat. = Era venuta a dare da mangiare al gatto.
+"You might have said something," I told her. = «Poteva anche dire qualcosa», le ho detto.
+"You might have asked," she said, "instead of looking through your curtains." = «Poteva anche chiedere», ha risposto lei, «invece di spiare dalle tende».
+
+### Domande
+? Che cosa fa pensare che i vicini siano in vacanza? {le tende tirate e la macchina assente | una cartolina | la posta accumulata}
+? Che cosa c'è di strano domenica sera? {una luce al piano di sopra | un rumore in cantina | la porta aperta}
+? Chi c'era in casa? {la madre del vicino | un ladro | un bambino}
+? Che cosa rimprovera la signora a chi racconta? {di spiare invece di chiedere | di non aver dato da mangiare al gatto | di aver chiamato la polizia}
+
+### Scrivi
+Scrivi la tua deduzione su qualcosa di strano che hai visto.
+modello: Last week a van was parked outside my building every night. It can't have been the neighbours', because they don't drive. Someone might have been moving in. In the end it was just a man selling bread.
+controlla: Deduzioni con `must`, `might`, `can't`?
+controlla: Il passato con `have` + participio?
+
+### Parla
+- Racconta la storia in quattro frasi. → The house looked empty. Someone saw a light. There were footprints. It was the neighbour's mother with the cat.
+- Di' che cosa avresti fatto tu. → I would have rung the doorbell before ringing the police.
+
+### Glossario
+opposite = di fronte
+is gone = non c'è più
+flower bed = aiuola
+slippers = pantofole
+or so I thought = o almeno così credevo
+van = furgone
+myself = a me stesso

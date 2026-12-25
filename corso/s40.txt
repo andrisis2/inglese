@@ -1,0 +1,764 @@
+# Settimana 40 | Il futuro avanzato
+
+## Giorno 274 | About to, due to, future perfect continuous
+obiettivo: Dire che cosa sta per succedere e da quanto andrà avanti.
+breve: `be about to` = stare per.
+breve: `be due to` = essere previsto a una certa ora.
+breve: `will have been` + `-ing` = la durata fino a un momento futuro.
+breve: `By June I'll have been living here for ten years.`
+extra: Calcola da quanto tempo farai una cosa alla fine dell'anno.
+
+### Lezione
+#### Sta per
+| Forma | Senso |
+|---|---|
+| `be about to` | sta per, fra un attimo |
+| `be on the point of` + `-ing` | sul punto di |
+| `be due to` | previsto a una certa ora |
+
+`The train is due to arrive at six.`
+
+---
+#### La durata nel futuro
+`will have been` + `-ing`
+
+`By May I will have been studying English for a year.`
+
+---
+#### Il contrasto
+`By ten, she will have written three emails.` = il risultato.
+
+`By ten, she will have been writing for three hours.` = la durata.
+
+> Con i verbi di stato niente `-ing`: `By July I'll have known her for ten years.`
+
+### Parole
+about to = sul punto di, sta per [espr] | I'm about to leave. = Sto per uscire.
+on the point of = sul punto di [espr] | She was on the point of giving up. = Stava per mollare.
+be due to = essere previsto, dover (secondo l'orario) [v; was, been] | The baby is due to arrive in May. = Il bambino dovrebbe nascere a maggio.
+depart = partire [v] | The coach departs at nine. = Il pullman parte alle nove.
+milestone = traguardo, tappa importante [n] | Turning thirty is a milestone. = Compiere trent'anni è un traguardo.
+on schedule = secondo i piani, in orario [espr] | The building work is on schedule. = I lavori procedono secondo i piani.
+behind schedule = in ritardo sui tempi [espr] | We're a week behind schedule. = Siamo indietro di una settimana.
+ahead of schedule = in anticipo sui tempi [espr] | The bridge was finished ahead of schedule. = Il ponte è stato finito in anticipo.
+overdue = scaduto, in ritardo [agg] | This book is a month overdue. = Questo libro è scaduto da un mese.
+countdown = conto alla rovescia [n] | The countdown has started. = Il conto alla rovescia è cominciato.
+
+### Dialogo | Delayed again | Di nuovo in ritardo
+Kim: When is the plane due to depart? = A che ora dovrebbe partire l'aereo?
+Leo: Six. It's ten past. = Alle sei. Sono le sei e dieci.
+Kim: Then it's about to leave. = Allora sta per partire.
+Leo: We're still on the ground. = Siamo ancora a terra.
+Kim: Relax. We're only slightly behind schedule. = Rilassati. Siamo solo un po' in ritardo.
+Leo: By seven we'll have been sitting here for two hours. = Alle sette saremo seduti qui da due ore.
+Kim: That's a milestone. Shall we celebrate? = È un traguardo. Festeggiamo?
+Leo: The captain is on the point of making an announcement. = Il comandante sta per fare un annuncio.
+Kim: What's he saying? = Che cosa dice?
+Leo: They're looking for a missing meal. = Stanno cercando un pasto che manca.
+Kim: Whose? = Di chi?
+Leo: Yours. = Il tuo.
+
+### Domande
+? A che ora è previsto che parta l'aereo? {alle sei | alle sette | a mezzogiorno}
+? Da quanto saranno seduti lì alle sette? {da due ore | da un'ora | da dieci minuti}
+? Che cosa stanno cercando? {un pasto che manca | il pilota | le valigie}
+
+### Frasi
+I'm about to have dinner. = Sto per cenare.
+The film is about to start. = Il film sta per cominciare.
+The new shop is due to open in June. = Il nuovo negozio dovrebbe aprire a giugno.
+By next summer I'll have been working here for ten years. = La prossima estate lavorerò qui da dieci anni.
+We're slightly behind schedule. = Siamo un po' in ritardo sui tempi.
+The countdown to the holidays has begun. = È partito il conto alla rovescia per le vacanze.
+
+### Esercizi
+? Be quiet, the show is ___ to start. {about | near | soon} = Silenzio, lo spettacolo sta per cominciare.
+? The plane is due ___ land at nine. {to | for | of} = L'aereo dovrebbe atterrare alle nove.
+? By May, I ___ studying English for a year. {will have been | will be | am} = A maggio starò studiando inglese da un anno.
+? By five o'clock she will have ___ ten emails. {written | been writing | write} = Entro le cinque avrà scritto dieci e-mail.
+? She was on the point ___ leaving when the phone rang. {of | to | for} = Stava per uscire quando è squillato il telefono.
+? «In ritardo sui tempi» {behind schedule | ahead of schedule | on schedule}
+? «In anticipo sui tempi» {ahead of schedule | behind schedule | out of order}
+? «Conto alla rovescia» {countdown | discount | account}
+? «Scaduto» {overdue | empty | early}
+> Sto per uscire. → I'm about to leave. / I am about to leave. / I'm about to go out. / I am about to go out.
+> A giugno vivrò qui da dieci anni. → By June I'll have been living here for ten years. / By June I will have been living here for ten years. / By June I'll have lived here for ten years. / By June I will have lived here for ten years.
+~ The meeting is due to finish at five. = La riunione dovrebbe finire alle cinque.
+~ By the end of the year they will have been married for twenty years. = Alla fine dell'anno saranno sposati da vent'anni.
+@ Any moment now. → Che cosa vuol dire? {da un momento all'altro | fra qualche giorno | mai più} = Da un momento all'altro.
+% The train is due to arrive at six. = Il treno dovrebbe arrivare alle sei.
+! By next year I will have been knowing her for ten years. → By next year I will have known her for ten years. / By next year I'll have known her for ten years. = L'anno prossimo la conoscerò da dieci anni. // `know` senza `-ing`.
+! I'm about leaving. → I'm about to leave. = Sto per uscire. // `about to` + verbo.
+! The bus is due arrive at nine. → The bus is due to arrive at nine. = L'autobus dovrebbe arrivare alle nove. // `due to`.
+! By June I will work here for ten years. → By June I will have been working here for ten years. / By June I'll have been working here for ten years. / By June I'll have worked here for ten years. = A giugno lavorerò qui da dieci anni. // Durata fino a un momento futuro.
+& due | do
+
+### Traduci
+The train is about to leave. = Il treno sta per partire.
+What are you about to do? = Che cosa stai per fare?
+I was about to call you. = Stavo per chiamarti.
+We're behind schedule. = Siamo in ritardo sui tempi.
+By July I'll have been studying for a year. = A luglio studierò da un anno.
+The bill is overdue. = La bolletta è scaduta.
+
+### Parla
+- Di' tre cose che stai per fare. → I'm about to make a coffee. The match is about to start.
+- Di' da quanto farai una cosa alla fine dell'anno. → By December I'll have been learning English for a year.
+
+### Scrivi
+Scrivi un aggiornamento su un progetto.
+modello: Our new website is due to go online in March. We're slightly behind schedule, but the team is about to finish the design. By Friday we'll have been working on it for six months.
+controlla: `about to`, `due to`, `will have been` + `-ing`?
+controlla: Il presente per le cose previste?
+
+### Glossario
+slightly = leggermente
+captain = comandante
+meal = pasto
+begun = cominciato
+
+## Giorno 275 | Il futuro nel passato
+obiettivo: Dire che cosa doveva succedere, visto da allora.
+breve: `was going to` = stavo per, avevo intenzione di.
+breve: `was about to` = stavo proprio per.
+breve: `would` = il futuro visto dal passato.
+breve: `was supposed to` = avrei dovuto.
+extra: Racconta un programma che è saltato.
+
+### Lezione
+#### Il futuro visto da allora
+| Forma | Esempio |
+|---|---|
+| `was going to` | `I was going to call.` |
+| `was about to` | `She was about to cry.` |
+| `would` + verbo | `I knew he would win.` |
+| `was supposed to` | `It was supposed to be sunny.` |
+
+---
+#### Che cosa è successo dopo
+Di solito segue un `but`: `I was going to call, but my battery died.`
+
+---
+#### Nelle parole riferite
+`He said he would be late.`
+
+> «Stavo per» si dice `was going to` o `was about to`: il secondo è più immediato.
+
+### Parole
+fall through = saltare, andare a monte [v; fell, fallen] | Our plans fell through. = I nostri piani sono saltati.
+change your mind = cambiare idea [v] | I changed my mind at the last minute. = Ho cambiato idea all'ultimo.
+bring forward = anticipare [v; brought, brought] | They brought the meeting forward. = Hanno anticipato la riunione.
+mess up = rovinare, fare un pasticcio [v] | I messed up the recipe. = Ho rovinato la ricetta.
+let down = deludere, piantare in asso [v; let, let] | Don't let me down. = Non piantarmi in asso.
+have second thoughts = avere dei ripensamenti [v; had, had] | I'm having second thoughts. = Ci sto ripensando.
+reschedule = spostare (un appuntamento) [v; rescheduled] | Can we reschedule? = Possiamo spostare?
+make it up to = farsi perdonare da [v; made, made] | I'll make it up to you. = Mi farò perdonare.
+
+### Dialogo | The weekend in Rome | Il fine settimana a Roma
+Sara: How was Rome? = Com'è andata a Roma?
+Chris: We didn't go. It all fell through. = Non ci siamo andati. È saltato tutto.
+Sara: Why? = Perché?
+Chris: We were going to take the train, but there was a strike. = Volevamo prendere il treno, ma c'era sciopero.
+Sara: Couldn't you fly? = Non potevate andare in aereo?
+Chris: We were about to buy the tickets when Meg changed her mind. = Stavamo per comprare i biglietti quando Meg ha cambiato idea.
+Sara: Really? = Davvero?
+Chris: She said it would be cheaper to stay at home. = Ha detto che restare a casa sarebbe costato meno.
+Sara: And was it? = Ed è andata così?
+Chris: We ordered so much food that it cost more. = Abbiamo ordinato così tanto da mangiare che è costato di più.
+Sara: So are you going next month? = Allora ci andate il mese prossimo?
+Chris: We were going to. = Volevamo.
+
+### Domande
+? Come volevano andare a Roma? {in treno | in macchina | in nave}
+? Chi ha cambiato idea? {Meg | Sara | il capotreno}
+? Restare a casa è costato meno? {no, di più | sì, molto meno | uguale}
+
+### Frasi
+I was going to email you, but I forgot. = Volevo scriverti, ma me ne sono dimenticato.
+We were about to leave when it started to snow. = Stavamo per partire quando ha cominciato a nevicare.
+She knew she would regret it. = Sapeva che se ne sarebbe pentita.
+It was supposed to be a surprise. = Doveva essere una sorpresa.
+Our holiday plans fell through. = I nostri programmi per le vacanze sono saltati.
+The exam was brought forward by a week. = L'esame è stato anticipato di una settimana.
+
+### Esercizi
+? I ___ going to phone you, but I lost your number. {was | am | had} = Volevo telefonarti, ma ho perso il tuo numero.
+? She said she ___ help us. {would | will | is going} = Ha detto che ci avrebbe aiutati.
+? We were about ___ leave when the phone rang. {to | of | for} = Stavamo per uscire quando ha squillato il telefono.
+? It was ___ to be sunny, but it rained. {supposed | supposing | suppose} = Doveva esserci il sole, invece ha piovuto.
+? The trip fell ___ because of the strike. {through | down | off} = Il viaggio è saltato per lo sciopero.
+? «Cambiare idea» {change your mind | make a mistake | lose your way}
+? «Anticipare» {bring forward | put off | give up}
+? «Fare un pasticcio» {mess up | clean up | look up}
+> Stavo per uscire quando ha chiamato. (lui) → I was about to go out when he called. / I was about to leave when he called. / I was going to go out when he called. / I was about to go out when he rang. / I was about to leave when he rang.
+> Ha detto che sarebbe arrivata tardi. → She said she would be late. / She said she'd be late. / She said that she would be late. / She said that she'd be late.
+~ I thought the film would be better. = Pensavo che il film fosse meglio.
+~ He didn't mean to let anyone down. = Non voleva deludere nessuno.
+@ I was going to say the same thing. → Che cosa vuol dire? {che la pensava allo stesso modo | che non è d'accordo | che non ha capito} = Stavo per dire la stessa cosa.
+% We were going to stay, but we changed our minds. = Volevamo restare, ma abbiamo cambiato idea.
+! I was go to tell you. → I was going to tell you. = Stavo per dirtelo. // `was going to`.
+! She said she will come, but she didn't. → She said she would come, but she didn't. = Ha detto che sarebbe venuta, ma non è venuta. // Nel passato, `would`.
+! We were supposed arriving at noon. → We were supposed to arrive at noon. = Dovevamo arrivare a mezzogiorno. // `supposed to` + verbo.
+! I meant to calling you. → I meant to call you. = Volevo chiamarti. // `mean to` + verbo.
+& mess | miss
+
+### Traduci
+I was going to ask you the same thing. = Stavo per chiederti la stessa cosa.
+He said he would call. = Ha detto che avrebbe chiamato.
+The concert was supposed to be on Friday. = Il concerto doveva essere venerdì.
+We were about to sit down. = Stavamo per sederci.
+I knew you would like it. = Sapevo che ti sarebbe piaciuto.
+Don't let me down. = Non deludermi.
+
+### Parla
+- Racconta un programma saltato. → We were going to have a barbecue, but it started to rain.
+- Scusati per una cosa che non hai fatto. → I meant to call you, but my battery died.
+
+### Scrivi
+Spiega perché una serata non è andata come previsto.
+modello: We were going to have dinner outside, but it started to rain. Then I was about to order a pizza when my card stopped working. In the end we ate bread and cheese, and it turned out to be a lovely evening.
+controlla: `was going to` o `was about to`?
+controlla: Il `but` che dice che cosa è andato storto?
+
+### Glossario
+strike = sciopero
+exam = esame
+turned out = si è rivelato
+
+## Giorno 276 | Tecnologia: previsioni
+obiettivo: Fare previsioni sulla tecnologia dei prossimi anni.
+breve: `will` per le previsioni.
+breve: `will be` + `-ing` = starà succedendo.
+breve: `will have` + participio = sarà già successo.
+breve: `By 2050` = entro il 2050.
+extra: Scrivi tre previsioni per i prossimi dieci anni.
+
+### Lezione
+#### Tre tipi di previsione
+| Forma | Senso |
+|---|---|
+| `will` | quello che succederà |
+| `will be` + `-ing` | quello che starà succedendo |
+| `will have` + participio | quello che sarà già finito |
+
+---
+#### Il tempo
+`In ten years' time…` = tra dieci anni…
+
+`By 2040…` = entro il 2040…
+
+---
+#### Sfumare
+`might`, `could`, `be likely to`, `be bound to`
+
+> `probably` di solito va tra `will` e il verbo: `It will probably work.`
+
+### Parole
+technology = tecnologia [n] | Technology moves fast. = La tecnologia corre.
+innovation = innovazione [n] | The company is known for innovation. = L'azienda è nota per l'innovazione.
+breakthrough = svolta, scoperta importante [n] | Scientists have made a breakthrough. = Gli scienziati hanno fatto una scoperta importante.
+develop = sviluppare, mettere a punto [v] | They're developing a new battery. = Stanno sviluppando una nuova batteria.
+development = sviluppo, novità [n] | It's an important development. = È uno sviluppo importante.
+drone = drone [n] | A drone delivered the parcel. = Un drone ha consegnato il pacco.
+driverless = senza conducente [agg] | Driverless cars are already here. = Le auto senza conducente ci sono già.
+wireless = senza fili [agg] | These headphones are wireless. = Queste cuffie sono senza fili.
+obsolete = superato, obsoleto [agg] | My old phone is obsolete. = Il mio vecchio telefono è superato.
+virtual reality = realtà virtuale [n] | Students learn with virtual reality. = Gli studenti imparano con la realtà virtuale.
+upgrade = aggiornare a una versione migliore [v; upgraded] | I need to upgrade my computer. = Devo potenziare il computer.
+glitch = intoppo tecnico [n] | There was a glitch in the system. = C'è stato un intoppo nel sistema.
+
+### Dialogo | The clever fridge | Il frigo intelligente
+Dan: My new fridge is going to do the shopping for me. = Il mio nuovo frigo farà la spesa al posto mio.
+Jo: How? = E come?
+Dan: It has a camera. When the milk is gone, it orders more. = Ha una telecamera. Quando finisce il latte, ne ordina altro.
+Jo: Isn't that a bit much? = Non è un po' troppo?
+Dan: By next year, we'll all be using them. = Tra un anno le useremo tutti.
+Jo: What did it order this week? = Che cosa ha ordinato questa settimana?
+Dan: Forty litres of milk. = Quaranta litri di latte.
+Jo: Forty? = Quaranta?
+Dan: A glitch. The camera can't see behind the ketchup. = Un intoppo. La telecamera non vede dietro il ketchup.
+Jo: In ten years' time, the fridge will be running your life. = Tra dieci anni sarà il frigo a comandare la tua vita.
+Dan: It's bound to be better at it than me. = Di sicuro ci riuscirà meglio di me.
+Jo: I don't doubt it. = Non ne dubito.
+
+### Domande
+? Che cosa farà il frigo di Dan? {farà la spesa da solo | cucinerà | laverà i piatti}
+? Che cosa ha sbagliato? {ha ordinato quaranta litri di latte | ha ordinato quaranta uova | non ha ordinato niente}
+? Perché? {la telecamera non vede dietro il ketchup | è finito il ketchup | non c'è corrente}
+
+### Frasi
+In twenty years' time, most cars will be electric. = Tra vent'anni la maggior parte delle auto sarà elettrica.
+By 2040, robots will be doing many of our jobs. = Entro il 2040 i robot faranno molti dei nostri lavori.
+Scientists are developing a new kind of battery. = Gli scienziati stanno sviluppando un nuovo tipo di batteria.
+This phone will be obsolete in a few years. = Tra pochi anni questo telefono sarà superato.
+We'll have found a solution by then. = Per allora avremo trovato una soluzione.
+Nobody can tell what the next breakthrough will be. = Nessuno sa quale sarà la prossima grande svolta.
+
+### Esercizi
+? This time next year, I ___ living in London. {will be | am | have been} = L'anno prossimo di questi tempi vivrò a Londra.
+? By 2030 they ___ built a new bridge. {will have | will be | have} = Entro il 2030 avranno costruito un nuovo ponte.
+? Look at those clouds: it ___ to rain. {is going | will | goes} = Guarda quelle nuvole: sta per piovere.
+? Cars with no driver are called ___ cars. {driverless | wireless | useless} = Le auto senza guidatore si chiamano «senza conducente».
+? Scientists have announced a major ___. {breakthrough | breakfast | brother} = Gli scienziati hanno annunciato una grande scoperta.
+? «Senza fili» {wireless | careless | homeless}
+? «Intoppo tecnico» {glitch | gadget | gate}
+? «Superato, obsoleto» {obsolete | obvious | popular}
+> Entro il 2030 avremo trovato una soluzione. → By 2030 we will have found a solution. / By 2030 we'll have found a solution.
+> Tra dieci anni lavorerò da casa. → In ten years' time I'll be working from home. / In ten years I'll be working from home. / In ten years' time I will be working from home. / In ten years I will be working from home.
+~ Driverless cars are likely to change our cities. = È probabile che le auto senza conducente cambino le città.
+~ Soon we'll all be paying with our faces. = Presto pagheremo tutti con la faccia.
+@ It's the next big thing. → Che cosa vuol dire? {che andrà molto di moda | che è molto grande | che è la prossima a partire} = È la prossima grande novità.
+% Some old jobs will disappear, and new ones will appear. = Alcuni lavori spariranno e ne nasceranno di nuovi.
+! By 2050, we will found new planets. → By 2050, we will have found new planets. / By 2050 we'll have found new planets. = Entro il 2050 avremo trovato nuovi pianeti. // `will have` + participio.
+! The future will be probably different. → The future will probably be different. = Il futuro sarà probabilmente diverso. // `probably` dopo `will`.
+! I think robots will can cook. → I think robots will be able to cook. / I think that robots will be able to cook. = Credo che i robot sapranno cucinare. // Il futuro di `can`: `will be able to`.
+! In ten years, I will to have a new job. → In ten years, I will have a new job. / In ten years I'll have a new job. = Tra dieci anni avrò un nuovo lavoro. // Dopo `will` niente `to`.
+& drone | drawn
+
+### Traduci
+Technology is changing very fast. = La tecnologia sta cambiando molto in fretta.
+Everything will be different. = Tutto sarà diverso.
+What will your job be like in ten years? = Come sarà il tuo lavoro fra dieci anni?
+My computer is too old. = Il mio computer è troppo vecchio.
+They're developing a new app. = Stanno sviluppando una nuova app.
+I'll have finished by tomorrow. = Avrò finito entro domani.
+
+### Parla
+- Fai tre previsioni. → In twenty years, we'll be using drones for the post. Paper money will have disappeared.
+- Di' quale invenzione ti piacerebbe. → I'd love a machine that does the ironing.
+
+### Scrivi
+Scrivi come sarà la vita nel 2050.
+modello: In 2050 most people will be working from home. Driverless cars will have taken over the roads. Schools are likely to use virtual reality. We will probably still be arguing about who washes the dishes.
+controlla: `will be` + `-ing` e `will have` + participio?
+controlla: Almeno una previsione prudente (`likely`, `probably`)?
+
+### Glossario
+camera = telecamera, macchina fotografica
+system = sistema
+litres = litri
+ketchup = ketchup
+major = importante, grande
+taken over = preso il controllo di
+solution = soluzione
+planets = pianeti
+
+## Giorno 277 | L'intelligenza artificiale
+obiettivo: Dare un'opinione equilibrata sull'intelligenza artificiale.
+breve: `It saves time.` · `It can be biased.`
+breve: `Some people argue that …`
+breve: `On the one hand … on the other hand …`
+breve: `AI` si pronuncia «ei-ai».
+extra: Chiedi a un amico che cosa pensa dell'intelligenza artificiale.
+
+### Lezione
+#### Il vocabolario
+| Inglese | Italiano |
+|---|---|
+| `artificial intelligence` | intelligenza artificiale |
+| `algorithm` | algoritmo |
+| `chatbot` | programma che chiacchiera |
+
+---
+#### Presentare un'opinione
+`Some people argue that …`
+
+`In my view, …`
+
+`It could be argued that …`
+
+---
+#### Bilanciare
+`On the one hand, it saves time.`
+
+`On the other hand, it can make mistakes.`
+
+> La sigla di `artificial intelligence` è `AI`, di solito senza articolo.
+
+### Parole
+artificial intelligence = intelligenza artificiale [n] | Artificial intelligence is changing medicine. = L'intelligenza artificiale sta cambiando la medicina.
+algorithm = algoritmo [n] | An algorithm chooses what you see. = Un algoritmo sceglie quello che vedi.
+chatbot = chatbot [n] | A chatbot answered my question. = Un chatbot ha risposto alla mia domanda.
+machine learning = apprendimento automatico [n] | Machine learning needs a lot of data. = L'apprendimento automatico ha bisogno di molti dati.
+automate = automatizzare [v; automated] | Many tasks can be automated. = Molti compiti si possono automatizzare.
+automation = automazione [n] | Automation will affect many jobs. = L'automazione toccherà molti lavori.
+accurate = preciso, accurato [agg] | The translation isn't accurate. = La traduzione non è precisa.
+generate = generare [v; generated] | The program can generate pictures. = Il programma sa generare immagini.
+bias = parzialità, distorsione [n] | There's a bias in the data. = C'è una distorsione nei dati.
+human = essere umano; umano [n] | Only a human can judge that. = Solo un essere umano può giudicarlo.
+it could be argued that = si potrebbe sostenere che [espr] | It could be argued that he was right. = Si potrebbe sostenere che avesse ragione.
+
+### Dialogo | The homework | I compiti
+Pietro: I asked a chatbot to write my homework. = Ho chiesto a un chatbot di scrivermi i compiti.
+Sara: And? = E allora?
+Pietro: It wrote three pages about penguins. = Ha scritto tre pagine sui pinguini.
+Sara: What was the homework about? = Su che cosa erano i compiti?
+Pietro: The French Revolution. = La Rivoluzione francese.
+Sara: Is it accurate, at least? = Almeno è preciso?
+Pietro: It says penguins can't fly. = Dice che i pinguini non volano.
+Sara: That's true. = È vero.
+Pietro: Humans still have a few advantages. = Gli esseri umani hanno ancora qualche vantaggio.
+Sara: Such as doing their own homework? = Tipo farsi i compiti da soli?
+Pietro: I was hoping you wouldn't say that. = Speravo che non lo dicessi.
+Sara: Then I'll say it twice. = Allora lo dico due volte.
+
+### Domande
+? Che cosa ha chiesto Pietro al chatbot? {di scrivergli i compiti | di cucinare | di tradurre una lettera}
+? Di che cosa ha parlato il chatbot? {di pinguini | della Rivoluzione francese | di computer}
+? Quale vantaggio hanno gli umani, secondo Sara? {farsi i compiti da soli | volare | scrivere in fretta}
+
+### Frasi
+Artificial intelligence can save a lot of time. = L'intelligenza artificiale può far risparmiare molto tempo.
+On the one hand it's useful; on the other hand it can be biased. = Da un lato è utile, dall'altro può essere di parte.
+Some people argue that robots will take our jobs. = C'è chi sostiene che i robot ci porteranno via il lavoro.
+The results aren't always accurate. = I risultati non sono sempre precisi.
+A human still needs to check the answer. = Serve ancora una persona che controlli la risposta.
+It's hard to know what a machine has learnt. = È difficile sapere che cosa abbia imparato una macchina.
+
+### Esercizi
+? An ___ chooses the videos you see. {algorithm | alarm | address} = Un algoritmo sceglie i video che vedi.
+? Many boring tasks can now be ___. {automated | automatic | automation} = Molti compiti noiosi si possono ormai automatizzare.
+? The figures must be ___. {accurate | ancient | enormous} = I numeri devono essere precisi.
+? It could be ___ that machines make fewer mistakes. {argued | argue | arguing} = Si potrebbe sostenere che le macchine sbaglino meno.
+? On the one hand it's cheap; on the ___ it's dangerous. {other | others | another} = Da un lato è economico, dall'altro è pericoloso.
+? «Distorsione, parzialità» {bias | battery | bill}
+? «Generare» {generate | graduate | celebrate}
+? «Automazione» {automation | education | invitation}
+? «Essere umano» {human | hungry | huge}
+> L'intelligenza artificiale è già ovunque. → Artificial intelligence is already everywhere. / AI is already everywhere.
+> I risultati non sono precisi. → The results aren't accurate. / The results are not accurate.
+~ Nobody really knows how the algorithm works. = Nessuno sa davvero come funzioni l'algoritmo.
+~ Machines can learn from millions of examples. = Le macchine possono imparare da milioni di esempi.
+@ It's a double-edged sword. → Che cosa vuol dire? {ha vantaggi e rischi | è solo pericoloso | è solo utile} = È un'arma a doppio taglio.
+% Some jobs will be automated, but not all of them. = Alcuni lavori saranno automatizzati, ma non tutti.
+! People has to check the answers. → People have to check the answers. = La gente deve controllare le risposte. // `people` è plurale.
+! This app uses of artificial intelligence. → This app uses artificial intelligence. = Questa app usa l'intelligenza artificiale. // `use` senza `of`.
+! The robots is replacing the workers. → Robots are replacing the workers. / The robots are replacing the workers. = I robot stanno sostituendo i lavoratori. // Soggetto plurale: `are`.
+! It's a clever technology, but is not perfect. → It's a clever technology, but it's not perfect. / It is a clever technology, but it is not perfect. = È una tecnologia intelligente, ma non è perfetta. // In inglese il soggetto non si salta.
+& bias | buys
+
+### Traduci
+This is a new technology. = Questa è una nuova tecnologia.
+The computer can answer questions. = Il computer sa rispondere alle domande.
+Machines will do more of our work. = Le macchine faranno una parte più grande del nostro lavoro.
+I'm not sure it's a good idea. = Non sono sicuro che sia una buona idea.
+We still need people. = Abbiamo ancora bisogno delle persone.
+In my opinion, it's very useful. = Secondo me è molto utile.
+
+### Parla
+- Di' un vantaggio e un rischio dell'intelligenza artificiale. → On the one hand it saves time; on the other hand it can be biased.
+- Racconta una volta in cui un programma ha sbagliato. → My phone once changed my name to a vegetable.
+
+### Scrivi
+Scrivi un paragrafo sull'intelligenza artificiale.
+modello: Artificial intelligence is already part of our lives. It could be argued that it saves time and money. However, the results aren't always accurate, and some people worry that it will replace workers. In my view, we need clear rules.
+controlla: Un vantaggio e un rischio?
+controlla: Un'espressione per bilanciare (`however`, `on the other hand`)?
+
+### Glossario
+ai = intelligenza artificiale
+penguins = pinguini
+french = francese
+revolution = rivoluzione
+double-edged = a doppio taglio
+sword = spada
+figures = cifre, numeri
+examples = esempi
+affect = incidere su, toccare
+translation = traduzione
+vegetable = verdura
+judge = giudicare
+
+## Giorno 278 | Pro e contro: il dibattito
+obiettivo: Discutere pro e contro senza perdere la calma.
+breve: `I'd argue that …`
+breve: `That's a fair point, but …`
+breve: `On the contrary, …`
+breve: `take sides` = schierarsi.
+extra: Scegli un tema e difendi la parte che ti convince meno.
+
+### Lezione
+#### Le mosse del dibattito
+| Mossa | Frase |
+|---|---|
+| affermare | `I'd argue that …` |
+| concedere | `That's a fair point.` |
+| ribattere | `But on the other hand …` |
+| chiudere | `All things considered, …` |
+
+---
+#### Dare forza
+`What's more, …` · `Not only that, but …`
+
+---
+#### Chiedere
+`Surely you don't mean …?`
+
+`Could you give an example?`
+
+> Si contesta l'idea, non la persona: `I disagree with that` è meglio di `You're wrong`.
+
+### Parole
+debate = dibattito [n] | There's a debate tonight. = Stasera c'è un dibattito.
+motion = tesi in discussione, mozione [n] | The motion is: cats are better than dogs. = La tesi è: i gatti sono meglio dei cani.
+counter-argument = obiezione, controargomento [n] | What's the counter-argument? = Qual è l'obiezione?
+concede = ammettere, concedere [v] | I concede that you have a point. = Ammetto che non hai tutti i torti.
+valid = valido [agg] | That's a valid reason. = È un motivo valido.
+fair point = osservazione giusta [espr] | That's a fair point. = Questa è giusta.
+persuasive = convincente [agg] | His speech was persuasive. = Il suo discorso era convincente.
+take sides = schierarsi [v; took, taken] | I don't want to take sides. = Non voglio schierarmi.
+stance = posizione, presa di posizione [n] | What's your stance on this? = Qual è la tua posizione?
+weigh up = soppesare, valutare [v] | Let's weigh up the pros and cons. = Valutiamo pro e contro.
+on the contrary = al contrario [espr] | On the contrary, it's cheaper. = Al contrario, costa meno.
+in a nutshell = in poche parole [espr] | That's the problem in a nutshell. = Il problema, in poche parole, è questo.
+all things considered = tutto sommato [espr] | All things considered, it went well. = Tutto sommato è andata bene.
+on balance = tutto considerato [espr] | On balance, I prefer the first plan. = Tutto considerato preferisco il primo piano.
+
+### Dialogo | Cats or dogs? | Cani o gatti?
+Nina: The motion is: dogs are better than cats. = La tesi è: i cani sono meglio dei gatti.
+Tom: I'm in favour. Dogs are loyal. = A favore. I cani sono fedeli.
+Nina: Fair point. But cats are clean. = Giusta. Però i gatti sono puliti.
+Tom: Dogs will protect you. = Il cane ti difende.
+Nina: From what, the postman? = Da chi, dal postino?
+Tom: From burglars. = Dai ladri.
+Nina: My neighbour's dog let the burglar in. = Il cane del mio vicino ha fatto entrare il ladro.
+Tom: That isn't a valid example. = Non è un esempio valido.
+Nina: He also showed him where the money was. = Gli ha anche mostrato dov'erano i soldi.
+Tom: I concede. But cats are still worse. = Lo ammetto. Ma i gatti restano peggio.
+Nina: On the contrary, a cat would have charged him to get in. = Al contrario, un gatto gli avrebbe fatto pagare l'ingresso.
+Tom: Persuasive. = Convincente.
+
+### Domande
+? Qual è la tesi del dibattito? {i cani sono meglio dei gatti | i gatti sono meglio dei cani | i cani non vanno tenuti}
+? Che cosa ha fatto il cane del vicino? {ha fatto entrare il ladro | ha morso il postino | ha abbaiato tutta la notte}
+? Alla fine Tom trova l'argomento di Nina… {convincente | sciocco | falso}
+
+### Frasi
+That's a fair point, but I still disagree. = È giusto, ma continuo a non essere d'accordo.
+I'd argue that cities need more parks. = Secondo me le città hanno bisogno di più parchi.
+What's your stance on this? = Qual è la tua posizione al riguardo?
+We need to weigh up the pros and cons. = Dobbiamo valutare pro e contro.
+I don't want to take sides. = Non voglio schierarmi.
+All things considered, it was worth it. = Tutto sommato ne è valsa la pena.
+
+### Esercizi
+? That's a fair ___, but I see it differently. {point | place | part} = È un'osservazione giusta, ma la vedo diversamente.
+? The ___ of the debate is: homework should be banned. {motion | motive | model} = La tesi del dibattito è: i compiti vanno aboliti.
+? I don't want to take ___ in their argument. {sides | parts | turns} = Non voglio schierarmi nella loro lite.
+? On the ___, it costs less. {contrary | opposite | country} = Al contrario, costa meno.
+? We should weigh ___ the pros and cons. {up | on | in} = Dovremmo valutare pro e contro.
+? «Convincente» {persuasive | personal | pleasant}
+? «Obiezione» {counter-argument | conclusion | coincidence}
+? «Ammettere, concedere» {concede | complain | collect}
+? «Posizione, presa di posizione» {stance | stage | state}
+> Non voglio schierarmi. → I don't want to take sides. / I do not want to take sides.
+> Al contrario, è molto utile. → On the contrary, it's very useful. / On the contrary, it is very useful.
+~ There are good arguments on both sides of the debate. = Ci sono buoni argomenti da entrambe le parti.
+~ Although I see your point, I can't agree with you. = Capisco il tuo punto, ma non posso darti ragione.
+@ I'll give you that. → Che cosa vuol dire? {te lo concedo | te lo regalo | te lo spiego} = Questo te lo concedo.
+% Surely you don't mean that. = Non dirai sul serio, vero?
+! I am agree with you. → I agree with you. = Sono d'accordo con te. // `agree` è un verbo.
+! What's your opinion about of this? → What's your opinion about this? / What's your opinion of this? = Che cosa ne pensi? // Una sola preposizione.
+! According to me, it's wrong. → In my opinion, it's wrong. / In my view, it's wrong. = Secondo me è sbagliato. // `according to` si usa per gli altri.
+! Despite of the price, I'd buy it. → Despite the price, I'd buy it. / In spite of the price, I'd buy it. = Nonostante il prezzo, lo comprerei. // `despite` senza `of`.
+& sides | size
+
+### Traduci
+I'm against it. = Sono contrario.
+I see what you mean. = Capisco che cosa intendi.
+Can you give me an example? = Puoi farmi un esempio?
+You're right, but it's too expensive. = Hai ragione, ma costa troppo.
+That isn't true. = Non è vero.
+There are two sides to every story. = In ogni storia ci sono due campane.
+
+### Parla
+- Difendi una tesi con due argomenti. → I'd argue that trains are better than planes. They're cleaner, and you can walk around.
+- Concedi un punto e ribatti. → That's a fair point, but planes are faster.
+
+### Scrivi
+Scrivi i pro e i contro di un tema.
+modello: There are arguments on both sides about working from home. On the one hand, people save time and money. On the other hand, they can feel lonely. All things considered, I'd argue that a mix of the two is best.
+controlla: Almeno un argomento per parte?
+controlla: Una conclusione con la tua posizione?
+
+### Glossario
+loyal = fedele
+protect = proteggere
+banned = vietato
+against = contro
+surely = di certo, non vorrai dire che
+lonely = solo, isolato
+mix = via di mezzo, miscela
+
+## Giorno 279 | Il saggio B2: la struttura
+obiettivo: Scrivere un saggio ordinato in quattro paragrafi.
+breve: Introduzione, due paragrafi, conclusione.
+breve: Ogni paragrafo ha la sua frase d'apertura.
+breve: I connettivi guidano il lettore.
+breve: Nel saggio niente forme contratte né parole gergali.
+extra: Fai la scaletta di un saggio su un tema che ti interessa.
+
+### Lezione
+#### La struttura
+| Paragrafo | Che cosa fa |
+|---|---|
+| introduzione | presenta il tema |
+| primo | un argomento |
+| secondo | l'argomento opposto |
+| conclusione | la tua opinione |
+
+---
+#### Connettivi
+| Per | Parole |
+|---|---|
+| aggiungere | `moreover`, `in addition` |
+| contrastare | `however`, `on the other hand` |
+| concludere | `in conclusion`, `to sum up` |
+
+---
+#### Il registro
+`do not` invece di `don't`, `children` invece di `kids`.
+
+> L'introduzione non ricopia la domanda: la dice con altre parole.
+
+### Parole
+introduction = introduzione [n] | Keep the introduction short. = Fai un'introduzione breve.
+conclusion = conclusione [n] | Your conclusion is weak. = La tua conclusione è debole.
+paragraph = paragrafo, capoverso [n] | Start a new paragraph. = Vai a capo.
+topic sentence = frase d'apertura (di paragrafo) [n] | Each paragraph needs a topic sentence. = Ogni paragrafo ha bisogno di una frase d'apertura.
+linking words = connettivi [n; plurale] | Use linking words. = Usa i connettivi.
+outline = scaletta, schema [n] | Write an outline first. = Prima fai una scaletta.
+draft = bozza [n] | This is only the first draft. = Questa è solo la prima bozza.
+proofread = rileggere per correggere [v; proofread, proofread] | Always proofread your work. = Rileggi sempre per correggere.
+thesis = tesi [n] | What is your thesis? = Qual è la tua tesi?
+moreover = inoltre [avv] | Moreover, it is cheaper. = Inoltre costa meno.
+in addition = in più [espr] | In addition, it saves time. = In più fa risparmiare tempo.
+consequently = di conseguenza [avv] | Consequently, prices rose. = Di conseguenza i prezzi sono saliti.
+in conclusion = in conclusione [espr] | In conclusion, we should try. = In conclusione, dovremmo provare.
+overall = nel complesso [avv] | Overall, it was a success. = Nel complesso è stato un successo.
+
+### Dialogo | Feedback | Il commento al saggio
+Clare: I've read your essay. = Ho letto il tuo saggio.
+Raj: And? = E allora?
+Clare: Where is the introduction? = Dov'è l'introduzione?
+Raj: It's at the end. I wanted a surprise. = È in fondo. Volevo una sorpresa.
+Clare: Essays don't have surprises. = Nei saggi non ci sono sorprese.
+Raj: Is the conclusion all right? = La conclusione va bene?
+Clare: It says, "In conclusion, I don't know." = Dice: «In conclusione, non lo so».
+Raj: That's honest. = È onesto.
+Clare: Moreover, there are no paragraphs. = Inoltre non ci sono paragrafi.
+Raj: It's one long idea. = È un'unica lunga idea.
+Clare: Write an outline, then a draft, and then proofread it. = Fai la scaletta, poi la bozza e alla fine rileggi.
+Raj: In that order? = In quest'ordine?
+
+### Domande
+? Dove ha messo l'introduzione Raj? {in fondo | all'inizio | non l'ha scritta}
+? Com'è la conclusione? {dice che non lo sa | è molto lunga | è perfetta}
+? Che cosa consiglia Clare? {scaletta, bozza, rilettura | scrivere tutto d'un fiato | togliere la conclusione}
+
+### Frasi
+First of all, I would like to discuss the advantages. = Per prima cosa vorrei parlare dei vantaggi.
+Moreover, public transport is better for the environment. = Inoltre i mezzi pubblici sono migliori per l'ambiente.
+On the other hand, there are some drawbacks. = D'altra parte ci sono alcuni inconvenienti.
+In conclusion, I believe that we should act now. = In conclusione, credo che dovremmo agire subito.
+Overall, the advantages outweigh the disadvantages. = Nel complesso i vantaggi superano gli svantaggi.
+Read your essay twice before you hand it in. = Rileggi il saggio due volte prima di consegnarlo.
+
+### Esercizi
+? Each paragraph should start with a topic ___. {sentence | word | letter} = Ogni paragrafo dovrebbe cominciare con una frase d'apertura.
+? ___, it is cheaper and faster. {Moreover | Although | Unless} = Inoltre è più economico e più veloce.
+? ___ the one hand, it saves time. {On | In | At} = Da un lato fa risparmiare tempo.
+? In ___, I think it is a good idea. {conclusion | conversation | condition} = In conclusione, penso che sia una buona idea.
+? Write an ___ before you start. {outline | outside | outcome} = Fai una scaletta prima di cominciare.
+? «Bozza» {draft | draw | drama}
+? «Paragrafo» {paragraph | photograph | postcard}
+? «Rileggere per correggere» {proofread | pronounce | promise}
+? «Nel complesso» {overall | overdue | otherwise}
+> In più, costa poco. → In addition, it is cheap. / In addition, it's cheap. / In addition, it doesn't cost much. / In addition, it costs very little.
+> Di conseguenza, molti se ne sono andati. → Consequently, many people left. / As a result, many people left. / Consequently, many left.
+~ The first paragraph introduces the topic. = Il primo paragrafo presenta il tema.
+~ You should give an example to support your idea. = Dovresti fare un esempio per sostenere la tua idea.
+@ To sum up. → Dove si trova di solito? {nella conclusione | nell'introduzione | nel titolo} = Riassumendo.
+% Moreover, the cost is much lower. = Inoltre il costo è molto più basso.
+! Moreover of that, it is cheaper. → Moreover, it is cheaper. = Inoltre è più economico. // `moreover` da solo.
+! In the conclusion, I agree. → In conclusion, I agree. = In conclusione, sono d'accordo. // `in conclusion`, senza `the`.
+! The informations are useful. → The information is useful. = Le informazioni sono utili. // `information` non ha plurale.
+! Firstly, people is lazy. → Firstly, people are lazy. / First of all, people are lazy. = Per prima cosa, la gente è pigra. // `people are`.
+& line | lane
+
+### Traduci
+Let's start with the advantages. = Cominciamo dai vantaggi.
+There are two main reasons. = Ci sono due ragioni principali.
+First of all, it's expensive. = Per prima cosa, è costoso.
+However, not everyone agrees. = Però non tutti sono d'accordo.
+In my opinion, it's a good idea. = Secondo me è una buona idea.
+I need to check my work. = Devo controllare il mio lavoro.
+
+### Parla
+- Presenta la scaletta di un saggio. → First I'll introduce the topic. Then I'll talk about the advantages and the drawbacks.
+- Usa tre connettivi in tre frasi. → Moreover, it's cheap. However, it's slow. In conclusion, it's fine.
+
+### Scrivi
+Scrivi l'introduzione e la conclusione di un saggio.
+modello: Nowadays, many people study online. This essay will look at the advantages and drawbacks of this change. In conclusion, online study is convenient, but it cannot replace a good teacher.
+controlla: L'introduzione dice il tema con parole tue?
+controlla: Nessuna forma contratta?
+
+### Glossario
+discuss = discutere, trattare
+outweigh = superare, pesare più di
+disadvantages = svantaggi
+hand it in = consegnarlo
+introduce = presentare
+introduces = presenta
+lower = più basso
+lazy = pigro
+firstly = in primo luogo
+nowadays = al giorno d'oggi
+
+## Giorno 280 | Ripasso · Will robots take our jobs?
+obiettivo: Rivedere il modulo leggendo un saggio sul lavoro di domani.
+
+### Lettura | Will robots take our jobs? | I robot ci porteranno via il lavoro?
+Every few years, someone announces that machines are about to take all our jobs. = Ogni tanto qualcuno annuncia che le macchine stanno per portarci via tutti i lavori.
+So far they haven't, but the question is not a silly one. = Finora non è successo, ma la domanda non è sciocca.
+Automation has already changed factories, banks and supermarkets. = L'automazione ha già cambiato fabbriche, banche e supermercati.
+In twenty years' time, software will probably be doing tasks that we consider too difficult today. = Tra vent'anni i programmi faranno probabilmente cose che oggi riteniamo troppo difficili.
+On the one hand, this could be good news. = Da un lato potrebbe essere una buona notizia.
+Machines do not get tired, and they can take over work that is dangerous or dull. = Le macchine non si stancano e possono occuparsi dei lavori pericolosi o noiosi.
+On the other hand, people who lose their jobs cannot become engineers overnight. = Dall'altro, chi perde il lavoro non diventa ingegnere da un giorno all'altro.
+If governments had offered more training earlier, many factory workers might have found new careers. = Se i governi avessero offerto prima più formazione, molti operai avrebbero potuto trovare una nuova strada.
+That is why the real question is not whether jobs will disappear, but who will help us to change. = Per questo la vera domanda non è se i lavori spariranno, ma chi ci aiuterà a cambiare.
+In my view, robots will replace tasks rather than people. = Secondo me i robot sostituiranno i compiti più che le persone.
+A nurse may use a robot to lift heavy things, but a patient will still want a human hand. = Un infermiere potrà usare un robot per sollevare pesi, ma il paziente vorrà ancora una mano umana.
+
+### Domande
+? I robot ci hanno già portato via tutti i lavori? {no, ma la domanda è seria | sì, da anni | no, ed è una domanda sciocca}
+? Quale vantaggio ricorda il testo? {le macchine fanno i lavori pericolosi o noiosi | le macchine costano poco | le macchine non sbagliano mai}
+? Che cosa sarebbe servito agli operai? {più formazione, e prima | più tasse | più ferie}
+? Qual è l'opinione finale? {i robot sostituiranno i compiti più che le persone | i robot sostituiranno tutti | non cambierà niente}
+
+### Scrivi
+Scrivi un breve saggio: le macchine ci porteranno via il lavoro?
+modello: Some people believe that robots will take our jobs. On the one hand, many tasks can already be automated. On the other hand, people are still needed to make decisions. In conclusion, I think that we should learn new skills.
+controlla: Quattro paragrafi, anche brevi?
+controlla: I connettivi e almeno un condizionale?
+
+### Parla
+- Rispondi in un minuto alla domanda del titolo. → I'd argue that robots will change jobs rather than destroy them.
+- Di' quale parte del tuo lavoro daresti a una macchina. → I'd give all the emails to a machine.
+
+### Glossario
+announces = annuncia
+so far = finora
+consider = ritenere, considerare
+dull = noioso
+overnight = da un giorno all'altro
+engineers = ingegneri
+governments = governi
+careers = carriere
+rather than = più che, invece di
+lift = sollevare
+patient = paziente
+destroy = distruggere
+needed = avere bisogno di; necessario

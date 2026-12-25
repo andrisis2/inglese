@@ -1,0 +1,705 @@
+# Settimana 37 | Rimpianti e ipotesi
+
+## Giorno 253 | Il terzo condizionale
+obiettivo: Parlare di come sarebbero potute andare le cose.
+breve: `If` + past perfect, `would have` + participio.
+breve: Parla di un passato che non si può più cambiare.
+breve: `If I'd known, I'd have helped.`
+breve: `'d` è `had` nella condizione e `would` nel risultato.
+extra: Pensa a una scelta del passato e scrivi che cosa sarebbe cambiato.
+
+### Lezione
+#### La struttura
+| Condizione | Risultato |
+|---|---|
+| `If` + `had` + participio | `would have` + participio |
+| `If I had left earlier,` | `I wouldn't have missed the train.` |
+
+---
+#### Le forme brevi
+`If I'd known, I'd have called you.`
+
+Il primo `'d` vuol dire `had`, il secondo `would`.
+
+---
+#### Could e might
+`If we'd had a map, we could have found it.` = saremmo riusciti a trovarlo.
+
+`If she'd asked, I might have said yes.` = forse avrei detto di sì.
+
+> Dopo `if` non va mai `would`: `If I had known`, non `If I would have known`.
+
+### Parole
+opportunity = occasione, opportunità [n] | It was a great opportunity. = È stata una grande occasione.
+outcome = esito, risultato finale [n] | The outcome was a surprise. = L'esito è stato una sorpresa.
+miss out on = perdersi, restare escluso da [v] | You missed out on a great party. = Ti sei perso una bella festa.
+it's a shame = è un peccato [espr] | It's a shame you couldn't come. = Peccato che tu non sia potuto venire.
+scholarship = borsa di studio [n] | She won a scholarship. = Ha vinto una borsa di studio.
+coincidence = coincidenza [n] | What a coincidence! = Che coincidenza!
+by chance = per caso [espr] | I found it by chance. = L'ho trovato per caso.
+cautious = prudente, cauto [agg] | He's very cautious with money. = È molto prudente con i soldi.
+
+### Dialogo | How we met | Come ci siamo conosciuti
+Tom: How did you two meet? = Come vi siete conosciuti voi due?
+Ann: By chance. I got on the wrong train. = Per caso. Ho preso il treno sbagliato.
+Rob: And I was on the right one. = E io ero su quello giusto.
+Ann: If I'd looked at the board, I'd have gone to Bristol. = Se avessi guardato il tabellone, sarei andata a Bristol.
+Rob: And if I hadn't offered you my seat, you wouldn't have spoken to me. = E se non ti avessi offerto il posto, non mi avresti rivolto la parola.
+Ann: You didn't offer it. You were asleep across two seats. = Non me l'hai offerto. Dormivi sdraiato su due posti.
+Rob: If you hadn't woken me up, we'd never have met. = Se non mi avessi svegliato, non ci saremmo mai conosciuti.
+Tom: So it was fate. = Quindi è stato il destino.
+Ann: It was a ticket inspector. = È stato un controllore.
+
+### Domande
+? Dove si sono conosciuti Ann e Rob? {su un treno | in un ufficio | a una festa}
+? Dove voleva andare Ann? {a Bristol | a casa di Rob | da Tom}
+? Che cosa faceva Rob? {dormiva | leggeva il tabellone | controllava i biglietti}
+
+### Frasi
+If I'd known, I'd have called you. = Se l'avessi saputo, ti avrei chiamato.
+If we hadn't taken a taxi, we'd have missed the flight. = Se non avessimo preso un taxi, avremmo perso il volo.
+What would you have done in my place? = Che cosa avresti fatto al posto mio?
+If she'd studied more, she might have passed. = Se avesse studiato di più, forse sarebbe stata promossa.
+It would have been better if you'd told me. = Sarebbe stato meglio se me l'avessi detto.
+I wouldn't have believed it if I hadn't seen it. = Non ci avrei creduto se non l'avessi visto.
+
+### Esercizi
+? If I had known, I ___ you. {would have told | would tell | had told} = Se l'avessi saputo, te l'avrei detto.
+? If they ___ earlier, they wouldn't have been late. {had left | would have left | have left} = Se fossero partiti prima, non avrebbero fatto tardi.
+? We could have sat down if we ___ earlier. {had arrived | arrive | would arrive} = Avremmo potuto sederci se fossimo arrivati prima.
+? If it hadn't rained, we ___ to the beach. {would have gone | had gone | would go on} = Se non fosse piovuto, saremmo andati in spiaggia.
+? In «If I'd known», che cosa vuol dire «'d»? {had | would | did}
+? In «I'd have helped», che cosa vuol dire «'d»? {would | had | did}
+? «Borsa di studio» {scholarship | membership | friendship}
+? «Coincidenza» {coincidence | consequence | confidence}
+? «È un peccato» {it's a shame | it's a joke | it's a habit}
+> Se avessi avuto tempo, sarei venuto. → If I'd had time, I'd have come. / If I had had time, I would have come. / I'd have come if I'd had time. / I would have come if I had had time.
+> Se me l'avessi chiesto, ti avrei aiutato. → If you'd asked me, I'd have helped you. / If you had asked me, I would have helped you. / I'd have helped you if you'd asked me. / I would have helped you if you had asked me.
+~ If she hadn't lost her keys, she wouldn't have met him. = Se non avesse perso le chiavi, non l'avrebbe conosciuto.
+~ We wouldn't have got lost if we'd had a map. = Non ci saremmo persi se avessimo avuto una mappa.
+@ If I'd seen the sign, I wouldn't have parked there. → Che cosa è successo? {ha parcheggiato lì: il cartello non l'aveva visto | non ha parcheggiato lì | ha visto il cartello e se n'è andato} = Se avessi visto il cartello, non avrei parcheggiato lì.
+% It would have been a great opportunity. = Sarebbe stata una grande occasione.
+! If I would have known, I would have come. → If I had known, I would have come. / If I'd known, I'd have come. = Se l'avessi saputo, sarei venuto. // Dopo `if` niente `would`.
+! If you had asked, I would helped you. → If you had asked, I would have helped you. / If you'd asked, I'd have helped you. = Se l'avessi chiesto, ti avrei aiutato. // `would have` + participio.
+! If we didn't miss the bus, we would have arrived on time. → If we hadn't missed the bus, we would have arrived on time. = Se non avessimo perso l'autobus, saremmo arrivati in orario. // Past perfect dopo `if`.
+! She would has passed if she had studied. → She would have passed if she had studied. = Sarebbe stata promossa se avesse studiato. // `would have`, mai `would has`.
+& had | head
+
+### Traduci
+If I had known, I would have told you. | If I'd known, I'd have told you. = Se l'avessi saputo, te l'avrei detto.
+If you had left earlier, you wouldn't have missed the train. = Se fossi partito prima, non avresti perso il treno.
+It would have been a great party. = Sarebbe stata una festa bellissima.
+What would you have said? = Che cosa avresti detto?
+If it hadn't been so expensive, I would have bought it. = Se non fosse stato così caro, l'avrei comprato.
+We would have come, but we were busy. = Saremmo venuti, ma eravamo impegnati.
+
+### Parla
+- Racconta un incontro avvenuto per caso. → If I hadn't gone to that party, I would never have met my best friend.
+- Di' che cosa avresti fatto con più soldi l'anno scorso. → If I'd had more money, I'd have travelled to Japan.
+
+### Scrivi
+Scrivi di una scelta che ha cambiato qualcosa nella tua vita.
+modello: Five years ago I answered an advert for a job in Dublin. If I hadn't read the paper that day, I wouldn't have moved to Ireland, and I wouldn't have met my wife. It was pure chance.
+controlla: `If` + past perfect?
+controlla: `would have` + participio nel risultato?
+
+### Glossario
+board = tabellone
+fate = destino
+ticket inspector = controllore
+pure = puro
+
+## Giorno 254 | I wish, if only + past perfect
+obiettivo: Esprimere rimpianti.
+breve: `I wish` + past perfect: un rimpianto per il passato.
+breve: `If only` = se solo (più forte).
+breve: `I wish I hadn't said that.` = magari non l'avessi detto.
+breve: `be ashamed of` = vergognarsi di.
+extra: Scrivi due rimpianti, uno piccolo e uno grande.
+
+### Lezione
+#### Dal fatto al rimpianto
+| Che cosa è successo | Il rimpianto |
+|---|---|
+| `I didn't study.` | `I wish I had studied.` |
+| `I said something rude.` | `I wish I hadn't said that.` |
+
+---
+#### If only
+`If only I'd listened to you!`
+
+`If only we hadn't sold the house.`
+
+---
+#### Di chi si parla
+`She wishes she had stayed.` = rimpiange di non essere rimasta.
+
+> `I wish` + past perfect guarda indietro: il fatto è già successo e non si cambia.
+
+### Parole
+ashamed = che si vergogna [agg] | I'm ashamed of what I said. = Mi vergogno di quello che ho detto.
+guilty = in colpa; colpevole [agg] | I feel guilty about it. = Mi sento in colpa.
+own up = ammettere, confessare [v] | He never owns up to his mistakes. = Non ammette mai i suoi errori.
+tactless = privo di tatto, indelicato [agg] | That was a tactless question. = È stata una domanda indelicata.
+thoughtless = sconsiderato, poco riguardoso [agg] | It was thoughtless of me. = È stato poco riguardoso da parte mia.
+silly = sciocco, stupido [agg] | I made a silly mistake. = Ho fatto un errore sciocco.
+blurt out = lasciarsi scappare (una frase) [v] | I blurted out the secret. = Mi sono lasciato scappare il segreto.
+lose your temper = perdere le staffe [v; lost, lost] | I lost my temper with him. = Ho perso le staffe con lui.
+overreact = reagire in modo esagerato [v] | Sorry, I overreacted. = Scusa, ho esagerato.
+
+### Dialogo | After the dinner | Dopo la cena
+Meg: I wish I hadn't said that. = Magari non l'avessi detto.
+Chris: Which bit? = Quale pezzo?
+Meg: I asked Olga when the baby was going to arrive. = Ho chiesto a Olga quando arriva il bambino.
+Chris: And? = E allora?
+Meg: There's no baby. = Non c'è nessun bambino.
+Chris: Oh. If only you'd stopped there. = Ah. Se solo ti fossi fermata lì.
+Meg: Then I said she was wearing a lovely dress. = Poi ho detto che aveva un bel vestito.
+Chris: That was nice. = Quello era gentile.
+Meg: A lovely dress for a baby shower. = Un bel vestito per la festa del bebè.
+Chris: If only I'd been there. = Se solo ci fossi stato.
+Meg: Would you have helped me? = Mi avresti aiutato?
+Chris: No. I'd have filmed it. = No. Avrei filmato tutto.
+
+### Domande
+? Che cosa ha chiesto Meg a Olga? {quando arriva il bambino | dove ha comprato il vestito | quanti anni ha}
+? C'è un bambino in arrivo? {no | sì, fra poco | sì, in estate}
+? Che cosa avrebbe fatto Chris? {avrebbe filmato tutto | l'avrebbe aiutata | se ne sarebbe andato}
+
+### Frasi
+I wish I'd listened to you. = Magari ti avessi ascoltato.
+If only I hadn't lost my temper. = Se solo non avessi perso le staffe.
+I wish we had booked earlier. = Magari avessimo prenotato prima.
+She wishes she hadn't sold her piano. = Rimpiange di aver venduto il pianoforte.
+If only you'd told me the truth. = Se solo mi avessi detto la verità.
+I feel guilty about what happened. = Mi sento in colpa per quello che è successo.
+
+### Esercizi
+? I failed. I wish I ___ harder. {had studied | studied | would study} = Sono stato bocciato. Magari avessi studiato di più.
+? If only I ___ that! {hadn't said | didn't say | don't say} = Se solo non l'avessi detto!
+? She didn't take the job. Now she wishes she ___ it. {had taken | takes | would take} = Non ha accettato il lavoro. Ora rimpiange di non averlo fatto.
+? I'm ___ of the way I shouted. {ashamed | shame | shy} = Mi vergogno di come ho gridato.
+? He always ___ his temper. {loses | misses | leaves} = Perde sempre le staffe.
+? Sorry, I ___ out the secret. {blurted | blew | broke} = Scusa, mi sono lasciato scappare il segreto.
+? «Privo di tatto» {tactless | careful | thirsty}
+? «Reagire in modo esagerato» {overreact | oversleep | overtake}
+? «Ammettere, confessare» {own up | give up | make up}
+> Magari non avessi mangiato tanto. → I wish I hadn't eaten so much. / If only I hadn't eaten so much.
+> Se solo avessi portato l'ombrello! → If only I had brought my umbrella! / If only I'd brought my umbrella! / If only I had brought an umbrella! / If only I'd brought an umbrella!
+~ I wish I hadn't bought such an expensive car. = Magari non avessi comprato una macchina così cara.
+~ Do you ever wish you had chosen another job? = Ti capita mai di rimpiangere di non aver scelto un altro lavoro?
+@ I wish I hadn't sent that email. → Che cosa è successo? {l'e-mail è partita | l'e-mail non è partita | l'e-mail non è arrivata} = Magari non avessi spedito quell'e-mail.
+% If only I had known the truth. = Se solo avessi saputo la verità.
+! I wish I didn't sell my car last year. → I wish I hadn't sold my car last year. = Magari non avessi venduto la macchina l'anno scorso. // Passato: `I wish` + past perfect.
+! If only I would have listened. → If only I had listened. / If only I'd listened. = Se solo avessi ascoltato. // Niente `would have`.
+! I'm ashamed for my English. → I'm ashamed of my English. / I am ashamed of my English. = Mi vergogno del mio inglese. // `ashamed of`.
+! I feel myself guilty. → I feel guilty. = Mi sento in colpa. // `feel` senza `myself`.
+& wish | wash
+
+### Traduci
+I wish I hadn't said that. = Magari non l'avessi detto.
+If only I had studied more. | If only I'd studied more. = Se solo avessi studiato di più.
+I'm really sorry about yesterday. = Mi dispiace molto per ieri.
+He lost his temper. = Ha perso le staffe.
+She feels guilty. = Si sente in colpa.
+I made a silly mistake. = Ho fatto un errore sciocco.
+
+### Parla
+- Di' due rimpianti, piccoli o grandi. → I wish I had learnt to play the piano. If only I had started when I was young.
+- Scusati per una cosa che hai detto. → I'm sorry I lost my temper. I overreacted.
+
+### Scrivi
+Scrivi una breve e-mail di scuse per qualcosa che hai detto.
+modello: Dear Olga, I'm so sorry about last night. I wish I hadn't said those silly things. I had had a long day and I wasn't thinking. If only I had kept quiet! I hope you can forgive me. Love, Meg
+controlla: `I wish` + past perfect per il passato?
+controlla: Una formula di scuse?
+
+### Glossario
+filmed = filmato, ripreso
+baby shower = festa per il bambino in arrivo
+
+## Giorno 255 | I wish + past
+obiettivo: Dire come vorresti che fossero le cose adesso.
+breve: `I wish` + passato: un desiderio sul presente.
+breve: `I wish I had more time.` = magari avessi più tempo.
+breve: `I wish I were taller.` (nel parlato anche `was`)
+breve: `I wish I could …` = magari sapessi, potessi …
+extra: Scrivi tre desideri che riguardano la tua vita di oggi.
+
+### Lezione
+#### Dalla realtà al desiderio
+| La realtà | Il desiderio |
+|---|---|
+| `I haven't got a garden.` | `I wish I had a garden.` |
+| `I can't drive.` | `I wish I could drive.` |
+| `It's raining.` | `I wish it weren't raining.` |
+
+---
+#### If only
+`If only I knew the answer!` = se solo sapessi la risposta!
+
+---
+#### Per sé stessi
+Con `be` si usa `were` (o `was`); con `can` si usa `could`.
+
+> Il passato qui non parla del passato: parla di oggi.
+
+### Parole
+spare time = tempo libero, ritagli di tempo [n] | I paint in my spare time. = Nel tempo libero dipingo.
+luxury = lusso [n] | A long bath is a luxury for me. = Un lungo bagno per me è un lusso.
+talented = di talento [agg] | She's a talented singer. = È una cantante di talento.
+gifted = molto dotato [agg] | He's a gifted child. = È un bambino molto dotato.
+envy = invidiare [v] | I envy your patience. = Ti invidio la pazienza.
+jealous = geloso; invidioso [agg] | Don't be jealous. = Non essere geloso.
+peace and quiet = un po' di pace [espr] | All I want is some peace and quiet. = Voglio solo un po' di pace.
+in my dreams = magari, nei miei sogni [espr] | A house by the sea? In my dreams! = Una casa sul mare? Magari!
+
+### Dialogo | Three wishes | Tre desideri
+Sam: If you had three wishes, what would you choose? = Se avessi tre desideri, che cosa sceglieresti?
+Rita: I wish I had more spare time. = Magari avessi più tempo libero.
+Sam: Everyone says that. = Lo dicono tutti.
+Rita: I wish I could sing. = Magari sapessi cantare.
+Sam: But you sing all day. = Ma se canti tutto il giorno.
+Rita: I wish I could sing well. = Magari sapessi cantare bene.
+Sam: And the third? = E il terzo?
+Rita: I wish I had a big garden and some peace and quiet. = Magari avessi un grande giardino e un po' di pace.
+Sam: You've got a big garden. = Il giardino grande ce l'hai.
+Rita: It's full of your bicycles. = È pieno delle tue biciclette.
+Sam: Then I wish I had a shed. = Allora magari io avessi un capanno.
+
+### Domande
+? Qual è il primo desiderio di Rita? {avere più tempo libero | saper cantare | avere un giardino}
+? Di che cosa è pieno il giardino? {delle biciclette di Sam | di fiori | di scatole}
+? Che cosa vorrebbe Sam? {un capanno | una casa al mare | imparare a cantare}
+
+### Frasi
+I wish I lived nearer to my family. = Magari abitassi più vicino alla mia famiglia.
+I wish I could play an instrument. = Magari sapessi suonare uno strumento.
+If only it weren't so cold. = Se solo non facesse così freddo.
+I wish I knew what to say. = Magari sapessi che cosa dire.
+He wishes he were more confident. = Vorrebbe essere più sicuro di sé.
+I envy people who can sleep on planes. = Invidio chi riesce a dormire in aereo.
+
+### Esercizi
+? I haven't got a car. I wish I ___ one. {had | have | would have} = Non ho la macchina. Magari ne avessi una.
+? I can't swim. I wish I ___ swim. {could | can | would} = Non so nuotare. Magari sapessi farlo.
+? She isn't very tall. She wishes she ___ taller. {were | is | be} = Non è molto alta. Vorrebbe esserlo di più.
+? If only I ___ his address. {knew | know | would know} = Se solo sapessi il suo indirizzo.
+? It's Monday. I wish it ___ Friday. {were | is | had} = È lunedì. Magari fosse venerdì.
+? I'm so ___ of your holiday! {jealous | envy | sorry} = Come ti invidio la vacanza!
+? «Di talento» {talented | tactless | thoughtless}
+? «Lusso» {luxury | lottery | luggage}
+? «Invidiare» {envy | enjoy | invite}
+> Magari sapessi cucinare. → I wish I could cook.
+> Magari non dovessi lavorare domani. → I wish I didn't have to work tomorrow.
+~ I wish my neighbours were quieter. = Magari i miei vicini fossero più silenziosi.
+~ She wishes she had a bit more patience. = Vorrebbe avere un po' più di pazienza.
+@ I wish I were on a beach right now. → Dov'è adesso chi parla? {non in spiaggia | in spiaggia | in vacanza al mare} = Magari fossi su una spiaggia in questo momento.
+% I wish I could stay longer. = Magari potessi restare di più.
+! I wish I have a bigger flat. → I wish I had a bigger flat. = Magari avessi un appartamento più grande. // Dopo `wish`, il passato.
+! I wish I can speak Japanese. → I wish I could speak Japanese. = Magari sapessi parlare giapponese. // `could`, non `can`.
+! I'm jealous about you. → I'm jealous of you. / I am jealous of you. = Sono invidioso di te. // `jealous of`.
+! I wish I would be rich. → I wish I were rich. / I wish I was rich. = Magari fossi ricco. // Niente `would` per te stesso.
+& were | wear
+
+### Traduci
+I wish I had more time. = Magari avessi più tempo.
+I wish I could help you. = Magari potessi aiutarti.
+If only I knew the answer. = Se solo sapessi la risposta.
+I wish it weren't raining. | I wish it wasn't raining. = Magari non piovesse.
+She wishes she lived in London. = Vorrebbe abitare a Londra.
+I'm a bit jealous. = Sono un po' invidioso.
+
+### Parla
+- Di' tre desideri sul presente. → I wish I had a garden. I wish I could drive. I wish it were summer.
+- Di' che cosa invidi a qualcuno. → I envy my brother because he can sleep anywhere.
+
+### Scrivi
+Scrivi che cosa cambieresti nella tua vita di oggi.
+modello: I wish I had more spare time, because I'd like to learn to draw. If only my office weren't so far from home! I also wish I could cook as well as my father. He's really gifted.
+controlla: `I wish` + passato per il presente?
+controlla: Almeno un `could`?
+
+### Glossario
+shed = capanno, rimessa
+draw = disegnare
+Japanese = giapponese
+instrument = strumento
+
+## Giorno 256 | I wish you would
+obiettivo: Lamentarsi di un'abitudine altrui e chiedere di cambiare.
+breve: `I wish you would …` = vorrei tanto che tu …
+breve: Si usa per quello che fanno gli altri e ci dà fastidio.
+breve: `I wish it would stop raining.`
+breve: Per sé stessi no: `I wish I could`, non `I wish I would`.
+extra: Scrivi tre cose che vorresti che gli altri smettessero di fare.
+
+### Lezione
+#### Dal fastidio alla richiesta
+| Fastidio | Richiesta |
+|---|---|
+| `You leave your socks everywhere.` | `I wish you wouldn't leave your socks everywhere.` |
+| `He never listens.` | `I wish he would listen.` |
+
+---
+#### Il tempo e le cose
+`I wish the bus would come.`
+
+`I wish this rain would stop.`
+
+---
+#### Attenzione al tono
+È una lamentela: detta in faccia può suonare brusca. Più gentile: `Would you mind not …?`
+
+> `wish` + `would` chiede un cambiamento; `wish` + passato descrive un desiderio.
+
+### Parole
+irritate = irritare [v] | His voice irritates me. = La sua voce mi irrita.
+nag = assillare, stare addosso [v] | Stop nagging me! = Smettila di starmi addosso!
+slam = sbattere (una porta) [v] | Don't slam the door. = Non sbattere la porta.
+whistle = fischiettare [v] | He whistles all day. = Fischietta tutto il giorno.
+hum = canticchiare a bocca chiusa [v] | She hums while she works. = Canticchia mentre lavora.
+drip = gocciolare [v] | Water is dripping from the roof. = Dal tetto gocciola acqua.
+tap = rubinetto [n] | Turn off the tap. = Chiudi il rubinetto.
+get on somebody's nerves = dare sui nervi a qualcuno [v; got, got] | That noise gets on my nerves. = Quel rumore mi dà sui nervi.
+sick of = stufo di [espr] | I'm sick of this weather. = Sono stufo di questo tempo.
+leave alone = lasciare in pace [v; left, left] | Leave me alone. = Lasciami in pace.
+
+### Dialogo | Flatmates | Coinquilini
+Kim: I wish you wouldn't leave cups everywhere. = Vorrei tanto che non lasciassi tazze dappertutto.
+Leo: I wish you'd stop humming. = E io vorrei che la smettessi di canticchiare.
+Kim: I don't hum. = Io non canticchio.
+Leo: You're humming now. = Stai canticchiando adesso.
+Kim: That's because you irritate me. = Perché mi irriti.
+Leo: And I wish you wouldn't slam the bathroom door. = E vorrei che non sbattessi la porta del bagno.
+Kim: It doesn't close if you don't slam it. = Non si chiude se non la sbatti.
+Leo: Then I wish somebody would mend it. = Allora vorrei che qualcuno l'aggiustasse.
+Kim: Somebody? = Qualcuno?
+Leo: Somebody who isn't me. = Qualcuno che non sia io.
+Kim: I wish you'd listen to yourself. = Vorrei che ti sentissi quando parli.
+Leo: I can't. You're humming. = Non posso. Stai canticchiando.
+
+### Domande
+? Che cosa dà fastidio a Kim? {le tazze lasciate in giro | la musica | il rubinetto}
+? Perché Kim sbatte la porta del bagno? {altrimenti non si chiude | è arrabbiata | va di fretta}
+? Chi dovrebbe aggiustarla, secondo Leo? {qualcuno che non sia lui | Kim | il padrone di casa}
+
+### Frasi
+I wish you'd listen to me. = Vorrei che mi ascoltassi.
+I wish you wouldn't talk with your mouth full. = Vorrei che non parlassi con la bocca piena.
+I wish this noise would stop. = Vorrei che questo rumore finisse.
+I'm sick of hearing the same song. = Sono stufo di sentire sempre la stessa canzone.
+Please leave me alone for five minutes. = Lasciami in pace cinque minuti, per favore.
+The way he eats gets on my nerves. = Il modo in cui mangia mi dà sui nervi.
+
+### Esercizi
+? I wish you ___ stop interrupting. {would | will | did} = Vorrei che la smettessi di interrompere.
+? I wish it ___ stop raining. {would | will | is} = Vorrei che smettesse di piovere.
+? I wish he ___ whistle all the time. {wouldn't | won't | doesn't} = Vorrei che non fischiettasse in continuazione.
+? Stop ___ me! {nagging | to nag | nag} = Smettila di starmi addosso!
+? That dripping tap gets ___ my nerves. {on | in | at} = Quel rubinetto che gocciola mi dà sui nervi.
+? I'm sick ___ this job. {of | with | from} = Sono stufo di questo lavoro.
+? «Sbattere (la porta)» {slam | slip | smile}
+? «Rubinetto» {tap | top | tip}
+? «Lasciare in pace» {leave alone | leave behind | look after}
+> Vorrei che tu non fumassi in casa. → I wish you wouldn't smoke in the house. / I wish you wouldn't smoke at home.
+> Vorrei che mi richiamasse. (lui) → I wish he would call me back. / I wish he'd call me back. / I wish he would ring me back.
+~ I wish people wouldn't park in front of my house. = Vorrei che la gente non parcheggiasse davanti a casa mia.
+~ Stop tapping your pen on the desk. = Smettila di picchiettare la penna sulla scrivania.
+@ I wish you wouldn't do that. → Che cosa vuole chi parla? {che l'altro smetta | che l'altro continui | sapere perché lo fa} = Vorrei che non lo facessi.
+% I wish you would stop whistling. = Vorrei che la smettessi di fischiettare.
+! I wish you will help me. → I wish you would help me. / I wish you'd help me. = Vorrei che mi aiutassi. // `would`, non `will`.
+! I wish you don't shout. → I wish you wouldn't shout. = Vorrei che non gridassi. // `wouldn't`.
+! I wish I would stop smoking. → I wish I could stop smoking. = Magari riuscissi a smettere di fumare. // Per sé stessi: `could`.
+! Let me in peace. → Leave me alone. / Leave me in peace. = Lasciami in pace. // `leave`, non `let`.
+& hum | ham
+
+### Traduci
+I wish you would call me. = Vorrei che mi chiamassi.
+I wish you wouldn't say that. = Vorrei che non dicessi così.
+I wish the rain would stop. = Vorrei che smettesse di piovere.
+Stop it! = Smettila!
+He gets on my nerves. = Mi dà sui nervi.
+I'm tired of waiting. | I'm sick of waiting. = Sono stufo di aspettare.
+
+### Parla
+- Lamentati di due abitudini di qualcuno. → I wish my flatmate would wash up. I wish she wouldn't sing in the shower.
+- Chiedi con garbo di smettere. → Would you mind not whistling? I'm trying to concentrate.
+
+### Scrivi
+Scrivi un biglietto cortese ma deciso a un coinquilino.
+modello: Hi Leo, I wish you wouldn't leave your cups in the sink. I'd also be grateful if you could turn the music down after eleven. I wish we could talk about it calmly. Thanks, Kim
+controlla: `would` o `wouldn't` dopo `I wish you`?
+controlla: Il tono resta educato?
+
+### Glossario
+mend = aggiustare
+flatmate = coinquilino
+wash up = lavare i piatti
+sink = lavello
+calmly = con calma
+turn off = chiudere, spegnere
+
+## Giorno 257 | I condizionali misti
+obiettivo: Legare un passato diverso a un presente diverso, e viceversa.
+breve: Passato → presente: `If I had studied, I'd be a doctor now.`
+breve: Presente → passato: `If I weren't so shy, I'd have spoken to her.`
+breve: Guarda quando succede ciascuna metà.
+breve: `now` e `yesterday` aiutano a capire.
+extra: Immagina la tua vita di oggi se avessi fatto un'altra scelta.
+
+### Lezione
+#### Due mescolanze
+| Condizione | Risultato | Esempio |
+|---|---|---|
+| passata | presente | `If I'd taken that job, I'd live in Dubai now.` |
+| presente | passata | `If I liked flying, I'd have gone with them.` |
+
+---
+#### Come riconoscerli
+`if` + past perfect: un fatto del passato.
+
+`if` + passato semplice: una situazione che vale sempre.
+
+---
+#### Il risultato
+`would` + verbo per oggi; `would have` + participio per ieri.
+
+> Le due metà non devono avere per forza lo stesso tempo: dipende da quando succedono le cose.
+
+### Parole
+adventurous = che ama l'avventura [agg] | I'm not very adventurous. = Non sono molto avventuroso.
+ambitious = ambizioso [agg] | She's young and ambitious. = È giovane e ambiziosa.
+decisive = deciso, risoluto [agg] | A manager has to be decisive. = Un responsabile deve essere risoluto.
+in hindsight = col senno di poi [espr] | In hindsight, it was a mistake. = Col senno di poi è stato un errore.
+stay put = restare dove si è [v; stayed, stayed] | We decided to stay put. = Abbiamo deciso di restare dove eravamo.
+by now = a quest'ora, ormai [espr] | He should be home by now. = A quest'ora dovrebbe essere a casa.
+give it a go = fare un tentativo [v; gave, given] | I've never skied, but I'll give it a go. = Non ho mai sciato, ma ci provo.
+take the plunge = fare il grande passo [v; took, taken] | They took the plunge and moved. = Hanno fatto il grande passo e si sono trasferiti.
+settle for = accontentarsi di [v] | Don't settle for second best. = Non accontentarti di un ripiego.
+
+### Dialogo | The other life | L'altra vita
+Dan: If I'd taken that job in Australia, I'd be a different man. = Se avessi accettato quel lavoro in Australia, sarei un altro uomo.
+Clare: You'd be bright red. = Saresti rosso come un gambero.
+Dan: I'd be surfing before work. = Farei surf prima del lavoro.
+Clare: You can't swim very well. = Non nuoti molto bene.
+Dan: If I'd gone, I'd have learnt. = Se ci fossi andato, avrei imparato.
+Clare: If you were so adventurous, you'd have gone. = Se fossi così avventuroso, ci saresti andato.
+Dan: I stayed because of you. = Sono rimasto per te.
+Clare: We hadn't met. = Non ci conoscevamo ancora.
+Dan: Then I stayed because of the idea of you. = Allora sono rimasto per l'idea di te.
+Clare: Nice try. = Bel tentativo.
+Dan: If I were more decisive, I'd have a better answer. = Se fossi più sveglio, avrei una risposta migliore.
+
+### Domande
+? Dov'era il lavoro che Dan non ha accettato? {in Australia | a Dubai | in Irlanda}
+? Che cosa dice Clare di Dan in acqua? {che non nuota molto bene | che è un campione | che ha paura del mare}
+? Quando Dan ha deciso di restare, conosceva già Clare? {no | sì | da poco}
+
+### Frasi
+If I'd taken that job, I'd be living in Sydney now. = Se avessi accettato quel lavoro, adesso vivrei a Sydney.
+If you had saved some money, you wouldn't be worried now. = Se avessi risparmiato, adesso non saresti preoccupato.
+If I were more organised, I wouldn't have missed the deadline. = Se fossi più organizzato, non avrei mancato la scadenza.
+If she weren't so busy, she'd have come with us. = Se non fosse così impegnata, sarebbe venuta con noi.
+In hindsight, it was the wrong decision. = Col senno di poi è stata la decisione sbagliata.
+They took the plunge and bought a boat. = Si sono decisi e hanno comprato una barca.
+
+### Esercizi
+? If I had studied medicine, I ___ a doctor now. {would be | would have been | had been} = Se avessi studiato medicina, adesso sarei un medico.
+? If he ___ more careful, he wouldn't have broken it. {were | had | would be} = Se fosse più attento, non l'avrebbe rotto.
+? If we hadn't missed the turn, we ___ lost now. {wouldn't be | wouldn't have | hadn't been} = Se non avessimo sbagliato svolta, adesso non ci saremmo persi.
+? If I ___ afraid of flying, I'd have visited them. {weren't | wouldn't be | haven't been} = Se non avessi paura di volare, sarei andato a trovarli.
+? She'd speak better French now if she ___ to Paris last year. {had gone | goes | would go} = Adesso parlerebbe meglio il francese se l'anno scorso fosse andata a Parigi.
+? We decided to stay ___. {put | push | post} = Abbiamo deciso di restare dove eravamo.
+? «Col senno di poi» {in hindsight | in advance | in time}
+? «Che ama l'avventura» {adventurous | advertising | anxious}
+? «Accontentarsi di» {settle for | settle down | set off}
+> Se avessi mangiato qualcosa, adesso non avrei fame. → If I had eaten something, I wouldn't be hungry now. / If I'd eaten something, I wouldn't be hungry now.
+> Se fossi più alto, sarei entrato in squadra. → If I were taller, I'd have got into the team. / If I were taller, I would have got into the team. / If I was taller, I'd have got into the team.
+~ If I hadn't moved here, I wouldn't speak English today. = Se non mi fossi trasferito qui, oggi non parlerei inglese.
+~ I'd have asked her out if I weren't so shy. = Le avrei chiesto di uscire se non fossi così timido.
+@ If I hadn't gone to that party, I wouldn't be married. → Che cosa sappiamo? {è andato alla festa ed è sposato | non è andato alla festa | non è sposato} = Se non fossi andato a quella festa, non sarei sposato.
+% I'd be richer now if I had listened to you. = Adesso sarei più ricco se ti avessi ascoltato.
+! If I would have studied, I would have a better job. → If I had studied, I would have a better job. / If I'd studied, I'd have a better job. = Se avessi studiato, avrei un lavoro migliore. // `if` + past perfect.
+! If I didn't lose my phone, I would have your number now. → If I hadn't lost my phone, I would have your number now. / If I hadn't lost my phone, I'd have your number now. = Se non avessi perso il telefono, adesso avrei il tuo numero. // La condizione è passata.
+! He would be here now if he would have left on time. → He would be here now if he had left on time. = Adesso sarebbe qui se fosse partito in orario. // Niente `would` dopo `if`.
+! If she were more careful, she wouldn't broke it. → If she were more careful, she wouldn't have broken it. = Se fosse più attenta, non l'avrebbe rotto. // `wouldn't have` + participio.
+& ship | sheep
+
+### Traduci
+If I had studied, I would have passed. | If I'd studied, I'd have passed. = Se avessi studiato, sarei stato promosso.
+If I hadn't eaten so much, I would feel better now. | If I hadn't eaten so much, I'd feel better now. = Se non avessi mangiato tanto, ora starei meglio.
+I would be happier if I lived near the sea. | I'd be happier if I lived near the sea. = Sarei più contento se abitassi vicino al mare.
+In hindsight, we were lucky. = Col senno di poi siamo stati fortunati.
+She's very ambitious. = È molto ambiziosa.
+I'll give it a go. = Ci provo.
+
+### Parla
+- Immagina la tua vita se avessi fatto un'altra scelta. → If I had studied abroad, I'd speak better English now.
+- Di' un tuo difetto e che cosa ti ha fatto perdere. → If I weren't so shy, I'd have joined the choir.
+
+### Scrivi
+Scrivi: la tua vita se avessi preso un'altra strada.
+modello: When I was young, I wanted to be a pilot. If I had become a pilot, I'd be flying all over the world now. However, I'm afraid of heights! If I weren't, I'd have tried. In hindsight, teaching was a better choice.
+controlla: Almeno un condizionale misto?
+controlla: `now` o `today` nella metà che riguarda il presente?
+
+### Glossario
+bright red = rosso acceso
+skied = sciato
+second best = un ripiego
+choir = coro
+pilot = pilota
+
+## Giorno 258 | Should have, could have, would have
+obiettivo: Rimproverare (e rimproverarsi) per il passato.
+breve: `should have` + participio = avresti dovuto.
+breve: `shouldn't have` = non avresti dovuto.
+breve: `could have` = avresti potuto.
+breve: `would have` = avresti (fatto).
+extra: Scrivi tre cose che avresti dovuto fare questa settimana.
+
+### Lezione
+#### Tre sfumature
+| Forma | Significato |
+|---|---|
+| `You should have called.` | Avresti dovuto chiamare. |
+| `We could have walked.` | Saremmo potuti andare a piedi. |
+| `I would have helped.` | Avrei aiutato. |
+
+---
+#### Come si dice
+Nel parlato: `should've`, `could've`, `would've`.
+
+Suonano come «of», ma si scrive sempre `have`.
+
+---
+#### Un ringraziamento
+`You shouldn't have!` detto con un regalo in mano vuol dire «ma non dovevi!».
+
+> Dopo `should have` c'è sempre il participio: `gone`, `seen`, `taken`.
+
+### Parole
+double-check = ricontrollare [v] | Always double-check the address. = Ricontrolla sempre l'indirizzo.
+at the last minute = all'ultimo momento [espr] | He cancelled at the last minute. = Ha annullato all'ultimo momento.
+print out = stampare [v] | Print out the tickets. = Stampa i biglietti.
+run late = essere in ritardo [v; ran, run] | I'm running late. = Sono in ritardo.
+leave it too late = aspettare troppo [v; left, left] | Don't leave it too late to book. = Non aspettare troppo per prenotare.
+confirmation = conferma [n] | Have you got the confirmation email? = Hai l'e-mail di conferma?
+slip your mind = passare di mente [v; slipped, slipped] | Sorry, it slipped my mind. = Scusa, mi è passato di mente.
+forgetful = smemorato [agg] | I'm getting very forgetful. = Sto diventando molto smemorato.
+
+### Dialogo | The concert | Il concerto
+Nina: The concert was last night. = Il concerto era ieri sera.
+Raj: Last night? You should have told me! = Ieri sera? Avresti dovuto dirmelo!
+Nina: I did tell you. Twice. = Te l'ho detto, eccome. Due volte.
+Raj: You could have sent me a reminder. = Avresti potuto mandarmi un promemoria.
+Nina: I sent you three. = Te ne ho mandati tre.
+Raj: Then I should have read them. = Allora avrei dovuto leggerli.
+Nina: You could say that. = Puoi dirlo forte.
+Raj: I would have loved it. Was it good? = Mi sarebbe piaciuto tanto. È stato bello?
+Nina: It was cancelled at the last minute. = L'hanno annullato all'ultimo momento.
+Raj: So I didn't miss anything. = Quindi non mi sono perso niente.
+Nina: You missed a very long wait in the rain. = Ti sei perso una lunghissima attesa sotto la pioggia.
+Raj: Then thank you for the reminders. = Allora grazie dei promemoria.
+
+### Domande
+? Quante volte Nina aveva avvisato Raj? {due, più tre promemoria | mai | una}
+? Che cosa è successo al concerto? {l'hanno annullato all'ultimo momento | è stato bellissimo | è stato spostato a domani}
+? Che cosa si è perso Raj? {una lunga attesa sotto la pioggia | un gran concerto | la cena}
+
+### Frasi
+You should have booked in advance. = Avresti dovuto prenotare in anticipo.
+I shouldn't have eaten that last piece. = Non avrei dovuto mangiare quell'ultimo pezzo.
+We could have taken the train. = Avremmo potuto prendere il treno.
+I would have helped you, but I didn't know. = Ti avrei aiutato, ma non lo sapevo.
+You shouldn't have bothered! = Ma non dovevi disturbarti!
+He could have been seriously hurt. = Avrebbe potuto farsi male sul serio.
+
+### Esercizi
+? You ___ have told me earlier. {should | ought | can} = Avresti dovuto dirmelo prima.
+? We could have ___ a taxi. {taken | take | took} = Avremmo potuto prendere un taxi.
+? I'm so full. I shouldn't ___ eaten so much. {have | of | had} = Sono pieno. Non avrei dovuto mangiare tanto.
+? You're soaked! You ___ have taken an umbrella. {should | shouldn't | will} = Sei fradicio! Avresti dovuto prendere l'ombrello.
+? I ___ have come, but I was ill. {would | will | am} = Sarei venuto, ma stavo male.
+? Sorry, I'm ___ late. {running | doing | having} = Scusa, sono in ritardo.
+? «Promemoria» {reminder | remark | memory}
+? «Smemorato» {forgetful | forgotten | forgiving}
+? «Ricontrollare» {double-check | check in | check out}
+> Non avresti dovuto dirlo. → You shouldn't have said that. / You shouldn't have said it.
+> Avrei potuto vincere. → I could have won.
+~ You should have seen his face! = Avresti dovuto vedere la sua faccia!
+~ I would never have guessed. = Non l'avrei mai indovinato.
+@ Oh, you shouldn't have! → Quando si dice? {quando si riceve un regalo | quando qualcuno sbaglia | quando si è in ritardo} = Oh, ma non dovevi!
+% You could have warned me. = Avresti potuto avvertirmi.
+! You should had called me. → You should have called me. / You should've called me. = Avresti dovuto chiamarmi. // `should have`.
+! I should of gone home. → I should have gone home. / I should've gone home. = Sarei dovuto andare a casa. // `have`, non `of`.
+! We could have went by car. → We could have gone by car. = Saremmo potuti andare in macchina. // Participio: `gone`.
+! You must have told me: I didn't know. → You should have told me: I didn't know. = Avresti dovuto dirmelo: non lo sapevo. // Rimprovero: `should have`.
+& of | off
+
+### Traduci
+I should have studied. = Avrei dovuto studiare.
+You shouldn't have bought it. = Non avresti dovuto comprarlo.
+We could have walked. = Saremmo potuti andare a piedi.
+I would have called, but my battery was flat. | I'd have called, but my battery was flat. = Avrei chiamato, ma avevo il telefono scarico.
+You should have seen it. = Avresti dovuto vederlo.
+I'm running late. = Sono in ritardo.
+
+### Parla
+- Rimproverati per qualcosa di ieri. → I should have gone to bed earlier. I shouldn't have watched three episodes.
+- Di' che cosa avresti fatto in una situazione difficile. → I would have asked for help.
+
+### Scrivi
+Scrivi un messaggio a un amico che si è perso un evento.
+modello: Hi Raj, you should have come last night! We could have gone together. I sent you the confirmation on Monday, so you can't say you didn't know. I would have rung you, but I was running late. Next time, don't leave it too late!
+controlla: Almeno due fra `should have`, `could have`, `would have`?
+controlla: Il participio giusto?
+
+### Glossario
+bothered = disturbato
+seriously = gravemente, sul serio
+
+## Giorno 259 | Ripasso · The missed flight
+obiettivo: Rivedere rimpianti e ipotesi leggendo la storia di un volo perso.
+
+### Lettura | The missed flight | Il volo perso
+Last June, Tom and Ann missed their flight to Lisbon. = Lo scorso giugno Tom e Ann hanno perso il volo per Lisbona.
+If Tom had set an alarm, they would have woken up at five. = Se Tom avesse messo la sveglia, si sarebbero svegliati alle cinque.
+Instead, they woke up at half past seven. = Invece si sono svegliati alle sette e mezza.
+They jumped into a taxi, half dressed. = Sono saltati su un taxi mezzi vestiti.
+The road was blocked by a lorry full of oranges. = La strada era bloccata da un camion di arance.
+By the time they got to the desk, the gate had closed. = Quando sono arrivati al banco, l'imbarco era ormai chiuso.
+"We should have checked in online," said Ann. = «Avremmo dovuto fare il check-in in rete», ha detto Ann.
+Tom wished he had never gone to bed. = Tom avrebbe voluto non essere mai andato a letto.
+The next flight was full, so they decided to take the train. = Il volo successivo era pieno, così hanno deciso di prendere il treno.
+The journey lasted two days. = Il viaggio è durato due giorni.
+Somewhere in France, Ann sat next to a woman who was looking for someone to look after her small hotel. = Da qualche parte in Francia, Ann si è seduta accanto a una donna che cercava qualcuno a cui affidare il suo alberghetto.
+A year later, Tom and Ann are still there. = Un anno dopo Tom e Ann sono ancora lì.
+If they had caught the plane, they would be sitting in an office now. = Se avessero preso l'aereo, adesso sarebbero seduti in un ufficio.
+Tom still doesn't set an alarm. = Tom la sveglia continua a non metterla.
+
+### Domande
+? Perché hanno perso il volo? {non avevano messo la sveglia | il volo è partito prima | hanno sbagliato aeroporto}
+? Che cosa bloccava la strada? {un camion di arance | un incidente | una sfilata}
+? Chi ha incontrato Ann in treno? {una donna che cercava qualcuno per il suo albergo | un vecchio amico | un pilota}
+? Che cosa fanno oggi Tom e Ann? {si occupano di un piccolo albergo | lavorano in ufficio | viaggiano sempre in treno}
+
+### Scrivi
+Racconta una sfortuna che poi si è rivelata una fortuna.
+modello: Two years ago I didn't get the job I wanted. I was very disappointed and I wished I had prepared better. However, a week later I found a better one. If they had given me the first job, I would never have met my best friend.
+controlla: Un terzo condizionale?
+controlla: Un `I wish` o uno `should have`?
+
+### Parla
+- Riassumi la storia in quattro frasi. → They woke up late and missed the plane. They took the train. Ann met a woman with a hotel. Now they look after it.
+- Di' che cosa avresti fatto al loro posto. → I would have waited for the next flight.
+
+### Glossario
+set = mettere, puntare (la sveglia)
+dressed = vestito, vestiti
+jumped into = sono saltati su
+blocked by = bloccata da
+lasted = è durato
+somewhere = da qualche parte
+sitting = seduto, seduti (sit = sedersi)

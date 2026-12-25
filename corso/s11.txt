@@ -507,7 +507,7 @@ take back = riportare (indietro) [v; took, taken] | I'm going to take it back to
 faulty = difettoso [agg] | This phone is faulty. = Questo telefono è difettoso.
 hole = buco [n] | There's a hole in my sock. = Ho un calzino bucato.
 stain = macchia [n] | There's a stain on the shirt. = C'è una macchia sulla camicia.
-button = bottone [n] | A button is missing. = Manca un bottone.
+button = bottone; pulsante [n] | A button is missing. = Manca un bottone.
 zip = cerniera [n; in America: zipper] | The zip is broken. = La cerniera è rotta.
 discount = sconto [n] | Is there a discount for students? = C'è uno sconto per studenti?
 half price = a metà prezzo [espr] | All the jeans are half price today. = Oggi tutti i jeans sono a metà prezzo.

@@ -172,3 +172,32 @@ twenty-third = ventitreesimo
 twenty-pound = da venti sterline
 bump = urtare (bump into = incontrare per caso)
 hang = appendere (hang out = passare il tempo, hang up = riattaccare)
+aid = aiuto (first aid = pronto soccorso)
+kit = corredo, cassetta (first aid kit = cassetta del pronto soccorso)
+case = caso, custodia (in case = nel caso)
+hiking = escursioni a piedi
+loads = un sacco (loads of = un sacco di)
+national = nazionale
+range = catena, gamma (mountain range = catena montuosa)
+states = stati
+united = uniti
+mont = monte
+blanc = bianco (Mont Blanc = Monte Bianco)
+chance = possibilità, occasione (by any chance = per caso)
+click = cliccare
+common = comune (in common = in comune)
+engine = motore (search engine = motore di ricerca)
+error = errore
+log = registro (log in = accedere, log out = uscire)
+media = mezzi di comunicazione (social media = i social)
+neither = neanche, nessuno dei due (neither do I = neanch'io)
+plug = spina (plug in = attaccare alla presa)
+scroll = scorrere (lo schermo)
+social = sociale (social media = i social)
+type = tipo; digitare (type in = digitare)
+zoom = zoom (zoom in = ingrandire)
+class = classe, lezione (in class = in classe)
+classical = classico (classical music = musica classica)
+depend = dipendere (depend on = dipendere da)
+waste = spreco (a waste of = uno spreco di)
+worth = che vale (be worth = valere la pena)

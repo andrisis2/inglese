@@ -1,0 +1,755 @@
+# Settimana 18 | Natura e articoli
+
+## Giorno 120 | Paesaggi
+obiettivo: Descrivere un paesaggio e dire dove si trova qualcosa.
+breve: `in the mountains` · `on the coast` · `by the sea`.
+breve: `at the top of the hill` = in cima alla collina.
+breve: `at the bottom of the valley` = in fondo alla valle.
+breve: `a view of…` = una vista su…
+extra: Descrivi in inglese la foto di un posto che ti piace.
+
+### Lezione
+#### Dove?
+| Preposizione | Esempi |
+|---|---|
+| `in` | `in the mountains`, `in the woods` |
+| `on` | `on the coast`, `on a hill`, `on the beach` |
+| `by` | `by the sea`, `by the river` |
+
+---
+#### In cima e in fondo
+`at the top of the hill` = in cima alla collina
+
+`at the bottom of the valley` = in fondo alla valle
+
+---
+#### Aggettivi per la natura
+`wild` selvaggio · `peaceful` tranquillo · `steep` ripido · `flat` pianeggiante · `breathtaking` mozzafiato
+
+> Con `breathtaking`, che è già fortissimo, non si mette `very`.
+
+### Parole
+hill = collina [n] | Our house is on a hill. = La nostra casa è su una collina.
+follow = seguire [v] | Follow the signs to the lake. = Segui i cartelli fino al lago.
+part = parte [n] | This part of town is very quiet. = Questa parte della città è molto tranquilla.
+valley = valle [n] | The village is in a green valley. = Il paese è in una valle verde.
+path = sentiero [n] | Follow the path to the lake. = Segui il sentiero fino al lago.
+cliff = scogliera, dirupo [n] | The cliffs are very high. = Le scogliere sono altissime.
+rock = roccia [n] | We sat on a rock. = Ci siamo seduti su una roccia.
+stream = ruscello [n] | There's a small stream behind the house. = C'è un piccolo ruscello dietro la casa.
+wave = onda [n] | The waves were huge. = Le onde erano enormi.
+sand = sabbia [n] | The sand was very hot. = La sabbia scottava.
+shore = riva [n] | We walked along the shore. = Abbiamo camminato lungo la riva.
+woods = bosco [n] | We walked in the woods. = Abbiamo camminato nel bosco.
+landscape = paesaggio [n] | The landscape changes in autumn. = In autunno il paesaggio cambia.
+scenery = panorama, paesaggi [n] | The scenery in Scotland is amazing. = In Scozia i paesaggi sono stupendi.
+national park = parco nazionale [n] | We went camping in a national park. = Abbiamo fatto campeggio in un parco nazionale.
+cave = grotta [n] | We visited a famous cave. = Abbiamo visitato una grotta famosa.
+top = cima [n] | We got to the top at noon. = Siamo arrivati in cima a mezzogiorno.
+bottom = fondo, piede [n] | There's a farm at the bottom of the hill. = Ai piedi della collina c'è una fattoria.
+steep = ripido [agg] | The path is very steep. = Il sentiero è molto ripido.
+flat = pianeggiante, piatto [agg] | The country is very flat here. = Qui la campagna è piatta.
+peaceful = tranquillo, sereno [agg] | It's so peaceful here. = Qui c'è una gran pace.
+breathtaking = mozzafiato [agg] | The view was breathtaking. = La vista era mozzafiato.
+wild = selvaggio [agg] | This part of the coast is very wild. = Questo tratto di costa è molto selvaggio.
+
+### Dialogo | Where shall we go? | Dove andiamo?
+Anna: Where shall we go this weekend? = Dove andiamo questo fine settimana?
+Ben: What about the mountains? = Che ne dici della montagna?
+Anna: I'd rather go to the coast. I love watching the waves. = Preferirei il mare. Adoro guardare le onde.
+Ben: The beach in Brighton is all stones, not sand. = La spiaggia di Brighton è tutta di sassi, non di sabbia.
+Anna: I don't mind. We can walk along the shore. = Non importa. Possiamo passeggiare sulla riva.
+Ben: Or we can go to a national park. There are hills, woods and streams. = Oppure andiamo in un parco nazionale. Ci sono colline, boschi e ruscelli.
+Anna: Is the walking difficult? = Si fa fatica a camminare?
+Ben: Some paths are steep, but the view from the top is breathtaking. = Alcuni sentieri sono ripidi, ma la vista dalla cima è mozzafiato.
+Anna: All right, you win. But I'm making the sandwiches. = Va bene, hai vinto. Ma i panini li preparo io.
+
+### Domande
+? Che cosa preferisce Anna all'inizio? {il mare | la montagna | la città}
+? Com'è la spiaggia di Brighton? {di sassi | di sabbia bianca | piccolissima}
+? Che cosa c'è di bello nel parco nazionale? {la vista dalla cima | un lago famoso | un castello}
+
+### Frasi
+The village is in a quiet valley between two hills. = Il paese è in una valle tranquilla tra due colline.
+We walked through the woods to the lake. = Abbiamo attraversato il bosco fino al lago.
+There's a beautiful view from the top of the hill. = Dalla cima della collina c'è una bella vista.
+The waves were very high this morning. = Stamattina le onde erano altissime.
+I love living by the sea. = Adoro vivere in riva al mare.
+The path goes along the river. = Il sentiero costeggia il fiume.
+
+### Esercizi
+? The hotel is ___ the sea. {by | in | over} = L'albergo è sul mare.
+? We got to the ___ of the mountain. {top | high | up} = Siamo arrivati in cima alla montagna.
+? «Sentiero» {path | street | stream}
+? «Ruscello» {stream | shore | wave}
+? «Ripido» {steep | sleep | slip}
+? The view ___ the window is amazing. {from | since | by} = La vista dalla finestra è stupenda.
+? «Bosco» {woods | wool | words}
+> C'è un fiume in fondo alla valle. → There's a river at the bottom of the valley. / There is a river at the bottom of the valley.
+> La vista era bellissima. → The view was beautiful. / The view was lovely. / The view was wonderful. / The view was amazing. / The view was breathtaking.
+~ The house on the hill has a wonderful view. = La casa sulla collina ha una vista stupenda.
+~ We can have a picnic next to the stream. = Possiamo fare un picnic accanto al ruscello.
+@ The beach was empty and very peaceful. → Com'era la spiaggia? {vuota e tranquilla | affollata | piena di onde} = La spiaggia era vuota e molto tranquilla.
+% The scenery was breathtaking. = Il panorama era mozzafiato.
+! We live in the sea. → We live by the sea. / We live at the seaside. = Viviamo al mare. // «Al mare» è `by the sea`.
+! I like walking on the woods. → I like walking in the woods. = Mi piace camminare nel bosco. // Si dice `in the woods`.
+! We had lunch at the top from the hill. → We had lunch at the top of the hill. = Abbiamo pranzato in cima alla collina. // `the top of`.
+! The view is very breathtaking. → The view is breathtaking. = La vista è mozzafiato. // Aggettivo già fortissimo: senza `very`.
+& sand | send
+
+### Traduci
+We climbed to the top of the hill. = Siamo saliti in cima alla collina.
+There's a small beach at the bottom of the cliff. = Ai piedi della scogliera c'è una spiaggetta.
+The path is too steep for children. = Il sentiero è troppo ripido per i bambini.
+I'd love to live in a peaceful valley. = Mi piacerebbe vivere in una valle tranquilla.
+There's a big cave near the village. = Vicino al paese c'è una grande grotta.
+Shall we sit on that rock? = Ci sediamo su quella roccia?
+
+### Parla
+- Descrivi il paesaggio vicino a casa tua. → There are hills behind my house and a river near the town.
+- Di' dove preferisci passare le vacanze. → I prefer the coast because I love the sea.
+
+### Scrivi
+Descrivi un posto nella natura che ami.
+modello: My favourite place is a small valley in the north of Italy. There's a stream at the bottom and there are woods on both sides. In summer the grass is full of flowers. It's very peaceful, and the view from the top of the path is breathtaking.
+controlla: `in`, `on`, `by`, `at the top of` usati bene?
+controlla: Almeno tre aggettivi diversi?
+
+### Glossario
+stone = sasso, pietra
+side = lato, parte
+
+## Giorno 121 | Animali
+obiettivo: Parlare di animali, domestici e selvatici.
+breve: Plurali particolari: `sheep → sheep`, `deer → deer`, `mouse → mice`.
+breve: `Have you got any pets?` = Hai animali?
+breve: `be afraid of` = avere paura di.
+breve: Gli animali sono `it`; quelli di casa spesso `he` o `she`.
+extra: Descrivi il tuo animale ideale.
+
+### Lezione
+#### In campagna
+`cow` mucca · `sheep` pecora · `pig` maiale · `horse` cavallo · `duck` anatra
+
+---
+#### Nel bosco
+`fox` volpe · `deer` cervo · `rabbit` coniglio · `squirrel` scoiattolo · `frog` rana
+
+---
+#### Plurali che non cambiano
+`one sheep, two sheep` · `one deer, three deer` · `one fish, many fish`
+
+---
+#### It, he o she?
+`I saw a fox. It was beautiful.`
+
+Di un cane o un gatto di casa: `He's very friendly.`
+
+### Parole
+bird = uccello [n] | The birds are singing. = Gli uccelli cantano.
+cow = mucca [n] | There are cows in the field. = Nel campo ci sono le mucche.
+sheep = pecora [n; plurale sheep] | We saw hundreds of sheep. = Abbiamo visto centinaia di pecore.
+pig = maiale [n] | The farmer has got two pigs. = Il contadino ha due maiali.
+duck = anatra [n] | The children are feeding the ducks. = I bambini danno da mangiare alle anatre.
+pond = stagno [n] | There are ducks on the pond. = Sullo stagno ci sono le anatre.
+frog = rana [n] | I heard a frog near the pond. = Ho sentito una rana vicino allo stagno.
+rabbit = coniglio [n] | My daughter wants a rabbit. = Mia figlia vuole un coniglio.
+mouse = topo [n; plurale mice] | There's a mouse in the kitchen! = C'è un topo in cucina!
+fox = volpe [n] | A fox was looking at us. = Una volpe ci guardava.
+deer = cervo [n; plurale deer] | You can see deer in this park. = In questo parco si vedono i cervi.
+squirrel = scoiattolo [n] | There's a squirrel in the tree. = C'è uno scoiattolo sull'albero.
+bee = ape [n] | Bees make honey. = Le api fanno il miele.
+spider = ragno [n] | There's a spider on the wall. = C'è un ragno sul muro.
+snake = serpente [n] | Snakes haven't got legs. = I serpenti non hanno le zampe.
+bear = orso [n] | There are bears in these mountains. = Su queste montagne ci sono gli orsi.
+lion = leone [n] | We saw lions on the safari. = Al safari abbiamo visto i leoni.
+elephant = elefante [n] | Elephants are very clever. = Gli elefanti sono molto intelligenti.
+paw = zampa (di cane o gatto) [n] | The dog hurt its paw. = Il cane si è fatto male alla zampa.
+tail = coda [n] | Our cat has got a long tail. = Il nostro gatto ha la coda lunga.
+be afraid of = avere paura di [v; was, been] | Are you afraid of dogs? = Hai paura dei cani?
+hunt = cacciare [v] | Cats hunt at night. = I gatti cacciano di notte.
+
+### Dialogo | At the farm | In fattoria
+Mum: Look! What's that in the field? = Guarda! Cosa c'è nel campo?
+Tim: It's a cow! And there are sheep too. = È una mucca! E ci sono anche le pecore.
+Tim: Can I feed the ducks? = Posso dare da mangiare alle anatre?
+Mum: Yes, but don't give them sweets. = Sì, ma non dare loro caramelle.
+Tim: Mum, there's a huge spider on your bag! = Mamma, c'è un ragno enorme sulla tua borsa!
+Mum: Take it away! I'm afraid of spiders! = Toglilo! Ho paura dei ragni!
+Tim: It's only a small one. Oh, and there's a snake! = È piccolino. Oh, e c'è un serpente!
+Mum: What?! = Cosa?!
+Tim: No, sorry, it's only an old belt. = No, scusa, è solo una vecchia cintura.
+Mum: I think we'll go and look at the rabbits. = Mi sa che andiamo a vedere i conigli.
+
+### Domande
+? Che cosa vuole fare Tim con le anatre? {dar loro da mangiare | accarezzarle | fotografarle}
+? Di che cosa ha paura la mamma? {dei ragni | delle mucche | dei cavalli}
+? Che cos'era il «serpente»? {una vecchia cintura | un bastone | un serpente vero}
+
+### Frasi
+Have you got any pets? = Hai animali?
+The rabbit is hiding under the table. = Il coniglio si sta nascondendo sotto il tavolo.
+Don't be afraid, he's very friendly. = Non avere paura, è molto buono.
+Our dog doesn't like other dogs. = Al nostro cane non piacciono gli altri cani.
+We saw a deer in the woods this morning. = Stamattina abbiamo visto un cervo nel bosco.
+Cows give us milk. = Le mucche ci danno il latte.
+
+### Esercizi
+? There are ten ___ in the field. {sheep | sheeps | sheepes} = Nel campo ci sono dieci pecore.
+? Il plurale di `mouse` {mice | mouses | mices}
+? «Coda» {tail | paw | leg}
+? «Volpe» {fox | frog | deer}
+? I'm afraid ___ dogs. {of | from | at} = Ho paura dei cani.
+? «Dare da mangiare» {feed | eat | food}
+? «Scoiattolo» {squirrel | spider | snake}
+> Hai paura dei serpenti? → Are you afraid of snakes?
+> Ci sono molti uccelli in giardino. → There are a lot of birds in the garden. / There are lots of birds in the garden. / There are many birds in the garden.
+~ The children want to feed the ducks. = I bambini vogliono dare da mangiare alle anatre.
+~ Is that a fox or a dog? = È una volpe o un cane?
+@ Our cat sleeps all day and hunts at night. → Quando caccia il gatto? {di notte | di giorno | mai} = Il nostro gatto dorme tutto il giorno e di notte va a caccia.
+% There's a squirrel on the balcony. = C'è uno scoiattolo sul balcone.
+! I have fear of spiders. → I'm afraid of spiders. / I am afraid of spiders. = Ho paura dei ragni. // «Avere paura» è `be afraid of`.
+! We saw two deers. → We saw two deer. = Abbiamo visto due cervi. // `deer` non cambia al plurale.
+! The dog has got a long queue. → The dog has got a long tail. / The dog has a long tail. = Il cane ha la coda lunga. // La coda di un animale è `tail`; `queue` è la fila.
+! I have got two fishes at home. → I have got two fish at home. / I've got two fish at home. = A casa ho due pesci. // `fish` di solito non cambia.
+& bird | beard
+
+### Traduci
+My sister has got a black rabbit. = Mia sorella ha un coniglio nero.
+Elephants are bigger than lions. = Gli elefanti sono più grandi dei leoni.
+I'm not afraid of mice. = Non ho paura dei topi.
+The birds were singing in the trees. = Gli uccelli cantavano sugli alberi.
+Have you ever seen a bear? = Hai mai visto un orso?
+Don't feed the wild animals. = Non date da mangiare agli animali selvatici.
+
+### Parla
+- Parla del tuo animale (o di quello che vorresti). → I haven't got a pet, but I'd like a cat.
+- Di' di quale animale hai paura. → I'm afraid of snakes.
+
+### Scrivi
+Descrivi un animale che conosci.
+modello: My neighbour has got a big old dog called Max. He's got long brown hair and a very long tail. He's afraid of cats, so he hides when our cat comes into the garden! He sleeps most of the day and loves children.
+controlla: `it` oppure `he / she`?
+controlla: I plurali particolari?
+
+## Giorno 122 | The o niente? (1)
+obiettivo: Sapere quando mettere `the` e quando no.
+breve: In generale niente articolo: `I love dogs.` `Music is important.`
+breve: Una cosa precisa vuole `the`: `The dogs next door are noisy.`
+breve: Pasti, sport, lingue: senza articolo.
+breve: `go to bed / school / work` senza articolo.
+extra: Scrivi cinque frasi su ciò che ami in generale, senza `the`.
+
+### Lezione
+#### In generale o in particolare?
+| Generale | Particolare |
+|---|---|
+| `Life is short.` | `The life of a nurse is hard.` |
+| `I like coffee.` | `The coffee in this cafe is good.` |
+| `Children love games.` | `The children are asleep.` |
+
+---
+#### Senza articolo
+- i pasti: `have breakfast`
+- sport e giochi: `play football`
+- lingue e materie: `I study English.`
+- giorni e mesi: `on Monday`, `in May`
+
+---
+#### Un'eccezione utile
+Gli strumenti musicali vogliono `the`: `play the piano`.
+
+---
+#### School, bed, work…
+`go to school` (per studiare) ma `go to the school` (per un altro motivo).
+
+`in bed`, `at work`, `at home`, `in hospital`, `in prison`.
+
+### Parole
+love = amore [n] | All you need is love. = Basta l'amore.
+nature = natura [n] | I love nature. = Amo la natura.
+health = salute [n] | Health is more important than money. = La salute è più importante dei soldi.
+happiness = felicità [n] | Money can't buy happiness. = I soldi non fanno la felicità.
+freedom = libertà [n] | Children need freedom. = I bambini hanno bisogno di libertà.
+peace = pace [n] | Everybody wants peace. = Tutti vogliono la pace.
+war = guerra [n] | My grandfather remembers the war. = Mio nonno si ricorda la guerra.
+crime = criminalità, reato [n] | Crime is a big problem in some cities. = In alcune città la criminalità è un grosso problema.
+society = società [n] | Society is changing. = La società sta cambiando.
+government = governo [n] | The government wants to help young people. = Il governo vuole aiutare i giovani.
+education = istruzione [n] | Education is very important. = L'istruzione è importantissima.
+prison = prigione, carcere [n] | He's in prison. = È in carcere.
+death = morte [n] | He isn't afraid of death. = Non ha paura della morte.
+moon = luna [n] | We looked at the moon. = Abbiamo guardato la luna.
+power = potere; corrente elettrica [n] | Money and power don't make people happy. = Soldi e potere non rendono felici.
+
+### Dialogo | Big questions | Le grandi domande
+Marta: I'm doing a survey. What's the most important thing in life? = Sto facendo un sondaggio. Qual è la cosa più importante nella vita?
+Nico: Health, I think. = La salute, credo.
+Marta: More important than money? = Più dei soldi?
+Nico: Of course. Money can't buy health. = Certo. La salute non si compra con i soldi.
+Marta: And what about love? = E l'amore?
+Nico: Love is important too. And freedom. = Anche l'amore è importante. E la libertà.
+Marta: What about nature? = E la natura?
+Nico: I love nature. The park near my house is my favourite place. = Amo la natura. Il parco vicino a casa è il mio posto preferito.
+Marta: Last question: is the government doing enough for young people? = Ultima domanda: il governo fa abbastanza per i giovani?
+Nico: No. But the coffee you're drinking looks very good. Can I have one? = No. Ma il caffè che stai bevendo ha un aspetto ottimo. Ne posso avere uno?
+
+### Domande
+? Che cosa è più importante per Nico? {la salute | i soldi | il lavoro}
+? Qual è il suo posto preferito? {il parco vicino a casa | il mare | la montagna}
+? Che cosa vuole alla fine? {un caffè | un passaggio | un lavoro}
+
+### Frasi
+I think health is the most important thing. = Secondo me la salute è la cosa più importante.
+Dogs are very friendly animals. = I cani sono animali molto socievoli.
+The dogs next door are very noisy. = I cani dei vicini sono molto rumorosi.
+We usually have lunch at one. = Di solito pranziamo all'una.
+My son goes to school by bus. = Mio figlio va a scuola in autobus.
+I'm going to bed. = Vado a letto.
+
+### Esercizi
+? I love ___. {dogs | the dogs | a dogs} = Adoro i cani.
+? ___ coffee in this cafe is excellent. {The | A | Some} = Il caffè di questo bar è ottimo.
+? My children like ___. {music | the music | a music} = Ai miei figli piace la musica.
+? We play ___ on Sundays. {football | the football | a football} = La domenica giochiamo a calcio.
+? She plays ___ very well. {the piano | a piano | piano the} = Suona benissimo il pianoforte.
+? He goes ___ at seven. {to work | to the work | at the work} = Va al lavoro alle sette.
+? «La vita è bella.» {Life is beautiful. | The life is beautiful. | A life is beautiful.}
+> Mi piace la cioccolata. → I like chocolate. / I love chocolate.
+> La natura è molto importante. → Nature is very important. / Nature is really important.
+~ Money can't buy happiness. = I soldi non comprano la felicità.
+~ The people in this town are very kind. = La gente di questo paese è molto gentile.
+@ Tom is in hospital. → Perché Tom è in ospedale? {è ricoverato | ci lavora | è lì per una visita} = Tom è ricoverato in ospedale.
+% Education is very important for everybody. = L'istruzione è molto importante per tutti.
+! I love the animals. → I love animals. = Adoro gli animali. // In generale niente `the`.
+! The life is short. → Life is short. = La vita è breve. // `life` in generale non vuole l'articolo.
+! I'm going to the bed. → I'm going to bed. / I am going to bed. = Vado a letto. // `go to bed`.
+! He speaks the English. → He speaks English. = Parla inglese. // Le lingue senza articolo.
+& war | were
+
+### Traduci
+I don't like football. = Il calcio non mi piace.
+Freedom is very important. = La libertà è molto importante.
+The children are in bed. = I bambini sono a letto.
+We have breakfast at home. = Facciamo colazione a casa.
+The music at the party was great. = La musica alla festa era bellissima.
+Children need love. = I bambini hanno bisogno d'amore.
+
+### Parla
+- Di' qual è per te la cosa più importante nella vita. → For me, health and happiness are the most important things.
+- Di' che cosa ti piace, senza `the`. → I love music and nature.
+
+### Scrivi
+Che cosa conta per te? Scrivi cinque o sei frasi.
+modello: For me, family is more important than work. I love nature and animals. Money is useful, but it can't buy happiness. I think education is very important, and the schools in my town are good.
+controlla: Niente `the` per le cose in generale?
+controlla: `the` solo per cose precise?
+
+### Glossario
+survey = sondaggio
+
+## Giorno 123 | The o niente? (2): i nomi geografici
+obiettivo: Usare l'articolo con i nomi di luoghi.
+breve: Senza `the`: paesi, città, laghi, monti singoli (`Italy, Rome, Lake Garda`).
+breve: Con `the`: fiumi, mari, catene di monti (`the Thames, the Alps`).
+breve: Con `the`: `the United States`, `the United Kingdom`, `the Netherlands`.
+breve: `in northern Italy` = nel nord Italia.
+extra: Nomina in inglese dieci posti che vorresti vedere.
+
+### Lezione
+#### Senza the
+| Che cosa | Esempi |
+|---|---|
+| paesi e continenti | `Italy`, `France`, `Europe` |
+| città | `Rome`, `London` |
+| laghi | `Lake Garda`, `Lake Como` |
+| un monte solo | `Mont Blanc`, `Mount Etna` |
+| strade e piazze | `Oxford Street`, `Trafalgar Square` |
+
+---
+#### Con the
+| Che cosa | Esempi |
+|---|---|
+| fiumi | `the Thames`, `the Po` |
+| mari e oceani | `the Mediterranean`, `the Atlantic` |
+| catene di monti | `the Alps`, `the Dolomites` |
+| nomi plurali o con `Kingdom`, `States` | `the Netherlands`, `the United States` |
+
+---
+#### Edifici
+`the British Museum`, `the Eiffel Tower`, ma `Buckingham Palace`.
+
+### Parole
+east = est [n] | The sun comes up in the east. = Il sole sorge a est.
+west = ovest [n] | Portugal is west of Spain. = Il Portogallo è a ovest della Spagna.
+northern = del nord, settentrionale [agg] | Milan is in northern Italy. = Milano è nel nord Italia.
+southern = del sud, meridionale [agg] | I love southern France. = Adoro il sud della Francia.
+eastern = orientale [agg] | They travelled around eastern Europe. = Hanno girato l'Europa orientale.
+western = occidentale [agg] | They live on the western coast. = Vivono sulla costa occidentale.
+border = confine [n] | The town is near the border. = La cittadina è vicino al confine.
+region = regione [n] | Tuscany is a beautiful region. = La Toscana è una bella regione.
+kingdom = regno [n] | It was a very old kingdom. = Era un regno antichissimo.
+mountain range = catena montuosa [n] | The Alps are a mountain range. = Le Alpi sono una catena montuosa.
+million = milione [num] | London has nine million people. = Londra ha nove milioni di abitanti.
+population = popolazione, abitanti [n] | The population of Italy is about sixty million. = L'Italia ha circa sessanta milioni di abitanti.
+flag = bandiera [n] | The Italian flag is green, white and red. = La bandiera italiana è verde, bianca e rossa.
+nationality = nazionalità [n] | What's your nationality? = Di che nazionalità sei?
+correct = corretto, esatto [agg] | Your answer is correct. = La tua risposta è corretta.
+
+### Dialogo | A geography quiz | Un quiz di geografia
+Host: Question one. What's the longest river in the world? = Prima domanda. Qual è il fiume più lungo del mondo?
+Sam: The Nile! = Il Nilo!
+Host: Correct. Where are the Dolomites? = Esatto. Dove sono le Dolomiti?
+Sam: In northern Italy. = Nel nord Italia.
+Host: Very good. Which sea is between Europe and Africa? = Benissimo. Quale mare c'è tra l'Europa e l'Africa?
+Sam: The Mediterranean. = Il Mediterraneo.
+Host: Yes. What's the capital of the Netherlands? = Sì. Qual è la capitale dei Paesi Bassi?
+Sam: Amsterdam. = Amsterdam.
+Host: And the last one. Where is the British Museum? = E l'ultima. Dove si trova il British Museum?
+Sam: In London, next to, um, a very good pizza place! = A Londra, accanto a, ehm, un'ottima pizzeria!
+
+### Domande
+? Qual è il fiume più lungo del mondo? {il Nilo | il Tamigi | il Po}
+? Dove sono le Dolomiti? {nel nord Italia | nei Paesi Bassi | in Africa}
+? Quale mare c'è tra Europa e Africa? {il Mediterraneo | l'Atlantico | il Mare del Nord}
+
+### Frasi
+The Thames goes through London. = Il Tamigi attraversa Londra.
+We spent a week in the Alps last winter. = L'inverno scorso abbiamo passato una settimana sulle Alpi.
+Lake Garda is the largest lake in Italy. = Il lago di Garda è il più grande d'Italia.
+My cousin lives in the United States. = Mio cugino vive negli Stati Uniti.
+Sicily is an island in the Mediterranean. = La Sicilia è un'isola del Mediterraneo.
+Rome is on the Tiber. = Roma è sul Tevere.
+
+### Esercizi
+? Qual è giusto? {the Alps | Alps the | an Alps}
+? I'd love to visit ___. {Japan | the Japan | a Japan} = Mi piacerebbe visitare il Giappone.
+? He lives in ___. {the United Kingdom | United Kingdom | a United Kingdom} = Vive nel Regno Unito.
+? We swam in ___. {Lake Como | the Lake Como | a Lake Como} = Abbiamo nuotato nel lago di Como.
+? «Il Tamigi» {the Thames | Thames | a Thames}
+? «Ovest» {west | east | south}
+? «Confine» {border | board | flag}
+> Il Po è un fiume italiano. → The Po is an Italian river. / The Po is a river in Italy.
+> Abito nel nord Italia. → I live in northern Italy. / I live in the north of Italy.
+~ Is London bigger than Paris? = Londra è più grande di Parigi?
+~ The population of Rome is about three million. = A Roma abitano circa tre milioni di persone.
+@ My family comes from southern Italy. → Da dove viene la famiglia? {dal sud Italia | dal nord Italia | dall'estero} = La mia famiglia viene dal sud Italia.
+% Mount Etna is in Sicily. = L'Etna è in Sicilia.
+! I live in the Italy. → I live in Italy. = Vivo in Italia. // I paesi al singolare senza `the`.
+! We went to the Lake Garda. → We went to Lake Garda. = Siamo andati al lago di Garda. // I laghi senza articolo.
+! Thames is a river. → The Thames is a river. = Il Tamigi è un fiume. // I fiumi vogliono `the`.
+! She's from United States. → She's from the United States. / She is from the United States. = Viene dagli Stati Uniti. // `the United States`.
+& west | wet
+
+### Traduci
+Where is the British Museum? = Dov'è il British Museum?
+The Mediterranean is warmer than the Atlantic. = Il Mediterraneo è più caldo dell'Atlantico.
+We're going to visit the Netherlands. = Visiteremo i Paesi Bassi.
+He wants to climb Mont Blanc. = Vuole scalare il Monte Bianco.
+France is west of Italy. = La Francia è a ovest dell'Italia.
+What's the population of your town? = Quanti abitanti ha la tua città?
+
+### Parla
+- Di' dove si trova la tua città. → My town is in northern Italy, near the Alps.
+- Fai un quiz di geografia a qualcuno. → What's the longest river in Italy?
+
+### Scrivi
+Descrivi la geografia del tuo paese in poche righe.
+modello: Italy is in southern Europe. There are mountains in the north, the Alps, and in the centre, the Apennines. The longest river is the Po. There are many beautiful lakes, for example Lake Garda, and the sea is all around: the Adriatic is in the east.
+controlla: `the` con fiumi, mari e catene di monti?
+controlla: Niente articolo con paesi, città e laghi?
+
+### Glossario
+Europe = Europa
+Africa = Africa
+Nile = Nilo
+Mediterranean = Mediterraneo
+Atlantic = Atlantico
+Adriatic = Adriatico
+Thames = Tamigi
+Po = Po
+Tiber = Tevere
+Alps = Alpi
+Dolomites = Dolomiti
+Apennines = Appennini
+Mont Blanc = Monte Bianco
+Mount = monte
+Etna = Etna
+Netherlands = Paesi Bassi
+United Kingdom = Regno Unito
+United States = Stati Uniti
+Portugal = Portogallo
+Tuscany = Toscana
+Sicily = Sicilia
+Amsterdam = Amsterdam
+British = britannico
+Palace = palazzo
+Tower = torre
+Eiffel = Eiffel
+Buckingham = Buckingham
+Trafalgar = Trafalgar
+Garda = Garda
+Como = Como
+um = ehm
+pizza = pizza
+example = esempio
+
+## Giorno 124 | Much, many, few, little
+obiettivo: Parlare di quantità grandi e piccole.
+breve: `much` e `little` con i non numerabili; `many` e `few` con i plurali.
+breve: `a few` = alcuni · `few` = pochi (quasi nessuno).
+breve: `hardly any` = quasi niente.
+breve: `furniture`, `information`, `advice` non hanno il plurale.
+extra: Guarda in cucina e di' quanto c'è di ogni cosa.
+
+### Lezione
+#### Numerabili e no
+| | Numerabili | Non numerabili |
+|---|---|---|
+| tanto | `many`, `a lot of` | `much`, `a lot of` |
+| un po' | `a few` | `a little` |
+| poco | `few` | `little` |
+
+---
+#### A few o few?
+`I've got a few friends.` (alcuni: va bene)
+
+`He's got few friends.` (pochi: peccato)
+
+Lo stesso con `a little` e `little`.
+
+---
+#### Altre quantità
+`a couple of` un paio di · `several` parecchi · `loads of` un sacco di · `none` nessuno
+
+---
+#### Senza plurale
+`some furniture` · `a piece of advice` · `a lot of information`
+
+### Parole
+few = pochi [det] | Few people know this. = Poche persone lo sanno.
+little = poco [det] | We have little time. = Abbiamo poco tempo.
+a couple of = un paio di [espr] | I'll be there in a couple of minutes. = Arrivo tra un paio di minuti.
+several = diversi, parecchi [det] | I've been there several times. = Ci sono stato diverse volte.
+loads of = un sacco di [espr] | We've got loads of food. = Abbiamo un sacco di roba da mangiare.
+hardly any = quasi niente, quasi nessuno [espr] | There's hardly any milk. = Non c'è quasi più latte.
+none = nessuno, niente [pron] | How many are there? None. = Quanti ce ne sono? Nessuno.
+quite a few = parecchi [espr] | Quite a few people came. = È venuta parecchia gente.
+most of = la maggior parte di [espr] | Most of my friends work. = La maggior parte dei miei amici lavora.
+amount = quantità, somma [n] | It's a large amount of money. = È una grossa somma.
+crowd = folla [n] | There was a big crowd. = C'era una gran folla.
+furniture = mobili [n] | The furniture is new. = I mobili sono nuovi.
+equipment = attrezzatura [n] | We need new equipment. = Ci serve attrezzatura nuova.
+progress = progressi [n] | You're making progress! = Stai facendo progressi!
+litter = rifiuti (per strada) [n] | Don't drop litter. = Non gettate rifiuti per terra.
+
+### Dialogo | The new flat | La casa nuova
+Laura: So, how's the new flat? = Allora, com'è la casa nuova?
+Dan: Nice, but there's hardly any furniture. = Bella, ma non ci sono quasi mobili.
+Laura: Have you got a bed? = Un letto ce l'hai?
+Dan: Yes, a bed, a couple of chairs and a very old table. = Sì, un letto, un paio di sedie e un tavolo vecchissimo.
+Laura: Any food? = E da mangiare?
+Dan: Very little. Some bread and a few eggs. = Pochissimo. Un po' di pane e qualche uovo.
+Laura: And the neighbours? Are they nice? = E i vicini? Sono gentili?
+Dan: I've only met a few, but most of them seem friendly. = Ne ho conosciuti solo alcuni, ma quasi tutti sembrano cordiali.
+Laura: Do you need anything? I've got loads of plates. = Ti serve qualcosa? Ho un sacco di piatti.
+Dan: That's great. I haven't got any! = Fantastico. Io non ne ho neanche uno!
+
+### Domande
+? Che cosa c'è in casa di Dan? {un letto, due sedie e un tavolo | tutti i mobili | solo un letto}
+? Quanto cibo ha? {pochissimo | molto | niente}
+? Che cosa gli offre Laura? {dei piatti | dei mobili | da mangiare}
+
+### Frasi
+We haven't got much time. = Non abbiamo molto tempo.
+There are too many cars in the city. = In città ci sono troppe macchine.
+Can you give me a little help? = Mi puoi dare un piccolo aiuto?
+Very few people speak this language. = Pochissime persone parlano questa lingua.
+I've read several of his books. = Ho letto diversi suoi libri.
+Most of the furniture is old. = Quasi tutti i mobili sono vecchi.
+
+### Esercizi
+? How ___ money have you got? {much | many | few} = Quanti soldi hai?
+? How ___ people were there? {many | much | little} = Quante persone c'erano?
+? I've got ___ friends here, so I'm happy. {a few | few | little} = Qui ho qualche amico, quindi sono contento.
+? We have very ___ time. Hurry! {little | few | a few} = Abbiamo pochissimo tempo. Sbrigati!
+? There's hardly ___ bread. {any | some | no} = Non c'è quasi pane.
+? «Un paio di» {a couple of | a pair from | two of}
+? «Mobili» {furniture | furnitures | forniture}
+> Al parco c'è poca gente. → There are few people in the park. / There aren't many people in the park. / There are very few people in the park. / There are not many people in the park.
+> Vuoi un po' di zucchero? → Would you like a little sugar? / Do you want a little sugar? / Would you like some sugar? / Do you want some sugar?
+~ There's a lot of information on the website. = Sul sito ci sono un sacco di informazioni.
+~ He has got hardly any money. = Non ha quasi un soldo.
+@ Quite a few people came to the party. → Quanta gente è venuta? {parecchia | quasi nessuno | tutti} = Alla festa è venuta parecchia gente.
+% You're making good progress. = Stai facendo buoni progressi.
+! I need some informations. → I need some information. = Mi servono delle informazioni. // `information` non ha il plurale.
+! How much eggs do we need? → How many eggs do we need? = Quante uova ci servono? // Si contano: `many`.
+! We bought new furnitures. → We bought new furniture. = Abbiamo comprato mobili nuovi. // `furniture` non ha il plurale.
+! The people is friendly. → The people are friendly. = La gente è cordiale. // `people` vuole il verbo al plurale.
+& few | view
+
+### Traduci
+I drink very little coffee. = Bevo pochissimo caffè.
+There aren't many shops near my house. = Vicino a casa mia non ci sono molti negozi.
+She's got a few days off next week. = La settimana prossima ha qualche giorno di ferie.
+None of my friends play tennis. = Nessuno dei miei amici gioca a tennis.
+We've got loads of time. = Abbiamo un sacco di tempo.
+He gave me a useful piece of advice. = Mi ha dato un consiglio utile.
+
+### Parla
+- Di' che cosa hai in frigo. → I've got some milk, a few eggs and a little butter.
+- Di' quanti amici vedi nel fine settimana. → I see quite a few friends at the weekend.
+
+### Scrivi
+Descrivi la tua città usando le quantità.
+modello: My town has got a lot of shops and a few good restaurants. There aren't many parks, and there are very few trees in the centre. On Saturdays there's a big crowd in the square. Most of the people are friendly.
+controlla: `much / little` con i non numerabili, `many / few` con i plurali?
+controlla: `a few` o `few`?
+
+## Giorno 125 | Ought to e had better
+obiettivo: Dare consigli decisi e avvertimenti.
+breve: `ought to` = dovresti (come `should`).
+breve: `had better` (`'d better`) = faresti meglio a.
+breve: `You'd better take a torch.`
+breve: Negativa: `You'd better not go alone.`
+extra: Dai a un amico tre consigli per una gita in montagna.
+
+### Lezione
+#### Tre modi di consigliare
+| Forma | Che cosa fa | Esempio |
+|---|---|---|
+| `should` | consiglio | `You should rest.` |
+| `ought to` | consiglio, un po' più formale | `You ought to see a doctor.` |
+| `had better` | avvertimento: se no, succede qualcosa | `We'd better go now.` |
+
+---
+#### La forma
+Dopo `had better` il verbo senza `to`: `You'd better hurry.`
+
+Negativa: `You'd better not be late.`
+
+> In `I'd better go` la `'d` è `had`, non `would`.
+
+---
+#### In gita
+`go hiking` fare escursioni · `first aid kit` cassetta del pronto soccorso · `in case` nel caso
+
+### Parole
+ought to = dovresti, dovrebbe [v] | You ought to see this film. = Dovresti vedere questo film.
+had better = faresti meglio a [v] | You'd better take a coat. = Faresti meglio a prendere il cappotto.
+make sure = assicurarsi [v; made, made] | Make sure you lock the door. = Assicurati di chiudere a chiave la porta.
+in case = nel caso [cong] | Take a map in case you get lost. = Porta una cartina, nel caso ti perdessi.
+go hiking = fare escursioni a piedi [v; went, gone] | We go hiking every Sunday. = Ogni domenica facciamo un'escursione.
+get lost = perdersi [v; got, got] | It's easy to get lost in these woods. = In questi boschi è facile perdersi.
+waterproof = impermeabile, resistente all'acqua [agg] | Are your boots waterproof? = I tuoi scarponi sono impermeabili?
+walking boots = scarponi da trekking [n; plurale] | I need new walking boots. = Mi servono scarponi nuovi.
+torch = torcia [n; in America: flashlight] | Take a torch with you. = Portati una torcia.
+compass = bussola [n] | Have you got a compass? = Hai una bussola?
+first aid kit = cassetta del pronto soccorso [n] | There's a first aid kit in the car. = In macchina c'è la cassetta del pronto soccorso.
+signpost = cartello indicatore [n] | Follow the signposts. = Seguite i cartelli.
+blister = vescica [n] | I've got a blister on my foot. = Ho una vescica al piede.
+ankle = caviglia [n] | She hurt her ankle. = Si è fatta male alla caviglia.
+layer = strato (di vestiti) [n] | Wear several layers. = Vestitevi a strati.
+
+### Dialogo | Before the walk | Prima della camminata
+Guide: Are you all ready? = Siete tutti pronti?
+Julia: I think so. = Credo di sì.
+Guide: Those shoes aren't good. You'd better wear walking boots. = Quelle scarpe non vanno bene. Meglio che metta gli scarponi.
+Julia: All right. And a hat? It's sunny. = Va bene. E un cappello? C'è il sole.
+Guide: Yes, but you ought to take a raincoat too. = Sì, ma dovrebbe portare anche l'impermeabile.
+Julia: Really? The sky is blue! = Davvero? Il cielo è azzurro!
+Guide: This is England. The weather changes quickly. = Siamo in Inghilterra. Il tempo cambia in fretta.
+Julia: Should we take a map? = Portiamo una cartina?
+Guide: I've got a map and a compass. Just stay close to me. = Cartina e bussola le ho io. Basta che mi stiate vicino.
+Julia: And if I get lost? = E se mi perdo?
+Guide: You'd better not! = Meglio di no!
+
+### Domande
+? Che cosa non va nell'abbigliamento di Julia? {le scarpe | il cappello | la giacca}
+? Perché serve l'impermeabile? {il tempo cambia in fretta | sta già piovendo | fa freddo}
+? Chi ha la cartina? {la guida | Julia | nessuno}
+
+### Frasi
+You ought to check the weather forecast first. = Prima dovresti controllare le previsioni.
+We'd better leave before it gets dark. = Faremmo meglio a partire prima che faccia buio.
+You'd better not walk alone at night. = È meglio che tu non vada a piedi da solo di notte.
+Take a torch in case it gets dark. = Porta una torcia, nel caso facesse buio.
+These boots give me blisters. = Questi scarponi mi fanno venire le vesciche.
+I think I've hurt my ankle. = Credo di essermi fatto male alla caviglia.
+
+### Esercizi
+? ___ take an umbrella, or you'll get wet. {You'd better | You'd like | You'd rather} = Meglio che prendi l'ombrello, se no ti bagni.
+? You ought ___ see a doctor. {to | for | of} = Dovresti farti vedere da un medico.
+? We'd better ___ now. {go | to go | going} = Faremmo meglio ad andare.
+? «Meglio che tu non faccia tardi.» {You'd better not be late. | You hadn't better be late. | You'd better not to be late.}
+? «Bussola» {compass | map | torch}
+? «Vescica» {blister | bruise | blood}
+? «Perdersi» {get lost | lose | miss}
+> Dovresti riposare. → You should rest. / You ought to rest. / You should have a rest. / You ought to have a rest.
+> Farei meglio a chiamare un taxi. → I'd better call a taxi. / I had better call a taxi.
+~ You ought to drink more water in summer. = D'estate dovresti bere più acqua.
+~ We'd better not tell Dad. = Meglio non dirlo a papà.
+@ You'd better hurry, the shop closes in five minutes. → Perché deve sbrigarsi? {il negozio sta per chiudere | deve prendere il treno | sta per piovere} = Meglio che ti sbrighi: il negozio chiude tra cinque minuti.
+% Make sure your boots are waterproof. = Assicurati che gli scarponi siano impermeabili.
+! You had better to go. → You'd better go. / You had better go. = Faresti meglio ad andare. // Dopo `had better` niente `to`.
+! You ought see the museum. → You ought to see the museum. = Dovresti vedere il museo. // `ought` vuole `to`.
+! You'd not better smoke here. → You'd better not smoke here. = Meglio che non fumi qui. // La negazione va dopo `better`.
+! I would better stay. → I'd better stay. / I had better stay. = È meglio che resti. // È `had`, non `would`.
+& boot | boat
+
+### Traduci
+You ought to phone your mother. = Dovresti telefonare a tua madre.
+We'd better take the map. = È meglio se prendiamo la cartina.
+You'd better not swim here. It's dangerous. = Meglio che non nuoti qui. È pericoloso.
+Don't forget the first aid kit. = Non dimenticare la cassetta del pronto soccorso.
+Wear warm layers: it's cold at the top. = Vestitevi a strati: in cima fa freddo.
+Take some food in case we get hungry. = Porta qualcosa da mangiare, nel caso ci venisse fame.
+
+### Parla
+- Avverti un amico che esce senza giacca. → You'd better take a jacket. It's cold.
+- Consiglia qualcosa a un turista. → You ought to visit the old town.
+
+### Scrivi
+Dai consigli a un amico che va in montagna.
+modello: You ought to check the weather before you go. You'd better wear walking boots, not trainers. Take a map and a torch in case you get lost. You shouldn't go alone, and you'd better not leave the path.
+controlla: `had better` senza `to`, `ought` con `to`?
+controlla: La negativa `'d better not`?
+
+## Giorno 126 | Ripasso · A walk in the Lake District
+obiettivo: Rivedere natura, quantità e consigli leggendo di una gita.
+
+### Lettura | A walk in the Lake District | Una camminata nel Lake District
+The Lake District is a national park in the north of England. = Il Lake District è un parco nazionale nel nord dell'Inghilterra.
+It has got mountains, woods and more than a dozen lakes. = Ha montagne, boschi e più di una dozzina di laghi.
+The largest one is Windermere. = Il più grande è il Windermere.
+Last May, Clare and Tom went walking there for three days. = Lo scorso maggio Clare e Tom ci sono andati a camminare per tre giorni.
+The first day was wonderful: the sun was shining and there were sheep everywhere. = Il primo giorno è stato magnifico: splendeva il sole e c'erano pecore dappertutto.
+They climbed a steep hill and had their sandwiches at the top, with a view of the whole valley. = Hanno scalato una collina ripida e mangiato i panini in cima, con vista su tutta la valle.
+"You'd better take your raincoats," said the woman at the hostel on the second day. = «Fareste meglio a prendere gli impermeabili», ha detto il secondo giorno la signora dell'ostello.
+Tom laughed, because there were very few clouds in the sky. = Tom ha riso, perché in cielo c'erano pochissime nuvole.
+An hour later it was pouring with rain, and they got completely wet. = Un'ora dopo diluviava e si sono bagnati fradici.
+While they were looking for shelter, they saw a family of deer in the woods. = Mentre cercavano riparo, hanno visto una famiglia di cervi nel bosco.
+They didn't move for ten minutes and just watched them. = Per dieci minuti non si sono mossi e sono rimasti a guardarli.
+"That was the best moment of the trip," Clare says now. "And it happened because of the rain." = «È stato il momento più bello del viaggio», dice ora Clare. «Ed è successo grazie alla pioggia».
+
+### Domande
+? Dove sono andati Clare e Tom? {nel Lake District | in Scozia | sulle Alpi}
+? Che cosa consiglia la signora dell'ostello? {di prendere l'impermeabile | di non partire | di prendere la cartina}
+? Che cosa hanno visto mentre cercavano riparo? {dei cervi | delle pecore | una volpe}
+? Qual è stato per Clare il momento più bello? {guardare i cervi | il pranzo in cima | il primo giorno}
+
+### Scrivi
+Racconta una gita o una passeggiata nella natura.
+modello: Last summer we went hiking in the Dolomites. The weather was perfect and there were hardly any people on the path. We saw a few deer and lots of flowers. At the top we had lunch and took loads of photos.
+controlla: Le quantità (`a few`, `loads of`, `hardly any`)?
+controlla: Past simple e past continuous?
+
+### Parla
+- Racconta la tua gita preferita. → Last spring I went to the lakes. The scenery was amazing.
+- Consiglia un posto nella natura a un amico. → You ought to visit the Lake District.
+
+### Glossario
+District = distretto
+Windermere = Windermere (un lago inglese)
+dozen = dozzina
+completely = completamente

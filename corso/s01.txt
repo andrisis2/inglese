@@ -181,7 +181,7 @@ Per le doppie si dice `double`: `Anna` = `A, double N, A`.
 > Attenzione: in un indirizzo il punto è `dot`, non `point`.
 
 ### Parole
-letter = lettera (dell'alfabeto) [n] | B is a letter. = La B è una lettera.
+letter = lettera [n] | B is a letter. = La B è una lettera.
 spell = scrivere o dire lettera per lettera [v] | How do you spell it? = Come si scrive?
 how do you spell it? = come si scrive? [espr] | Marco: how do you spell it? = Marco: come si scrive?
 surname = cognome [n] | My surname is Bianchi. = Il mio cognome è Bianchi.

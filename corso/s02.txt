@@ -1,0 +1,764 @@
+# Settimana 2 | Cose intorno a me
+
+## Giorno 8 | A e an: che lavoro fai?
+obiettivo: Dire che lavoro fai e chiederlo agli altri.
+breve: `a` davanti a consonante, `an` davanti a vocale: `a doctor`, `an actor`.
+breve: Con i lavori serve l'articolo: `I'm a nurse` (mai `I'm nurse`).
+breve: `What's your job?` = Che lavoro fai?
+extra: Pensa a cinque persone che conosci e di' in inglese che lavoro fanno: `He's a driver`, `She's an engineer`…
+
+### Lezione
+#### Un, uno, una: `a` o `an`
+In inglese l'articolo «un» non ha maschile e femminile. Cambia solo secondo il **suono** che viene dopo:
+
+| Prima di… | Articolo | Esempio |
+|---|---|---|
+| consonante | `a` | `a doctor`, `a student` |
+| vocale | `an` | `an actor`, `an engineer` |
+
+> Conta il suono, non la lettera: `an hour` (la `h` è muta), `a university` (si dice «iu»).
+
+---
+#### Il lavoro vuole l'articolo
+In italiano diciamo «sono medico». In inglese **serve sempre** `a` o `an`:
+- `I'm a doctor.` = Sono medico.
+- `She's an engineer.` = È ingegnere.
+
+Per chiedere: `What's your job?` = Che lavoro fai?
+
+> Errore tipicissimo: `I'm student` ✗ → `I'm a student` ✓.
+
+---
+#### Pronuncia: la `a` debole
+L'articolo `a` non si dice «ei» nella frase: è un suono debolissimo, quasi una «e» muta: `a doctor` suona «e-dòk-te».
+`engineer` ha l'accento sull'ultima sillaba: en-gi-**NEER**.
+
+### Parole
+a = un, uno, una (prima di consonante) [det] | I'm a doctor. = Sono medico.
+an = un, uno, una (prima di vocale) [det] | He's an actor. = Fa l'attore.
+job = lavoro (mestiere) [n] | What's your job? = Che lavoro fai?
+doctor = medico, dottore [n] | My friend is a doctor. = Il mio amico è medico.
+nurse = infermiere, infermiera [n] | She's a nurse. = Lei è infermiera.
+student = studente, studentessa [n] | Are you a student? = Sei uno studente?
+engineer = ingegnere [n] | Luca is an engineer. = Luca è ingegnere.
+waiter = cameriere [n] | Tom is a waiter. = Tom fa il cameriere.
+chef = cuoco, chef [n] | My friend is a chef. = La mia amica è cuoca.
+driver = autista, conducente [n] | He's a bus driver. = È un autista di autobus.
+actor = attore [n] | She isn't an actor. = Non è un'attrice.
+office = ufficio [n] | I'm in the office now. = Adesso sono in ufficio.
+hospital = ospedale [n] | The hospital is in the city. = L'ospedale è in città.
+restaurant = ristorante [n] | The restaurant is closed. = Il ristorante è chiuso.
+shop = negozio [n; in America: store] | Is the shop open? = Il negozio è aperto?
+shop assistant = commesso, commessa [n] | Anna is a shop assistant. = Anna fa la commessa.
+
+### Dialogo | What's your job? | Che lavoro fai?
+Sara: Hi, Mark. What's your job? = Ciao, Mark. Che lavoro fai?
+Mark: I'm a nurse. = Faccio l'infermiere.
+Sara: A nurse! Is the hospital here in the city? = Infermiere! L'ospedale è qui in città?
+Mark: Yes, it is. And you? Are you a student? = Sì. E tu? Sei una studentessa?
+Sara: No, I'm not. I'm a chef. = No. Faccio la cuoca.
+Mark: Great! Is your restaurant open today? = Che bello! Il tuo ristorante è aperto oggi?
+Sara: No, it isn't. It's closed today. = No. Oggi è chiuso.
+Mark: And is your friend Tom a chef too? = E anche il tuo amico Tom è cuoco?
+Sara: No, he's a waiter. = No, fa il cameriere.
+Mark: And Anna? = E Anna?
+Sara: She's a shop assistant. = Fa la commessa.
+
+### Domande
+? Che lavoro fa Mark? {infermiere | cuoco | cameriere}
+? Che lavoro fa Sara? {cuoca | studentessa | commessa}
+? Il ristorante oggi è… {chiuso | aperto | pieno}
+
+### Frasi
+What's your job? = Che lavoro fai?
+I'm a student. = Sono uno studente.
+She's an engineer. = Lei è ingegnere.
+He's a bus driver. = Fa l'autista di autobus.
+Is your office in the city? = Il tuo ufficio è in città?
+My friend is an actor. = Il mio amico fa l'attore.
+
+### Esercizi
+? I'm ___ doctor. {a | an | the} = Sono medico.
+? She's ___ engineer. {an | a} = Lei è ingegnere.
+? Tom is ___ waiter. {a | an} = Tom fa il cameriere.
+? He's ___ actor. {an | a} = Fa l'attore.
+? Dove lavora di solito un'infermiera? {at the hospital | at the shop | at the restaurant}
+> Sono uno studente. → I'm a student. / I am a student.
+> Che lavoro fai? → What's your job? / What is your job?
+~ Is your friend a nurse? = Il tuo amico è infermiere?
+~ The restaurant is not open today. = Il ristorante non è aperto oggi.
+@ My job? I'm a driver. → Che lavoro fa? {autista | dottore | cuoco} = Il mio lavoro? Faccio l'autista.
+% She's a shop assistant. = Fa la commessa.
+% Are you an engineer? = Sei ingegnere?
+! I'm student. → I'm a student. / I am a student. = Sono uno studente. // Con un lavoro o «studente» serve `a`.
+! He's a actor. → He's an actor. / He is an actor. = Fa l'attore. // Davanti a vocale: `an`.
+! My job is a doctor. → I'm a doctor. / I am a doctor. = Faccio il medico. // In inglese si dice chi sei: `I'm a doctor`.
+& nurse | niece
+
+### Traduci
+I'm a nurse. = Faccio l'infermiera.
+What's your job? = Che lavoro fai?
+He isn't a student. | He's not a student. = Non è uno studente.
+Is she a doctor? = È una dottoressa?
+Luca is an engineer. = Luca è ingegnere.
+The shop is closed today. = Oggi il negozio è chiuso.
+
+### Parla
+- Di' che lavoro fai (o che studi). → I'm a student.
+- Chiedi a una persona che lavoro fa. → What's your job?
+- Di' dove sei adesso (in ufficio, a scuola…). → I'm at the office now.
+
+### Scrivi
+Presenta tre persone della tua vita: nome e lavoro.
+modello: My friend Luca is a chef. Sara is a nurse at the hospital. Tom is an engineer.
+controlla: Hai messo `a` o `an` davanti a ogni lavoro?
+controlla: `an` solo davanti a un suono di vocale?
+
+### Glossario
+niece = nipote (di zio)
+hour = ora
+university = università
+bus driver = autista di autobus
+
+## Giorno 9 | This e that, these e those
+obiettivo: Indicare le cose vicine e lontane e chiedere «che cos'è?».
+breve: Vicino: `this` (uno), `these` (tanti). Lontano: `that` (uno), `those` (tanti).
+breve: `What's this?` → `It's a key.` — `What are those?` → `They're my books.`
+extra: Guardati intorno e indica cinque oggetti dicendo `This is a…`, `That is a…`.
+
+### Lezione
+#### Vicino o lontano
+
+| | Uno | Tanti |
+|---|---|---|
+| Vicino (qui) | `this` = questo | `these` = questi |
+| Lontano (lì) | `that` = quello | `those` = quelli |
+
+- `This is my bag.` = Questa è la mia borsa.
+- `That is your umbrella.` = Quello è il tuo ombrello.
+
+---
+#### Che cos'è?
+- `What's this?` – `It's a key.`
+- `What are these?` – `They're my glasses.`
+
+> Nella risposta si usa `it` (uno) o `they` (tanti), non di nuovo `this`.
+
+---
+#### Il suono `th`
+`this`, `that`, `these`, `those` cominciano con il `th` **sonoro** `/ð/`: lingua tra i denti **e voce**. Non dire «dis».
+`this` ha la `i` breve, `these` la `i` lunga: la differenza si deve sentire!
+
+### Parole
+this = questo, questa [det] | This is my bag. = Questa è la mia borsa.
+that = quello, quella [det] | That is a computer. = Quello è un computer.
+these = questi, queste [det] | These are my keys. = Queste sono le mie chiavi.
+those = quelli, quelle [det] | Those books are new. = Quei libri sono nuovi.
+thing = cosa (oggetto) [n] | What's that thing? = Che cos'è quella cosa?
+bag = borsa, zaino [n] | My bag is here. = La mia borsa è qui.
+book = libro [n] | This book is great. = Questo libro è bellissimo.
+pen = penna [n] | Is this your pen? = È tua questa penna?
+key = chiave [n] | Where is my key? = Dov'è la mia chiave?
+wallet = portafoglio [n] | That's my wallet. = Quello è il mio portafoglio.
+watch = orologio (da polso) [n] | Is this your watch? = È tuo questo orologio?
+umbrella = ombrello [n] | That is my umbrella. = Quello è il mio ombrello.
+glasses = occhiali [n; plurale] | Where are my glasses? = Dove sono i miei occhiali?
+computer = computer [n] | This is my new computer. = Questo è il mio nuovo computer.
+photo = foto [n] | Is this a photo of you? = Questa è una foto di te?
+table = tavolo [n] | The keys are on the table. = Le chiavi sono sul tavolo.
+chair = sedia [n] | That chair is free. = Quella sedia è libera.
+on = su, sopra [prep] | My bag is on the chair. = La mia borsa è sulla sedia.
+what's this? = che cos'è questo? [espr] | What's this? It's a key. = Che cos'è? È una chiave.
+
+### Dialogo | Is this your bag? | È tua questa borsa?
+Ben: Hi, Kate. Is this your bag? = Ciao, Kate. È tua questa borsa?
+Kate: No, it isn't. My bag is on that chair. = No. La mia borsa è su quella sedia.
+Ben: OK. And what's this? = Va bene. E questo che cos'è?
+Kate: It's a wallet. It's not my wallet. = È un portafoglio. Non è il mio.
+Ben: Are these your keys? = Sono tue queste chiavi?
+Kate: Yes, they are! Thank you! = Sì! Grazie!
+Ben: And those glasses on the table? = E quegli occhiali sul tavolo?
+Kate: They're my glasses too. = Anche quelli sono miei.
+Ben: And that umbrella? = E quell'ombrello?
+Kate: That isn't my umbrella. = Quello non è il mio.
+Ben: Are you sure? = Sei sicura?
+Kate: Yes, I am. My umbrella is in my bag. = Sì. Il mio ombrello è nella borsa.
+
+### Domande
+? Dov'è la borsa di Kate? {sulla sedia | sul tavolo | per terra}
+? Che cosa sono «these» all'inizio della frase di Ben? {le chiavi | gli occhiali | i libri}
+? Dov'è l'ombrello di Kate? {nella sua borsa | sul tavolo | sulla sedia}
+
+### Frasi
+What's this? = Che cos'è questo?
+This is my phone. = Questo è il mio telefono.
+These are my books. = Questi sono i miei libri.
+Is that your computer? = È il tuo computer quello?
+Those are not my glasses. = Quelli non sono i miei occhiali.
+The keys are on the table. = Le chiavi sono sul tavolo.
+
+### Esercizi
+? (vicino, uno) ___ is my pen. {This | That | These} = Questa è la mia penna.
+? (lontano, uno) ___ is a restaurant. {That | This | Those} = Quello è un ristorante.
+? (vicino, tanti) ___ are my keys. {These | This | Those} = Queste sono le mie chiavi.
+? (lontano, tanti) ___ are your books. {Those | That | These} = Quelli sono i tuoi libri.
+? What are these? {They're my glasses. | It's my glasses. | This is my glasses.}
+> Che cos'è questo? → What's this? / What is this?
+> Questi sono i miei libri. → These are my books.
+~ Is that your new photo? = È la tua nuova foto quella?
+~ My wallet is on the table. = Il mio portafoglio è sul tavolo.
+@ Those are my bags. → Di che cosa si parla? {di borse lontane | di una borsa vicina | di borse vicine} = Quelle sono le mie borse.
+% These are my glasses. = Questi sono i miei occhiali.
+% Is this your umbrella? = È il tuo ombrello questo?
+! This are my keys. → These are my keys. = Queste sono le mie chiavi. // Tante cose vicine: `these`.
+! What are these? It's my books. → They're my books. / They are my books. = Sono i miei libri. // Per tante cose si risponde `they're`.
+! That is my glasses. → Those are my glasses. / These are my glasses. = Quelli sono i miei occhiali. // `glasses` è sempre plurale.
+& this | these
+& that | those
+
+### Traduci
+What's that? = Che cos'è quello?
+This is my bag. = Questa è la mia borsa.
+Are these your keys? = Sono tue queste chiavi?
+Those books are not my books. | Those are not my books. = Quei libri non sono miei.
+Where is my umbrella? = Dov'è il mio ombrello?
+The photo is on the chair. = La foto è sulla sedia.
+
+### Parla
+- Chiedi che cos'è un oggetto vicino. → What's this?
+- Mostra le tue chiavi. → These are my keys.
+- Chiedi a un amico se quell'ombrello è suo. → Is that your umbrella?
+
+### Scrivi
+Descrivi quattro cose intorno a te con `this`, `that`, `these`, `those`.
+modello: This is my phone. That is my chair. These are my keys. Those are my books.
+controlla: Con le cose al plurale hai usato `these` o `those` e `are`?
+
+## Giorno 10 | Il plurale
+obiettivo: Parlare di tante persone e tante cose senza sbagliare i plurali.
+breve: Di solito si aggiunge `-s`: `book → books`. Dopo `s, x, ch, sh` si aggiunge `-es`: `boxes`, `watches`.
+breve: Consonante + `y` → `-ies`: `city → cities`, `baby → babies`.
+breve: Irregolari: `man → men`, `woman → women`, `child → children`, `person → people`.
+extra: Conta le cose che vedi per strada e dille in inglese al plurale: `two cars`, `three dogs`…
+
+### Lezione
+#### La regola base: `-s`
+`a cat` → `two cats` — `a car` → `three cars`
+
+La `s` finale **si pronuncia sempre**: `/s/` in `cats`, `books`; `/z/` in `dogs`, `keys`.
+
+---
+#### `-es` e `-ies`
+| Finisce in… | Plurale | Esempio |
+|---|---|---|
+| `s`, `x`, `ch`, `sh` | `-es` | `box → boxes`, `watch → watches`, `glass → glasses` |
+| consonante + `y` | `-ies` | `city → cities`, `baby → babies` |
+| vocale + `y` | `-s` | `key → keys` |
+
+> Con `-es` si aggiunge una sillaba: `bo-xes`, `wat-ches` («uò-cis»).
+
+---
+#### Gli irregolari
+- `man` → `men` = uomini
+- `woman` → `women` = donne (si dice «uimin»!)
+- `child` → `children` = bambini
+- `person` → `people` = persone
+
+> Errore tipico: `peoples`, `childs`, `childrens`. Mai!
+
+### Parole
+man = uomo [n; pl. men] | That man is a doctor. = Quell'uomo è medico.
+woman = donna [n; pl. women] | The woman in the photo is my teacher. = La donna nella foto è la mia insegnante.
+child = bambino, figlio [n; pl. children] | The child is hungry. = Il bambino ha fame.
+person = persona [n; pl. people] | He's a nice person. = È una brava persona.
+dog = cane [n] | This is my dog. = Questo è il mio cane.
+cat = gatto [n] | Two cats are on the chair. = Due gatti sono sulla sedia.
+baby = bebè, neonato [n; pl. babies] | The baby is tired. = Il piccolo è stanco.
+box = scatola [n; pl. boxes] | These boxes are heavy. = Queste scatole sono pesanti.
+car = macchina, automobile [n] | My car is near the school. = La mia macchina è vicino alla scuola.
+glass = bicchiere [n; pl. glasses] | Two glasses, please. = Due bicchieri, per favore.
+window = finestra [n] | The windows are open. = Le finestre sono aperte.
+door = porta [n] | The door is closed. = La porta è chiusa.
+but = ma, però [cong] | I'm tired but happy. = Sono stanco ma felice.
+or = o, oppure [cong] | Are you a student or a teacher? = Sei uno studente o un insegnante?
+
+### Dialogo | In the photo | Nella foto
+Emma: Look at this photo! = Guarda questa foto!
+David: Who are these people? = Chi sono queste persone?
+Emma: The two men are my teachers. = I due uomini sono i miei insegnanti.
+David: And the women? = E le donne?
+Emma: They're nurses. But this woman is a doctor. = Sono infermiere. Ma questa donna è un medico.
+David: And the children? Are they students? = E i bambini? Sono studenti?
+Emma: Yes, they are. But this baby isn't a student! = Sì. Ma questo bebè non è uno studente!
+David: Is the baby tired? = Il bebè è stanco?
+Emma: Yes, and hungry. Look: two dogs and two cats too. = Sì, e ha fame. Guarda: anche due cani e due gatti.
+David: Is it a house or a zoo? = È una casa o uno zoo?
+
+### Domande
+? Chi sono i due uomini? {insegnanti di Emma | medici | infermieri}
+? Chi non è uno studente? {il bebè | i bambini | nessuno}
+? Quali animali ci sono? {cani e gatti | solo cani | solo gatti}
+
+### Frasi
+They're nice people. = Sono brave persone.
+The children are at school. = I bambini sono a scuola.
+Two cats and a dog. = Due gatti e un cane.
+The windows are open, but the door is closed. = Le finestre sono aperte, ma la porta è chiusa.
+Are they men or women? = Sono uomini o donne?
+These boxes are not my boxes. = Queste scatole non sono mie.
+
+### Esercizi
+? one box, two ___ {boxes | boxs | boxies}
+? one city, two ___ {cities | citys | cityes}
+? one key, two ___ {keys | keies | keyes}
+? one child, two ___ {children | childs | childrens}
+? one person, two ___ {people | peoples | persones}
+> Plurale di «man» → men
+> Plurale di «woman» → women
+> Plurale di «watch» → watches
+~ Those two women are doctors. = Quelle due donne sono medici.
+~ Are these your children? = Sono tuoi questi bambini?
+@ Three babies. → Che cosa senti? {tre bebè | tre ragazzi | due bebè} = Tre bebè.
+% The people are nice. = Le persone sono simpatiche.
+! These childs are tired. → These children are tired. = Questi bambini sono stanchi. // `child` ha il plurale irregolare: `children`.
+! The peoples are here. → The people are here. = Le persone sono qui. // `people` è già plurale.
+! Two woman and one man. → Two women and one man. = Due donne e un uomo. // Plurale di `woman`: `women`.
+! People is nice here. → People are nice here. = La gente qui è simpatica. // `people` vuole `are`.
+& man | men
+& woman | women
+
+### Traduci
+These are my dogs. = Questi sono i miei cani.
+The children are hungry. = I bambini hanno fame.
+The two men are doctors. = I due uomini sono medici.
+Are you a student or a teacher? = Sei uno studente o un insegnante?
+The window is open but the door is closed. = La finestra è aperta ma la porta è chiusa.
+People are nice in this city. = La gente è simpatica in questa città.
+
+### Parla
+- Di' quante persone ci sono in una foto. → In this photo: two men and one woman.
+- Parla di un animale che conosci. → My cat is very nice.
+- Chiedi se sono bambini o adulti. → Are they children?
+
+### Scrivi
+Descrivi una foto (vera o inventata): quante persone, animali e cose vedi.
+modello: In this photo: two women, one man and three children. The children are happy. One dog is on a chair.
+controlla: I plurali irregolari sono giusti (`women`, `men`, `children`, `people`)?
+controlla: Con il plurale hai usato `are`?
+
+### Glossario
+two = due
+who = chi
+house = casa
+zoo = zoo
+look = guarda
+heavy = pesante
+there = lì, ci
+
+## Giorno 11 | I numeri fino a 100 e l'età
+obiettivo: Contare fino a cento e dire quanti anni hai.
+breve: `eleven, twelve, thirteen … twenty`; le decine: `thirty, forty, fifty, sixty, seventy, eighty, ninety`.
+breve: L'età si dice con **be**: `I'm twenty` = ho vent'anni. Mai `I have twenty years`.
+breve: `How old are you?` = Quanti anni hai?
+breve: `thirteen` (accento alla fine) ≠ `thirty` (accento all'inizio).
+extra: Di' ad alta voce i prezzi e i numeri che vedi oggi, fino a cento.
+
+### Lezione
+#### Da 11 a 20
+`eleven` 11, `twelve` 12, `thirteen` 13, `fourteen` 14, `fifteen` 15, `sixteen` 16, `seventeen` 17, `eighteen` 18, `nineteen` 19, `twenty` 20
+
+---
+#### Le decine
+`thirty` 30, `forty` 40, `fifty` 50, `sixty` 60, `seventy` 70, `eighty` 80, `ninety` 90, `a hundred` 100
+
+Si uniscono con il trattino: `twenty-one` = 21, `forty-five` = 45.
+
+> Attenzione: `forty` si scrive **senza u** (ma `four` e `fourteen` sì).
+
+---
+#### `thirteen` o `thirty`?
+- `thirTEEN` (13): accento alla fine, «thir-tiin».
+- `THIRty` (30): accento all'inizio, «**thèr**-ti».
+
+Gli inglesi stessi si sbagliano: ripetono `one three` o `three oh`!
+
+---
+#### Quanti anni hai?
+- `How old are you?` – `I'm twenty-five.` oppure `I'm twenty-five years old.`
+- Nei numeri di telefono lo zero si dice spesso `oh`, e le cifre una per una.
+- `How old is your child?` – `She's three.`
+
+> In inglese l'età **è** (be), non si «ha»: `I'm 30` ✓, `I have 30 years` ✗.
+
+### Parole
+eleven = undici [num] | He is eleven. = Ha undici anni.
+twelve = dodici [num] | Twelve books are on the table. = Dodici libri sono sul tavolo.
+thirteen = tredici [num] | She's thirteen. = Ha tredici anni.
+fourteen = quattordici [num] | Bus number fourteen. = Autobus numero quattordici.
+fifteen = quindici [num] | Fifteen people are here. = Qui ci sono quindici persone.
+sixteen = sedici [num] | I'm sixteen. = Ho sedici anni.
+seventeen = diciassette [num] | Room seventeen, please. = Stanza diciassette, per favore.
+eighteen = diciotto [num] | He's eighteen now. = Adesso ha diciotto anni.
+nineteen = diciannove [num] | Nineteen or ninety? = Diciannove o novanta?
+twenty = venti [num] | I'm twenty. = Ho vent'anni.
+thirty = trenta [num] | My teacher is thirty. = Il mio insegnante ha trent'anni.
+forty = quaranta [num] | Forty people, not fourteen! = Quaranta persone, non quattordici!
+fifty = cinquanta [num] | This man is fifty. = Quest'uomo ha cinquant'anni.
+sixty = sessanta [num] | My teacher is sixty. = Il mio insegnante ha sessant'anni.
+seventy = settanta [num] | Room seventy isn't here. = L'aula settanta non è qui.
+eighty = ottanta [num] | He's eighty, but he's very young! = Ha ottant'anni, ma è giovanissimo!
+ninety = novanta [num] | Bus number ninety. = Autobus numero novanta.
+hundred = cento [num] | A hundred people! = Cento persone!
+year = anno [n] | A year is twelve months. = Un anno ha dodici mesi.
+old = vecchio; (di età) anni [agg] | How old is your dog? = Quanti anni ha il tuo cane?
+young = giovane [agg] | She's very young. = È molto giovane.
+how old are you? = quanti anni hai? [espr] | Sorry, how old are you? = Scusa, quanti anni hai?
+
+### Dialogo | A new student | Un nuovo studente
+Teacher: Hello! What's your name? = Ciao! Come ti chiami?
+Paolo: I'm Paolo. = Sono Paolo.
+Teacher: How old are you, Paolo? = Quanti anni hai, Paolo?
+Paolo: I'm twenty-one. = Ho ventuno anni.
+Teacher: And your surname? = E il cognome?
+Paolo: Rossi. R, O, double S, I. = Rossi. R, O, doppia S, I.
+Teacher: What's your phone number? = Qual è il tuo numero?
+Paolo: It's oh, seven, seven, four, five, six. = È zero, sette, sette, quattro, cinque, sei.
+Teacher: Great. You're in room seventeen. = Benissimo. Sei nell'aula diciassette.
+Paolo: Seventeen or seventy? = Diciassette o settanta?
+Teacher: Seventeen! This school isn't very big. = Diciassette! Questa scuola non è molto grande.
+
+### Domande
+? Quanti anni ha Paolo? {21 | 12 | 31}
+? In quale aula va? {17 | 70 | 7}
+? Come è la scuola? {non molto grande | enorme | chiusa}
+
+### Frasi
+How old are you? = Quanti anni hai?
+I'm twenty-five years old. = Ho venticinque anni.
+She's very young. = È molto giovane.
+My dog is eleven. = Il mio cane ha undici anni.
+It's room thirteen, not thirty. = È l'aula tredici, non trenta.
+We're a hundred students. = Siamo cento studenti.
+
+### Esercizi
+? Quale numero è «fifteen»? {15 | 50 | 5}
+? Quale numero è «eighty»? {80 | 18 | 8}
+? Come si scrive 40? {forty | fourty | fourteen}
+? How old are you? {I'm thirty. | I have thirty years. | I'm thirty years.}
+> Scrivi in parole il numero 12. → twelve
+> Scrivi in parole il numero 21. → twenty-one
+> Scrivi in parole il numero 100. → a hundred / one hundred
+~ How old is your teacher? = Quanti anni ha il tuo insegnante?
+@ I'm sixteen. → Quanti anni ha? {16 | 60 | 6} = Ho sedici anni.
+@ Room ninety. → Quale aula? {90 | 19 | 9} = Aula novanta.
+@ She's thirty-three. → Quanti anni ha? {33 | 13 | 30} = Ha trentatré anni.
+% How old are you? = Quanti anni hai?
+! I have nineteen years. → I'm nineteen. / I am nineteen. / I'm nineteen years old. = Ho diciannove anni. // L'età si dice con `be`.
+! How many years have you? → How old are you? = Quanti anni hai? // Per l'età: `How old…?`
+! My friend is twenty year old. → My friend is twenty years old. / My friend is twenty. = Il mio amico ha vent'anni. // `years` al plurale.
+& thirteen | thirty
+& fifteen | fifty
+
+### Traduci
+How old are you? = Quanti anni hai?
+I'm eighteen. = Ho diciotto anni.
+My friend is twenty-four years old. | My friend is twenty-four. = Il mio amico ha ventiquattro anni.
+This car is very old. = Questa macchina è molto vecchia.
+How old is your cat? = Quanti anni ha il tuo gatto?
+Is your teacher thirty? = Il tuo insegnante ha trent'anni?
+
+### Parla
+- Di' quanti anni hai. → I'm twenty-five years old.
+- Chiedi a una persona quanti anni ha suo figlio. → How old is your child?
+- Di' i numeri 13 e 30 sentendo la differenza. → Thirteen, thirty.
+
+### Scrivi
+Presenta tre persone con nome, età e lavoro.
+modello: Sara is twenty-three. She's a student. Mark is forty and he's a doctor. Tom is eighteen. He's a waiter.
+controlla: Hai scritto l'età con `is` (non con `have`)?
+controlla: I numeri composti hanno il trattino (`twenty-three`)?
+
+### Glossario
+month = mese
+months = mesi
+many = molti
+have = avere
+big = grande
+there = ci, lì
+
+## Giorno 12 | I colori e gli aggettivi
+obiettivo: Descrivere cose e persone: colore, grandezza, bellezza.
+breve: L'aggettivo va **prima** del nome: `a red car` (mai `a car red`).
+breve: L'aggettivo non cambia mai: `two red cars`, `a red bag`.
+breve: `What colour is it?` = Di che colore è?
+extra: Descrivi i vestiti che indossi e le cose sulla tua scrivania: colore e grandezza.
+
+### Lezione
+#### I colori
+`red` rosso, `blue` blu, `green` verde, `yellow` giallo, `black` nero, `white` bianco, `brown` marrone, `grey` grigio, `pink` rosa, `orange` arancione
+
+- `What colour is your car?` – `It's red.`
+
+> Britannico `colour`, `grey`; americano `color`, `gray`.
+
+---
+#### Dove va l'aggettivo
+In inglese l'aggettivo sta **prima** del nome:
+
+| Italiano | Inglese |
+|---|---|
+| una macchina rossa | `a red car` |
+| un libro interessante | `an interesting book` |
+| due gatti neri | `two black cats` |
+
+L'aggettivo **non ha plurale** né femminile: `red bags`, mai `reds bags`.
+
+> `a` o `an` dipende dalla parola che viene subito dopo: `an old car`, `a new umbrella`.
+
+---
+#### Con «be»
+Dopo `be` l'aggettivo va dopo il verbo: `The car is red.` `My shoes are new.`
+
+### Parole
+colour = colore [n; in America: color] | What colour is your bag? = Di che colore è la tua borsa?
+red = rosso [agg] | I'm in the red car. = Sono nella macchina rossa.
+blue = blu, azzurro [agg] | My eyes are blue. = I miei occhi sono azzurri.
+green = verde [agg] | The door is green. = La porta è verde.
+yellow = giallo [agg] | Is that yellow umbrella your umbrella? = È tuo quell'ombrello giallo?
+black = nero [agg] | A black cat! = Un gatto nero!
+white = bianco [agg] | The chairs are white. = Le sedie sono bianche.
+brown = marrone [agg] | My dog is brown. = Il mio cane è marrone.
+grey = grigio [agg; in America: gray] | The computer is grey. = Il computer è grigio.
+pink = rosa [agg] | A pink bag. = Una borsa rosa.
+what colour is it? = di che colore è? [espr] | Your car? What colour is it? = La tua macchina? Di che colore è?
+big = grande [agg] | That's a big dog. = È un cane grande.
+small = piccolo [agg] | My flat is small. = Il mio appartamento è piccolo.
+new = nuovo [agg] | Is your phone new? = Il tuo telefono è nuovo?
+beautiful = bello, bellissimo [agg] | What a beautiful photo! = Che bella foto!
+expensive = caro, costoso [agg] | This restaurant is very expensive. = Questo ristorante è molto caro.
+cheap = economico [agg] | That watch is cheap. = Quell'orologio è economico.
+
+### Dialogo | A new bag | Una borsa nuova
+Lucy: Is that a new bag? = È una borsa nuova?
+Kate: Yes, it is. = Sì.
+Lucy: It's beautiful! What colour is it? = È bellissima! Di che colore è?
+Kate: It's red and black. = È rossa e nera.
+Lucy: Is it expensive? = È cara?
+Kate: No, it's very cheap. = No, è molto economica.
+Lucy: Really? My old bag is brown and very small. = Davvero? La mia vecchia borsa è marrone e molto piccola.
+Kate: The shop is near the school. = Il negozio è vicino alla scuola.
+Lucy: Is it a big shop? = È un negozio grande?
+Kate: No, it's small, but it's great. = No, è piccolo, ma è fantastico.
+
+### Domande
+? Di che colore è la borsa nuova? {rossa e nera | marrone | rossa e bianca}
+? La borsa nuova è… {economica | cara | vecchia}
+? Com'è la vecchia borsa di Lucy? {marrone e piccola | nera e grande | rossa}
+
+### Frasi
+What colour is your car? = Di che colore è la tua macchina?
+It's a big red bus. = È un grande autobus rosso.
+I'm not very big. = Non sono molto grande.
+This watch is very expensive. = Questo orologio è molto caro.
+My new phone is white. = Il mio nuovo telefono è bianco.
+What a beautiful dog! = Che bel cane!
+
+### Esercizi
+? Come si dice «una borsa verde»? {a green bag | a bag green | an green bag}
+? Come si dice «due gatti neri»? {two black cats | two blacks cats | two cats black}
+? ___ old car {an | a} = una macchina vecchia
+? Il contrario di «cheap» {expensive | small | new}
+? Il contrario di «big» {small | old | young}
+> Di che colore è la tua borsa? → What colour is your bag? / What color is your bag?
+> La mia macchina è rossa. → My car is red.
+~ It is a beautiful green door. = È una bella porta verde.
+~ Your new glasses are very nice. = I tuoi occhiali nuovi sono molto belli.
+@ A small white dog. → Com'è il cane? {piccolo e bianco | grande e bianco | piccolo e nero} = Un cagnolino bianco.
+% What colour is it? = Di che colore è?
+% It's a cheap restaurant. = È un ristorante economico.
+! This is a car red. → This is a red car. = Questa è una macchina rossa. // L'aggettivo va prima del nome.
+! The cats are blacks. → The cats are black. = I gatti sono neri. // Gli aggettivi non hanno il plurale.
+! She's a woman young. → She's a young woman. / She is a young woman. = È una donna giovane. // Prima l'aggettivo, poi il nome.
+& black | back
+
+### Traduci
+My bag is blue. = La mia borsa è blu.
+What colour is the door? = Di che colore è la porta?
+It's a big old house. | It's an old big house. = È una grande casa vecchia.
+This phone isn't expensive. = Questo telefono non è caro.
+I'm in the small white car. = Sono nella piccola macchina bianca.
+Those are beautiful photos. = Quelle sono foto bellissime.
+
+### Parla
+- Descrivi la tua borsa o il tuo zaino. → My bag is black and very old.
+- Chiedi di che colore è la macchina di un amico. → What colour is your car?
+- Di' che un ristorante è molto caro. → This restaurant is very expensive.
+
+### Scrivi
+Descrivi tre oggetti che hai: colore, grandezza, nuovo o vecchio.
+modello: My phone is new and black. My bag is big and blue. My car is small and very old.
+controlla: Gli aggettivi stanno prima del nome, senza plurale?
+controlla: Hai scritto `colour` (britannico) o `color` (americano), sempre nello stesso modo?
+
+### Glossario
+eyes = occhi
+flat = appartamento
+house = casa
+back = schiena, indietro
+
+## Giorno 13 | My, your, his, her: i possessivi
+obiettivo: Dire di chi sono le cose.
+breve: `my, your, his, her, its, our, their` = mio, tuo, suo (di lui), suo (di lei), suo (cosa), nostro, loro.
+breve: `his` = di lui, `her` = di lei: dipende da **chi possiede**, non dalla cosa.
+breve: Il possessivo non vuole l'articolo: `my car`, mai `the my car`.
+extra: Guarda una foto di famiglia o di amici e racconta: `His name is…`, `Her job is…`.
+
+### Lezione
+#### I possessivi
+
+| Soggetto | Possessivo |
+|---|---|
+| `I` | `my` |
+| `you` | `your` |
+| `he` | `his` |
+| `she` | `her` |
+| `it` | `its` |
+| `we` | `our` |
+| `they` | `their` |
+
+- `This is Tom. His car is new.`
+- `This is Anna. Her car is old.`
+
+---
+#### His o her?
+In italiano «suo» guarda la cosa (la **sua** borsa). In inglese guarda il **proprietario**:
+- la borsa di Tom → `his bag`
+- la borsa di Anna → `her bag`
+- il cane di Anna (maschio) → `her dog`
+
+---
+#### Niente articolo
+`my house` = la mia casa. Mai `the my house`.
+
+> `its` (suo, di un animale o cosa) ≠ `it's` (= `it is`). `The dog and its box.`
+
+### Parole
+his = suo, sua (di lui) [det] | His name is Luca. = Si chiama Luca.
+her = suo, sua (di lei) [det] | Her job is very nice. = Il suo lavoro è molto bello.
+its = suo, sua (di cosa o animale) [det] | The dog is in its box. = Il cane è nella sua cuccia.
+our = nostro, nostra [det] | Our teacher is English. = La nostra insegnante è inglese.
+their = loro [det] | Their car is blue. = La loro macchina è blu.
+whose = di chi [pron] | Whose bag is this? = Di chi è questa borsa?
+favourite = preferito [agg; in America: favorite] | Green is my favourite colour. = Il verde è il mio colore preferito.
+boss = capo (al lavoro) [n] | My boss is very nice. = Il mio capo è molto gentile.
+colleague = collega [n] | She's my colleague. = È una mia collega.
+classmate = compagno di classe [n] | Yuki is my classmate. = Yuki è la mia compagna di classe.
+pet = animale domestico [n] | Is your pet a cat or a dog? = Il tuo animale è un gatto o un cane?
+nice = bello, simpatico, gentile [agg] | Your flat is very nice. = Il tuo appartamento è molto bello.
+
+### Dialogo | At the office | In ufficio
+Sam: Who's that woman? = Chi è quella donna?
+Julia: That's our new boss. Her name is Priya. = È il nostro nuovo capo. Si chiama Priya.
+Sam: And the man? Is he her colleague? = E l'uomo? È un suo collega?
+Julia: Yes, he is. His name is Ahmed. = Sì. Si chiama Ahmed.
+Sam: Whose dog is this? = Di chi è questo cane?
+Julia: It's their dog! = È il loro cane!
+Sam: A dog in the office? = Un cane in ufficio?
+Julia: Yes, and its bed is under my table. = Sì, e la sua cuccia è sotto il mio tavolo.
+Sam: What's its name? = Come si chiama?
+Julia: Biscuit. It's my favourite colleague. = Biscuit. È il mio collega preferito.
+
+### Domande
+? Chi è Priya? {il nuovo capo | una studentessa | una collega di Sam}
+? Di chi è il cane? {di Priya e Ahmed | di Julia | di Sam}
+? Dov'è la cuccia del cane? {sotto il tavolo di Julia | sulla sedia | in macchina}
+
+### Frasi
+His name is Ahmed. = Si chiama Ahmed.
+Her car is red. = La sua macchina (di lei) è rossa.
+Whose keys are these? = Di chi sono queste chiavi?
+Our office is small. = Il nostro ufficio è piccolo.
+Their children are at school. = I loro bambini sono a scuola.
+What's your favourite colour? = Qual è il tuo colore preferito?
+
+### Esercizi
+? This is Tom. ___ bag is black. {His | Her | Their} = La sua borsa è nera.
+? This is Sara. ___ job is great. {Her | His | Its} = Il suo lavoro è fantastico.
+? We are students. ___ teacher is Kate. {Our | Their | Your} = La nostra insegnante è Kate.
+? Ben and Lucy are here. ___ car is near. {Their | His | Our} = La loro macchina è vicina.
+? ___ book is this? {Whose | Who's | What} = Di chi è questo libro?
+> La sua casa (di lui) è grande. → His house is big.
+> Il mio colore preferito è il blu. → My favourite colour is blue. / My favorite color is blue.
+~ Whose umbrella is that? = Di chi è quell'ombrello?
+~ Her classmate is from Spain. = La sua compagna di classe è spagnola.
+@ His boss is a woman. → Che cosa senti? {il capo di lui è una donna | il capo di lei è una donna | lui è il capo} = Il suo capo è una donna.
+% Their pet is a cat. = Il loro animale è un gatto.
+! Anna and his dog. → Anna and her dog. = Anna e il suo cane. // Il proprietario è Anna: `her`.
+! The my car is old. → My car is old. = La mia macchina è vecchia. // Niente articolo davanti a `my`.
+! This is Luca. Her name is Luca. → His name is Luca. = Si chiama Luca. // Luca è un uomo: `his`.
+! It's dog is nice. → Its dog is nice. = Il suo cane è simpatico. // `its` = suo; `it's` = it is.
+& his | he's
+
+### Traduci
+This is Anna. Her name is Anna Bianchi. = Questa è Anna. Si chiama Anna Bianchi.
+His car is new. = La sua macchina (di lui) è nuova.
+Whose phone is this? = Di chi è questo telefono?
+Our children are young. = I nostri figli sono piccoli.
+Their boss is Italian. = Il loro capo è italiano.
+Your flat is very nice. = Il tuo appartamento è molto bello.
+
+### Parla
+- Presenta un collega o un compagno di classe. → This is my classmate. Her name is Yuki.
+- Chiedi di chi sono le chiavi. → Whose keys are these?
+- Di' qual è il tuo colore preferito. → My favourite colour is green.
+
+### Scrivi
+Presenta una coppia di amici (un uomo e una donna): nome, lavoro, macchina o animale.
+modello: This is Luca and this is Emma. His job is nice: he's a chef. Her job is great too. Their dog is small and black.
+controlla: `his` per lui, `her` per lei, `their` per tutti e due?
+controlla: Hai scritto il possessivo senza `the`?
+
+### Glossario
+who = chi
+who's = chi è
+bed = letto, cuccia
+under = sotto
+biscuit = biscotto
+flat = appartamento
+
+## Giorno 14 | Ripasso · Emma's bag
+obiettivo: Rivedere oggetti, colori, numeri e possessivi leggendo una piccola storia.
+
+### Lettura | Emma's bag | La borsa di Emma
+This is Emma. She's twenty-three and she's a nurse. = Questa è Emma. Ha ventitré anni ed è infermiera.
+Her bag is big and blue. It's her favourite bag. = La sua borsa è grande e blu. È la sua borsa preferita.
+In her bag: two keys, a pink phone and an old wallet. = Nella sua borsa: due chiavi, un telefono rosa e un vecchio portafoglio.
+Three pens are in the bag too, but they're not her pens. = Nella borsa ci sono anche tre penne, ma non sono sue.
+They're her classmate's pens. = Sono le penne del suo compagno di corso.
+Today the bag isn't in her car. = Oggi la borsa non è nella sua macchina.
+It isn't in her office. = Non è nel suo ufficio.
+"Where is my bag?" = «Dov'è la mia borsa?»
+"Is this your bag?" says a man. = «È sua questa borsa?» dice un uomo.
+"Yes, it is! Thank you!" = «Sì! Grazie!»
+"You're welcome. It's on a chair in the restaurant." = «Prego. È su una sedia al ristorante.»
+
+### Domande
+? Che lavoro fa Emma? {infermiera | studentessa | cameriera}
+? Che cosa c'è nella borsa? {due chiavi, un telefono e un portafoglio | una chiave e due telefoni | solo penne}
+? Di chi sono le penne? {del suo compagno di corso | di Emma | dell'uomo}
+? Dov'è la borsa? {su una sedia al ristorante | in macchina | in ufficio}
+
+### Scrivi
+Che cosa c'è nella tua borsa (o nelle tue tasche)? Descrivi almeno quattro cose.
+modello: In my bag: my keys, a black wallet, a small phone and two pens. My wallet is old.
+controlla: Hai usato `a`, `an` o un numero davanti alle cose?
+controlla: I plurali hanno la `s`?
+
+### Parla
+- Qualcuno ha trovato la tua borsa: rispondi e ringrazia. → Yes, that's my bag. Thank you!
+- Di' che cosa c'è nella tua borsa. → My keys, my phone and my wallet.
+
+### Glossario
+says = dice
+you're welcome = prego
+classmate's = del compagno di corso

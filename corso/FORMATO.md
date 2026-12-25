@@ -70,13 +70,15 @@ tea = tè
   Tipi: `n v agg avv prep pron det num cong inter espr phr nome`. La pronuncia
   si mette a mano solo se quella automatica è sbagliata. Una parola (con lo
   stesso tipo) si introduce **una volta sola** in tutto il corso. Per i verbi
-  irregolari e i plurali strani, la nota: `[v; went, gone]`.
+  irregolari e i plurali strani, la nota: `[v; went, gone]`; per la forma
+  americana `[n; in America: color]` (così è accettata anche quella).
 - **Dialogo**: `Nome: battuta = traduzione`, 8-14 righe. L'app lo fa prima
   **solo ascoltare** (con le domande), poi leggere.
 - **Frasi**: le frasi chiave del giorno.
 - **Esercizi**:
   - `?` scelta multipla (la prima è quella giusta; `___` viene riempito);
-    se c'è `= traduzione` la domanda è una frase inglese e viene controllata;
+    se c'è `= traduzione` la domanda è una frase inglese e viene controllata
+    (tra parentesi si possono mettere aiuti in italiano, che non si controllano);
   - `>` risposta scritta (alternative con ` / `);
   - `~` frase da ricomporre (una sola soluzione: attenzione agli avverbi);
   - `@` ascolto: frase sentita → domanda → risposte;
@@ -103,7 +105,8 @@ azzera il ripasso.
 ## Controlli dello script
 
 - parole non ancora insegnate (né in glossario) nei testi inglesi;
-- forme usate prima della lezione che le spiega (`was` prima del giorno 50,
+- forme usate prima della lezione che le spiega (`does`/`don't` prima del
+  giorno 25, `can` prima del 31, `would` prima del 34, `was` prima del 50,
   passati irregolari prima del 57, `will` prima del 66, `should` prima dell'80…);
 - parole introdotte due volte, frasi ripetute, sezioni mancanti o troppo corte,
   esercizi scritti male.

@@ -825,7 +825,7 @@ function multiple(c, done, e) {
     if (full) card.querySelector('.q').textContent = full;
     if (e.it && full) { const s = $('<div class="sub"></div>'); s.textContent = e.it; card.appendChild(s); }
     if (e.nota) c.appendChild(feedback(ok ? 'ok' : 'ko', ok ? 'Giusto!' : 'Attenzione', `<div class="expl">${mdInline(e.nota)}</div>`));
-    if (e.it) say(full || e.q);
+    if (e.it) say((full || e.q).replace(/\([^)]*\)/g, ' '));   // tra parentesi c'è l'aiuto in italiano
     done({ ok });
   });
 }

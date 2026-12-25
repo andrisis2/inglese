@@ -435,7 +435,10 @@ function closePop() {
   popEl = null;
   document.querySelectorAll('.w.on,.en.on').forEach(x => x.classList.remove('on'));
 }
+// Nomi di persona che sono anche parole comuni: con la maiuscola valgono come nomi
+const NOMI_PROPRI = { Mark: 'Mark (nome di persona)' };
 function lookup(word) {
+  if (NOMI_PROPRI[word]) return [NOMI_PROPRI[word], '', '', 'nome'];
   const k = word.toLowerCase().replace(/’/g, "'");
   if (D.gl[k]) return D.gl[k];
   if (D.gl[k.replace(/'s$/, '')]) return D.gl[k.replace(/'s$/, '')];
@@ -459,7 +462,7 @@ function wordPop(el, word) {
   const s = $(`<button class="btn sm" type="button">${ic('slow')} Lento</button>`);
   s.onclick = () => say(word, { rate: SLOW });
   row.append(a, s);
-  if (r) {
+  if (r && r[3] !== 'nome') {
     const add = $(`<button class="btn sm" type="button">${ic('plus')} Ripasso</button>`);
     add.onclick = () => { saveWord(r[2] || word.toLowerCase(), r[0], r[1]); add.disabled = true; add.textContent = 'Aggiunta'; };
     row.append(add);
@@ -512,7 +515,7 @@ function md(src) {
     if (/^\|/.test(r)) {
       const cells = take(/^\|/).map(x => x.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim()));
       const head = cells[0], body = cells.slice(1).filter(c => !c.every(x => /^:?-{2,}:?$/.test(x)));
-      out += `<div class="tbl"><table><thead><tr>${head.map(c => `<th>${mdInline(c)}</th>`).join('')}</tr></thead><tbody>${body.map(c => `<tr>${c.map(x => `<td>${mdInline(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      out += `<div class="tbl${head.length > 3 ? ' fitta' : ''}"><table><thead><tr>${head.map(c => `<th>${mdInline(c)}</th>`).join('')}</tr></thead><tbody>${body.map(c => `<tr>${c.map(x => `<td>${mdInline(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
       continue;
     }
     if (/^>/.test(r)) { out += `<div class="box">${ic('bulb')}<div>${take(/^>/).map(x => mdInline(x.replace(/^>\s?/, ''))).join('<br>')}</div></div>`; continue; }
@@ -1016,9 +1019,19 @@ function LessonStep(g) {
   if (!d?.lezione) return finishStep(g, 'lezione');
   lessonPages(`Giorno ${g} · Lezione`, d, () => finishStep(g, 'lezione'), 'Ho capito');
 }
+// Le parti della lezione sono separate da ---: quelle molto brevi stanno insieme nella stessa schermata
+function pagineLezione(testo) {
+  const out = [];
+  for (const p of testo.split(/\n\s*-{3,}\s*\n/).map(s => s.trim()).filter(Boolean)) {
+    const prec = out[out.length - 1];
+    if (prec && prec.length + p.length < 420) out[out.length - 1] = `${prec}\n\n${p}`;
+    else out.push(p);
+  }
+  return out;
+}
 function lessonPages(title, d, onDone, lastLabel) {
   const c = screen(title);
-  const pages = d.lezione.split(/\n\s*-{3,}\s*\n/).map(s => s.trim()).filter(Boolean);
+  const pages = pagineLezione(d.lezione);
   let k = 0;
   const dots = $('<div class="dots-nav"></div>');
   const card = $('<div class="card lesson"></div>');

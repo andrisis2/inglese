@@ -185,6 +185,9 @@ main{max-width:640px;margin:0 auto;padding:8px 14px 0;overflow-x:clip}
 .tbl th{background:var(--card2);text-align:left;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .tbl th,.tbl td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 .tbl tr:last-child td{border-bottom:0}
+.tbl.fitta table{font-size:13px}
+.tbl.fitta th,.tbl.fitta td{padding:7px 6px}
+.tbl.fitta th{font-size:11px;letter-spacing:0}
 .en{display:inline;font-weight:700;color:var(--blue);cursor:pointer;border-radius:5px}
 .en.on,.w.on{background:var(--blue-soft)}
 .obj{display:flex;gap:10px;background:var(--blue-soft);border-radius:var(--radius-s);padding:10px 12px;margin-bottom:14px;font-size:15px}

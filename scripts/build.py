@@ -66,7 +66,7 @@ hang hung; dig dug; stick stuck; strike struck; swing swung; feed fed; bleed ble
 slid; light lit; shoot shot; lend lent; bend bent; burn burnt; learn learnt; dream dreamt; smell smelt; spell spelt;
 spill spilt; freeze froze frozen; bear bore born; beat beaten; hit; hurt; cost; shut; quit; fit; split; spread;
 forbid forbade forbidden; forgive forgave forgiven; mistake mistook mistaken; overcome overcame; sink sank sunk;
-spring sprang sprung; stink stank stunk; wind wound; shine shone; show showed shown; sew sewn; sow sown; mow mown;
+spring sprang sprung; withdraw withdrew withdrawn; spin spun; shrink shrank shrunk; swell swollen; sting stung; arise arose arisen; overtake overtook overtaken; undergo underwent undergone; overhear overheard; mislead misled; broadcast; forecast; stink stank stunk; wind wound; shine shone; show showed shown; sew sewn; sow sown; mow mown;
 saw sawn; prove proven; lay laid; bet; burst; cast; knit; thrust; upset; kneel knelt; leap leapt; lean leant;
 creep crept; weep wept; sweep swept; kneel; grind ground; wring wrung; cling clung; fling flung; sling slung
 """
@@ -107,6 +107,34 @@ CANCELLI_FRASI = [
     (re.compile(r"(?i)\btoo\s+(?:small|big|old|young|hot|cold|expensive|late|long|short|tired|busy|noisy|far|difficult|"
                 r"easy|heavy|tight|loose)\b"), 75, '«too» + aggettivo'),
     (re.compile(r"(?i)\b(?:a|an|the)\s+[a-z]+\s+(?:who|which)\b"), 110, 'frase relativa'),
+    # (?-i:…) = sensibile alle maiuscole
+    (re.compile(r"(?i)\b(?:was|were|wasn't|weren't)\s+(?:not\s+)?(?!(?:interesting|boring|exciting|relaxing|tiring|"
+                r"amazing|surprising|worrying|nothing|something|anything|everything|morning|evening|building|king|ring)\b)"
+                r"[a-z]{2,}ing\b"), 113, 'past continuous'),
+    (re.compile(r"(?i)\bif\b[^.?!\"]*?(?:\bwill\b|'ll\b|\bwon't\b)|(?:\bwill\b|'ll\b|\bwon't\b)[^.?!\"]*?\bif\b"),
+     117, 'primo periodo ipotetico'),
+    (re.compile(r"(?i)\b(?:ought\s+to|had\s+better)\b|'d\s+better\b"), 125, '«ought to / had better»'),
+    (re.compile(r"(?i)\b(?:so|neither|nor)\s+(?:do|did|am|can|have|was|will|would)\s+(?:I|he|she|we|they)\b"),
+     132, '«so do I / neither do I»'),
+    (re.compile(r"(?i)(?:\b(?:have|has)|'ve|'s|\bhaven't|\bhasn't)\s+been\s+[a-z]+ing\b"), 141, 'present perfect continuous'),
+    (re.compile(r"(?i)\bused\s+to\b"), 148, '«used to»'),
+    (re.compile(r"(?-i:\bmight\b|\bMight\b|\bmay\b)"), 156, '«may / might»'),
+    (re.compile(r"(?i)(?:\bwill\b|'ll\b|\bwon't\b)\s+(?:probably\s+|definitely\s+)?be\s+(?!(?:interesting|boring|"
+                r"exciting|relaxing|tiring|amazing|nothing|something|anything|everything|morning|evening)\b)[a-z]{2,}ing\b"),
+     158, 'future continuous'),
+    (re.compile(r"(?i)(?:\bwill\b|'ll\b|\bwon't\b)\s+have\s+(?:been|gone|done|seen|made|taken|left|got|finished|"
+                r"[a-z]{3,}ed)\b"), 159, 'future perfect'),
+    (re.compile(r"(?i)(?:\bhad\b|\bhadn't\b)\s+(?:(?:already|never|just|not)\s+)?(?:been|gone|done|seen|eaten|taken|"
+                r"given|made|left|finished|forgotten|bought|lost|found|met|heard|told|started|arrived|[a-z]{4,}ed)\b"),
+     166, 'past perfect'),
+    (re.compile(r"(?i)\b(?:am|is|are|was|were|been|being|be)\s+(?:made|built|written|invented|discovered|produced|"
+                r"grown|held|spoken|sold|founded|designed|directed|composed|printed|published|painted|taught|chosen|"
+                r"delivered|stolen)\b(?!\s+(?:of|from|in\s+[A-Z]))"), 169, 'forma passiva'),
+    (re.compile(r"(?i)\bif\b[^.?!\"]*?(?:\bwould\b|'d\b|\bwouldn't\b)|(?:\bwould\b|'d\b|\bwouldn't\b)[^.?!\"]*?\bif\b"),
+     184, 'secondo condizionale'),
+    (re.compile(r"(?i)\bI\s+wish\b(?!\s+you\b)|\bif\s+only\b"), 254, '«I wish»'),
+    (re.compile(r"(?i)(?:\b(?:would|could|should|must|might)\b|\bwouldn't\b|\bshouldn't\b|\bcouldn't\b)\s+have\s+"
+                r"(?:been|gone|done|seen|taken|given|made|left|got|[a-z]{3,}ed)\b"), 253, 'condizionale passato'),
 ]
 
 # Le forme passate vere e proprie (non i plurali come «lives» e «leaves»): quelle che

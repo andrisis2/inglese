@@ -1,0 +1,752 @@
+# Settimana 41 | Passivo e causativo
+
+## Giorno 281 | Il passivo continuo
+obiettivo: Dire che cosa si sta facendo, o si stava facendo, a qualcosa.
+breve: `is being` + participio = in questo momento.
+breve: `was being` + participio = in quel momento.
+breve: Il soggetto è chi subisce l'azione.
+breve: `The road is being repaired.`
+extra: Guardati intorno: che cosa si sta facendo nella tua città?
+
+### Lezione
+#### La forma
+| Tempo | Forma |
+|---|---|
+| presente | `is being` / `are being` + participio |
+| passato | `was being` / `were being` + participio |
+
+---
+#### Il confronto
+`They're painting the house.` = la stanno imbiancando.
+
+`The house is being painted.` = sottolinea la casa.
+
+---
+#### Quando si usa
+quando chi agisce non importa o non si sa: `I think we're being followed.`
+
+> `The road is repairing` non esiste: la strada non ripara niente.
+
+### Parole
+resurface = rifare l'asfalto [v; resurfaced] | The street is being resurfaced. = Stanno rifacendo l'asfalto in via.
+rebuild = ricostruire [v; rebuilt, rebuilt] | They're rebuilding the old bridge. = Stanno ricostruendo il vecchio ponte.
+scaffolding = impalcatura [n] | There's scaffolding all over the church. = La chiesa è tutta impalcature.
+builder = muratore, costruttore [n] | The builders start at seven. = I muratori cominciano alle sette.
+roadworks = lavori stradali [n; plurale] | There are roadworks near the station. = Ci sono lavori vicino alla stazione.
+construction site = cantiere [n] | Hard hats are needed on the construction site. = In cantiere serve il casco.
+crane = gru [n] | A huge crane appeared in the square. = In piazza è comparsa una gru enorme.
+under construction = in costruzione [espr] | The stadium is still under construction. = Lo stadio è ancora in costruzione.
+refurbish = rimodernare [v; refurbished] | The library is being refurbished. = Stanno rimodernando la biblioteca.
+investigate = indagare su [v; investigated] | The police are investigating the fire. = La polizia sta indagando sull'incendio.
+
+### Dialogo | The noisy street | La via rumorosa
+Ben: What's all that noise? = Cos'è tutto questo rumore?
+Olga: The road is being resurfaced. = Stanno rifacendo l'asfalto.
+Ben: Again? = Di nuovo?
+Olga: And the house next door is being rebuilt. = E la casa accanto la stanno ricostruendo.
+Ben: Is that why there's a crane over my garden? = È per questo che c'è una gru sopra il mio giardino?
+Olga: Probably. = Probabilmente.
+Ben: My car was being washed when I last looked. = L'ultima volta che ho guardato mi stavano lavando la macchina.
+Olga: Washed? = Lavando?
+Ben: By a man in a yellow jacket. = Un uomo con un giubbotto giallo.
+Olga: That's a builder. He was using it as a table. = È un muratore. La usava come tavolo.
+Ben: That's it. I'm going to complain to the mayor. = Basta. Vado a lamentarmi dal sindaco.
+Olga: You can't. The mayor is being interviewed. = Non puoi. Stanno intervistando il sindaco.
+
+### Domande
+? Che cosa sta succedendo alla strada? {la stanno riasfaltando | la stanno chiudendo | la stanno allagando}
+? Che cosa c'è sopra il giardino di Ben? {una gru | un aereo | un'impalcatura}
+? Chi usava la macchina di Ben come tavolo? {un muratore | Olga | il sindaco}
+
+### Frasi
+Our street is being resurfaced this week. = Questa settimana rifanno l'asfalto nella nostra via.
+Our office is being refurbished. = Stanno rimodernando il nostro ufficio.
+The suspect is being questioned. = Stanno interrogando il sospettato.
+The bridge was being rebuilt at the time. = All'epoca stavano ricostruendo il ponte.
+The new hospital is still under construction. = Il nuovo ospedale è ancora in costruzione.
+I felt I was being watched. = Avevo la sensazione di essere osservato.
+
+### Esercizi
+? The walls ___ painted at the moment. {are being | are | have being} = Stanno imbiancando le pareti in questo momento.
+? When I arrived, the furniture ___ moved. {was being | is being | has being} = Quando sono arrivato stavano spostando i mobili.
+? Look! The old cinema is ___ demolished. {being | been | be} = Guarda! Stanno demolendo il vecchio cinema.
+? Our new kitchen is being ___ this week. {fitted | fit | fitting} = Questa settimana ci montano la cucina nuova.
+? The new flats are still ___ construction. {under | in | on} = I nuovi appartamenti sono ancora in costruzione.
+? «Impalcatura» {scaffolding | shopping | parking}
+? «Gru» {crane | drone | train}
+? «Cantiere» {construction site | website | car park}
+? «Rifare l'asfalto» {resurface | refund | replace}
+> Stanno costruendo una nuova scuola. → A new school is being built. / They're building a new school. / They are building a new school.
+> La mia macchina veniva riparata. → My car was being repaired.
+~ The thief is being followed by two police officers. = Il ladro è seguito da due agenti.
+~ We couldn't go in because the floor was being cleaned. = Non potevamo entrare perché stavano pulendo il pavimento.
+@ The matter is being looked into. → Che cosa vuol dire? {se ne stanno occupando | è risolta | non interessa a nessuno} = Stanno esaminando la questione.
+% The house is being decorated. = Stanno tinteggiando la casa.
+! The road is repairing. → The road is being repaired. = Stanno riparando la strada. // Serve il passivo.
+! The letters are being write. → The letters are being written. = Stanno scrivendo le lettere. // Participio: `written`.
+! Our house was be painted. → Our house was being painted. = Stavano imbiancando casa nostra. // `was being`.
+! A new station is been built. → A new station is being built. = Stanno costruendo una nuova stazione. // `being`, non `been`.
+& being | been
+
+### Traduci
+The car is being washed. = Stanno lavando la macchina.
+The food was being prepared. = Stavano preparando da mangiare.
+A new hotel is being built. = Stanno costruendo un nuovo albergo.
+I think we're being followed. = Credo che ci stiano seguendo.
+The problem is being discussed. = Si sta discutendo il problema.
+The office was being cleaned. = Stavano pulendo l'ufficio.
+
+### Parla
+- Descrivi i lavori che vedi nella tua zona. → A new car park is being built near my house.
+- Immagina di essere in albergo: che cosa si sta facendo? → The rooms are being cleaned and breakfast is being served.
+
+### Scrivi
+Descrivi una città con i lavori in corso.
+modello: My town is changing. The main square is being rebuilt, and two old houses are being refurbished. The traffic is terrible because the main road is being resurfaced. When I walked past yesterday, the new fountain was being tested.
+controlla: `is being` / `are being` + participio?
+controlla: Il soggetto è chi subisce l'azione?
+
+### Glossario
+matter = questione
+questioned = interrogato
+huge = enorme
+hard hats = caschi da cantiere
+mayor = sindaco
+fountain = fontana
+tested = collaudata
+
+## Giorno 282 | I was given: il passivo con due oggetti
+obiettivo: Raccontare che cosa ti hanno dato, offerto o detto.
+breve: `I was given a map.` = mi hanno dato una cartina.
+breve: In inglese la persona può fare da soggetto.
+breve: Verbi: `give`, `offer`, `send`, `show`, `tell`, `pay`.
+breve: `She was offered the job.`
+extra: Racconta tre cose che ti hanno dato o offerto.
+
+### Lezione
+#### Due oggetti
+`They gave me a map.`
+
+| Soggetto | Passivo |
+|---|---|
+| la persona | `I was given a map.` |
+| la cosa | `A map was given to me.` |
+
+La prima è di gran lunga la più comune.
+
+---
+#### Con altri verbi
+`He was offered a job.`
+
+`We were told to wait.`
+
+`She's been sent the wrong parcel.`
+
+---
+#### In italiano
+«Mi hanno detto» = `I was told`.
+
+> Il soggetto è `I`: `I was given a prize`, non `Was given to me a prize`.
+
+### Parole
+award = premio, riconoscimento [n] | She was given an award. = Le hanno dato un riconoscimento.
+grant = concedere [v; granted] | He was granted a visa. = Gli hanno concesso il visto.
+complimentary = in omaggio, offerto [agg] | We were offered a complimentary drink. = Ci hanno offerto da bere in omaggio.
+certificate = attestato, certificato [n] | Everyone was handed a certificate. = A tutti hanno consegnato un attestato.
+perk = vantaggio (di un lavoro) [n] | Free lunches are one of the perks. = I pranzi gratis sono uno dei vantaggi.
+sample = campione (da provare) [n] | I was sent a free sample. = Mi hanno mandato un campione gratuito.
+gift card = buono regalo [n] | He was given a gift card. = Gli hanno regalato un buono.
+reimburse = rimborsare [v; reimbursed] | You will be reimbursed. = Sarete rimborsati.
+runner-up = secondo classificato [n] | She was the runner-up. = È arrivata seconda.
+
+### Dialogo | The lucky winner | Il fortunato vincitore
+Rita: You look pleased. = Hai l'aria soddisfatta.
+Luca: I've been given an award. = Mi hanno dato un premio.
+Rita: Congratulations! What for? = Complimenti! Per che cosa?
+Luca: I was voted the friendliest neighbour in the street. = Sono stato votato il vicino più simpatico della via.
+Rita: Voted by whom? = Votato da chi?
+Luca: By my neighbours. Well, by one of them. = Dai miei vicini. Beh, da uno.
+Rita: What did they give you? = Che cosa ti hanno dato?
+Luca: I was handed a certificate and a complimentary muffin. = Mi hanno consegnato un attestato e un muffin in omaggio.
+Rita: Were you offered a second muffin? = Ti hanno offerto un secondo muffin?
+Luca: I was asked to leave before I could ask. = Mi hanno chiesto di andarmene prima che potessi chiederlo.
+Rita: Asked by whom? = Chiesto da chi?
+Luca: By the runner-up. = Dal secondo classificato.
+
+### Domande
+? Per che cosa hanno premiato Luca? {come vicino più simpatico | per la cucina | per lo sport}
+? Che cosa gli hanno dato? {un attestato e un muffin | un buono regalo | un viaggio}
+? Chi gli ha chiesto di andarsene? {il secondo classificato | Rita | il sindaco}
+
+### Frasi
+I was given a map at the entrance. = All'ingresso mi hanno dato una cartina.
+She was offered a job in London. = Le hanno offerto un lavoro a Londra.
+We were told to wait outside. = Ci hanno detto di aspettare fuori.
+He's been sent the wrong parcel. = Gli hanno spedito il pacco sbagliato.
+You'll be reimbursed within a week. = Sarete rimborsati entro una settimana.
+They were shown round the museum. = Hanno fatto loro visitare il museo.
+
+### Esercizi
+? I ___ a present by my colleagues. {was given | gave | was giving} = I colleghi mi hanno fatto un regalo.
+? She ___ offered a place at university. {has been | has | was been} = Le hanno offerto un posto all'università.
+? We ___ to take off our shoes. {were asked | asked | were asking} = Ci hanno chiesto di toglierci le scarpe.
+? The winner will be ___ a certificate. {handed | hand | handing} = Al vincitore sarà consegnato un attestato.
+? They were shown ___ their seats. {to | at | for} = Li hanno accompagnati ai posti.
+? «In omaggio» {complimentary | comfortable | common}
+? «Campione (da provare)» {sample | signal | sandwich}
+? «Rimborsare» {reimburse | rehearse | reschedule}
+? «Secondo classificato» {runner-up | winner | leader}
+> Mi hanno offerto il lavoro. → I was offered the job. / I've been offered the job. / I have been offered the job.
+> Ci hanno detto la verità. → We were told the truth. / We've been told the truth. / We have been told the truth.
+~ He was given a second chance by his boss. = Il capo gli ha dato una seconda possibilità.
+~ They've been promised a pay rise. = Hanno promesso loro un aumento.
+@ I wasn't told anything. → Che cosa vuol dire? {nessuno mi ha detto niente | non ho detto niente | mi hanno detto tutto} = Non mi hanno detto niente.
+% We were given a complimentary drink. = Ci hanno offerto da bere.
+! It was told me to wait. → I was told to wait. = Mi hanno detto di aspettare. // Il soggetto è la persona.
+! She has been gave a bonus. → She has been given a bonus. = Le hanno dato un premio. // Participio: `given`.
+! To me was offered the job. → I was offered the job. = Mi hanno offerto il lavoro. // In inglese: `I was offered`.
+! We were explained the rules. → The rules were explained to us. = Ci hanno spiegato le regole. // `explain` non vuole la persona come soggetto.
+& given | giving
+
+### Traduci
+I was given a book. = Mi hanno regalato un libro.
+She was offered the job. = Le hanno offerto il lavoro.
+He was told the truth. = Gli hanno detto la verità.
+We were shown the new office. = Ci hanno mostrato il nuovo ufficio.
+You'll be sent an email. = Riceverete un'e-mail.
+They were asked to leave. = Hanno chiesto loro di andarsene.
+
+### Parla
+- Racconta tre cose che ti hanno dato o offerto. → I was given a watch when I turned eighteen. I've been offered a new job.
+- Descrivi il primo giorno di un lavoro o di un corso. → I was shown round and I was given a badge.
+
+### Scrivi
+Scrivi un messaggio a un amico per raccontare un premio.
+modello: You won't believe it! I've been given an award at work. I was told on Monday that I had won. I was handed a certificate and a gift card, and I was offered a day off. I'm thrilled!
+controlla: La persona fa da soggetto?
+controlla: `was` o `have been` + participio?
+
+### Glossario
+visa = visto
+voted = votato
+friendliest = il più simpatico
+muffin = muffin
+entrance = ingresso
+badge = tesserino
+congratulations = complimenti
+
+## Giorno 283 | It is said that...
+obiettivo: Riferire voci e notizie senza dire chi le dice.
+breve: `It is said that …` = si dice che …
+breve: `He is said to be …` = si dice che sia …
+breve: Anche `believed to`, `thought to`, `reported to`.
+breve: È il tono del giornale.
+extra: Cerca un titolo di giornale e riscrivilo con `is said to`.
+
+### Lezione
+#### Due strutture
+| Forma | Esempio |
+|---|---|
+| `It is said that` + frase | `It is said that he's rich.` |
+| soggetto + `is said to` | `He is said to be rich.` |
+
+---
+#### Verbi che la usano
+`say`, `believe`, `think`, `report`, `expect`, `know`, `estimate`
+
+---
+#### Un fatto di prima
+`She is thought to have left the country.`
+
+`to have` + participio per un fatto precedente.
+
+> Parlando si dice più spesso `They say…` o `Apparently…`.
+
+### Parole
+it is said that = si dice che [espr] | It is said that the house is haunted. = Si dice che la casa sia infestata.
+allegedly = a quanto pare, presumibilmente [avv] | He allegedly stole the money. = Avrebbe rubato lui i soldi.
+reportedly = a quanto risulta [avv] | The singer has reportedly left the band. = Pare che il cantante abbia lasciato il gruppo.
+estimate = stimare [v; estimated] | The damage is estimated at a million pounds. = I danni sono stimati in un milione di sterline.
+haunted = infestato dai fantasmi [agg] | They say the castle is haunted. = Dicono che il castello sia infestato.
+legend = leggenda [n] | There's an old legend about this lake. = C'è una vecchia leggenda su questo lago.
+expert = esperto [n] | Experts believe it's true. = Gli esperti ritengono che sia vero.
+rumour has it = corre voce che [espr] | Rumour has it they're getting married. = Corre voce che si sposino.
+widely = da molti, ampiamente [avv] | It is widely believed. = Lo credono in molti.
+regard as = considerare [v; regarded] | She is regarded as an expert. = È considerata un'esperta.
+
+### Dialogo | The old house | La casa vecchia
+Ann: Have you seen the house at the end of the lane? = Hai visto la casa in fondo alla stradina?
+Dan: The one that's said to be haunted? = Quella che si dice sia infestata?
+Ann: It is said that a lady in white walks there at night. = Si dice che di notte ci passi una signora in bianco.
+Dan: Who says so? = Chi lo dice?
+Ann: It's widely believed. = Lo credono in molti.
+Dan: By whom? = Chi, per esempio?
+Ann: My aunt and the man at the newsagent's. = Mia zia e l'edicolante.
+Dan: Two people. = Due persone.
+Ann: The lady is thought to have lived there in 1890. = Si pensa che la signora ci abbia vissuto nel 1890.
+Dan: Is she still paying the rent? = E paga ancora l'affitto?
+Ann: Rumour has it she never did. = Corre voce che non l'abbia mai pagato.
+Dan: That's probably why she's still there. = Forse è per questo che è ancora lì.
+
+### Domande
+? Che cosa si dice della casa in fondo alla stradina? {che sia infestata | che sia in vendita | che stia crollando}
+? Chi ci crede? {la zia di Ann e l'edicolante | tutto il paese | gli esperti}
+? Secondo le voci, la signora in bianco… {non ha mai pagato l'affitto | era ricchissima | era un'insegnante}
+
+### Frasi
+It is said that the castle is haunted. = Si dice che il castello sia infestato.
+He is said to be very rich. = Si dice che sia molto ricco.
+The film is expected to be a success. = Ci si aspetta che il film sia un successo.
+The thieves are believed to have escaped by car. = Si ritiene che i ladri siano scappati in macchina.
+It is estimated that a third of the food is thrown away. = Si stima che un terzo del cibo venga buttato.
+Rumour has it that the shop is closing. = Corre voce che il negozio chiuda.
+
+### Esercizi
+? He ___ to be the best chef in town. {is said | says | is saying} = Si dice che sia il miglior cuoco della città.
+? It ___ that the painting is worth millions. {is thought | thinks | is thinking} = Si pensa che il quadro valga milioni.
+? The company is expected ___ new jobs. {to create | create | creating} = Ci si aspetta che l'azienda crei posti di lavoro.
+? She is believed to ___ left the country. {have | has | be} = Si ritiene che abbia lasciato il paese.
+? It is ___ that the storm caused the damage. {believed | believing | belief} = Si crede che sia stata la tempesta a fare i danni.
+? «Infestato dai fantasmi» {haunted | heated | hidden}
+? «Leggenda» {legend | lecture | lesson}
+? «Stimare» {estimate | escape | enjoy}
+? «Corre voce che» {rumour has it | as a result | in my view}
+> Si dice che sia un genio. (lui) → He is said to be a genius. / He's said to be a genius. / It is said that he is a genius. / It's said that he is a genius. / They say he's a genius.
+> Si ritiene che l'incendio sia partito dalla cucina. → The fire is believed to have started in the kitchen. / It is believed that the fire started in the kitchen. / It's believed that the fire started in the kitchen.
+~ The singer is reported to be living in a small village. = Risulta che il cantante viva in un paesino.
+~ It is widely known that sleep helps memory. = È risaputo che il sonno aiuta la memoria.
+@ He is said to have a bad temper. → Che cosa si dice di lui? {che si arrabbia facilmente | che è sempre calmo | che ha la febbre} = Si dice che abbia un caratteraccio.
+% The house is said to be over three hundred years old. = Si dice che la casa abbia più di trecento anni.
+! He says to be very rich. → He is said to be very rich. / He's said to be very rich. = Si dice che sia molto ricco. // «Si dice che lui»: `he is said to`.
+! It is said the house to be haunted. → It is said that the house is haunted. / The house is said to be haunted. = Si dice che la casa sia infestata. // Due strutture da non mischiare.
+! She is thought that she left. → She is thought to have left. / It is thought that she left. = Si pensa che se ne sia andata. // `to have` + participio.
+! It says that prices will rise. → It is said that prices will rise. / They say prices will rise. = Si dice che i prezzi saliranno. // «Si dice»: `it is said` o `they say`.
+& thought | taught
+
+### Traduci
+It is said that he's very strict. = Si dice che sia molto severo.
+She is thought to be in London. = Si pensa che sia a Londra.
+The bridge is believed to be dangerous. = Si ritiene che il ponte sia pericoloso.
+The thief is said to have a beard. = Si dice che il ladro abbia la barba.
+Apparently, they've split up. = Pare che si siano lasciati.
+Experts say it's safe. = Gli esperti dicono che è sicuro.
+
+### Parla
+- Riferisci una voce sul tuo quartiere. → It is said that the old cinema is going to become a gym.
+- Parla di una persona famosa senza essere sicuro. → She is thought to be very shy.
+
+### Scrivi
+Scrivi una notizia da giornale con il passivo impersonale.
+modello: A rare painting has been stolen from a local museum. The thieves are believed to have entered through a window. It is estimated that the painting is worth two million pounds. The police are said to be looking for a man with a red van.
+controlla: `It is` + participio + `that`?
+controlla: Soggetto + `is` + participio + `to`?
+
+### Glossario
+lane = stradina
+chef = cuoco, chef
+damage = danni
+genius = genio
+temper = carattere, pazienza (lose your temper = perdere le staffe)
+rare = raro
+caused = causato
+create = creare
+entered = entrato
+lady = signora
+newsagent's = edicola
+
+## Giorno 284 | Have something done
+obiettivo: Dire che ti fai fare una cosa da qualcun altro.
+breve: `have` + cosa + participio.
+breve: `I had my hair cut.` = mi sono fatto tagliare i capelli.
+breve: Non lo fai tu: lo fa un'altra persona.
+breve: `Where do you have your car serviced?`
+extra: Elenca le cose che ti fai fare da altri.
+
+### Lezione
+#### La struttura
+| `have` | cosa | participio |
+|---|---|---|
+| `I had` | `my hair` | `cut` |
+| `She's having` | `the house` | `painted` |
+
+---
+#### In tutti i tempi
+`I have my windows cleaned every month.`
+
+`We're going to have a new kitchen fitted.`
+
+`Have you had your eyes tested?`
+
+---
+#### Il contrasto
+`I cut my hair.` = me li sono tagliati io.
+
+`I had my hair cut.` = me li ha tagliati un altro.
+
+> La cosa sta fra `have` e il participio: se cambi l'ordine, cambia il senso.
+
+### Parole
+have your hair cut = farsi tagliare i capelli [v; had, had] | I'm having my hair cut at five. = Alle cinque mi faccio tagliare i capelli.
+optician = ottico [n] | I need to see an optician. = Devo andare dall'ottico.
+tailor = sarto [n] | The tailor took in the trousers. = Il sarto ha stretto i pantaloni.
+alter = modificare (un vestito) [v; altered] | I had the dress altered. = Ho fatto sistemare il vestito.
+shorten = accorciare [v; shortened] | Can you shorten these trousers? = Può accorciare questi pantaloni?
+frame = incorniciare [v; framed] | We had the photo framed. = Abbiamo fatto incorniciare la foto.
+engrave = incidere [v; engraved] | He had her name engraved on the ring. = Ha fatto incidere il suo nome sull'anello.
+polish = lucidare [v; polished] | He had his shoes polished. = Si è fatto lucidare le scarpe.
+have your eyes tested = farsi controllare la vista [v; had, had] | When did you last have your eyes tested? = Quando ti sei fatto controllare la vista l'ultima volta?
+service = fare il tagliando a [v; serviced] | I have my car serviced once a year. = Faccio il tagliando alla macchina una volta l'anno.
+
+### Dialogo | Getting ready | Preparativi
+Meg: Are you ready for the wedding? = Sei pronto per il matrimonio?
+Sam: Nearly. I've had my suit altered. = Quasi. Ho fatto sistemare il completo.
+Meg: Have you had your hair cut? = Ti sei tagliato i capelli?
+Sam: I'm having it cut this afternoon. = Me li faccio tagliare oggi pomeriggio.
+Meg: And your shoes? = E le scarpe?
+Sam: I had them polished. = Le ho fatte lucidare.
+Meg: Impressive. And the ring? = Notevole. E l'anello?
+Sam: I had the date of our first meeting engraved on it. = Ci ho fatto incidere la data del nostro primo incontro.
+Meg: You met in July. = Vi siete conosciuti a luglio.
+Sam: It says June. = C'è scritto giugno.
+Meg: So? = E allora?
+Sam: I'll have it done again. = Lo faccio rifare.
+
+### Domande
+? Che cosa ha fatto sistemare Sam? {il completo | la macchina | la casa}
+? Quando si fa tagliare i capelli? {oggi pomeriggio | l'ha già fatto | domani}
+? Qual è il problema dell'anello? {c'è la data sbagliata | è troppo grande | l'ha perso}
+
+### Frasi
+We had our windows cleaned yesterday. = Ieri abbiamo fatto pulire le finestre.
+She's having her kitchen painted. = Sta facendo tinteggiare la cucina.
+You should have your eyes tested. = Dovresti farti controllare la vista.
+I had my jacket cleaned. = Mi sono fatto lavare la giacca.
+Where do you have your car serviced? = Dove fai il tagliando alla macchina?
+Have you ever had your portrait painted? = Ti sei mai fatto fare un ritratto?
+
+### Esercizi
+? I had my hair ___ yesterday. {cut | cutting | to cut} = Ieri mi sono fatto tagliare i capelli.
+? She's going to have her dress ___. {shortened | shorten | shortening} = Si farà accorciare il vestito.
+? Where do you have your photos ___? {printed | print | to print} = Dove fai stampare le foto?
+? They ___ a new boiler fitted last month. {had | did | made} = Il mese scorso hanno fatto montare una caldaia nuova.
+? I can't fix it myself. I'll have to have it ___. {repaired | repair | repairing} = Non so ripararlo da solo. Dovrò farlo riparare.
+? «Ottico» {optician | officer | owner}
+? «Sarto» {tailor | teacher | tourist}
+? «Incidere» {engrave | enjoy | enter}
+? «Lucidare» {polish | publish | push}
+> Mi sono fatto tagliare i capelli. → I had my hair cut. / I've had my hair cut. / I have had my hair cut.
+> Ci facciamo imbiancare la casa. → We're having the house painted. / We are having the house painted. / We're going to have the house painted. / We'll have the house painted.
+~ I need to have this suit cleaned before Friday. = Devo far lavare questo completo prima di venerdì.
+~ Why don't you have your bike repaired? = Perché non fai riparare la bici?
+@ I've had my bag stolen. → Che cosa è successo? {gli hanno rubato la borsa | ha rubato una borsa | ha comprato una borsa} = Mi hanno rubato la borsa.
+% She had the sleeves shortened. = Ha fatto accorciare le maniche.
+! I cut my hair at the hairdresser's. → I had my hair cut at the hairdresser's. = Mi sono tagliato i capelli dal parrucchiere. // Non li hai tagliati tu.
+! We had painted our house by a professional. → We had our house painted by a professional. = Abbiamo fatto imbiancare casa da un professionista. // La cosa sta prima del participio.
+! Have you had your eyes test? → Have you had your eyes tested? = Ti sei fatto controllare la vista? // Participio.
+! I made repair my car. → I had my car repaired. = Ho fatto riparare la macchina. // `have something done`.
+& had | hat
+
+### Traduci
+I'm having my car repaired. = Sto facendo riparare la macchina.
+She had her nails done. = Si è fatta fare le unghie.
+We had the sofa delivered. = Ci siamo fatti consegnare il divano.
+You should have your glasses checked. = Dovresti farti controllare gli occhiali.
+He had his photo taken. = Si è fatto fare una foto.
+When did you last have your teeth checked? = Quando ti sei fatto controllare i denti l'ultima volta?
+
+### Parla
+- Di' tre cose che ti fai fare. → I have my car serviced once a year and I have my hair cut every two months.
+- Chiedi a un amico dove fa riparare una cosa. → Where do you have your phone repaired?
+
+### Scrivi
+Scrivi che cosa stai facendo fare per una festa.
+modello: We're having a party next week, so I'm very busy. I've had the house cleaned, and I'm having a cake made by a local baker. I'm going to have my hair cut on Friday.
+controlla: `have` + cosa + participio?
+controlla: `have` in tempi diversi?
+
+### Glossario
+impressive = notevole
+meeting = incontro
+sleeves = maniche
+professional = professionista
+nails = unghie
+done = fatto (participio di do = fare)
+
+## Giorno 285 | Get something done, get + participio
+obiettivo: Usare get nel parlato, al posto di be e di have.
+breve: `get` + participio: `get paid`, `get lost`.
+breve: `get something done` = farsi fare, in modo informale.
+breve: `I got soaked.` = mi sono inzuppato.
+breve: `I'll get it done.` = ci penso io.
+extra: Racconta una piccola sventura con `got`.
+
+### Lezione
+#### Get al posto di be
+| Neutro | Con get |
+|---|---|
+| `He was arrested.` | `He got arrested.` |
+| `We were caught in the rain.` | `We got caught in the rain.` |
+
+Con `get` si sente il cambiamento, spesso improvviso o sgradito.
+
+---
+#### Get something done
+`I got my bike fixed.` = me la sono fatta aggiustare.
+
+`I must get it done.` = devo finirlo.
+
+---
+#### Espressioni fisse
+`get dressed`, `get married`, `get lost`, `get stuck`
+
+> `get` è colloquiale: in una lettera formale meglio `be` o `have`.
+
+### Parole
+get sacked = farsi licenziare [v; got, got] | He got sacked for being late. = L'hanno licenziato per i ritardi.
+get stuck = restare bloccato [v; got, got] | The lift got stuck between floors. = L'ascensore si è bloccato tra due piani.
+get soaked = inzupparsi [v; got, got] | We got soaked on the way home. = Ci siamo inzuppati tornando a casa.
+get promoted = essere promosso (al lavoro) [v; got, got] | She got promoted last month. = Il mese scorso l'hanno promossa.
+get hurt = farsi male [v; got, got] | Luckily, nobody got hurt. = Per fortuna nessuno si è fatto male.
+get robbed = essere derubato [v; got, got] | They got robbed on holiday. = Li hanno derubati in vacanza.
+get a flat tyre = forare [v; got, got] | We got a flat tyre on the motorway. = Abbiamo forato in autostrada.
+quote = preventivo [n] | Get a quote before you start. = Fatti fare un preventivo prima di cominciare.
+get it done = sbrigarla, finirla [v; got, got] | I'll get it done today. = La finisco oggi.
+boiler = caldaia [n] | The boiler has broken down. = La caldaia si è rotta.
+
+### Dialogo | A bad day | Una giornataccia
+Jo: Why are you so wet? = Perché sei così bagnato?
+Tom: I got soaked. = Mi sono inzuppato.
+Jo: Didn't you take the car? = Non hai preso la macchina?
+Tom: I got a flat tyre on the motorway. = Ho forato in autostrada.
+Jo: Oh no. = Oh no.
+Tom: Then I got stuck in a lift at work. = Poi sono rimasto bloccato in ascensore al lavoro.
+Jo: Did you get hurt? = Ti sei fatto male?
+Tom: No, but I got shouted at. = No, ma mi hanno urlato contro.
+Jo: Why? = Perché?
+Tom: I was two hours late and the boiler man was waiting. = Avevo due ore di ritardo e il tecnico della caldaia aspettava.
+Jo: Did you get the boiler fixed? = Hai fatto riparare la caldaia?
+Tom: I got a quote. Then I got into bed. = Mi sono fatto fare un preventivo. Poi mi sono infilato a letto.
+
+### Domande
+? Perché Tom è bagnato? {si è inzuppato | è andato in piscina | ha fatto la doccia vestito}
+? Che cosa è successo in autostrada? {ha forato | ha finito la benzina | ha preso una multa}
+? Ha fatto riparare la caldaia? {no, ha solo un preventivo | sì, subito | no, se n'è scordato}
+
+### Frasi
+We got caught in a storm. = Ci siamo trovati in mezzo a un temporale.
+I need to get my phone fixed. = Devo farmi aggiustare il telefono.
+She got promoted after a year. = L'hanno promossa dopo un anno.
+Don't worry, I'll get it done. = Non preoccuparti, ci penso io.
+The lift got stuck with ten people inside. = L'ascensore si è bloccato con dieci persone dentro.
+Where did you get your hair done? = Dove ti sei fatto fare i capelli?
+
+### Esercizi
+? He ___ arrested for stealing a bike. {got | was getting | has get} = L'hanno arrestato per aver rubato una bici.
+? We ___ soaked on our way home. {got | took | made} = Ci siamo inzuppati tornando a casa.
+? I must get this report ___ by Friday. {finished | finish | finishing} = Devo finire questa relazione entro venerdì.
+? They got ___ in a traffic jam. {stuck | stick | sticking} = Sono rimasti bloccati nel traffico.
+? We're getting a new carpet ___. {put down | put up | put off} = Ci stiamo facendo mettere una moquette nuova.
+? «Forare» {get a flat tyre | get lost | get dressed}
+? «Farsi licenziare» {get sacked | get paid | get married}
+? «Preventivo» {quote | queue | quiz}
+? «Caldaia» {boiler | bridge | bedroom}
+> Ci siamo persi. → We got lost. / We've got lost. / We have got lost.
+> Ho fatto riparare la macchina. (in modo informale) → I got my car repaired. / I got my car fixed. / I got the car fixed.
+~ She got bitten by a dog while she was running. = L'ha morsa un cane mentre correva.
+~ We need to get the roof fixed before winter. = Dobbiamo far sistemare il tetto prima dell'inverno.
+@ Get a move on! → Che cosa vuol dire? {sbrigati | trasloca | spostati indietro} = Datti una mossa!
+% The window got broken during the storm. = La finestra si è rotta durante il temporale.
+! I got soak. → I got soaked. = Mi sono inzuppato. // Participio.
+! He got marry in June. → He got married in June. = Si è sposato a giugno. // `get married`.
+! We were gotten stuck. → We got stuck. = Siamo rimasti bloccati. // `got` + participio, senza `be`.
+! I got my car to repair by him. → I got him to repair my car. / I got my car repaired by him. = Gli ho fatto riparare la macchina. // `get something done`.
+& soak | sock
+
+### Traduci
+We got lost. = Ci siamo persi.
+She got married last year. = Si è sposata l'anno scorso.
+I'm getting dressed. = Mi sto vestendo.
+They got stuck in the snow. = Sono rimasti bloccati nella neve.
+Don't get caught. = Non farti beccare.
+I'll get it fixed tomorrow. = La faccio aggiustare domani.
+
+### Parla
+- Racconta una giornata storta. → I got up late, got soaked and got shouted at.
+- Di' che cosa devi far sistemare. → I need to get my boiler checked before winter.
+
+### Scrivi
+Scrivi il racconto di una vacanza con imprevisti usando `get`.
+modello: Our holiday started badly. We got stuck in a traffic jam, and then we got a flat tyre. At the hotel, my bag got lost. In the end we got it back, but I got soaked looking for it.
+controlla: `get` + participio per gli imprevisti?
+controlla: Almeno un `get something done`?
+
+### Glossario
+shouted at = sgridato, con le urla contro
+motorway = autostrada
+stealing = rubare
+bitten = morso
+fixed = aggiustato, sistemato, riparato
+
+## Giorno 286 | Dal parrucchiere e dal meccanico
+obiettivo: Spiegare che cosa vuoi dal parrucchiere e dal meccanico.
+breve: `Just a trim, please.`
+breve: `A bit shorter at the sides.`
+breve: `There's something wrong with the brakes.`
+breve: `How much will it cost?`
+extra: Descrivi ad alta voce il taglio che vuoi.
+
+### Lezione
+#### Dal parrucchiere
+| Richiesta | Significato |
+|---|---|
+| `Just a trim.` | solo una spuntatina |
+| `Shorter at the back.` | più corti dietro |
+| `Leave the fringe.` | la frangia resta |
+
+---
+#### Dal meccanico
+| Frase | Significato |
+|---|---|
+| `It's making a strange noise.` | fa un rumore strano |
+| `Can you check the brakes?` | può controllare i freni? |
+| `When will it be ready?` | quando è pronta? |
+
+---
+#### Il preventivo
+`Could you give me a quote before you start?`
+
+> `garage` è l'officina ma anche il box della macchina.
+
+### Parole
+barber = barbiere [n] | My dad goes to a barber. = Mio padre va dal barbiere.
+trim = spuntatina [n] | Just a trim, please. = Solo una spuntatina, grazie.
+fringe = frangia [n] | Please don't cut my fringe. = La frangia non la tagli, per favore.
+dye = tingere [v; dyed] | She had her hair dyed red. = Si è tinta i capelli di rosso.
+highlights = colpi di sole [n; plurale] | She's getting highlights. = Si sta facendo i colpi di sole.
+blow-dry = piega (con il phon) [n] | A cut and blow-dry, please. = Taglio e piega, per favore.
+tyre = gomma, pneumatico [n] | One of the tyres is flat. = Una gomma è a terra.
+clutch = frizione [n] | The clutch is slipping. = La frizione slitta.
+exhaust = marmitta, scarico [n] | The exhaust is making a noise. = La marmitta fa rumore.
+leak = perdita (di liquido) [n] | There's an oil leak. = C'è una perdita d'olio.
+spare part = pezzo di ricambio [n] | We're waiting for a spare part. = Aspettiamo un pezzo di ricambio.
+MOT = revisione obbligatoria (dell'auto) [n] | My car needs its MOT. = La mia macchina deve fare la revisione.
+
+### Dialogo | At the garage | In officina
+Nina: There's something wrong with my car. = La mia macchina ha qualcosa che non va.
+Chris: What's it doing? = Che cosa fa?
+Nina: It goes "clunk" when I turn left. = Fa «clonk» quando giro a sinistra.
+Chris: Only left? = Solo a sinistra?
+Nina: I don't turn right if I can avoid it. = A destra, se posso, non giro.
+Chris: Let me look. It could be the exhaust, or a tyre. = Vediamo. Potrebbe essere la marmitta, o una gomma.
+Nina: Will it be expensive? = Costerà molto?
+Chris: It depends on the spare parts. = Dipende dai pezzi di ricambio.
+Nina: Please don't say "clutch". = Non mi dica la frizione, per favore.
+Chris: Is this your bowling ball in the boot? = È sua questa palla da bowling nel bagagliaio?
+Nina: I wondered where that was. = Mi chiedevo dove fosse finita.
+Chris: No charge. = Offre la casa.
+
+### Domande
+? Quando fa «clonk» la macchina di Nina? {quando gira a sinistra | quando frena | quando parte}
+? Che cosa c'era nel bagagliaio? {una palla da bowling | un pezzo di ricambio | una gomma}
+? Quanto paga Nina per la diagnosi? {niente | molto | non si sa}
+
+### Frasi
+Just a trim, please, and leave the fringe. = Solo una spuntatina, e non tocchi la frangia.
+I'd like it a bit shorter at the sides. = Li vorrei un po' più corti ai lati.
+Could you check the brakes and the tyres? = Può controllare freni e gomme?
+My car needs its MOT next month. = Il mese prossimo devo fare la revisione.
+The engine keeps making a strange noise. = Il motore continua a fare un rumore strano.
+Can you give me a quote first? = Prima può farmi un preventivo?
+
+### Esercizi
+? I'd like to have my hair ___ a bit shorter. {cut | cutting | to cut} = Vorrei farmi tagliare i capelli un po' più corti.
+? One of the ___ is flat. {tyres | trays | toys} = Una gomma è a terra.
+? There's an oil ___ under the car. {leak | lake | lamp} = C'è una perdita d'olio sotto la macchina.
+? She had her hair ___ blonde. {dyed | dried | drawn} = Si è tinta di biondo.
+? My car needs ___ MOT. {its | it's | his} = La mia macchina deve fare la revisione.
+? «Frizione» {clutch | clue | clock}
+? «Frangia» {fringe | fridge | frame}
+? «Marmitta» {exhaust | experience | exercise}
+? «Pezzo di ricambio» {spare part | spare time | spare room}
+> Solo una spuntatina, per favore. → Just a trim, please. / Only a trim, please.
+> La macchina sarà pronta domani? → Will the car be ready tomorrow?
+~ What's wrong with the engine? = Che cos'ha il motore?
+~ I'm going to get my hair dyed on Saturday. = Sabato mi faccio tingere i capelli.
+@ Short back and sides, please. → Che cosa chiede? {capelli corti dietro e ai lati | capelli corti solo davanti | una tinta} = Corti dietro e ai lati, per favore.
+% The clutch needs to be replaced. = Bisogna cambiare la frizione.
+! I'd like to cut my hair, please. → I'd like to have my hair cut, please. / I'd like to get my hair cut, please. = Vorrei tagliarmi i capelli, per favore. // Lo fa il parrucchiere.
+! The car doesn't start, there is something wrong with. → The car won't start; there's something wrong with it. / The car doesn't start; there is something wrong with it. = La macchina non parte, ha qualcosa che non va. // Dopo `with` serve `it`.
+! How much does it cost the repair? → How much does the repair cost? = Quanto costa la riparazione? // Niente `it`.
+! We're waiting a spare part. → We're waiting for a spare part. = Aspettiamo un pezzo di ricambio. // `wait for`.
+& trim | tram
+
+### Traduci
+I'd like a haircut. = Vorrei un taglio di capelli.
+My car won't start. = La macchina non parte.
+Can you fix it today? = Può ripararla oggi?
+How much will it be? = Quanto viene?
+Could you check the oil, please? = Può controllare l'olio, per favore?
+I'll pick it up at six. = Passo a prenderla alle sei.
+
+### Parla
+- Spiega al parrucchiere come vuoi i capelli. → Just a trim, please. A bit shorter at the back, but leave the fringe.
+- Spiega al meccanico il problema. → The engine is making a strange noise and the brakes feel soft.
+
+### Scrivi
+Scrivi un messaggio per prenotare in officina.
+modello: Hello, I'd like to book my car in for its MOT next week. The brakes have been making a noise, so could you check them too? Please give me a quote before you do any extra work. Thank you.
+controlla: La richiesta è gentile (`Could you…`)?
+controlla: Il problema è spiegato con precisione?
+
+### Glossario
+brakes = freni
+clunk = clonk, colpo sordo
+bowling ball = palla da bowling
+wondered = mi sono chiesto
+no charge = gratis
+blonde = biondo
+book my car in = prenotare la macchina
+haircut = taglio di capelli
+soft = morbido
+
+## Giorno 287 | Ripasso · A home makeover
+obiettivo: Rivedere passivo e causativo leggendo di una casa rifatta.
+
+### Lettura | A home makeover | Una casa rifatta
+When we bought the flat, it was being used as a storeroom. = Quando abbiamo comprato l'appartamento, lo usavano come ripostiglio.
+The walls were brown, the boiler was older than me, and the kitchen had been fitted in 1972. = Le pareti erano marroni, la caldaia aveva più anni di me e la cucina era stata montata nel 1972.
+We couldn't afford to do much, so we made a list. = Non potevamo permetterci molto, così abbiamo fatto una lista.
+First, we had the wiring checked, because it was said to be dangerous. = Per prima cosa abbiamo fatto controllare l'impianto elettrico, perché si diceva che fosse pericoloso.
+It was. = Lo era.
+Then we got the walls painted white by a friend who wanted practice. = Poi ci siamo fatti imbiancare le pareti da un amico che voleva fare pratica.
+He got more paint on the floor than on the walls. = Ha messo più vernice per terra che sui muri.
+A tailor made us some curtains from my grandmother's old sheets. = Un sarto ci ha fatto le tende con le vecchie lenzuola di mia nonna.
+The sofa was given to us by neighbours who were moving out. = Il divano ce l'hanno regalato dei vicini che traslocavano.
+Now the kitchen is being fitted at last, and I have been asked not to touch anything. = Adesso finalmente stanno montando la cucina e mi hanno chiesto di non toccare niente.
+People say the flat looks twice as big. = La gente dice che l'appartamento sembra grande il doppio.
+It is exactly the same size; we have just thrown out the brown. = È grande esattamente come prima: abbiamo solo buttato via il marrone.
+
+### Domande
+? Com'era usato l'appartamento quando l'hanno comprato? {come ripostiglio | come ufficio | come negozio}
+? Che cosa hanno fatto controllare per prima? {l'impianto elettrico | la caldaia | il tetto}
+? Chi ha regalato il divano? {dei vicini che traslocavano | la nonna | l'amico imbianchino}
+? Perché l'appartamento sembra più grande? {hanno eliminato il marrone | hanno abbattuto un muro | hanno comprato mobili piccoli}
+
+### Scrivi
+Descrivi una stanza prima e dopo i lavori.
+modello: Before the work, my bedroom was dark. The walls have now been painted and new shelves have been fitted. I had a mirror put up near the window, and it looks much bigger.
+controlla: Almeno due passivi e un `have something done`?
+controlla: Il confronto tra prima e dopo?
+
+### Parla
+- Racconta i lavori della lettura con parole tue. → The wiring was checked, the walls were painted and a new kitchen is being fitted.
+- Di' che cosa faresti rifare in casa tua. → I'd have the bathroom redone.
+
+### Glossario
+storeroom = ripostiglio
+wiring = impianto elettrico
+practice = pratica
+twice as big = grande il doppio
+thrown out = buttato via
+redone = rifatto
+mirror = specchio

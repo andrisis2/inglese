@@ -312,3 +312,29 @@ translation = traduzione
 virtual = virtuale
 nutshell = guscio di noce (in a nutshell = in poche parole)
 thoughts = pensieri (have second thoughts = avere dei ripensamenti)
+construction = costruzione
+promoted = promosso (get promoted = essere promosso)
+regarded = considerato (regard as = considerare)
+site = cantiere, sito
+lady = signora
+haircut = taglio di capelli
+congratulations = complimenti
+criticised = criticato (criticise for = criticare per)
+handful = manciata (a handful of = pochissimi)
+one-year = di un anno
+release = uscita (press release = comunicato stampa)
+vast = vasto (the vast majority = la stragrande maggioranza)
+based = basato (based on = tratto da)
+ferry = traghetto
+regard = riguardo (with regard to = in merito a)
+relief = sollievo
+value = valore (value for money = rapporto qualità-prezzo)
+effect = effetto (knock-on effect = effetto a catena)
+illness = malattia
+knock-on = a catena (knock-on effect = effetto a catena)
+lead = condurre, portare (lead to = causare)
+led = portato, condotto
+mad = matto (drive someone mad = fare impazzire)
+reacts = reagisce
+stems = deriva (stem from = derivare da)
+react = reagire

@@ -1,0 +1,729 @@
+# Settimana 43 | Relative e participi
+
+## Giorno 295 | Which per tutta la frase
+obiettivo: Commentare un'intera frase con `which`.
+breve: `, which …` = il che …
+breve: `He was late, which annoyed me.`
+breve: Sempre con la virgola.
+breve: `which means`, `which is why`.
+extra: Commenta due cose successe oggi con `which`.
+
+### Lezione
+#### Il che
+`She passed the exam, which was a relief.`
+
+Qui `which` riprende tutta la frase, non una sola parola.
+
+---
+#### Espressioni
+| Inglese | Italiano |
+|---|---|
+| `which means` | il che significa |
+| `which is why` | ed è per questo che |
+| `which is just as well` | per fortuna |
+
+---
+#### Attenzione
+`He left, that surprised us` è sbagliato: serve `which`.
+
+> «Il che» in inglese è `which` dopo la virgola, mai `what` o `that`.
+
+### Parole
+which means = il che significa [espr] | The shop's shut, which means no milk. = Il negozio è chiuso, il che significa niente latte.
+which is why = ed è per questo che [espr] | I was tired, which is why I left. = Ero stanco, ed è per questo che me ne sono andato.
+to make matters worse = come se non bastasse [espr] | To make matters worse, it started to rain. = Come se non bastasse, ha cominciato a piovere.
+as a consequence = di conseguenza [espr] | As a consequence, we missed the ferry. = Di conseguenza abbiamo perso il traghetto.
+astonish = sbalordire [v; astonished] | His answer astonished me. = La sua risposta mi ha sbalordito.
+astonishing = sbalorditivo [agg] | It was an astonishing result. = È stato un risultato sbalorditivo.
+thus = così, pertanto (formale) [avv] | Prices rose, thus reducing demand. = I prezzi sono saliti, riducendo così la domanda.
+hence = da qui, quindi (formale) [avv] | He was ill, hence his absence. = Era malato, da qui la sua assenza.
+just as well = meno male [espr] | It's just as well we left early. = Meno male che siamo partiti presto.
+
+### Dialogo | The camping trip | Il campeggio
+Tom: How was the camping trip? = Com'è andato il campeggio?
+Ann: It rained every day, which wasn't in the brochure. = Ha piovuto tutti i giorni, cosa che nel dépliant non c'era.
+Tom: Oh dear. = Oh cielo.
+Ann: The tent leaked, which meant sleeping in the car. = La tenda perdeva, il che significava dormire in macchina.
+Tom: Was that comfortable? = Era comodo?
+Ann: Dan snores, which is why I slept on the roof. = Dan russa, ed è per questo che ho dormito sul tetto.
+Tom: The roof of the car? = Sul tetto della macchina?
+Ann: Yes. To make matters worse, a sheep woke me at five. = Sì. Come se non bastasse, una pecora mi ha svegliata alle cinque.
+Tom: So you aren't going back? = Allora non ci tornate?
+Ann: We've booked for next year, which astonishes me too. = Abbiamo già prenotato per l'anno prossimo, il che stupisce anche me.
+Tom: Why? = Perché?
+Ann: Dan forgot to cancel. = Dan si è dimenticato di disdire.
+
+### Domande
+? Dove ha dormito Ann? {sul tetto della macchina | nella tenda | in albergo}
+? Perché? {perché Dan russa | perché la tenda era calda | per vedere le stelle}
+? Perché tornano l'anno prossimo? {Dan ha dimenticato di disdire | si sono divertiti | hanno vinto un soggiorno}
+
+### Frasi
+He arrived an hour late, which annoyed everyone. = È arrivato con un'ora di ritardo, il che ha dato fastidio a tutti.
+She didn't ring, which surprised me. = Non ha telefonato, cosa che mi ha sorpreso.
+The bus was cancelled, which is why I walked. = L'autobus è stato soppresso, ed è per questo che sono andato a piedi.
+We've run out of milk, which means no coffee. = Abbiamo finito il latte, il che vuol dire niente caffè.
+It's just as well you brought a coat. = Meno male che hai portato il cappotto.
+To make matters worse, my phone died. = Come se non bastasse, il telefono si è spento.
+
+### Esercizi
+? She got the job, ___ was great news. {which | that | what} = Ha ottenuto il lavoro, ed è stata una splendida notizia.
+? The lift was broken, which ___ we had to walk up. {meant | mean | was meaning} = L'ascensore era rotto, il che voleva dire salire a piedi.
+? I forgot my key, which ___ why I was locked out. {is | does | has} = Ho dimenticato la chiave, ed è per questo che sono rimasto chiuso fuori.
+? He didn't apologise, ___ made it worse. {which | who | what} = Non si è scusato, il che ha peggiorato le cose.
+? It's just as ___ we checked. {well | good | much} = Meno male che abbiamo controllato.
+? «Come se non bastasse» {to make matters worse | to sum up | to be honest}
+? «Sbalorditivo» {astonishing | amusing | annoying}
+? «Di conseguenza» {as a consequence | for example | in advance}
+? «Meno male» {just as well | just in case | as well}
+> Ha smesso di piovere, il che è stato un sollievo. → It stopped raining, which was a relief.
+> Non ho dormito, ed è per questo che sono stanco. → I didn't sleep, which is why I'm tired. / I haven't slept, which is why I'm tired.
+~ He passed all his exams, which nobody had expected. = Ha passato tutti gli esami, cosa che nessuno si aspettava.
+~ They moved abroad, which changed their lives. = Si sono trasferiti all'estero, il che gli ha cambiato la vita.
+@ Which is a pity. → Che cosa vuol dire? {ed è un peccato | ed è bello | ed è lontano} = Il che è un peccato.
+% We got lost, which wasn't part of the plan. = Ci siamo persi, cosa che non era prevista.
+! He came late, that annoyed me. → He came late, which annoyed me. = È arrivato in ritardo, il che mi ha dato fastidio. // `which`, non `that`.
+! She didn't call, what surprised me. → She didn't call, which surprised me. = Non ha chiamato, il che mi ha sorpreso. // `which`, non `what`.
+! It was raining, which it made everything worse. → It was raining, which made everything worse. = Pioveva, il che ha peggiorato tutto. // `which` è già il soggetto.
+! I was ill, for this I stayed at home. → I was ill, which is why I stayed at home. / I was ill, so I stayed at home. = Stavo male, per questo sono rimasto a casa.
+& which | wish
+
+### Traduci
+He didn't come, which was a shame. = Non è venuto, il che è stato un peccato.
+The bank was closed, which is why I'm late. = La banca era chiusa, ed è per questo che sono in ritardo.
+They've won, which is amazing. = Hanno vinto, il che è incredibile.
+You're tired, which means you should rest. = Sei stanco, il che significa che dovresti riposare.
+Nobody answered, which was strange. = Non ha risposto nessuno, il che era strano.
+It was free, which surprised us. = Era gratis, il che ci ha sorpreso.
+
+### Parla
+- Commenta due cose successe. → I got up early, which was unusual. I missed the bus, which is why I walked.
+- Racconta una vacanza con `which`. → It rained all week, which was a pity.
+
+### Scrivi
+Scrivi il messaggio di una giornata storta.
+modello: I missed my alarm, which meant I was late. To make matters worse, it started to rain. I had forgotten my umbrella, which is why I got soaked. My boss wasn't there, which was just as well.
+controlla: Almeno tre frasi con `which` riferito a tutto?
+controlla: La virgola prima di `which`?
+
+### Glossario
+brochure = dépliant
+ferry = traghetto
+relief = sollievo
+unusual = insolito
+tent = tenda (da campeggio)
+demand = domanda (di mercato)
+reducing = riducendo
+absence = assenza
+
+## Giorno 296 | All of which, some of whom
+obiettivo: Parlare di una parte di un gruppo con `of which` e `of whom`.
+breve: `some of whom` = alcuni dei quali, per persone.
+breve: `all of which` = tutti i quali, per cose.
+breve: `whom` per le persone, `which` per le cose.
+breve: È una costruzione della lingua curata.
+extra: Descrivi un gruppo di persone che conosci.
+
+### Lezione
+#### La forma
+| Persone | Cose |
+|---|---|
+| `some of whom` | `some of which` |
+| `none of whom` | `none of which` |
+| `most of whom` | `most of which` |
+| `neither of whom` | `neither of which` |
+
+---
+#### Esempi
+`I met five students, two of whom were Italian.`
+
+`She gave me three books, all of which I'd read.`
+
+---
+#### Quantità
+`a number of` · `half of` · `the rest of` · `dozens of`
+
+> Per legare le due frasi: `some of whom`, non `some of them`.
+
+### Parole
+a number of = un certo numero di, diversi [espr] | A number of guests left early. = Diversi invitati se ne sono andati presto.
+dozens = decine [n; plurale] | Dozens of people were waiting. = Decine di persone aspettavano.
+the rest = il resto, gli altri [n] | Two stayed; the rest went home. = Due sono rimasti, gli altri sono andati a casa.
+participant = partecipante [n] | Each participant got a badge. = Ogni partecipante ha ricevuto un tesserino.
+applicant = candidato, richiedente [n] | There were forty applicants. = C'erano quaranta candidati.
+attendee = partecipante a un evento [n] | Most attendees were students. = La maggior parte dei presenti erano studenti.
+guest = ospite, invitato [n] | We had ten guests for dinner. = Avevamo dieci ospiti a cena.
+resident = residente [n] | Local residents are angry. = I residenti sono arrabbiati.
+neither of whom = nessuno dei due (persone) [espr] | I met two men, neither of whom spoke English. = Ho conosciuto due uomini, nessuno dei quali parlava inglese.
+some of whom = alcuni dei quali (persone) [espr] | I invited ten people, some of whom I didn't know. = Ho invitato dieci persone, alcune delle quali non conoscevo.
+
+### Dialogo | The wedding | Il matrimonio
+Jo: How many guests were there? = Quanti invitati c'erano?
+Leo: About eighty, most of whom I didn't know. = Un'ottantina, la maggior parte dei quali sconosciuti.
+Jo: Did the speeches go well? = I discorsi sono andati bene?
+Leo: There were four speeches, none of which were short. = Ce ne sono stati quattro, nessuno dei quali breve.
+Jo: And the food? = E il cibo?
+Leo: Six courses, all of which were cold. = Sei portate, tutte fredde.
+Jo: Who did you sit with? = Con chi eri seduto?
+Leo: Two uncles, neither of whom could hear me. = Con due zii, nessuno dei quali mi sentiva.
+Jo: Did you dance? = Hai ballato?
+Leo: With a number of aunts, some of whom were very fast. = Con diverse zie, alcune delle quali molto veloci.
+Jo: Will you remember it? = Te lo ricorderai?
+Leo: My feet will, both of which still hurt. = I miei piedi sì: mi fanno ancora male tutti e due.
+
+### Domande
+? Quanti invitati c'erano, più o meno? {ottanta | otto | duecento}
+? Com'era il cibo? {sei portate, tutte fredde | ottimo e caldo | solo antipasti}
+? Con chi era seduto Leo? {con due zii che non lo sentivano | con gli sposi | con Jo}
+
+### Frasi
+She has two brothers, both of whom live abroad. = Ha due fratelli, che vivono entrambi all'estero.
+We saw three flats, none of which we liked. = Abbiamo visto tre appartamenti e non ce n'è piaciuto nessuno.
+There were many applicants, some of whom were very young. = C'erano molti candidati, alcuni dei quali molto giovani.
+He gave me a list of books, most of which I'd never heard of. = Mi ha dato un elenco di libri, la maggior parte mai sentiti.
+A number of residents have complained. = Diversi residenti si sono lamentati.
+Ten people came; the rest stayed at home. = Sono venute dieci persone; le altre sono rimaste a casa.
+
+### Esercizi
+? I've got two sisters, both of ___ are teachers. {whom | which | who} = Ho due sorelle, tutte e due insegnanti.
+? She bought three shirts, none of ___ fit. {which | whom | what} = Ha comprato tre camicie, nessuna delle quali le va bene.
+? He invited twenty friends, ___ of whom came. {most | more | the most} = Ha invitato venti amici, quasi tutti venuti.
+? There are forty students, ___ of whom speak French. {some | any | much} = Ci sono quaranta studenti, alcuni dei quali parlano francese.
+? A number of people ___ complained. {have | has | is} = Diverse persone si sono lamentate.
+? «Residente» {resident | respondent | president}
+? «Candidato» {applicant | assistant | audience}
+? «Decine» {dozens | dollars | dishes}
+> Aveva due gatti, e non me ne piaceva nessuno dei due. (lei) → She had two cats, neither of which I liked.
+> Ho conosciuto tre ragazzi, uno dei quali è di Londra. → I met three boys, one of whom is from London. / I've met three boys, one of whom is from London.
+~ They sold five paintings, all of which were hers. = Hanno venduto cinque quadri, tutti suoi.
+~ The club has a hundred members, half of whom are under thirty. = Il club ha cento soci, la metà sotto i trent'anni.
+@ Some of whom you know. → Di chi o di che cosa si parla? {di persone | di cose | di posti} = Alcuni dei quali conosci.
+% The museum has thousands of objects, most of which are never shown. = Il museo ha migliaia di oggetti, per lo più mai esposti.
+! I have three brothers, two of who are doctors. → I have three brothers, two of whom are doctors. = Ho tre fratelli, due dei quali medici. // Dopo `of`, `whom`.
+! She wrote two books, both of them are famous. → She wrote two books, both of which are famous. = Ha scritto due libri, entrambi famosi. // Per legare: `which`.
+! We met some tourists, some of which were Italian. → We met some tourists, some of whom were Italian. = Abbiamo conosciuto dei turisti, alcuni italiani. // Persone: `whom`.
+! The most of guests left. → Most of the guests left. / Most guests left. = La maggior parte degli invitati se n'è andata. // `most of the`.
+& whom | room
+
+### Traduci
+I've got two sisters, both of whom work in London. = Ho due sorelle, che lavorano entrambe a Londra.
+We've got lots of ideas, some of which are good. = Abbiamo molte idee, alcune delle quali buone.
+He gave me three reasons, none of which were true. = Mi ha dato tre ragioni, nessuna delle quali vera.
+There were many people, most of whom I knew. = C'erano molte persone, quasi tutte che conoscevo.
+Several students failed the test. = Diversi studenti non hanno superato il test.
+The rest of us stayed. = Noi altri siamo rimasti.
+
+### Parla
+- Descrivi la tua famiglia o la tua classe. → I've got four cousins, two of whom live in Rome.
+- Descrivi le cose sulla tua scrivania. → There are three pens, none of which work.
+
+### Scrivi
+Descrivi un gruppo o una collezione.
+modello: Our running club has forty members, most of whom are over thirty. We meet on two evenings a week, neither of which is a Monday. Last year we ran five races, all of which we finished.
+controlla: `of whom` per le persone, `of which` per le cose?
+controlla: La virgola prima?
+
+### Glossario
+speeches = discorsi
+courses = corsi; portate
+uncles = zii
+aunts = zie
+several = diversi
+
+## Giorno 297 | The man sitting there
+obiettivo: Descrivere con i participi invece che con `who` e `which`.
+breve: `the man sitting there` = l'uomo seduto lì.
+breve: `the car parked outside` = l'auto parcheggiata fuori.
+breve: `-ing` = chi fa l'azione; participio passato = chi la subisce.
+breve: Frasi più brevi e più dense.
+extra: Guarda una stanza e descrivi tre cose con un participio.
+
+### Lezione
+#### Due participi
+| Forma | Esempio | Senso |
+|---|---|---|
+| `-ing` | `the girl wearing red` | che indossa |
+| participio passato | `the car parked outside` | parcheggiata |
+
+---
+#### Dalla relativa
+`the people who live here` → `the people living here`
+
+`the photos that were taken` → `the photos taken`
+
+---
+#### Dopo there is
+`There's a man waiting for you.`
+
+> Il participio va dopo il nome quando porta con sé altre parole.
+
+### Parole
+crouch = accovacciarsi [v; crouched] | A cat was crouching under the car. = Un gatto era accovacciato sotto la macchina.
+surround = circondare [v; surrounded] | Mountains surround the village. = Le montagne circondano il paese.
+overlook = affacciarsi su [v; overlooked] | Our room overlooks the sea. = La nostra camera si affaccia sul mare.
+located = situato [agg] | The hotel is located near the station. = L'albergo si trova vicino alla stazione.
+situated = posto, che si trova [agg] | The village is situated in a valley. = Il paese si trova in una valle.
+arranged = disposto [agg] | The chairs were arranged in a circle. = Le sedie erano disposte in cerchio.
+figure = sagoma, figura [n] | A dark figure stood by the door. = Una sagoma scura stava vicino alla porta.
+bystander = passante che assiste [n] | A bystander called the police. = Un passante ha chiamato la polizia.
+grip = stringere forte [v; gripped] | She was gripping her bag. = Stringeva forte la borsa.
+
+### Dialogo | At the window | Alla finestra
+Meg: There's a man standing by our gate. = C'è un uomo fermo vicino al nostro cancello.
+Rob: The one wearing a green hat? = Quello con il cappello verde?
+Meg: And holding a large box wrapped in newspaper. = E con una grossa scatola avvolta nel giornale.
+Rob: Have we ordered anything arriving like that? = Abbiamo ordinato qualcosa che arrivi così?
+Meg: There's a woman crouching behind the hedge. = C'è una donna accovacciata dietro la siepe.
+Rob: Wearing what? = Vestita come?
+Meg: A raincoat. Taking photos. = Con l'impermeabile. Scatta foto.
+Rob: Of us? = A noi?
+Meg: Of the man holding the box. = All'uomo con la scatola.
+Rob: And the car parked across the road? = E la macchina parcheggiata dall'altra parte della strada?
+Meg: Full of people taking photos of her. = Piena di gente che fotografa lei.
+Rob: I'll put the kettle on and we'll pretend we're out. = Metto su il bollitore e fingiamo di non esserci.
+
+### Domande
+? Che cosa ha in mano l'uomo al cancello? {una scatola avvolta nel giornale | un mazzo di fiori | un cane}
+? Che cosa fa la donna dietro la siepe? {scatta foto | telefona | dorme}
+? Che cosa decide Rob? {di fare il tè e fingere di non esserci | di uscire a parlare | di chiamare la polizia}
+
+### Frasi
+The woman sitting by the window is my aunt. = La donna seduta vicino alla finestra è mia zia.
+The cars parked outside belong to the neighbours. = Le auto parcheggiate fuori sono dei vicini.
+There are two boys waiting at the door. = Ci sono due ragazzi che aspettano alla porta.
+We rented a cottage overlooking the sea. = Abbiamo affittato una casetta con vista sul mare.
+The castle, surrounded by water, looks like a postcard. = Il castello, circondato dall'acqua, sembra una cartolina.
+The man arrested last night has confessed. = L'uomo arrestato ieri sera ha confessato.
+
+### Esercizi
+? The girl ___ by the door is my sister. {standing | stood | stand} = La ragazza in piedi vicino alla porta è mia sorella.
+? The letter ___ in red ink was from the bank. {written | writing | wrote} = La lettera scritta con inchiostro rosso era della banca.
+? The people ___ next door are very friendly. {living | lived | live} = Le persone che abitano accanto sono molto cordiali.
+? Anyone ___ to join should sign here. {wishing | wished | wish} = Chi vuole partecipare firmi qui.
+? The photos ___ at the wedding are beautiful. {taken | taking | took} = Le foto scattate al matrimonio sono bellissime.
+? «Circondare» {surround | surprise | survive}
+? «Affacciarsi su» {overlook | overcook | oversleep}
+? «Sagoma» {figure | finger | future}
+? «Accovacciarsi» {crouch | crawl | cough}
+> L'uomo che legge il giornale è mio padre. → The man reading the newspaper is my father. / The man reading the paper is my father. / The man who is reading the newspaper is my father.
+> C'è una ragazza che ti aspetta fuori. → There's a girl waiting for you outside. / There is a girl waiting for you outside.
+~ The report published yesterday has shocked everyone. = Il rapporto pubblicato ieri ha scosso tutti.
+~ A man carrying a ladder walked past the window. = Un uomo con una scala è passato davanti alla finestra.
+@ Trees surrounding the house. → Chi circonda che cosa? {gli alberi circondano la casa | la casa circonda gli alberi | niente} = Gli alberi che circondano la casa.
+% The house built on the hill is ours. = La casa costruita sulla collina è nostra.
+! The girl is sitting there is my cousin. → The girl sitting there is my cousin. = La ragazza seduta lì è mia cugina. // Senza `is`.
+! The cars parking outside are ours. → The cars parked outside are ours. = Le auto parcheggiate fuori sono nostre. // Stato: participio passato.
+! The letter writing by him was long. → The letter written by him was long. / The letter he wrote was long. = La lettera scritta da lui era lunga. // Subita: `written`.
+! There is a man wait for you. → There is a man waiting for you. / There's a man waiting for you. = C'è un uomo che ti aspetta. // `-ing`.
+& sitting | setting
+
+### Traduci
+The boy playing in the garden is my son. = Il bambino che gioca in giardino è mio figlio.
+The car parked there is new. = La macchina parcheggiata lì è nuova.
+There's someone knocking at the door. = C'è qualcuno che bussa alla porta.
+Do you know the woman standing over there? = Conosci la donna in piedi laggiù?
+The cakes made by my mum are the best. = I dolci fatti da mia madre sono i migliori.
+I saw a film based on a true story. = Ho visto un film tratto da una storia vera.
+
+### Parla
+- Descrivi tre persone che vedi. → The man sitting by the window is reading. The girl wearing red is laughing.
+- Descrivi un posto con vista. → It's a flat overlooking the river, surrounded by trees.
+
+### Scrivi
+Descrivi una piazza.
+modello: The square is full of people. A man selling flowers is standing by the fountain. Children playing near him are shouting. The tables arranged under the trees are all taken, and a woman wearing a yellow hat is reading a book.
+controlla: Almeno tre participi dopo un nome?
+controlla: `-ing` e participio passato usati bene?
+
+### Glossario
+wrapped = avvolto, incartato
+hedge = siepe
+raincoat = impermeabile
+pretend = fingere
+circle = cerchio
+ink = inchiostro
+ladder = scala (a pioli)
+shocked = scosso
+based = tratto, basato
+
+## Giorno 298 | Having done
+obiettivo: Dire in una frase che un'azione è venuta prima di un'altra.
+breve: `Having finished, he left.` = finito, se n'è andato.
+breve: `Not having eaten, I was starving.`
+breve: Il soggetto delle due parti è lo stesso.
+breve: È una forma scritta.
+extra: Racconta la tua mattina con due frasi così.
+
+### Lezione
+#### La forma
+`having` + participio
+
+`Having locked the door, she went to bed.`
+
+---
+#### Il soggetto
+`Having finished the report, he sent it.`
+
+Se il soggetto cambia la frase non regge: `Having finished the report, the phone rang` è sbagliato.
+
+---
+#### Senza having
+`Walking home, I saw an old friend.` = mentre tornavo.
+
+`Tired, he went to bed.` = siccome era stanco.
+
+> Parlando si dice `After finishing…` o `After I'd finished…`.
+
+### Parole
+having done = dopo aver fatto [espr] | Having done that, he left. = Fatto questo, se n'è andato.
+upon = al momento di (formale; once upon a time = c'era una volta) [prep] | Upon hearing the news, she left. = Saputa la notizia, se n'è andata.
+on arrival = all'arrivo [espr] | Please sign in on arrival. = All'arrivo firmate il registro.
+thereafter = da allora in poi (formale) [avv] | Thereafter, he lived alone. = Da allora visse solo.
+subsequently = successivamente [avv] | She subsequently left the company. = Successivamente ha lasciato l'azienda.
+in due course = a tempo debito [espr] | You will be told in due course. = Vi sarà detto a tempo debito.
+settle in = ambientarsi [v; settled] | Have you settled in? = Ti sei ambientato?
+unpack = disfare le valigie [v; unpacked] | Having unpacked, we went out. = Disfatte le valigie, siamo usciti.
+
+### Dialogo | The first week | La prima settimana
+Sara: How was your first week? = Com'è andata la prima settimana?
+Ben: Having never worked in an office, I was a bit lost. = Non avendo mai lavorato in ufficio, ero un po' spaesato.
+Sara: Did they show you round? = Ti hanno fatto fare il giro?
+Ben: On arrival, I was shown the coffee machine. = All'arrivo mi hanno mostrato la macchina del caffè.
+Sara: And then? = E poi?
+Ben: Having understood the machine, I felt ready for anything. = Capita la macchina, mi sentivo pronto a tutto.
+Sara: Have you settled in? = Ti sei ambientato?
+Ben: Not having found my desk yet, no. = Non avendo ancora trovato la mia scrivania, no.
+Sara: So where have you been sitting? = E dove ti sei seduto?
+Ben: In the meeting room. Subsequently, in the cupboard. = In sala riunioni. In seguito nello sgabuzzino.
+Sara: Why the cupboard? = Perché lo sgabuzzino?
+Ben: Having said I was happy anywhere, I had to prove it. = Avendo detto che stavo bene dovunque, dovevo dimostrarlo.
+
+### Domande
+? Che cosa gli hanno mostrato per prima? {la macchina del caffè | la scrivania | il capo}
+? Dove si è seduto? {in sala riunioni e nello sgabuzzino | alla reception | a casa}
+? Perché è finito nello sgabuzzino? {aveva detto che stava bene dovunque | per punizione | per il freddo}
+
+### Frasi
+Having finished his homework, he went out. = Finiti i compiti, è uscito.
+Not having a ticket, we couldn't get in. = Senza biglietto, non potevamo entrare.
+Having lived abroad, she speaks three languages. = Avendo vissuto all'estero, parla tre lingue.
+Feeling tired, I went to bed early. = Siccome ero stanco, sono andato a letto presto.
+Seen from the hill, the town looks tiny. = Vista dalla collina, la città sembra minuscola.
+After checking in, we went for a walk. = Fatto il check-in, siamo andati a fare un giro.
+
+### Esercizi
+? ___ finished dinner, we went for a walk. {Having | Have | Had} = Finita la cena, siamo andati a fare due passi.
+? Not ___ her number, I couldn't call her. {having | have | had} = Non avendo il suo numero, non potevo chiamarla.
+? ___ lost my keys, I had to ring a neighbour. {Having | Being | Have} = Avendo perso le chiavi, ho dovuto suonare da un vicino.
+? ___ tired, he went to bed. {Feeling | Felt | Feel} = Sentendosi stanco, è andato a letto.
+? ___ from the top, the cars look like toys. {Seen | Seeing | Saw} = Viste dall'alto, le auto sembrano giocattoli.
+? «All'arrivo» {on arrival | on time | in advance}
+? «Successivamente» {subsequently | suddenly | sincerely}
+? «Dimettersi» {resign | relax | resist}
+? «A tempo debito» {in due course | in the meantime | on time}
+> Finiti i compiti, è uscita. → Having finished her homework, she went out. / After finishing her homework, she went out. / She finished her homework and went out.
+> Non avendo mai visto il mare, era emozionato. (lui) → Having never seen the sea, he was excited. / Never having seen the sea, he was excited. / As he had never seen the sea, he was excited.
+~ Having made up her mind, she didn't look back. = Presa la decisione, non si è più voltata.
+~ Walking home last night, I heard a strange noise. = Tornando a casa ieri sera, ho sentito un rumore strano.
+@ Having said that… → Che cosa annuncia? {un «però» in arrivo | un saluto | un elenco di prove} = Detto questo…
+% Having read the report, I have some questions. = Letto il report, ho qualche domanda.
+! Having finish the work, I left. → Having finished the work, I left. = Finito il lavoro, sono andato via. // Participio.
+! Having opened the door, the cat ran out. → When I opened the door, the cat ran out. / After I had opened the door, the cat ran out. = Appena aperta la porta, il gatto è scappato. // Il soggetto dev'essere lo stesso.
+! Not to have money, we stayed at home. → Not having money, we stayed at home. / Not having any money, we stayed at home. = Non avendo soldi, siamo rimasti a casa. // `not having`.
+! After to eat, we slept. → After eating, we slept. = Dopo mangiato abbiamo dormito. // `after` + `-ing`.
+& lost | last
+
+### Traduci
+Having eaten, we left. = Dopo mangiato, siamo partiti.
+Not knowing what to do, I waited. = Non sapendo che cosa fare, ho aspettato.
+After leaving school, she moved to London. = Finita la scuola, si è trasferita a Londra.
+Looking out of the window, I saw him. = Guardando dalla finestra, l'ho visto.
+Feeling better, he went back to work. = Sentendosi meglio, è tornato al lavoro.
+Before leaving, turn off the lights. = Prima di uscire, spegni le luci.
+
+### Parla
+- Racconta la tua mattina. → Having had breakfast, I left the house. Not having an umbrella, I got wet.
+- Spiega una scelta. → Having lived in a city, I prefer the countryside.
+
+### Scrivi
+Scrivi una breve biografia.
+modello: Born in a small village, Anna left home at eighteen. Having studied medicine, she worked in a hospital for ten years. Not having enough free time, she subsequently became a writer.
+controlla: Il soggetto è lo stesso nelle due parti?
+controlla: Almeno due participi all'inizio della frase?
+
+### Glossario
+prove = dimostrarlo
+sign in = registrarsi
+medicine = medicina
+
+## Giorno 299 | Scrivere con coesione
+obiettivo: Legare le frasi di un testo senza ripetersi.
+breve: `the former`, `the latter` = il primo, il secondo.
+breve: `in terms of` = dal punto di vista di.
+breve: `in other words` = in altre parole.
+breve: Ogni rimando dev'essere chiaro.
+extra: Riscrivi un breve testo togliendo le ripetizioni.
+
+### Lezione
+#### Riprendere senza ripetere
+| Con | Si evita |
+|---|---|
+| `the former`, `the latter` | ripetere due nomi |
+| `such` | `this kind of` |
+| `in turn` | un altro «e poi» |
+| `respectively` | due elenchi |
+
+---
+#### Introdurre un tema
+`As for…` · `With regard to…` · `In terms of…`
+
+---
+#### Riformulare
+`In other words,…` · `That is,…` · `Namely,…`
+
+> Un rimando serve solo se si capisce a che cosa rimanda.
+
+### Parole
+the former = il primo (di due) [espr] | Of the two, I prefer the former. = Dei due preferisco il primo.
+the latter = il secondo (di due) [espr] | The latter is more expensive. = Il secondo costa di più.
+respectively = rispettivamente [avv] | They cost five and ten pounds respectively. = Costano rispettivamente cinque e dieci sterline.
+in turn = a sua volta; a turno [espr] | Each of us answered in turn. = Abbiamo risposto uno alla volta.
+as for = quanto a [prep] | As for the rest, it's fine. = Quanto al resto, va bene.
+with regard to = in merito a [prep] | With regard to your question, the answer is no. = In merito alla sua domanda, la risposta è no.
+in terms of = dal punto di vista di [prep] | In terms of price, it's excellent. = Come prezzo è ottimo.
+in other words = in altre parole [espr] | In other words, the answer is no. = In altre parole, la risposta è no.
+namely = vale a dire, cioè [avv] | There's one problem, namely money. = C'è un problema, cioè i soldi.
+accordingly = di conseguenza, come si deve [avv] | Please dress accordingly. = Vestitevi di conseguenza.
+
+### Dialogo | Two offers | Due offerte
+Chris: I've had two job offers, one from a bank and one from a zoo. = Ho ricevuto due offerte di lavoro, una da una banca e una da uno zoo.
+Olga: How do they compare? = E a confronto come sono?
+Chris: In terms of money, the former is much better. = Come soldi, la prima è molto meglio.
+Olga: And the latter? = E la seconda?
+Chris: The latter has penguins. = La seconda ha i pinguini.
+Olga: In other words, you've already decided. = In altre parole, hai già deciso.
+Chris: Not entirely. With regard to the hours, there's a problem. = Non del tutto. Quanto all'orario c'è un problema.
+Olga: Which is? = Quale?
+Chris: The penguins have breakfast at five. = I pinguini fanno colazione alle cinque.
+Olga: And the bankers? = E i banchieri?
+Chris: Lunch at one and dinner at eight: sandwiches and lobster respectively. = Pranzo all'una e cena alle otto: rispettivamente panini e aragosta.
+Olga: Take the penguins. = Scegli i pinguini.
+
+### Domande
+? Quale offerta paga di più? {la banca | lo zoo | sono uguali}
+? Che cosa ha l'offerta dello zoo? {i pinguini | più ferie | un ufficio vicino}
+? Qual è il problema dell'orario? {i pinguini fanno colazione alle cinque | si lavora di notte | non ci sono ferie}
+
+### Frasi
+London and Rome are both lovely, but the latter is warmer. = Londra e Roma sono belle tutte e due, ma la seconda è più calda.
+In terms of quality, it's excellent. = Come qualità è ottimo.
+As for the price, it's far too high. = Quanto al prezzo, è decisamente troppo alto.
+We need one thing, namely time. = Ci serve una cosa sola, cioè il tempo.
+With regard to your request, we will reply soon. = In merito alla sua richiesta, risponderemo presto.
+The plan failed; in other words, we start again. = Il piano è fallito; in altre parole, si ricomincia.
+
+### Esercizi
+? I like tea and coffee, but I prefer the ___. {latter | later | last} = Mi piacciono tè e caffè, ma preferisco il secondo.
+? As ___ the food, it was excellent. {for | to | of} = Quanto al cibo, era ottimo.
+? In terms ___ speed, this one wins. {of | to | in} = Come velocità vince questo.
+? Tom and Sara are twelve and fifteen ___. {respectively | recently | rarely} = Tom e Sara hanno rispettivamente dodici e quindici anni.
+? We have one problem, ___ time. {namely | mostly | nearly} = Abbiamo un solo problema, cioè il tempo.
+? «In altre parole» {in other words | in turn | in advance}
+? «Il primo (di due)» {the former | the latter | the following}
+? «Di conseguenza, come si deve» {accordingly | according to | actually}
+? «Quanto a» {as for | as if | as well}
+> Come prezzo è ottimo. → In terms of price, it's excellent. / In terms of price, it is excellent. / As for the price, it's excellent.
+> In altre parole, è troppo tardi. → In other words, it's too late. / In other words, it is too late.
+~ The two brothers are very different: the former is quiet, the latter noisy. = I due fratelli sono molto diversi: il primo è tranquillo, il secondo rumoroso.
+~ As for me, I'm staying at home. = Quanto a me, resto a casa.
+@ That is to say… → A che cosa serve? {a spiegare meglio | a salutare | a contraddire} = Cioè…
+% Prices rose, which in turn affected sales. = I prezzi sono saliti, il che a sua volta ha inciso sulle vendite.
+! As regard the food, it was good. → As regards the food, it was good. / As for the food, it was good. = Quanto al cibo, era buono. // `as regards` o `as for`.
+! In other word, no. → In other words, no. = In altre parole, no. // Plurale.
+! The later is better than the former. → The latter is better than the former. = Il secondo è meglio del primo. // `latter` è il secondo, `later` è più tardi.
+! With regard of your letter, we agree. → With regard to your letter, we agree. = In merito alla sua lettera, siamo d'accordo. // `with regard to`.
+& latter | later
+
+### Traduci
+The first one is cheaper than the second. = Il primo costa meno del secondo.
+As for me, I agree. = Quanto a me, sono d'accordo.
+In other words, we have no choice. = In altre parole, non abbiamo scelta.
+There's only one thing to do. = C'è una sola cosa da fare.
+They answered one at a time. = Hanno risposto uno alla volta.
+The two rooms cost fifty and seventy pounds. = Le due camere costano cinquanta e settanta sterline.
+
+### Parla
+- Confronta due cose senza ripeterne il nome. → I have a car and a bike. The former is comfortable; the latter is cheap.
+- Riformula un'idea. → It's very popular; in other words, you need to book.
+
+### Scrivi
+Confronta due città o due lavori.
+modello: I have visited London and Cardiff. In terms of size, the former is far bigger; the latter, however, is easier to walk around. As for the weather, both are unpredictable. In other words, take an umbrella.
+controlla: `the former` e `the latter` sono chiari?
+controlla: Nessun nome ripetuto senza motivo?
+
+### Glossario
+offers = offerte
+zoo = zoo
+bankers = banchieri
+lobster = aragosta
+entirely = del tutto
+quality = qualità
+sales = vendite
+unpredictable = imprevedibile
+
+## Giorno 300 | La recensione
+obiettivo: Scrivere una recensione equilibrata con un giudizio chiaro.
+breve: Che cos'è, che cosa funziona, che cosa no, giudizio.
+breve: `It's worth` + `-ing`.
+breve: `The highlight was …`
+breve: Due aggettivi precisi valgono più di `nice`.
+extra: Recensisci in cinque frasi l'ultima cosa vista o mangiata.
+
+### Lezione
+#### La struttura
+| Parte | Frase utile |
+|---|---|
+| presentare | `It's a film about …` |
+| lodare | `The highlight was …` |
+| criticare | `The only drawback is …` |
+| consigliare | `It's well worth seeing.` |
+
+---
+#### Gli aggettivi
+`gripping`, `moving`, `predictable`, `overrated`, `outstanding`
+
+---
+#### Il voto
+`I'd give it four stars out of five.`
+
+> Racconta abbastanza da incuriosire, ma mai il finale.
+
+### Parole
+review = recensione [n] | I read a good review of the film. = Ho letto una bella recensione del film.
+rating = valutazione, voto [n] | It has a high rating. = Ha una valutazione alta.
+highlight = momento migliore [n] | The highlight was the music. = Il momento migliore è stata la musica.
+value for money = rapporto qualità-prezzo [n] | It's great value for money. = Ha un ottimo rapporto qualità-prezzo.
+gripping = avvincente [agg] | The story is gripping. = La storia è avvincente.
+moving = commovente; in movimento [agg] | It's a very moving film. = È un film molto commovente.
+predictable = prevedibile [agg] | The ending was predictable. = Il finale era prevedibile.
+overrated = sopravvalutato [agg] | I think it's overrated. = Secondo me è sopravvalutato.
+outstanding = eccezionale [agg] | The acting is outstanding. = La recitazione è eccezionale.
+acting = recitazione [n] | The acting was poor. = La recitazione era scarsa.
+sequel = seguito (di un film o libro) [n] | The sequel is worse. = Il seguito è peggio.
+must-see = film o posto da non perdere [n] | It's a must-see. = È assolutamente da vedere.
+
+### Dialogo | Two opinions | Due pareri
+Kim: Have you seen the new film? = Hai visto il film nuovo?
+Pietro: I found it gripping. = L'ho trovato avvincente.
+Kim: I found it predictable. = Io prevedibile.
+Pietro: The acting was outstanding. = La recitazione era eccezionale.
+Kim: The dog was outstanding. The others were acting. = Il cane era eccezionale. Gli altri recitavano.
+Pietro: Didn't you find the ending moving? = Non hai trovato commovente il finale?
+Kim: I was asleep. = Dormivo.
+Pietro: So how do you know it was predictable? = E come fai a dire che era prevedibile?
+Kim: I predicted I'd fall asleep. = Avevo previsto che mi sarei addormentata.
+Pietro: What rating would you give it? = Che voto gli daresti?
+Kim: Four stars for the seat. = Quattro stelle alla poltrona.
+Pietro: And the film? = E al film?
+Kim: One, for the dog. = Una, per il cane.
+
+### Domande
+? Che cosa pensa Kim del film? {che è prevedibile | che è avvincente | che è commovente}
+? Chi ha recitato meglio secondo Kim? {il cane | il protagonista | nessuno}
+? A che cosa dà quattro stelle? {alla poltrona | al film | alla recitazione}
+
+### Frasi
+It's well worth seeing. = Vale proprio la pena vederlo.
+The acting is outstanding but the story is predictable. = La recitazione è eccezionale ma la storia è prevedibile.
+I'd give it four stars out of five. = Gli darei quattro stelle su cinque.
+The highlight was definitely the music. = Il momento migliore è stata senza dubbio la musica.
+The only drawback is the price. = L'unico neo è il prezzo.
+It's good value for money. = Ha un buon rapporto qualità-prezzo.
+
+### Esercizi
+? The book is worth ___. {reading | to read | read} = Il libro merita di essere letto.
+? The story was so ___ that I couldn't put it down. {gripping | boring | dull} = La storia era così avvincente che non riuscivo a posare il libro.
+? The ending is very ___: you can see it coming. {predictable | predicted | prediction} = Il finale è molto prevedibile: si vede arrivare.
+? It's ___ value for money. {good | well | fine of} = Ha un buon rapporto qualità-prezzo.
+? I'd give it three stars out ___ five. {of | from | on} = Gli darei tre stelle su cinque.
+? «Sopravvalutato» {overrated | overdue | overnight}
+? «Recitazione» {acting | action | activity}
+? «Seguito (di un film)» {sequel | series | scene}
+? «Da non perdere» {must-see | sightseeing | seaside}
+> Vale la pena visitare la città. → The city is worth visiting. / It's worth visiting the city. / It is worth visiting the city. / The town is worth visiting.
+> La recitazione è stata la parte migliore. → The acting was the best part. / The acting was the highlight.
+~ Although it's long, the film is never boring. = Anche se è lungo, il film non annoia mai.
+~ I'd definitely recommend it to anyone who likes thrillers. = Lo consiglierei senz'altro a chi ama i thriller.
+@ It didn't live up to the hype. → Che cosa vuol dire? {era meno bello di quanto si diceva | era bellissimo | non l'ha visto nessuno} = Non è stato all'altezza delle aspettative.
+% The restaurant is popular, and rightly so. = Il ristorante è molto frequentato, e a ragione.
+! The film is worth to see. → The film is worth seeing. = Vale la pena vedere il film. // `worth` + `-ing`.
+! The actings were outstanding. → The acting was outstanding. = La recitazione era eccezionale. // `acting` non ha plurale.
+! It's a gripping and emotion film. → It's a gripping and emotional film. / It's a gripping and moving film. = È un film avvincente ed emozionante. // Serve un aggettivo.
+! I'd give it four stars on five. → I'd give it four stars out of five. = Gli darei quattro stelle su cinque. // `out of`.
+& seat | sit
+
+### Traduci
+I really enjoyed it. = Mi è piaciuto molto.
+It's worth reading. = Vale la pena leggerlo.
+The ending was a surprise. = Il finale è stato una sorpresa.
+The food was excellent but the service was slow. = Il cibo era ottimo ma il servizio lento.
+I wouldn't recommend it. = Non lo consiglierei.
+It's much better than the first one. = È molto meglio del primo.
+
+### Parla
+- Recensisci un film in quattro frasi. → It's a gripping thriller. The acting is great, but the ending is predictable.
+- Consiglia o sconsiglia un ristorante. → It's well worth a visit, although it's a bit expensive.
+
+### Scrivi
+Scrivi una recensione.
+modello: "The Long Night" is a gripping thriller about a missing teacher. The acting is outstanding, especially from the young detective. The only drawback is that it is too long. Still, it's well worth seeing. Four stars out of five.
+controlla: Un pregio, un difetto e un giudizio?
+controlla: Il finale non è svelato?
+
+### Glossario
+thriller = thriller
+hype = gran parlare, aspettative
+rightly so = a ragione
+definitely = senz'altro
+emotional = emozionante
+especially = soprattutto
+
+## Giorno 301 | Ripasso · A review you can trust
+obiettivo: Rivedere relative e participi leggendo un articolo sulle recensioni.
+
+### Lettura | A review you can trust | Una recensione di cui fidarsi
+Most of us read reviews before we book a table, many of which were written in a hurry. = Quasi tutti leggiamo le recensioni prima di prenotare un tavolo, e molte sono scritte di fretta.
+Some are very short, which is fine; others are so angry that you suspect the writer had a bad day. = Alcune sono brevissime, il che va bene; altre sono così arrabbiate che viene il sospetto di una giornataccia di chi scrive.
+Having read hundreds of them, I have learnt to ignore the first line and the last. = Dopo averne lette centinaia, ho imparato a ignorare la prima riga e l'ultima.
+A good review, written by someone who actually ate there, tells you what they ordered and what it cost. = Una buona recensione, scritta da chi lì ci ha mangiato davvero, dice che cosa ha ordinato e quanto ha speso.
+It mentions the food, the service and the noise, none of which fit into a single star. = Parla del cibo, del servizio e del rumore, cose che in una sola stella non stanno.
+It admits that people have different tastes. = Ammette che i gusti sono diversi.
+The worst reviews are those praising everything, which usually means that the owner's cousin wrote them. = Le peggiori sono quelle che lodano tutto, il che di solito vuol dire che le ha scritte il cugino del proprietario.
+Having said that, even a very short review can be useful. = Detto questo, anche una recensione brevissima può essere utile.
+"The soup was cold and the waiter was asleep" is worth more than five hundred words of compliments. = «La zuppa era fredda e il cameriere dormiva» vale più di cinquecento parole di complimenti.
+
+### Domande
+? Che cosa fa chi scrive dopo averne lette centinaia? {ignora la prima e l'ultima riga | guarda solo i voti | non prenota più}
+? Che cosa dice una buona recensione? {che cosa si è ordinato e quanto si è speso | quante stelle ha il locale | il nome del cameriere}
+? Che cosa insospettisce nelle recensioni che lodano tutto? {che le abbia scritte un parente del proprietario | che siano lunghe | che parlino di prezzi}
+? Quale frase breve vale più di cinquecento parole? {quella sulla zuppa e sul cameriere | «Tutto perfetto» | «Cibo buono»}
+
+### Scrivi
+Scrivi una recensione onesta di un posto che conosci.
+modello: We went to the little Italian restaurant on Bridge Street, which was full. The pasta, made by hand, was excellent, but the service was slow. The bill, which came to thirty pounds, was fair. I would go back.
+controlla: Una frase con `which` e un participio?
+controlla: Un giudizio motivato?
+
+### Parla
+- Riassumi la lettura in tre frasi. → A good review is precise. It says what you ate and what it cost. Praise alone means little.
+- Di' che cosa ti convince in una recensione. → I trust reviews that mention one drawback.
+
+### Glossario
+in a hurry = di fretta
+praising = che lodano
+compliments = complimenti
+single = solo
+ignore = ignorare
+praise = lodi
+precise = preciso

@@ -13,8 +13,9 @@
 | Settimane | Giorni | Livello |
 |---|---|---|
 | 1-4 (modulo 1) | 1-28 | A1 |
+| 5-8 (modulo 2) | 29-56 | A1 |
 
-**Prossimo passo:** settimana 5 (`corso/s05.txt`), seguendo il programma, poi in ordine fino alla 52.
+**Prossimo passo:** settimana 9 (`corso/s09.txt`), seguendo il programma, poi in ordine fino alla 52.
 L'obiettivo di ogni settimana è `python3 scripts/build.py` con **0 avvisi**.
 
 ## Dove sta cosa nell'app

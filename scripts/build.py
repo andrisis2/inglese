@@ -32,7 +32,7 @@ NOMI = set("""
 anna marco sara tom emma paolo giulia luca john mary peter james sophie lucy david kate ben alice jack olivia harry
 chloe sam laura paul mark julia andrea elena francesco chiara davide martina simone giorgio lisa mike nick amy dan
 rose george william charlotte daniel lily max oliver ruby leo mia noah ella oscar grace ahmed priya carlos yuki
-paola roberto stefano francesca sofia giovanni alessandro valentina federico silvia matteo nina eva
+paola roberto stefano francesca sofia giovanni alessandro valentina federico silvia matteo nina eva marta rosa luigi nico browns
 brown smith jones taylor wilson evans green white black
 rossi bianchi conti verdi hans carlos yuki kat cate tim ted joan jon schmidt smyth
 london rome milan york manchester oxford cambridge brighton bristol liverpool edinburgh glasgow dublin
@@ -86,12 +86,15 @@ for _base, _forme in [('good', ['better', 'best']), ('well', ['better', 'best'])
 
 # Forme che presuppongono una grammatica non ancora spiegata: (giorno minimo)
 CANCELLI = {"does": 25, "don't": 25, "doesn't": 25, 'can': 31, "can't": 31, 'cannot': 31, 'would': 34,
+            'some': 37, 'any': 37,
             'was': 50, 'were': 50, "wasn't": 50, "weren't": 50, 'did': 55, "didn't": 55, 'will': 66, "won't": 66,
             'should': 80, "shouldn't": 80, 'must': 82, "mustn't": 82}
 # Le forme passate vere e proprie (non i plurali come «lives» e «leaves»): quelle che
 # sono anche presenti o parole comuni non contano.
-PASSATI_IRREGOLARI = {f for _r in _VERBI_IRR.split(';') for f in _r.split()[1:]
+PASSATI_IRREGOLARI = {f for _r in _VERBI_IRR.split(';') if _r.split() for f in _r.split()[1:]
                       if not f.endswith('ing')
+                      and f != _r.split()[0] + 'ed'                    # «showed» è regolare
+                      and not (_r.split()[0].endswith('e') and f == _r.split()[0] + 'd')
                       and f not in ('has', 'does', 'goes', 'gets', 'says', 'read', 'got', 'left', 'put', 'let', 'set', 'cut')}
 
 avvisi = []
@@ -154,6 +157,12 @@ NON_FLETTERE = set("""his its this yes is as us has was does goes gets says hers
 sometimes perhaps across whose those these thus bus gas plus less unless lens""".split())
 
 
+def manca_e(radice):
+    """«com», «car», «us»: vocale sola + consonante, quindi il verbo base finiva in «e».
+    (Se invece finiva in consonante, in «-ing» e «-ed» la raddoppia: hopping, stopped.)"""
+    return bool(re.search(r'(^|[^aeiou])[aeiou][^aeiouwxy]$', radice))
+
+
 def candidati(t):
     """Forme base possibili di una parola flessa."""
     c = [t]
@@ -168,17 +177,23 @@ def candidati(t):
     if t.endswith('ies'):
         agg(t[:-3] + 'y')
     if t.endswith('es'):
-        agg(t[:-2]); agg(t[:-1])
+        agg(t[:-1]); agg(t[:-2])                 # «hates» → hate, poi hat
     if t.endswith('s'):
         agg(t[:-1])
     if t.endswith('ied'):
         agg(t[:-3] + 'y')
     if t.endswith('ed'):
-        agg(t[:-2]); agg(t[:-1])
+        if manca_e(t[:-2]):
+            agg(t[:-1]); agg(t[:-2])
+        else:
+            agg(t[:-2]); agg(t[:-1])
         if len(t) > 4 and t[-3] == t[-4]:
             agg(t[:-3])
     if t.endswith('ing') and len(t) > 4:
-        agg(t[:-3]); agg(t[:-3] + 'e')
+        if manca_e(t[:-3]):
+            agg(t[:-3] + 'e'); agg(t[:-3])
+        else:
+            agg(t[:-3]); agg(t[:-3] + 'e')
         if len(t) > 5 and t[-4] == t[-5]:
             agg(t[:-4])
         if t.endswith('ying'):
@@ -741,6 +756,7 @@ def main():
     viste, ids = {}, set()
     mancanti = OrderedDict()
     lessico = {}           # forma → (traduzione, ipa, lemma) per il tocco sulle parole
+    americane = {}         # le varianti americane valgono solo scritte così («check», non «checked»)
     frasi_viste = {}
     for g, d in giorni.items():
         f = d['_file']
@@ -758,9 +774,11 @@ def main():
             if p.get('nota'):
                 for extra_forma in re.findall(r'(?:past|passato|pl\.?|plurale)\s*:?\s*([A-Za-z\-]+)', p['nota']):
                     voc.aggiungi(extra_forma)
-                for americana in re.findall(r'in America:\s*([A-Za-z\-]+)', p['nota']):
+                for americana in re.findall(r'in America:\s*([A-Za-z\- ]+)', p['nota']):
+                    americana = americana.strip()
                     voc.aggiungi(americana)
-                    lessico.setdefault(americana.lower(), (p['it'], ipa.parola(americana), p['en']))
+                    if ' ' not in americana:      # di «to go» non si ricava il significato di «to»
+                        americane.setdefault(americana.lower(), (p['it'], ipa.parola(americana), p['en']))
             if ' ' not in p['en']:
                 lessico.setdefault(p['en'].lower(), (p['it'], p['ipa'], p['en']))
         for k_, it_ in d['_gloss'].items():
@@ -797,6 +815,10 @@ def main():
             return lessico[t]
         if t in base:
             return (base[t], '', t)
+        if t in americane:
+            return americane[t]
+        if re.sub(r"['’]s$", '', t) in NOMI:      # «James's» non è «jam»
+            return None
         for c in candidati(t)[1:]:
             if c in lessico:
                 return lessico[c]
@@ -823,7 +845,7 @@ def main():
                 for testo in testi:
                     for tok in tokens(testo):
                         k = tok.lower()
-                        if k in gl or k in NOMI:
+                        if k in gl or (k in NOMI and k not in lessico and k not in base):
                             continue
                         r = cerca(k)
                         if r:

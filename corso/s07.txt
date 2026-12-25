@@ -1,0 +1,756 @@
+# Settimana 7 | In città
+
+## Giorno 43 | I luoghi della città
+obiettivo: Dire che cosa c'è in città e dove si trova.
+breve: `Is there a bank near here?` – `Yes, there is.`
+breve: `Where's the station?` – `It's next to the park.`
+breve: **Falsi amici:** `library` = biblioteca (la libreria è `bookshop`); `factory` = fabbrica (la fattoria è `farm`).
+breve: «In centro» = `in the city centre`.
+extra: La prossima volta che esci, nomina in inglese cinque posti che vedi.
+
+### Lezione
+#### I posti
+| Inglese | Italiano |
+|---|---|
+| `station` | stazione |
+| `post office` | posta |
+| `chemist's` | farmacia |
+| `library` | biblioteca |
+| `square` | piazza |
+| `car park` | parcheggio |
+
+---
+#### C'è…? Dov'è…?
+- `Is there a supermarket near here?` = C'è un supermercato qui vicino?
+- `Yes, there's **one** opposite the park.` = Sì, ce n'è uno di fronte al parco.
+- `Where's the post office?` = Dov'è la posta?
+
+---
+#### Dove si trova (ripasso)
+`next to` accanto a · `opposite` di fronte a · `between` tra · `near` vicino a · `behind` dietro · `in front of` davanti a
+
+---
+#### Trappole
+- `library` **non** è la libreria: è la biblioteca.
+- `factory` **non** è la fattoria: è la fabbrica.
+- Il «bar» italiano è il `cafe`. In Gran Bretagna `bar` o `pub` è un locale dove si beve.
+
+### Parole
+place = posto, luogo [n] | This is a very nice place. = È un posto molto bello.
+station = stazione [n] | Where's the station? = Dov'è la stazione?
+bus stop = fermata dell'autobus [espr] | The bus stop is near the school. = La fermata è vicino alla scuola.
+post office = ufficio postale, posta [n] | Is there a post office near here? = C'è una posta qui vicino?
+library = biblioteca [n] | I study in the library. = Studio in biblioteca.
+bookshop = libreria (negozio) [n; in America: bookstore] | There's a good bookshop in the city centre. = In centro c'è una buona libreria.
+church = chiesa [n] | The church is very old. = La chiesa è molto antica.
+square = piazza [n] | The market is in the square. = Il mercato è in piazza.
+bridge = ponte [n] | The bridge is near the church. = Il ponte è vicino alla chiesa.
+river = fiume [n] | Is there a river in your town? = C'è un fiume nella tua città?
+castle = castello [n] | The castle is open on Sundays. = Il castello è aperto la domenica.
+building = edificio, palazzo [n] | That's a beautiful building. = Quello è un bel palazzo.
+city centre = centro città [espr; in America: downtown] | We live near the city centre. = Abitiamo vicino al centro.
+high street = via principale, corso [espr] | The shops are in the high street. = I negozi sono sul corso.
+bakery = panetteria [n] | The bakery opens at seven. = La panetteria apre alle sette.
+chemist's = farmacia [n; in America: drugstore] | Is there a chemist's near here? = C'è una farmacia qui vicino?
+hotel = albergo, hotel [n] | Our hotel is opposite the station. = Il nostro albergo è di fronte alla stazione.
+police station = commissariato [espr] | The police station is next to the bank. = Il commissariato è accanto alla banca.
+swimming pool = piscina [n] | I go to the swimming pool on Fridays. = Il venerdì vado in piscina.
+car park = parcheggio [n; in America: parking lot] | The car park is behind the supermarket. = Il parcheggio è dietro il supermercato.
+cafe = bar, caffè (locale) [n] | Let's meet at the cafe. = Vediamoci al bar.
+factory = fabbrica [n] | My uncle works in a factory. = Mio zio lavora in fabbrica.
+farm = fattoria [n] | My grandparents have got a farm. = I miei nonni hanno una fattoria.
+tourist = turista [n] | I'm a tourist. = Sono un turista.
+
+### Dialogo | Is there a chemist's near here? | C'è una farmacia qui vicino?
+Tourist: Excuse me. Is there a chemist's near here? = Scusi. C'è una farmacia qui vicino?
+Woman: Yes, there is. There's one in the high street. = Sì. Ce n'è una sul corso.
+Tourist: Is it far? = È lontana?
+Woman: No, it isn't. It's next to the post office. = No. È accanto alla posta.
+Tourist: And where's the post office? = E dov'è la posta?
+Woman: It's opposite the station. Do you know the station? = È di fronte alla stazione. Conosce la stazione?
+Tourist: No. I'm not from here. = No. Non sono di qui.
+Woman: The station is that big building behind you. = La stazione è quel grande palazzo dietro di lei.
+Tourist: Oh! Thank you very much. = Ah! Grazie mille.
+Woman: You're welcome. = Prego.
+
+### Domande
+? Che cosa cerca il turista? {una farmacia | la posta | un albergo}
+? Dov'è la farmacia? {sul corso, accanto alla posta | di fronte alla stazione | dietro la banca}
+? Che cos'è il grande palazzo dietro il turista? {la stazione | la posta | il commissariato}
+
+### Frasi
+Is there a bank near here? = C'è una banca qui vicino?
+There's a cafe opposite the station. = Di fronte alla stazione c'è un bar.
+The library is next to the church. = La biblioteca è accanto alla chiesa.
+We live in the city centre. = Abitiamo in centro.
+My town is small but beautiful. = La mia città è piccola ma bella.
+Is it far from here? = È lontano da qui?
+
+### Esercizi
+? «Biblioteca» {library | bookshop | church}
+? «Libreria» (il negozio) {bookshop | library | bakery}
+? «Fabbrica» {factory | farm | building}
+? Is there a chemist's near here? Sì. {Yes, there is. | Yes, it is. | Yes, there are.}
+? The post office is ___ the station. (di fronte a) {opposite | behind | next}
+? ___ a church in the square. (c'è) {There's | It's | There are} = In piazza c'è una chiesa.
+> la fermata dell'autobus → the bus stop / bus stop
+> C'è un castello nella tua città? → Is there a castle in your town? / Is there a castle in your city?
+~ The car park is behind the supermarket. = Il parcheggio è dietro il supermercato.
+~ Is there a swimming pool near here? = C'è una piscina qui vicino?
+@ The bank is between the cafe and the church. → Dov'è la banca? {tra il bar e la chiesa | accanto al bar | dietro la chiesa} = La banca è tra il bar e la chiesa.
+% There's an old bridge near here. = C'è un vecchio ponte qui vicino.
+! In my town it is a river. → In my town there is a river. / There is a river in my town. / There's a river in my town. = Nella mia città c'è un fiume. // «C'è» = `there is`, non `it is`.
+! I study in the bookshop. → I study in the library. = Studio in biblioteca. // `library` = biblioteca; `bookshop` = libreria.
+! We live in centre. → We live in the city centre. / We live in the centre. = Abitiamo in centro. // Serve `the`.
+! The post office is in front the bank. → The post office is in front of the bank. = La posta è davanti alla banca. // `in front of`, con `of`.
+& place | plays
+
+### Traduci
+Is there a supermarket near here? = C'è un supermercato qui vicino?
+The station is next to the post office. = La stazione è accanto alla posta.
+There are two churches in the square. = In piazza ci sono due chiese.
+My hotel is opposite the castle. = Il mio albergo è di fronte al castello.
+Where's the police station? = Dov'è il commissariato?
+The library is in a beautiful building. = La biblioteca è in un bel palazzo.
+
+### Parla
+- Chiedi se c'è una farmacia qui vicino. → Is there a chemist's near here?
+- Di' dove abiti. → I live near the city centre.
+- Chiedi dov'è la stazione. → Excuse me, where's the station?
+
+### Scrivi
+Descrivi la tua città o il tuo quartiere (5 o 6 frasi).
+modello: My town is small. There's a beautiful square with a church and two cafes. The post office is next to the bank. There isn't a cinema, but there's a swimming pool near the river. I like it a lot.
+controlla: `There is` con una cosa, `there are` con più cose?
+controlla: Le preposizioni di luogo sono giuste?
+
+### Glossario
+pub = pub
+
+## Giorno 44 | L'imperativo
+obiettivo: Dare istruzioni e consigli, e capire i cartelli.
+breve: L'imperativo è il verbo base, **senza soggetto**: `Sit down!`
+breve: Negativo: `Don't` + verbo: `Don't run!`
+breve: Con `please` è più gentile: `Come in, please.`
+breve: «Stai attento» = `Be careful`.
+extra: Leggi i cartelli in inglese che trovi (`Push`, `Pull`, `Exit`…) e ripetili ad alta voce.
+
+### Lezione
+#### La forma
+Il verbo base, senza soggetto. È uguale per «tu» e per «voi».
+- `Listen!` = Ascolta! / Ascoltate!
+- `Open your books.` = Aprite i libri.
+
+---
+#### Negativo
+`Don't` + verbo base:
+- `Don't touch!` = Non toccare!
+- `Don't worry.` = Non preoccuparti.
+
+---
+#### Con `be`
+- `Be careful!` = Stai attento!
+- `Be quiet!` = Fai silenzio!
+- `Don't be late!` = Non fare tardi!
+
+---
+#### Gentile o brusco?
+L'imperativo va benissimo per istruzioni, ricette e indicazioni. Per **chiedere un favore** è meglio `Can you…, please?`
+
+---
+#### I cartelli
+`PUSH` spingere · `PULL` tirare · `ENTRANCE` entrata · `EXIT` uscita · `NO SMOKING` vietato fumare
+
+### Parole
+look = guardare [v] | Look! There's a cat in the car. = Guarda! C'è un gatto in macchina.
+listen = ascoltare [v] | Listen and repeat. = Ascolta e ripeti.
+stop = fermarsi, fermare [v] | Stop the car, please. = Ferma la macchina, per favore.
+come in = entrare; avanti! [espr] | Come in, please. = Avanti, prego.
+sit down = sedersi [v; sat] | Sit down, please. = Siediti, per favore.
+stand up = alzarsi in piedi [v; stood] | Stand up, please. = Alzati, per favore.
+write = scrivere [v; wrote, written] | Write your name here. = Scrivi qui il tuo nome.
+be = essere, stare [v; was/were, been] | Don't be late! = Non fare tardi!
+careful = attento, prudente [agg] | Be careful! = Stai attento!
+quiet = silenzioso, tranquillo [agg] | Be quiet, please. = Fate silenzio, per favore.
+worry = preoccuparsi [v] | Don't worry! = Non preoccuparti!
+hurry up = sbrigati [espr] | Hurry up, we're late! = Sbrigati, siamo in ritardo!
+push = spingere [v] | Push the door. = Spingi la porta.
+pull = tirare [v] | Don't pull. Push! = Non tirare. Spingi!
+touch = toccare [v] | Please don't touch. = Si prega di non toccare.
+turn on = accendere [v] | Turn on the TV. = Accendi la tv.
+turn off = spegnere [v] | Turn off the light, please. = Spegni la luce, per favore.
+light = luce [n] | Is the light on? = La luce è accesa?
+smoke = fumare [v] | You can't smoke here. = Qui non si può fumare.
+entrance = entrata, ingresso [n] | Where's the entrance? = Dov'è l'ingresso?
+exit = uscita [n] | The exit is near the shop. = L'uscita è vicino al negozio.
+queue = coda, fila [n; in America: line] | There's a long queue at the post office. = Alla posta c'è una lunga coda.
+
+### Dialogo | At the museum | Al museo
+Guard: Excuse me! Don't touch that, please. = Scusi! Non tocchi, per favore.
+Tom: Oh, sorry! = Oh, mi scusi!
+Guard: And please turn off your phone. = E spenga il telefono, per favore.
+Tom: OK. Can I take photos? = Va bene. Posso fare foto?
+Guard: Yes, of course. But don't run and don't eat here. = Sì, certo. Ma non corra e non mangi qui.
+Tom: Look! Anna, come here! = Guarda! Anna, vieni qui!
+Guard: Shh! Be quiet, please. = Sst! Fate silenzio, per favore.
+Anna: Don't worry. Let's go to the cafe. = Non si preoccupi. Andiamo al bar.
+Guard: Good idea. The exit is there. = Buona idea. L'uscita è di là.
+
+### Domande
+? Che cosa non deve fare Tom? {toccare | fare foto | guardare}
+? Che cosa deve spegnere? {il telefono | la luce | la tv}
+? Dove vanno alla fine Tom e Anna? {al bar | a casa | in biblioteca}
+
+### Frasi
+Come in and sit down, please. = Entra e siediti, per favore.
+Don't worry! = Non preoccuparti!
+Be careful, the plate is hot. = Attento, il piatto scotta.
+Hurry up! The train leaves at eight. = Sbrigati! Il treno parte alle otto.
+Please don't smoke in the house. = Per favore, non fumare in casa.
+Write your name and your phone number. = Scrivi il tuo nome e il tuo numero di telefono.
+
+### Esercizi
+? «Siediti!» {Sit down! | To sit down! | Sitting down!}
+? «Non correre!» {Don't run! | Not run! | No run!}
+? Sulla porta c'è scritto `PULL`. Che cosa fai? {tiro | spingo | aspetto}
+? «Stai attento!» {Be careful! | Is careful! | Have careful!}
+? ___ your phone, please. (spegni) {Turn off | Turn on | Close}
+> Non preoccuparti! → Don't worry!
+> Aprite i libri, per favore. → Open your books, please. / Please open your books.
+~ Don't be late for school. = Non arrivare tardi a scuola.
+~ Turn on the light, please. = Accendi la luce, per favore.
+@ No smoking. → Che cosa vuol dire? {vietato fumare | vietato entrare | vietato toccare} = Vietato fumare.
+% Listen and repeat. = Ascolta e ripeti.
+! No touch this! → Don't touch this! / Don't touch this. = Non toccare! // Negativo: `Don't` + verbo.
+! You sit down, please. → Sit down, please. = Siediti, per favore. // L'imperativo non vuole il soggetto.
+! Close the light. → Turn off the light. / Switch off the light. = Spegni la luce. // Luci e apparecchi: `turn on` e `turn off`.
+! Don't to worry. → Don't worry. = Non preoccuparti. // Dopo `don't` il verbo base, senza `to`.
+& pull | pool
+
+### Traduci
+Come in, please. = Avanti, prego.
+Don't eat in the library. = Non mangiare in biblioteca.
+Don't stop here. = Non fermarti qui.
+Wait here, please. = Aspetta qui, per favore.
+Look at the castle! = Guarda il castello!
+Don't forget your keys. = Non dimenticare le chiavi.
+
+### Parla
+- Di' a un amico di entrare e sedersi. → Come in and sit down!
+- Di' a qualcuno di non preoccuparsi. → Don't worry!
+- Chiedi silenzio con gentilezza. → Be quiet, please.
+
+### Scrivi
+Scrivi le regole di casa tua (5 frasi all'imperativo).
+modello: Don't smoke in the house. Please turn off the lights at night. Wash your cups and plates. Don't leave your shoes in the living room. Be quiet after eleven o'clock.
+controlla: Nessun soggetto prima del verbo?
+controlla: Le frasi negative cominciano con `Don't`?
+
+### Glossario
+guard = guardiano
+shh = sst
+switch off = spegnere
+
+## Giorno 45 | Indicazioni
+obiettivo: Chiedere e dare indicazioni per strada.
+breve: `How do I get to the station?` = Come si arriva in stazione?
+breve: `Go straight on, then turn left.`
+breve: `Take the first / second / third street on the right.`
+breve: «In fondo a» = `at the end of`.
+extra: Descrivi ad alta voce la strada da casa tua al supermercato.
+
+### Lezione
+#### Chiedere la strada
+- `Excuse me, how do I get to the station?`
+- `Is this the way to the castle?`
+- `I'm lost.` = Mi sono perso.
+
+---
+#### Dare indicazioni
+| Inglese | Italiano |
+|---|---|
+| `Go straight on.` | Vai sempre dritto. |
+| `Turn left / right.` | Gira a sinistra / destra. |
+| `Cross the road.` | Attraversa la strada. |
+| `Go past the bank.` | Supera la banca. |
+| `Go along the river.` | Costeggia il fiume. |
+
+---
+#### Primo, secondo, terzo
+`first` · `second` · `third`
+`Take the second street on the left.` = Prendi la seconda a sinistra.
+
+---
+#### Dov'è
+`on the left` a sinistra · `on the right` a destra · `at the end of the road` in fondo alla strada · `on the corner` all'angolo
+
+### Parole
+how do I get to…? = come si arriva a…? [espr] | How do I get to the station? = Come si arriva in stazione?
+turn = girare, svoltare [v] | Turn left at the bank. = Alla banca gira a sinistra.
+straight on = sempre dritto [espr] | Go straight on. = Vai sempre dritto.
+cross = attraversare [v] | Cross the road here. = Attraversa la strada qui.
+road = strada [n] | Be careful when you cross the road. = Stai attento quando attraversi la strada.
+way = strada, direzione [n] | Is this the way to the castle? = È questa la strada per il castello?
+along = lungo [prep] | Walk along this street. = Cammina lungo questa via.
+go past = superare, passare davanti a [espr] | Go past the church. = Supera la chiesa.
+on the left = a sinistra [espr] | The bank is on the left. = La banca è a sinistra.
+on the right = a destra [espr] | Our house is on the right. = Casa nostra è a destra.
+at the end of = in fondo a [espr] | The school is at the end of the street. = La scuola è in fondo alla via.
+traffic lights = semaforo [n] | Turn right at the traffic lights. = Al semaforo gira a destra.
+roundabout = rotonda [n] | Go straight on at the roundabout. = Alla rotonda vai dritto.
+crossroads = incrocio [n] | Stop at the crossroads. = Fermati all'incrocio.
+map = mappa, cartina [n] | Have you got a map? = Hai una cartina?
+lost = perso, smarrito [agg] | Excuse me, I'm lost. = Scusi, mi sono perso.
+first = primo [num] | Take the first street on the left. = Prendi la prima a sinistra.
+second = secondo [num] | It's the second door on the right. = È la seconda porta a destra.
+third = terzo [num] | The third house is mine. = La terza casa è la mia.
+miss = mancare, perdere [v] | You can't miss it. = Non puoi sbagliarti.
+
+### Dialogo | How do I get to the castle? | Come si arriva al castello?
+Sara: Excuse me, I'm lost. How do I get to the castle? = Scusi, mi sono persa. Come si arriva al castello?
+Man: The castle? It isn't far. Go straight on along this street. = Il castello? Non è lontano. Vada sempre dritto per questa via.
+Sara: Straight on. OK. = Sempre dritto. Va bene.
+Man: At the traffic lights, turn right. Then go past the church and cross the bridge. = Al semaforo giri a destra. Poi superi la chiesa e attraversi il ponte.
+Sara: Right, church, bridge… = Destra, chiesa, ponte…
+Man: Take the second road on the left. The castle is at the end of the road. = Prenda la seconda strada a sinistra. Il castello è in fondo alla strada.
+Sara: Is it on the left or on the right? = È a sinistra o a destra?
+Man: It's a castle. You can't miss it! = È un castello. Non può sbagliarsi!
+
+### Domande
+? Dove vuole andare Sara? {al castello | in stazione | in chiesa}
+? Che cosa deve fare al semaforo? {girare a destra | girare a sinistra | andare dritto}
+? Quale strada a sinistra deve prendere? {la seconda | la prima | la terza}
+
+### Frasi
+How do I get to the post office? = Come si arriva alla posta?
+Go straight on and turn left at the traffic lights. = Vai dritto e al semaforo gira a sinistra.
+Take the third street on the right. = Prendi la terza via a destra.
+It's at the end of the road. = È in fondo alla strada.
+Go past the supermarket. = Supera il supermercato.
+Excuse me, I'm lost. = Scusi, mi sono perso.
+
+### Esercizi
+? «Gira a destra.» {Turn right. | Turn at right. | Go the right.}
+? «Sempre dritto» {straight on | always right | all straight}
+? The bank is ___ the left. {on | at | in} = La banca è a sinistra.
+? Take the ___ street. (seconda) {second | two | twice}
+? How do I ___ to the museum? {get | take | turn} = Come si arriva al museo?
+? «Il semaforo» {traffic lights | roundabout | crossroads}
+> Attraversa la strada. → Cross the road. / Cross the street.
+> È a sinistra. → It's on the left. / It is on the left.
+~ Go along the river and cross the bridge. = Costeggia il fiume e attraversa il ponte.
+~ The station is at the end of the street. = La stazione è in fondo alla via.
+@ Take the first road on the right. → Quale strada? {la prima a destra | la prima a sinistra | la terza a destra} = Prendi la prima strada a destra.
+% You can't miss it. = Non puoi sbagliarti.
+! Turn at left. → Turn left. = Gira a sinistra. // `turn left`: senza preposizione.
+! Cross to the road. → Cross the road. = Attraversa la strada. // `cross` senza `to`.
+! Go to straight on. → Go straight on. = Vai sempre dritto. // Niente `to`.
+! Take the two street on the left. → Take the second street on the left. = Prendi la seconda a sinistra. // Per l'ordine: `first, second, third`.
+& way | why
+
+### Traduci
+Excuse me, how do I get to the library? = Scusi, come si arriva in biblioteca?
+Go straight on and take the first street on the right. = Vai sempre dritto e prendi la prima a destra.
+The chemist's is on the left, next to the bakery. = La farmacia è a sinistra, accanto alla panetteria.
+I'm lost. Have you got a map? = Mi sono perso. Hai una cartina?
+Turn left at the roundabout. = Alla rotonda gira a sinistra.
+Is this the way to the city centre? = È questa la strada per il centro?
+
+### Parla
+- Chiedi come si arriva al supermercato. → How do I get to the supermarket?
+- Di' di andare dritto e poi girare a sinistra. → Go straight on and then turn left.
+- Di' che ti sei perso. → Excuse me, I'm lost.
+
+### Scrivi
+Scrivi le indicazioni dalla stazione a casa tua.
+modello: From the station, go straight on along the high street. Turn right at the traffic lights and go past the bank. Take the second street on the left. My house is at the end, on the right. You can't miss it!
+controlla: Hai usato `turn left / right`, `straight on`, `the first / second`?
+controlla: Le istruzioni sono all'imperativo?
+
+## Giorno 46 | I mezzi di trasporto
+obiettivo: Dire come ti sposti e comprare un biglietto.
+breve: `by bus`, `by train`, `by car`: **senza articolo**.
+breve: A piedi = `on foot`.
+breve: Salire e scendere da autobus e treni: `get on` / `get off`.
+breve: Perdere il treno = `miss the train`.
+extra: Organizza un viaggio immaginario: che mezzo prendi e quanto ci vuole.
+
+### Lezione
+#### Come ti sposti
+| Con | A piedi |
+|---|---|
+| `by bus`, `by train` | `on foot` |
+| `by car`, `by bike` | `I walk to work.` |
+
+`I go to work by bus.` = `I take the bus to work.`
+
+---
+#### Salire e scendere
+- autobus, treno, aereo: `get on` / `get off`
+- automobile, taxi: `get in` / `get out`
+
+---
+#### In stazione
+- `A single to York, please.` = Solo andata.
+- `A return to York, please.` = Andata e ritorno.
+- `What time is the next train?` · `Which platform?`
+
+---
+#### Perdere
+Perdere un mezzo = `miss`: `Hurry up, or we miss the bus!`
+
+### Parole
+bus = autobus [n] | The bus is late. = L'autobus è in ritardo.
+taxi = taxi [n] | Let's take a taxi. = Prendiamo un taxi.
+underground = metropolitana [n; in America: subway] | I go to work by underground. = Vado al lavoro in metropolitana.
+tram = tram [n] | There are old trams in my city. = Nella mia città ci sono vecchi tram.
+plane = aereo [n] | London is two hours by plane. = Londra è a due ore di aereo.
+boat = barca, battello [n] | Let's go on a boat on the river. = Facciamo un giro in battello sul fiume.
+motorbike = moto [n; in America: motorcycle] | My cousin has got a motorbike. = Mio cugino ha la moto.
+on foot = a piedi [espr] | I go to school on foot. = Vado a scuola a piedi.
+catch = prendere (al volo) [v; caught] | I catch the bus at eight. = Prendo l'autobus alle otto.
+get on = salire (su autobus o treno) [v] | Get on the bus here. = Sali sull'autobus qui.
+get off = scendere (da autobus o treno) [v] | Get off at the station. = Scendi in stazione.
+arrive = arrivare [v] | The train arrives at ten. = Il treno arriva alle dieci.
+airport = aeroporto [n] | How do I get to the airport? = Come si arriva in aeroporto?
+platform = binario [n] | The train leaves from platform three. = Il treno parte dal binario tre.
+single = biglietto di sola andata [n; in America: one-way] | A single to London, please. = Un biglietto per Londra, solo andata.
+return = biglietto di andata e ritorno [n; in America: round-trip] | A return, please. = Un biglietto andata e ritorno, per favore.
+journey = viaggio, tragitto [n] | The journey takes two hours. = Il viaggio dura due ore.
+traffic = traffico [n] | There's a lot of traffic today. = Oggi c'è molto traffico.
+timetable = orario (dei mezzi) [n; in America: schedule] | Have you got a bus timetable? = Avete l'orario degli autobus?
+next = prossimo [agg] | What time is the next train? = A che ora è il prossimo treno?
+
+### Dialogo | At the station | In stazione
+Assistant: Good morning. Can I help you? = Buongiorno. Posso aiutarla?
+Leo: Yes, a ticket to Oxford, please. = Sì, un biglietto per Oxford, per favore.
+Assistant: Single or return? = Solo andata o andata e ritorno?
+Leo: Return, please. What time is the next train? = Andata e ritorno, per favore. A che ora è il prossimo treno?
+Assistant: It leaves at half past nine from platform two. = Parte alle nove e mezza dal binario due.
+Leo: How long does it take? = Quanto ci vuole?
+Assistant: About an hour. = Circa un'ora.
+Leo: How much is it? = Quant'è?
+Assistant: Twenty-two pounds. = Ventidue sterline.
+Leo: Oh no! It's half past nine now! = Oh no! Adesso sono le nove e mezza!
+Assistant: Run! Platform two is on the left! = Corra! Il binario due è a sinistra!
+
+### Domande
+? Che biglietto compra Leo? {andata e ritorno | solo andata | per due persone}
+? Da quale binario parte il treno? {due | tre | nove}
+? Quanto dura il viaggio? {circa un'ora | mezz'ora | due ore}
+
+### Frasi
+I go to work by bus. = Vado al lavoro in autobus.
+We go to school on foot. = Andiamo a scuola a piedi.
+What time is the next train to London? = A che ora è il prossimo treno per Londra?
+A return to York, please. = Un andata e ritorno per York, per favore.
+Get off at the third stop. = Scendi alla terza fermata.
+The plane arrives at midnight. = L'aereo arriva a mezzanotte.
+
+### Esercizi
+? I go to work ___ train. {by | with | at} = Vado al lavoro in treno.
+? «A piedi» {on foot | with the foot | at foot}
+? Get ___ the bus at the station. (scendi) {off | on | out}
+? «Binario» {platform | stop | station}
+? «Solo andata» {single | return | journey}
+? What time does the train ___? (arriva) {arrive | arrives | arriving}
+> in macchina → by car
+> Prendiamo un taxi. → Let's take a taxi. / Let's get a taxi.
+~ How long does the journey take? = Quanto dura il viaggio?
+~ The bus stop is in front of the station. = La fermata è davanti alla stazione.
+@ The next train leaves at quarter to six. → A che ora parte? {alle 5.45 | alle 6.15 | alle 6.45} = Il prossimo treno parte alle sei meno un quarto.
+% Which platform is it? = Che binario è?
+! I go with the car. → I go by car. = Vado in macchina. // «In macchina» = `by car`.
+! I go by the bus. → I go by bus. = Vado in autobus. // `by bus`: senza `the`.
+! I get down from the train. → I get off the train. = Scendo dal treno. // Scendere = `get off`.
+! I lose the bus every morning. → I miss the bus every morning. = Perdo l'autobus tutte le mattine. // Perdere un mezzo = `miss`.
+& bus | boss
+
+### Traduci
+I usually go to school by bike. = Di solito vado a scuola in bici.
+The underground is very cheap. = La metropolitana costa molto poco.
+A single to the airport, please. = Un biglietto per l'aeroporto, solo andata.
+What time does the bus arrive? = A che ora arriva l'autobus?
+Let's go on foot. = Andiamo a piedi.
+There's a lot of traffic, so I'm late. = C'è molto traffico, perciò sono in ritardo.
+
+### Parla
+- Compra un biglietto di andata e ritorno per Londra. → A return to London, please.
+- Di' come vai al lavoro o a scuola. → I go to work by underground.
+- Chiedi da quale binario parte il treno. → Which platform is it?
+
+### Scrivi
+Come vai al lavoro o a scuola? Scrivi 5 frasi.
+modello: I usually go to work by bus. I catch the bus at half past seven near my house. The journey takes twenty minutes. I get off in front of the station and then I walk to my office. On Fridays I go by bike.
+controlla: `by` + mezzo, senza articolo?
+controlla: Hai usato `get on` / `get off` o `take` / `catch`?
+
+### Glossario
+oxford = Oxford
+lose = perdere
+
+## Giorno 47 | Present continuous: che cosa stai facendo?
+obiettivo: Dire che cosa sta succedendo adesso.
+breve: `am / is / are` + verbo in `-ing`: `I'm working.`
+breve: `What are you doing?` – `I'm not sleeping!`
+breve: Se è adesso, serve il continuous, anche se in italiano dici «Che fai?».
+breve: «Arrivo!» = `I'm coming!`
+extra: Ogni tanto chiediti: `What am I doing?` e rispondi ad alta voce.
+
+### Lezione
+#### La forma
+| Soggetto | `be` | verbo + `-ing` |
+|---|---|---|
+| I | am (`'m`) | working |
+| you, we, they | are (`'re`) | working |
+| he, she, it | is (`'s`) | working |
+
+---
+#### Negazione e domanda
+- `She isn't sleeping.` = Non sta dormendo.
+- `Are you listening?` – `Yes, I am.`
+- `What are they doing?`
+
+---
+#### Ortografia
+- normale: `work → working`, `read → reading`
+- cade la `e`: `make → making`, `write → writing`, `have → having`
+- raddoppia: `run → running`, `sit → sitting`, `swim → swimming`, `get → getting`
+
+---
+#### Italiano e inglese
+| Italiano | Inglese |
+|---|---|
+| Che fai? | `What are you doing?` |
+| Arrivo! | `I'm coming!` |
+| Dove vai? | `Where are you going?` |
+
+### Parole
+at the moment = in questo momento [espr] | I'm busy at the moment. = In questo momento sono occupato.
+right now = proprio adesso [espr] | He's sleeping right now. = Adesso sta dormendo.
+wear = indossare, portare (vestiti) [v; wore, worn] | She's wearing a red coat. = Indossa un cappotto rosso.
+carry = portare (in mano, addosso) [v] | He's carrying a big bag. = Porta una borsa grande.
+talk = parlare [v] | They're talking about you. = Stanno parlando di te.
+smile = sorridere [v] | Why are you smiling? = Perché sorridi?
+laugh = ridere [v] | The children are laughing. = I bambini stanno ridendo.
+stand = stare in piedi [v; stood] | A man is standing near the door. = Un uomo sta in piedi vicino alla porta.
+look at = guardare [v] | What are you looking at? = Che cosa stai guardando?
+look for = cercare [v] | I'm looking for my keys. = Sto cercando le chiavi.
+listen to = ascoltare [v] | She's listening to music. = Sta ascoltando musica.
+chat = chiacchierare [v] | We're chatting with friends. = Stiamo chiacchierando con gli amici.
+text = mandare un messaggio [v] | He's texting his girlfriend. = Sta mandando un messaggio alla sua ragazza.
+phone = telefonare a [v] | I'm phoning the restaurant. = Sto telefonando al ristorante.
+headphones = cuffie [n; plurale] | He's wearing headphones. = Porta le cuffie.
+
+### Dialogo | A phone call | Una telefonata
+Mum: Hi, Ben! Where are you? = Ciao, Ben! Dove sei?
+Ben: I'm at the station. I'm waiting for Julia. = Sono in stazione. Sto aspettando Julia.
+Mum: Is she coming by train? = Viene in treno?
+Ben: Yes. Her train is arriving now. = Sì. Il suo treno sta arrivando.
+Mum: What's your sister doing? Is she with you? = Che cosa fa tua sorella? È con te?
+Ben: No, she isn't. She's shopping in the city centre. = No. Sta facendo shopping in centro.
+Mum: And what are you wearing? It's very cold! = E che cosa hai addosso? Fa molto freddo!
+Ben: I'm wearing my jacket. Don't worry, Mum! = Ho la giacca. Non preoccuparti, mamma!
+Mum: Are you listening to me? = Mi stai ascoltando?
+Ben: Sorry, Julia's here! Bye, Mum! = Scusa, è arrivata Julia! Ciao, mamma!
+
+### Domande
+? Dove si trova Ben? {in stazione | in centro | a casa}
+? Che cosa sta facendo sua sorella? {shopping | aspetta Julia | dorme}
+? Che cosa indossa Ben? {la giacca | un cappello | il cappotto}
+
+### Frasi
+What are you doing? = Che cosa stai facendo?
+I'm looking for the station. = Sto cercando la stazione.
+She isn't working today. = Oggi non lavora.
+Are you waiting for me? = Mi stai aspettando?
+He's wearing a black hat. = Porta un cappello nero.
+I'm coming! = Arrivo!
+
+### Esercizi
+? I ___ reading a book. {am | is | be} = Sto leggendo un libro.
+? «Che cosa fai (adesso)?» {What are you doing? | What do you do? | What you are doing?}
+? She is ___. (scrivere) {writing | writeing | write}
+? We're ___. (correre) {running | runing | run}
+? ___ he sleeping? {Is | Does | Are} = Sta dormendo?
+? «Arrivo!» {I'm coming! | I arrive! | I come!}
+> Sto guardando la tv. → I'm watching TV. / I am watching TV.
+> Non stanno dormendo. → They aren't sleeping. / They are not sleeping. / They're not sleeping.
+~ The children are playing in the garden. = I bambini stanno giocando in giardino.
+~ Why are you laughing? = Perché ridi?
+@ He's talking on the phone. → Che cosa sta facendo? {parla al telefono | scrive un messaggio | ascolta musica} = Sta parlando al telefono.
+% We're waiting for the bus. = Stiamo aspettando l'autobus.
+! I waiting for you. → I'm waiting for you. / I am waiting for you. = Ti sto aspettando. // Serve `am`.
+! What are you do? → What are you doing? = Che cosa stai facendo? // Dopo `are` il verbo in `-ing`.
+! She is siting. → She is sitting. / She's sitting. = È seduta. // `sit → sitting`: la `t` raddoppia.
+! Look! It comes the bus. → Look! The bus is coming. = Guarda! Arriva l'autobus. // Succede adesso: `is coming`, con il soggetto prima.
+& walk | work
+
+### Traduci
+I'm cooking dinner. = Sto preparando la cena.
+What are your parents doing? = Che cosa stanno facendo i tuoi genitori?
+He isn't listening. = Non sta ascoltando.
+Are you working at the moment? = Stai lavorando in questo momento?
+Look! She's dancing on the table. = Guarda! Sta ballando sul tavolo.
+I'm looking for my glasses. = Sto cercando gli occhiali.
+
+### Parla
+- Di' che cosa stai facendo adesso. → I'm studying English.
+- Chiedi a un amico che cosa sta facendo. → What are you doing?
+- Di' che cosa indossi oggi. → I'm wearing a T-shirt and black shoes.
+
+### Scrivi
+Immagina un parco: scrivi che cosa sta succedendo.
+modello: I'm in the park. A woman is walking with her dog. Two children are playing with a ball. An old man is sitting near the river and he's reading. He's wearing a big hat.
+controlla: `am / is / are` + verbo in `-ing`?
+controlla: Hai controllato il raddoppio (`sitting, running`)?
+
+## Giorno 48 | Simple o continuous?
+obiettivo: Distinguere «di solito» da «in questo periodo».
+breve: **Simple** per le abitudini: `I work in a bank.`
+breve: **Continuous** per adesso o per un periodo: `I'm working at home this week.`
+breve: `like, want, need, know, understand, believe` non vogliono `-ing`.
+breve: «Sono d'accordo» = `I agree` (non `I am agree`).
+extra: Scrivi tre cose che fai di solito e tre che stai facendo in questo periodo.
+
+### Lezione
+#### Due tempi, due idee
+| Present simple | Present continuous |
+|---|---|
+| sempre, di solito | adesso, in questo periodo |
+| `usually`, `every day` | `now`, `at the moment`, `this week` |
+| `She drinks tea.` | `She's drinking coffee.` |
+
+---
+#### Insieme
+`I usually walk, but today I'm taking the bus.` = Di solito vado a piedi, ma oggi prendo l'autobus.
+
+---
+#### I verbi di stato
+Descrivono un pensiero, un gusto, un possesso: **niente `-ing`**.
+`like, love, want, need, know, understand, mean, believe, remember, own`
+- `I know.` (non `I'm knowing.`)
+
+---
+#### `agree` è un verbo
+| Italiano | Inglese |
+|---|---|
+| Sono d'accordo. | `I agree.` |
+| Non sono d'accordo. | `I don't agree.` |
+
+### Parole
+these days = in questo periodo, ultimamente [espr] | I'm working a lot these days. = In questo periodo lavoro molto.
+this week = questa settimana [espr] | She's staying with us this week. = Questa settimana sta da noi.
+still = ancora, tuttora [avv] | Do you still live in Rome? = Vivi ancora a Roma?
+normally = normalmente [avv] | Normally I walk to work. = Normalmente vado al lavoro a piedi.
+agree = essere d'accordo [v] | I agree with you. = Sono d'accordo con te.
+believe = credere [v] | I don't believe it! = Non ci credo!
+seem = sembrare [v] | You seem tired. = Sembri stanco.
+own = possedere [v] | They own two restaurants. = Possiedono due ristoranti.
+belong = appartenere [v] | These keys belong to Sara. = Queste chiavi sono di Sara.
+look after = badare a, prendersi cura di [v] | I'm looking after my neighbour's cat. = Sto badando al gatto del vicino.
+for a change = tanto per cambiare [espr] | Let's walk, for a change. = Andiamo a piedi, tanto per cambiare.
+course = corso [n] | I'm doing an English course. = Sto facendo un corso d'inglese.
+exam = esame [n] | He's studying for an exam. = Sta studiando per un esame.
+uniform = divisa [n] | Nurses usually wear a uniform. = Di solito gli infermieri portano la divisa.
+abroad = all'estero [avv] | She's living abroad. = In questo periodo vive all'estero.
+
+### Dialogo | Old friends | Vecchi amici
+Nick: Hi, Amy! What are you doing these days? = Ciao, Amy! Che fai di bello in questo periodo?
+Amy: Hi! I'm doing a photography course. = Ciao! Sto facendo un corso di fotografia.
+Nick: Really? Do you still work at the bank? = Davvero? Lavori ancora in banca?
+Amy: Yes, I do. But this month I'm working at home. = Sì. Ma questo mese lavoro da casa.
+Nick: You seem happy. = Sembri felice.
+Amy: I am! I love working at home. = Lo sono! Adoro lavorare da casa.
+Nick: I agree. I don't like offices. = Sono d'accordo. A me gli uffici non piacciono.
+Amy: And you? Are you still living with your parents? = E tu? Vivi ancora con i tuoi?
+Nick: Yes, but I'm looking for a flat. = Sì, ma sto cercando un appartamento.
+
+### Domande
+? Che corso sta facendo Amy? {di fotografia | di inglese | di cucina}
+? Dove lavora Amy questo mese? {a casa | in banca | all'estero}
+? Che cosa sta cercando Nick? {un appartamento | un lavoro | una banca}
+
+### Frasi
+I usually drink tea, but today I'm drinking coffee. = Di solito bevo tè, ma oggi bevo caffè.
+She's living with us at the moment. = In questo momento vive con noi.
+I don't understand this word. = Non capisco questa parola.
+I agree with you. = Sono d'accordo con te.
+What are you reading these days? = Che cosa leggi in questo periodo?
+You seem worried. = Sembri preoccupato.
+
+### Esercizi
+? Every morning I ___ a shower. {have | am having | having} = Ogni mattina faccio la doccia.
+? Listen! She ___. {is singing | sings | sing} = Ascolta! Sta cantando.
+? I ___ what you mean. {understand | am understanding | understanding} = Capisco che cosa vuoi dire.
+? This week we ___ at home. {are working | working | works} = Questa settimana lavoriamo da casa.
+? «Sono d'accordo.» {I agree. | I am agree. | I have agree.}
+? He ___ a restaurant. (possiede) {owns | is owning | own}
+> In questo periodo studio molto. → I'm studying a lot these days. / These days I'm studying a lot.
+> Di solito vado a piedi. → I usually walk. / I usually go on foot.
+~ I'm looking after my sister's children today. = Oggi bado ai figli di mia sorella.
+~ Do you always wear a uniform at work? = Porti sempre la divisa al lavoro?
+@ She normally drives, but this week she's taking the bus. → Come va al lavoro questa settimana? {in autobus | in macchina | a piedi} = Di solito guida, ma questa settimana prende l'autobus.
+% I don't believe it. = Non ci credo.
+! I am agree. → I agree. = Sono d'accordo. // `agree` è un verbo: niente `am`.
+! I'm knowing him. → I know him. = Lo conosco. // I verbi di stato non vogliono `-ing`.
+! Look! He runs. → Look! He's running. / Look! He is running. = Guarda! Sta correndo. // Succede adesso: continuous.
+! I usually am going to bed at eleven. → I usually go to bed at eleven. = Di solito vado a letto alle undici. // Abitudine: present simple.
+& live | leave
+
+### Traduci
+I normally work in an office, but this week I'm working at home. = Normalmente lavoro in ufficio, ma questa settimana lavoro da casa.
+What are you doing this week? = Che cosa fai questa settimana?
+I don't agree. = Non sono d'accordo.
+He seems very nice. = Sembra molto simpatico.
+She's studying for an exam at the moment. = In questo momento sta studiando per un esame.
+Do you believe me? = Mi credi?
+
+### Parla
+- Di' che cosa fai di solito la sera. → I usually watch TV.
+- Di' che cosa stai facendo in questo periodo. → I'm doing an English course.
+- Di' che sei d'accordo. → I agree.
+
+### Scrivi
+Scrivi che cosa fai di solito e che cosa stai facendo in questo periodo.
+modello: I usually work in a shop and I go to the gym on Mondays. This week I'm not going to the gym because I'm looking after my grandmother. These days I'm doing an English course too, and I love it.
+controlla: Abitudini al present simple, adesso al continuous?
+controlla: Nessuna `-ing` con `know, like, want, need`?
+
+## Giorno 49 | Ripasso · Lost in York
+obiettivo: Rivedere città, indicazioni e azioni in corso leggendo una piccola storia.
+
+### Lettura | Lost in York | Perso a York
+Marco is in York for the weekend. = Marco è a York per il fine settimana.
+York is a beautiful old city in the north of England. = York è una bella città antica nel nord dell'Inghilterra.
+He's looking for the Minster, the big cathedral, but he's lost. = Sta cercando il Minster, la grande cattedrale, ma si è perso.
+He asks a woman: "Excuse me, how do I get to the Minster?" = Chiede a una signora: «Scusi, come si arriva al Minster?»
+"Go straight on and take the second street on the left," she says. = «Vada sempre dritto e prenda la seconda a sinistra», dice lei.
+Marco walks along a narrow street with old houses and small shops. = Marco cammina per una stradina con case antiche e negozietti.
+Tourists are taking photos and a man is playing the guitar. = I turisti fanno foto e un uomo suona la chitarra.
+Marco stops at a bakery because he's hungry. = Marco si ferma in una panetteria perché ha fame.
+Then he looks at his map. "Oh no! It's the wrong map!" = Poi guarda la cartina. «Oh no! È la cartina sbagliata!»
+It's a map of London! = È una cartina di Londra!
+But then he sees the Minster at the end of the street. You can't miss it! = Ma poi vede il Minster in fondo alla via. Non ci si può sbagliare!
+
+### Domande
+? Dove si trova Marco? {a York | a Londra | a Oxford}
+? Che cosa sta cercando? {la cattedrale | la stazione | un albergo}
+? Perché si ferma in panetteria? {ha fame | si è perso | vuole una cartina}
+? Che problema ha la cartina? {è di Londra | è vecchia | è troppo piccola}
+
+### Scrivi
+Sei in una via del centro: scrivi che cosa sta succedendo.
+modello: I'm in the high street. A lot of people are shopping. A man is selling ice cream near the church and two women are chatting in front of the cafe. I'm looking for the library, but I can't see it.
+controlla: Hai usato il present continuous per quello che succede adesso?
+controlla: Le preposizioni di luogo sono giuste?
+
+### Parla
+- Chiedi la strada per la stazione. → Excuse me, how do I get to the station?
+- Di' dove sei e che cosa stai facendo. → I'm in the city centre and I'm shopping.
+
+### Glossario
+york = York
+minster = cattedrale
+cathedral = cattedrale
+narrow = stretto

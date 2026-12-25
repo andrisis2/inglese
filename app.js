@@ -120,6 +120,14 @@ function numWords(n) {
   if (n === 100) return 'one hundred';
   return String(n);
 }
+const ORD_W = ['zeroth','first','second','third','fourth','fifth','sixth','seventh','eighth','ninth','tenth','eleventh','twelfth','thirteenth','fourteenth','fifteenth','sixteenth','seventeenth','eighteenth','nineteenth'];
+const ORD_TENS = ['','','twentieth','thirtieth','fortieth','fiftieth','sixtieth','seventieth','eightieth','ninetieth'];
+function ordWords(n) {
+  n = +n;
+  if (n < 20) return ORD_W[n];
+  if (n < 100) return n % 10 ? TENS_W[Math.floor(n / 10)] + ' ' + ORD_W[n % 10] : ORD_TENS[n / 10];
+  return String(n);
+}
 function norm(s, expand = true) {
   let t = String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘`´]/g, "'").replace(/\b([ap])\.m\./g, '$1m');
   if (expand) {
@@ -128,7 +136,8 @@ function norm(s, expand = true) {
       .replace(/'d\b/g, ' would').replace(/\b(he|she|it|that|what|where|who|there|here|how|when)'s\b/g, '$1 is')
       .replace(/\blet's\b/g, 'let us');
   }
-  t = t.replace(/\b(\d{1,3})\b/g, (m, n) => numWords(n)).replace(/\be-mail\b/g, 'email').replace(/-/g, ' ')
+  t = t.replace(/\b(\d{1,2})(st|nd|rd|th)\b/g, (m, n) => ordWords(n))
+    .replace(/\b(\d{1,3})\b/g, (m, n) => numWords(n)).replace(/\be-mail\b/g, 'email').replace(/-/g, ' ')
     .replace(/[^a-z0-9' ]+/g, ' ').replace(/(^|\s)'+|'+(?=\s|$)/g, '$1').replace(/\s+/g, ' ').trim();
   return t.replace(/\b(ok|o k)\b/g, 'okay');
 }

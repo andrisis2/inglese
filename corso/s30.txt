@@ -1,0 +1,717 @@
+# Settimana 30 | -ing o to?
+
+## Giorno 204 | -ing dopo le preposizioni
+obiettivo: Usare la forma in -ing dopo una preposizione.
+breve: Dopo una preposizione il verbo va in `-ing`.
+breve: `without saying goodbye` = senza salutare.
+breve: `instead of waiting` = invece di aspettare.
+breve: In `look forward to`, `to` è una preposizione: `to seeing you`.
+extra: Scrivi cinque frasi con `without`, `before`, `after`, `by`, `instead of`.
+
+### Lezione
+#### La regola
+In italiano diciamo «senza dire», «prima di uscire». In inglese dopo la preposizione c'è `-ing`.
+
+| Preposizione | Esempio | Italiano |
+|---|---|---|
+| `without` | `without saying` | senza dire |
+| `before` | `before leaving` | prima di partire |
+| `after` | `after eating` | dopo aver mangiato |
+| `by` | `by practising` | esercitandosi |
+| `instead of` | `instead of driving` | invece di guidare |
+
+---
+#### Aggettivo + preposizione
+| Espressione | Esempio |
+|---|---|
+| `good at` | `She's good at cooking.` |
+| `tired of` | `I'm tired of waiting.` |
+| `afraid of` | `He's afraid of flying.` |
+| `proud of` | `She's proud of winning.` |
+| `interested in` | `I'm interested in learning.` |
+
+---
+#### La trappola di «to»
+> In `look forward to`, `be used to`, `get used to`, `to` è una preposizione: dopo ci va `-ing`. `I look forward to seeing you.`
+
+### Parole
+be fed up with = essere stufo di [v; was, been] | I'm fed up with waiting. = Sono stufo di aspettare.
+be proud of = essere orgoglioso di [v; was, been] | She's proud of passing the exam. = È orgogliosa di aver superato l'esame.
+be capable of = essere capace di [v; was, been] | He's capable of anything. = È capace di tutto.
+be fond of = essere affezionato a; amare [v; was, been] | I'm very fond of my old bike. = Sono molto affezionato alla mia vecchia bici.
+succeed in = riuscire a [v] | They succeeded in finding a flat. = Sono riusciti a trovare un appartamento.
+thank you for = grazie per [espr] | Thank you for coming. = Grazie di essere venuto.
+have trouble = fare fatica a [v; had, had] | I have trouble sleeping. = Faccio fatica a dormire.
+prevent = impedire [v] | The noise prevented me from sleeping. = Il rumore mi ha impedito di dormire.
+worry about = preoccuparsi di [v] | Don't worry about losing. = Non preoccuparti di perdere.
+think of = pensare di [v; thought, thought] | We're thinking of moving. = Stiamo pensando di traslocare.
+
+### Dialogo | The party | La festa
+Meg: Thank you for coming! = Grazie di essere venuto!
+Rob: Thank you for inviting me. = Grazie a te per avermi invitato.
+Meg: Did you find the house without using your phone? = Hai trovato la casa senza usare il telefono?
+Rob: I tried, but in the end I asked a policeman. = Ci ho provato, ma alla fine ho chiesto a un poliziotto.
+Meg: Are you still afraid of driving at night? = Hai ancora paura di guidare di notte?
+Rob: I'm getting used to it. I'm quite proud of driving here. = Mi ci sto abituando. Sono piuttosto fiero di essere venuto in macchina.
+Meg: Have you thought of moving nearer? = Hai pensato di venire ad abitare più vicino?
+Rob: And give up complaining about the journey? Never. = E smettere di lamentarmi del viaggio? Mai.
+Meg: Well, help yourself to some food. = Beh, serviti pure qualcosa da mangiare.
+Rob: I will. I've been looking forward to eating all day. = Certo. È da stamattina che non vedo l'ora di mangiare.
+
+### Domande
+? Come ha trovato la casa Rob? {chiedendo a un poliziotto | usando il telefono | seguendo un amico}
+? Di che cosa aveva paura Rob? {di guidare di notte | di ballare | di parlare con i vicini}
+? Che cosa aspettava Rob da tutto il giorno? {di mangiare | di vedere Meg | di tornare a casa}
+
+### Frasi
+He left without saying goodbye. = Se n'è andato senza salutare.
+Turn off the lights before going to bed. = Spegni le luci prima di andare a letto.
+I'm fed up with waiting. = Sono stufo di aspettare.
+You can learn a lot by listening. = Si può imparare molto ascoltando.
+Thank you for helping us. = Grazie di averci aiutato.
+Instead of taking the bus, we walked. = Invece di prendere l'autobus, siamo andati a piedi.
+
+### Esercizi
+? He left without ___ goodbye. {saying | to say | say} = Se n'è andato senza salutare.
+? I'm good at ___. {drawing | draw | to draw} = Sono bravo a disegnare.
+? Are you afraid of ___? {flying | to fly | fly} = Hai paura di volare?
+? Thank you for ___ me. {inviting | to invite | invite} = Grazie di avermi invitato.
+? I'm looking forward to ___ you. {seeing | see | saw} = Non vedo l'ora di vederti.
+? The rain prevented us from ___ out. {going | to go | go} = La pioggia ci ha impedito di uscire.
+? «Invece di» {instead of | inside | in front of}
+? «Essere stufo di» {be fed up with | be proud of | be fond of}
+? «Impedire» {prevent | pretend | prefer}
+> Si è lavata le mani prima di mangiare. → She washed her hands before eating.
+> Dopo aver finito, è uscita. → After finishing, she went out. / After she had finished, she went out. / After she finished, she went out.
+~ She's thinking of changing her job. = Sta pensando di cambiare lavoro.
+~ I'm tired of doing the same thing. = Sono stanco di fare sempre la stessa cosa.
+@ Without looking at the map, he found the hotel. → Ha guardato la cartina? {no | sì | solo all'inizio} = Ha trovato l'albergo senza guardare la cartina.
+% He's proud of passing his driving test. = È fiero di aver superato l'esame di guida.
+! She left without to say anything. → She left without saying anything. = Se n'è andata senza dire niente. // Dopo una preposizione la `-ing`.
+! I look forward to see you. → I look forward to seeing you. / I'm looking forward to seeing you. = Non vedo l'ora di vederti. // Qui `to` è una preposizione.
+! He's interested in to learn Spanish. → He's interested in learning Spanish. = Gli interessa imparare lo spagnolo. // `in` + `-ing`.
+! After to eat, we went for a walk. → After eating, we went for a walk. / After we had eaten, we went for a walk. = Dopo aver mangiato siamo andati a fare una passeggiata. // `after` + `-ing`.
+& live | leave
+
+### Traduci
+He went out without saying anything. = È uscito senza dire niente.
+Thank you for helping me. = Grazie di avermi aiutato.
+I'm fed up with working here. | I'm fed up of working here. = Sono stufo di lavorare qui.
+She's good at cooking. = È brava a cucinare.
+I read a bit before going to bed. | Before going to bed, I read a bit. = Prima di andare a letto leggo un po'.
+We're thinking of buying a new car. = Stiamo pensando di comprare una macchina nuova.
+
+### Parla
+- Di' una cosa che hai fatto senza pensarci. → I sent the email without checking it.
+- Di' di che cosa sei fiero. → I'm proud of learning English.
+
+### Scrivi
+Scrivi un messaggio di ringraziamento a chi ti ha ospitato.
+modello: Dear Sam, thank you for inviting me last weekend. I really enjoyed cooking with you. Before leaving, I forgot to say how much I liked your garden. I'm looking forward to seeing you again.
+controlla: Dopo ogni preposizione c'è la `-ing`?
+controlla: `looking forward to` + `-ing`?
+
+### Glossario
+help yourself = serviti pure
+policeman = poliziotto
+complaining = lamentarmi
+
+## Giorno 205 | Verbi + -ing
+obiettivo: Conoscere i verbi che vogliono la -ing.
+breve: `enjoy`, `finish`, `mind`, `avoid`, `miss`, `keep`, `practise` + `-ing`.
+breve: `give up`, `put off`, `carry on` + `-ing`.
+breve: `I feel like going out.` = Ho voglia di uscire.
+breve: `It's worth trying.` = Vale la pena provare.
+extra: Di' cinque cose che hai voglia, o non hai voglia, di fare stasera.
+
+### Lezione
+#### I verbi con -ing
+| Significato | Verbi |
+|---|---|
+| piacere o no | `enjoy`, `fancy`, `can't stand`, `don't mind` |
+| continuare, smettere | `finish`, `keep`, `carry on`, `give up` |
+| evitare, rimandare | `avoid`, `put off` |
+| pensare | `consider`, `imagine`, `suggest` |
+
+---
+#### Espressioni utili
+| Espressione | Italiano |
+|---|---|
+| `feel like going` | avere voglia di andare |
+| `can't help laughing` | non poter fare a meno di ridere |
+| `it's worth trying` | vale la pena provare |
+| `it's no use crying` | è inutile piangere |
+| `end up walking` | finire per andare a piedi |
+
+---
+> `keep` + `-ing` vuol dire «continuare a», spesso con un po' di fastidio: `He keeps asking.` = Continua a chiedere.
+
+### Parole
+consider = pensare di, prendere in considerazione [v] | We're considering selling the car. = Stiamo pensando di vendere la macchina.
+keep on = continuare a [v; kept, kept] | He kept on talking. = Ha continuato a parlare.
+carry on = andare avanti, continuare [v] | Carry on working. = Continuate a lavorare.
+feel like = avere voglia di [v; felt, felt] | I don't feel like cooking. = Non ho voglia di cucinare.
+can't help = non poter fare a meno di [espr] | I couldn't help laughing. = Non ho potuto fare a meno di ridere.
+it's worth = vale la pena [espr] | It's worth trying. = Vale la pena provare.
+it's no use = è inutile [espr] | It's no use asking him. = È inutile chiederglielo.
+end up = finire per [v] | We ended up walking home. = Abbiamo finito per tornare a casa a piedi.
+jogging = jogging, corsa leggera [n] | I go jogging on Sundays. = La domenica vado a correre.
+
+### Dialogo | A new hobby | Un nuovo passatempo
+Nina: You look tired. = Hai l'aria stanca.
+Dan: I've taken up jogging. = Ho cominciato ad andare a correre.
+Nina: You? You can't stand running. = Tu? Non sopporti correre.
+Dan: The doctor suggested walking, but I didn't feel like walking slowly. = Il medico mi ha consigliato di camminare, ma non avevo voglia di camminare piano.
+Nina: How's it going? = Come va?
+Dan: I keep stopping. Yesterday I ended up outside a bakery for twenty minutes. = Continuo a fermarmi. Ieri sono finito venti minuti davanti a una panetteria.
+Nina: Is it worth carrying on? = Vale la pena continuare?
+Dan: I've paid for the shoes, so I can't give up yet. = Le scarpe le ho pagate, quindi non posso ancora mollare.
+Nina: Do you fancy going for a run now? = Ti va di andare a correre adesso?
+Dan: I'd prefer to consider it. From the sofa. = Preferirei pensarci. Dal divano.
+
+### Domande
+? Che cosa ha cominciato a fare Dan? {andare a correre | nuotare | cucinare}
+? Dove è finito ieri? {davanti a una panetteria | in un parco | dal medico}
+? Perché non può ancora smettere? {ha già pagato le scarpe | il medico lo controlla | Nina non vuole}
+
+### Frasi
+I enjoy walking in the rain. = Mi piace camminare sotto la pioggia.
+She gave up smoking last year. = Ha smesso di fumare l'anno scorso.
+He keeps asking the same question. = Continua a fare la stessa domanda.
+I don't feel like going out tonight. = Stasera non ho voglia di uscire.
+It's worth visiting the castle. = Vale la pena visitare il castello.
+We put off deciding until Monday. = Abbiamo rimandato la decisione a lunedì.
+
+### Esercizi
+? I enjoy ___ to music. {listening | to listen | listen} = Mi piace ascoltare musica.
+? Have you finished ___ the book? {reading | to read | read} = Hai finito di leggere il libro?
+? She avoids ___ at night. {driving | to drive | drive} = Evita di guidare di notte.
+? He suggested ___ a break. {taking | to take | take} = Ha proposto di fare una pausa.
+? It's worth ___. {trying | to try | try} = Vale la pena provare.
+? Do you mind ___ the window? {opening | to open | open} = Le dispiace aprire la finestra?
+? «Avere voglia di» {feel like | look like | fall in love}
+? «Continuare a» {keep on | get on | try on}
+? «Finire per» {end up | give up | hang up}
+> Non posso fare a meno di ridere. → I can't help laughing.
+> È inutile aspettare. → It's no use waiting.
+~ Would you consider moving abroad? = Prenderesti in considerazione l'idea di trasferirti all'estero?
+~ I miss seeing my friends every day. = Mi manca vedere i miei amici ogni giorno.
+@ She's given up eating meat. → Mangia ancora la carne? {no | sì | solo a volte} = Ha smesso di mangiare carne.
+% I can't imagine living without music. = Non riesco a immaginare di vivere senza musica.
+! I don't feel like to study. → I don't feel like studying. = Non ho voglia di studiare. // `feel like` + `-ing`.
+! He finished to work at six. → He finished working at six. = Ha finito di lavorare alle sei. // `finish` + `-ing`.
+! It's worth to visit the museum. → It's worth visiting the museum. = Vale la pena visitare il museo. // `worth` + `-ing`.
+! She gave up to smoke. → She gave up smoking. = Ha smesso di fumare. // `give up` + `-ing`.
+& worth | worse
+
+### Traduci
+I've finished writing the email. = Ho finito di scrivere l'email.
+She enjoys dancing. = Le piace ballare.
+Do you mind waiting? = Ti dispiace aspettare?
+He keeps calling me. | He keeps phoning me. | He keeps on calling me. = Continua a telefonarmi.
+I don't feel like cooking tonight. = Stasera non ho voglia di cucinare.
+It's worth trying again. = Vale la pena riprovare.
+
+### Parla
+- Di' che cosa hai voglia di fare nel fine settimana. → I feel like staying in and watching films.
+- Di' che cosa rimandi sempre. → I keep putting off cleaning the bathroom.
+
+### Scrivi
+Racconta un'abitudine che vorresti cambiare.
+modello: I want to give up looking at my phone in bed. I keep reading the news until midnight and I can't help checking my messages. It's worth trying: I'm going to start leaving the phone in the kitchen.
+controlla: Almeno quattro verbi seguiti da `-ing`?
+controlla: Hai usato `give up`, `keep` o `put off`?
+
+## Giorno 206 | Verbi + infinito
+obiettivo: Conoscere i verbi che vogliono «to».
+breve: `want`, `decide`, `hope`, `agree`, `offer` + `to`.
+breve: `manage to` = riuscire a · `fail to` = non riuscire a.
+breve: `seem to`, `tend to`, `happen to`.
+breve: La negazione: `decide not to`.
+extra: Scrivi tre propositi che cominciano con `I've decided to…`
+
+### Lezione
+#### Verbo + to
+| Significato | Verbi |
+|---|---|
+| desideri e piani | `want`, `hope`, `plan`, `intend` |
+| decisioni | `decide`, `agree`, `refuse`, `offer` |
+| riuscita | `manage`, `fail`, `afford`, `learn` |
+| apparenza | `seem`, `appear`, `pretend` |
+
+---
+#### Tendenze e casi
+`I tend to forget names.` = Tendo a dimenticare i nomi.
+
+`I happened to see her.` = Per caso l'ho vista.
+
+`He claims to know the answer.` = Sostiene di sapere la risposta.
+
+---
+#### La negazione
+`not` va prima di `to`: `We decided not to go.`
+
+> `can't wait to` = non vedere l'ora di: `I can't wait to see you.`
+
+### Parole
+tend = tendere a [v] | I tend to wake up early. = Tendo a svegliarmi presto.
+aim = puntare a [v] | We aim to finish in June. = Puntiamo a finire a giugno.
+struggle = faticare a [v] | I struggle to remember names. = Faccio fatica a ricordare i nomi.
+attempt = tentare di [v] | He attempted to open the door. = Ha tentato di aprire la porta.
+fail to = non riuscire a [v] | They failed to arrive on time. = Non sono riusciti ad arrivare in tempo.
+happen to = per caso (fare qualcosa) [v] | I happened to meet him. = L'ho incontrato per caso.
+claim to = sostenere di [v] | She claims to know everybody. = Sostiene di conoscere tutti.
+can't wait = non vedere l'ora [espr] | I can't wait to go on holiday. = Non vedo l'ora di andare in vacanza.
+be willing to = essere disposto a [v; was, been] | I'm willing to help. = Sono disposto ad aiutare.
+agree to = accettare di [v] | He agreed to wait. = Ha accettato di aspettare.
+
+### Dialogo | Big plans | Grandi progetti
+Raj: I've decided to run a marathon. = Ho deciso di correre una maratona.
+Clare: You? When? = Tu? Quando?
+Raj: I'm aiming to do it in April. = Punto a farla ad aprile.
+Clare: Can you run at all? = Ma sai correre?
+Raj: I managed to run to the bus stop yesterday. = Ieri sono riuscito a correre fino alla fermata dell'autobus.
+Clare: Did you catch the bus? = E l'autobus l'hai preso?
+Raj: I failed to catch it. = Non ci sono riuscito.
+Clare: Who persuaded you to do this? = Chi ti ha convinto a fare questa cosa?
+Raj: Nobody. I happened to see a poster about a free T-shirt. = Nessuno. Ho visto per caso un manifesto con una maglietta in omaggio.
+Clare: You're willing to run forty-two kilometres for a T-shirt? = Sei disposto a correre quarantadue chilometri per una maglietta?
+Raj: It's a very nice T-shirt. = È una maglietta molto bella.
+
+### Domande
+? Che cosa ha deciso di fare Raj? {correre una maratona | comprare una bici | cambiare lavoro}
+? Ieri ha preso l'autobus? {no | sì | non ha nemmeno provato}
+? Perché vuole correre? {per una maglietta in omaggio | per dimagrire | perché glielo ha chiesto Clare}
+
+### Frasi
+I can't afford to buy a new car. = Non posso permettermi di comprare una macchina nuova.
+She seems to be very happy. = Sembra molto felice.
+We managed to get two tickets. = Siamo riusciti a prendere due biglietti.
+He pretended to be asleep. = Ha fatto finta di dormire.
+They decided not to sell the house. = Hanno deciso di non vendere la casa.
+I tend to go to bed late. = Tendo ad andare a letto tardi.
+
+### Esercizi
+? We hope ___ you soon. {to see | seeing | see} = Speriamo di vederti presto.
+? They agreed ___ us. {to help | helping | help} = Hanno accettato di aiutarci.
+? I can't afford ___ on holiday. {to go | going | go} = Non posso permettermi di andare in vacanza.
+? He seems ___ tired. {to be | being | be} = Sembra stanco.
+? She decided ___ the job. {not to take | to not taking | not taking} = Ha deciso di non accettare il lavoro.
+? I can't wait ___ you. {to see | seeing | see} = Non vedo l'ora di vederti.
+? I ___ to see your brother yesterday. {happened | accepted | finished} = Ieri ho visto per caso tuo fratello.
+? «Tendere a» {tend | attend | intend}
+? «Faticare a» {struggle | strike | stretch}
+> Hanno tentato di aprire la porta. → They attempted to open the door. / They tried to open the door.
+> Sembra che lui sappia tutto. → He seems to know everything.
+~ I'm not willing to work on Sundays. = Non sono disposto a lavorare la domenica.
+~ She claims to speak five languages. = Sostiene di parlare cinque lingue.
+@ He pretended to understand. → Ha capito? {no | sì | tutto} = Ha fatto finta di capire.
+% We're aiming to finish by Friday. = Puntiamo a finire entro venerdì.
+! I decided going home. → I decided to go home. = Ho deciso di andare a casa. // `decide` + `to`.
+! She managed opening the window. → She managed to open the window. = È riuscita ad aprire la finestra. // `manage` + `to`.
+! We can't afford going out. → We can't afford to go out. = Non possiamo permetterci di uscire. // `afford` + `to`.
+! He seems being ill. → He seems to be ill. / He seems ill. = Sembra che stia male. // `seem` + `to`.
+& fail | feel
+
+### Traduci
+I want to learn to cook. = Voglio imparare a cucinare.
+She offered to help us. = Si è offerta di aiutarci.
+We can't afford to move. = Non possiamo permetterci di traslocare.
+He decided not to go. = Ha deciso di non andare.
+They managed to find a hotel. = Sono riusciti a trovare un albergo.
+I can't wait to see them. = Non vedo l'ora di vederli.
+
+### Parla
+- Di' un obiettivo per quest'anno. → I'm aiming to read one book a month.
+- Di' una cosa che fai fatica a fare. → I struggle to get up early.
+
+### Scrivi
+Scrivi i tuoi progetti per il prossimo anno.
+modello: Next year I've decided to change a few things. I'm planning to take a cooking course and I hope to travel more. I tend to spend too much, so I'm going to try not to buy things I don't need.
+controlla: Dopo i verbi c'è `to` o `-ing`, secondo il verbo?
+controlla: La negazione è `not to`?
+
+### Glossario
+poster = manifesto
+kilometres = chilometri
+
+## Giorno 207 | Stop, remember, try, forget
+obiettivo: Capire quando il significato cambia fra -ing e to.
+breve: `stop smoking` = smettere · `stop to smoke` = fermarsi per fumare.
+breve: `remember to` = ricordarsi di fare · `remember -ing` = ricordare di aver fatto.
+breve: `try to` = cercare di · `try -ing` = provare a vedere se funziona.
+breve: `forget to` = dimenticarsi di fare.
+extra: Racconta un ricordo d'infanzia con `I remember …-ing`.
+
+### Lezione
+#### Avanti o indietro
+| Con to | Con -ing |
+|---|---|
+| `Remember to lock the door.` | `I remember locking the door.` |
+| `I forgot to call him.` | `I'll never forget meeting him.` |
+
+> `to` guarda avanti: una cosa da fare. `-ing` guarda indietro: una cosa già fatta.
+
+---
+#### Stop
+`He stopped smoking.` = Ha smesso di fumare.
+
+`He stopped to smoke.` = Si è fermato per fumare.
+
+---
+#### Try
+`Try to sleep.` = Cerca di dormire.
+
+`Try drinking some milk.` = Prova a bere un po' di latte: forse funziona.
+
+---
+#### Regret e go on
+`I regret saying that.` = Mi pento di averlo detto.
+
+`We regret to tell you that…` = Siamo spiacenti di informarvi che… (formale)
+
+`She went on talking.` = Ha continuato a parlare.
+
+`She went on to become a doctor.` = In seguito è diventata medico.
+
+### Parole
+regret = pentirsi di, rimpiangere [v] | I regret selling my guitar. = Mi pento di aver venduto la chitarra.
+go on to = passare poi a [v; went, gone] | He went on to open a restaurant. = In seguito ha aperto un ristorante.
+chemist = farmacia; farmacista [n] | I stopped at the chemist's. = Mi sono fermato in farmacia.
+aspirin = aspirina [n] | Try taking an aspirin. = Prova a prendere un'aspirina.
+have a break = fare una pausa [v; had, had] | Let's stop to have a break. = Fermiamoci a fare una pausa.
+reminder = promemoria [n] | I set a reminder on my phone. = Ho messo un promemoria sul telefono.
+postbox = buca delle lettere [n; in America: mailbox] | I remember putting it in the postbox. = Ricordo di averla messa nella buca.
+gas = gas [n] | Don't forget to turn off the gas. = Non dimenticare di spegnere il gas.
+
+### Dialogo | At the airport | All'aeroporto
+Ann: Did you remember to lock the front door? = Ti sei ricordato di chiudere a chiave la porta di casa?
+Tom: I remember locking it. Or was that yesterday? = Ricordo di averla chiusa. O era ieri?
+Ann: And the gas? Did you turn it off? = E il gas? L'hai spento?
+Tom: Stop worrying. Try to relax. = Smettila di preoccuparti. Cerca di rilassarti.
+Ann: I can't. I forgot to ask the neighbour to feed the cat. = Non ci riesco. Mi sono dimenticata di chiedere alla vicina di dare da mangiare al gatto.
+Tom: Try ringing her now. = Prova a telefonarle adesso.
+Ann: I tried calling. She isn't answering. = Ho provato a chiamare. Non risponde.
+Tom: Wait. Do you remember packing the passports? = Aspetta. Ti ricordi di aver messo in valigia i passaporti?
+Ann: Of course not. I left them on the kitchen table so that I wouldn't forget them. = Certo che no. Li ho lasciati sul tavolo della cucina per non dimenticarli.
+Tom: Ah. = Ah.
+
+### Domande
+? Che cosa non è sicuro di aver fatto Tom? {chiudere a chiave la porta | prenotare l'albergo | chiamare la vicina}
+? Che cosa si è dimenticata di fare Ann? {chiedere alla vicina di dare da mangiare al gatto | spegnere il gas | fare la valigia}
+? Dove sono i passaporti? {sul tavolo della cucina | nella valigia | dalla vicina}
+
+### Frasi
+Remember to lock the door. = Ricordati di chiudere a chiave.
+I remember playing in that garden. = Mi ricordo di quando giocavo in quel giardino.
+He stopped to buy a newspaper. = Si è fermato a comprare un giornale.
+They stopped talking when I came in. = Quando sono entrato hanno smesso di parlare.
+Try restarting your computer. = Prova a riavviare il computer.
+I'll never forget seeing the sea for the first time. = Non dimenticherò mai la prima volta che ho visto il mare.
+
+### Esercizi
+? Please remember ___ the window. {to close | closing | close} = Per favore, ricordati di chiudere la finestra.
+? I remember ___ him at a party. {meeting | to meet | meet} = Mi ricordo di averlo conosciuto a una festa.
+? She stopped ___ coffee because she couldn't sleep. {drinking | to drink | drink} = Ha smesso di bere caffè perché non riusciva a dormire.
+? On the way, we stopped ___ a coffee. {to have | having | have} = Per strada ci siamo fermati a prendere un caffè.
+? Your phone isn't working? Try ___ it off and on again. {turning | to turning | turned} = Il telefono non va? Prova a spegnerlo e riaccenderlo.
+? Don't forget ___ me a postcard. {to send | sending | send} = Non dimenticare di mandarmi una cartolina.
+? I'll never forget ___ that concert. {seeing | to see | see} = Non dimenticherò mai quel concerto.
+? «Pentirsi di» {regret | refuse | remind}
+? «Fare una pausa» {have a break | break down | break up}
+> Ha smesso di piovere. → It's stopped raining. / It has stopped raining. / It stopped raining.
+> Mi sono dimenticato di comprare il pane. → I forgot to buy bread. / I forgot to buy the bread. / I've forgotten to buy bread.
+~ I regret not studying more at school. = Mi pento di non aver studiato di più a scuola.
+~ Try adding a bit of salt. = Prova ad aggiungere un po' di sale.
+@ He stopped to talk to her. → Che cosa ha fatto? {si è fermato per parlarle | ha smesso di parlarle | non le ha parlato} = Si è fermato a parlare con lei.
+% I remember my first day at school. = Mi ricordo il mio primo giorno di scuola.
+! Remember locking the door when you go out tonight. → Remember to lock the door when you go out tonight. = Stasera quando esci ricordati di chiudere a chiave. // Una cosa da fare: `to`.
+! I stopped to smoke two years ago and I feel much better. → I stopped smoking two years ago and I feel much better. / I gave up smoking two years ago and I feel much better. = Ho smesso di fumare due anni fa e sto molto meglio. // «Smettere»: `-ing`.
+! Did you forget locking the car this morning? → Did you forget to lock the car this morning? = Stamattina ti sei dimenticato di chiudere la macchina? // Una cosa da fare: `to`.
+! He tried to not to laugh. → He tried not to laugh. = Ha cercato di non ridere. // `not to`.
+& stop | shop
+
+### Traduci
+Remember to call your mother. = Ricordati di chiamare tua madre.
+I remember seeing him. = Mi ricordo di averlo visto.
+He stopped smoking. | He gave up smoking. = Ha smesso di fumare.
+I forgot to buy milk. | I've forgotten to buy milk. = Mi sono dimenticato di comprare il latte.
+Try to sleep. = Cerca di dormire.
+We stopped to take a photo. = Ci siamo fermati a fare una foto.
+
+### Parla
+- Di' una cosa che ti sei dimenticato di fare. → I forgot to water the plants.
+- Racconta un ricordo d'infanzia. → I remember swimming in the river with my cousins.
+
+### Scrivi
+Racconta un ricordo d'infanzia e una cosa da non dimenticare.
+modello: I remember visiting my grandparents every summer. I'll never forget picking tomatoes with my grandfather. I stopped going there when I was fifteen, and I regret not going back. Tonight I must remember to call them.
+controlla: `-ing` per i ricordi, `to` per le cose da fare?
+controlla: Hai usato `stop` nel senso giusto?
+
+### Glossario
+plants = piante
+relax = rilassarsi
+
+## Giorno 208 | Voglio che tu...
+obiettivo: Dire che cosa si vuole che un'altra persona faccia.
+breve: `I want you to come.` = Voglio che tu venga.
+breve: `would like`, `expect`, `ask`, `tell`, `help` + persona + `to`.
+breve: Mai `want that`.
+breve: Con `help` il `to` si può togliere.
+extra: Di' tre cose che la tua famiglia vuole da te.
+
+### Lezione
+#### «Voglio che»
+In italiano: «voglio che tu venga». In inglese: persona + `to`.
+
+| Italiano | Inglese |
+|---|---|
+| Voglio che tu venga. | `I want you to come.` |
+| Vorrei che lei restasse. | `I'd like her to stay.` |
+| Non voglio che lui lo sappia. | `I don't want him to know.` |
+
+---
+#### Altri verbi
+`expect`, `ask`, `tell`, `teach`, `help`, `allow`, `encourage`, `force`, `get` + persona + `to`.
+
+`I got him to fix my bike.` = Gli ho fatto aggiustare la bici.
+
+---
+#### Pronomi
+> Si usano `me`, `him`, `her`, `us`, `them`: `She wants us to wait.`
+
+`Do you want me to help?` = Vuoi che ti aiuti?
+
+### Parole
+force = costringere [v] | Nobody forced me to go. = Nessuno mi ha costretto ad andare.
+convince = convincere [v] | I couldn't convince him to stay. = Non sono riuscito a convincerlo a restare.
+get somebody to = far fare a qualcuno [v; got, got] | I got my brother to help. = Mi sono fatto aiutare da mio fratello.
+count on = contare su [v] | You can count on me. = Puoi contare su di me.
+tidy up = mettere in ordine [v] | Tidy up your room, please. = Metti in ordine la tua camera, per favore.
+help out = dare una mano [v] | He helps out at home. = Dà una mano in casa.
+walk the dog = portare fuori il cane [espr] | It's your turn to walk the dog. = Tocca a te portare fuori il cane.
+mow the lawn = tagliare l'erba del prato [v] | Can you mow the lawn? = Puoi tagliare il prato?
+
+### Dialogo | Saturday morning | Sabato mattina
+Mum: I want you to tidy up your room today. = Oggi voglio che tu metta in ordine la tua camera.
+Sam: Today? I was hoping to go out. = Oggi? Speravo di uscire.
+Mum: I'd also like you to walk the dog. = Vorrei anche che portassi fuori il cane.
+Sam: Why can't Kim do it? = Perché non può farlo Kim?
+Mum: I've asked her to mow the lawn. = A lei ho chiesto di tagliare l'erba.
+Sam: She'll get Dad to do it. = Se lo farà fare da papà.
+Mum: Your father expects me to do everything. = Tuo padre si aspetta che faccia tutto io.
+Sam: Do you want me to talk to him? = Vuoi che gli parli io?
+Mum: No, I want you to start with the chores. = No, voglio che cominci dalle faccende.
+Sam: It was worth trying. = Ci ho provato.
+
+### Domande
+? Che cosa deve fare Sam per prima cosa? {le faccende | tagliare l'erba | la spesa}
+? A chi è stato chiesto di tagliare l'erba? {a Kim | a Sam | al papà}
+? Secondo Sam, che cosa farà Kim? {lo farà fare al papà | lo farà subito | uscirà con gli amici}
+
+### Frasi
+I want you to be happy. = Voglio che tu sia felice.
+Do you want me to open the window? = Vuoi che apra la finestra?
+She'd like us to stay for dinner. = Vorrebbe che restassimo a cena.
+I don't want them to worry. = Non voglio che si preoccupino.
+We expect you to arrive on time. = Ci aspettiamo che tu arrivi in orario.
+He got his sister to lend him some money. = Si è fatto prestare dei soldi da sua sorella.
+
+### Esercizi
+? I want ___ me. {you to help | that you help | you helping} = Voglio che tu mi aiuti.
+? Do you want ___ the door? {me to close | that I close | I close} = Vuoi che chiuda la porta?
+? My parents would like ___ a doctor. {me to be | that I am | I to be} = I miei vorrebbero che facessi il medico.
+? She expects ___ the answer. {him to know | that him know | he to know} = Si aspetta che lui sappia la risposta.
+? I didn't want ___. {them to see me | that they see me | they see me} = Non volevo che mi vedessero.
+? He helped me ___ the boxes. {carry | carrying | carried} = Mi ha aiutato a portare gli scatoloni.
+? «Costringere» {force | fail | fix}
+? «Far fare a qualcuno» {get somebody to | go on to | look forward to}
+? «Contare su» {count on | turn on | put on}
+> Vuole che lo chiamiamo. → He wants us to call him. / She wants us to call him.
+> Mio padre mi ha insegnato a nuotare. → My father taught me to swim. / My dad taught me to swim. / My father taught me how to swim. / My dad taught me how to swim.
+~ I'd like you to meet my family. = Vorrei presentarti la mia famiglia.
+~ Nobody forced him to leave. = Nessuno l'ha costretto ad andarsene.
+@ Mum wants Kim to mow the lawn. → Chi deve tagliare l'erba? {Kim | la mamma | Sam} = La mamma vuole che Kim tagli l'erba.
+% Do you want me to help you? = Vuoi che ti aiuti?
+! I want that you come to my party. → I want you to come to my party. = Voglio che tu venga alla mia festa. // Persona + `to`, niente `that`.
+! She wants that I wait. → She wants me to wait. = Vuole che aspetti. // `me to`.
+! I'd like he to stay. → I'd like him to stay. = Vorrei che restasse. // `him`, non `he`.
+! Do you want that I call a taxi? → Do you want me to call a taxi? / Would you like me to call a taxi? = Vuoi che chiami un taxi? // `want me to`.
+& want | won't
+
+### Traduci
+I want you to listen to me. = Voglio che tu mi ascolti.
+Do you want me to come with you? = Vuoi che venga con te?
+I don't want him to know. = Non voglio che lo sappia.
+She asked me to help out. | She asked me to lend a hand. = Mi ha chiesto di dare una mano.
+My mum wants me to study. | My mother wants me to study. = Mia madre vuole che studi.
+I'd like you to try this cake. | I would like you to try this cake. = Vorrei che assaggiassi questa torta.
+
+### Parla
+- Di' che cosa i tuoi vogliono che tu faccia. → My parents want me to call them more often.
+- Offri il tuo aiuto con «Do you want me to…?». → Do you want me to carry your bag?
+
+### Scrivi
+Scrivi un biglietto a un coinquilino con tre richieste.
+modello: Hi Jo, I'm away until Sunday. I'd like you to feed the fish and water the plants. I don't want anyone to use my bike. If you have time, can you get the landlord to look at the heating? Thanks!
+controlla: Persona + `to`, senza `that`?
+controlla: I pronomi giusti: `me`, `him`, `her`, `us`, `them`?
+
+### Glossario
+lawn = prato
+turn = turno
+
+## Giorno 209 | Make, let, allow
+obiettivo: Dire far fare, lasciar fare e permettere.
+breve: `make somebody do` = far fare, costringere.
+breve: `let somebody do` = lasciar fare.
+breve: `allow somebody to do` = permettere di fare.
+breve: Con `make` e `let` niente `to`.
+extra: Racconta tre regole di casa tua quando eri bambino.
+
+### Lezione
+#### Tre costruzioni
+| Verbo | Esempio | Italiano |
+|---|---|---|
+| `make` | `made me work` | mi ha fatto lavorare |
+| `let` | `let me go` | mi ha lasciato andare |
+| `allow` | `allowed me to go` | mi ha permesso di andare |
+
+---
+#### Make
+`The film made me cry.` = Il film mi ha fatto piangere.
+
+`My boss makes us work late.` = Il capo ci fa lavorare fino a tardi.
+
+> «Fare» + infinito si traduce spesso con `make`, quando qualcosa o qualcuno provoca l'azione.
+
+---
+#### Let e allow
+`Let me see.` = Fammi vedere.
+
+`Let me know.` = Fammi sapere.
+
+`My parents didn't let me go out.` = I miei non mi lasciavano uscire.
+
+`They don't allow people to smoke here.` = Qui non permettono di fumare.
+
+### Parole
+forbid = proibire, vietare [v; forbade, forbidden] | The school forbids phones. = La scuola vieta i telefoni.
+permit = permettere (formale) [v] | Smoking is not permitted. = Non è consentito fumare.
+punish = punire [v] | They punished him for lying. = L'hanno punito per aver mentito.
+obey = ubbidire a [v] | The dog doesn't obey me. = Il cane non mi ubbidisce.
+behaviour = comportamento [n; in America: behavior] | His behaviour was terrible. = Il suo comportamento è stato pessimo.
+curfew = orario di rientro; coprifuoco [n] | My curfew was ten o'clock. = Dovevo rientrare entro le dieci.
+sleepover = notte a casa di un'amica o un amico [n] | She's having a sleepover. = Ha un'amica a dormire.
+grounded = in castigo, senza poter uscire [agg] | I was grounded for a week. = Per una settimana non sono potuto uscire.
+pressure = pressione [n] | Don't put pressure on me. = Non farmi pressione.
+let me know = fammi sapere [espr] | Let me know when you arrive. = Fammi sapere quando arrivi.
+
+### Dialogo | Strict parents | Genitori severi
+Kim: Were your parents strict? = I tuoi erano severi?
+Olga: Very. They didn't let me stay up after nine. = Molto. Non mi lasciavano stare alzata dopo le nove.
+Kim: Mine made me eat everything on my plate. = I miei mi facevano finire tutto quello che avevo nel piatto.
+Olga: Did they allow you to have sleepovers? = Ti lasciavano invitare le amiche a dormire?
+Kim: Only if my brother joined in. = Solo se partecipava anche mio fratello.
+Olga: That's cruel. = Che cattiveria.
+Kim: For him, yes. We made him play with our dolls. = Per lui sì. Lo facevamo giocare con le bambole.
+Olga: And now? Do you let your children do what they like? = E adesso? Lasci fare ai tuoi figli quello che vogliono?
+Kim: Of course not. I'm much stricter than my mother. = Certo che no. Sono molto più severa di mia madre.
+Olga: Does your mother know? = Tua madre lo sa?
+Kim: She says it makes her laugh. = Dice che la cosa la fa ridere.
+
+### Domande
+? Fino a che ora poteva stare alzata Olga? {fino alle nove | fino a mezzanotte | quanto voleva}
+? A quale condizione Kim poteva invitare le amiche? {che partecipasse anche il fratello | che finisse i compiti | che ci fosse la nonna}
+? Com'è Kim con i suoi figli? {molto più severa di sua madre | molto permissiva | uguale a sua madre}
+
+### Frasi
+The film made me cry. = Il film mi ha fatto piangere.
+Let me carry your bag. = Lascia che ti porti la borsa.
+My boss made me work on Saturday. = Il capo mi ha fatto lavorare di sabato.
+They don't allow people to take photos here. = Qui non permettono di fare foto.
+My father didn't let me use his car. = Mio padre non mi lasciava usare la sua macchina.
+Let me know when you get there. = Fammi sapere quando sei lì.
+
+### Esercizi
+? She made me ___. {wait | to wait | waiting} = Mi ha fatto aspettare.
+? My parents let me ___ what I wanted. {wear | to wear | wearing} = I miei mi lasciavano mettere quello che volevo.
+? They don't allow us ___ our phones in class. {to use | use | using} = Non ci permettono di usare il telefono in classe.
+? That song makes me ___ happy. {feel | to feel | feeling} = Quella canzone mi mette di buon umore.
+? ___ me see the photos. {Let | Allow | Leave} = Fammi vedere le foto.
+? «Proibire» {forbid | forget | forgive}
+? «Ubbidire» {obey | owe | own}
+? «Punire» {punish | publish | push}
+> Fammi sapere. → Let me know.
+> Non mi lasciavano guardare la tv. → They didn't let me watch TV. / They wouldn't let me watch TV.
+~ The teacher made us write it again. = L'insegnante ce l'ha fatto riscrivere.
+~ Dogs are not permitted in the restaurant. = Nel ristorante i cani non sono ammessi.
+@ My mother wouldn't let me dye my hair. → Che cosa dice la frase? {la mamma non le permetteva di tingersi i capelli | la mamma le ha tinto i capelli | la mamma voleva che si tingesse} = Mia madre non mi lasciava tingere i capelli.
+% He made me laugh all evening. = Mi ha fatto ridere tutta la sera.
+! She made me to wait. → She made me wait. = Mi ha fatto aspettare. // `make` senza `to`.
+! Let me to help you. → Let me help you. = Lascia che ti aiuti. // `let` senza `to`.
+! They don't allow to smoke here. → They don't allow people to smoke here. / They don't allow smoking here. = Qui non permettono di fumare. // `allow` vuole la persona, oppure la `-ing`.
+! My father didn't let me driving. → My father didn't let me drive. = Mio padre non mi lasciava guidare. // `let` + verbo base.
+& let | late
+
+### Traduci
+Let me help you. = Lascia che ti aiuti.
+The film made us laugh. = Il film ci ha fatto ridere.
+My parents didn't let me stay out late. = I miei non mi lasciavano stare fuori fino a tardi.
+Let me know tomorrow. = Fammi sapere domani.
+The teacher made me say sorry. = L'insegnante mi ha fatto chiedere scusa.
+They don't allow dogs here. | Dogs aren't allowed here. | Dogs are not allowed here. = Qui i cani non sono ammessi.
+
+### Parla
+- Di' che cosa ti facevano fare da bambino. → My parents made me tidy up every day.
+- Di' che cosa non ti permettevano di fare. → They didn't let me have a phone until I was fourteen.
+
+### Scrivi
+Racconta le regole di casa tua quando eri bambino.
+modello: My parents were quite strict. They made me do my homework before playing and they didn't let me watch TV at dinner. My mother allowed me to have a sleepover once a month. My grandmother let me do anything.
+controlla: Dopo `make` e `let` niente `to`?
+controlla: Dopo `allow` + persona c'è `to`?
+
+### Glossario
+cruel = crudele
+dye = tingere
+
+## Giorno 210 | Ripasso · Learning to cook
+obiettivo: Rivedere -ing e to leggendo un racconto.
+
+### Lettura | Learning to cook | Imparare a cucinare
+At twenty-five, I decided to learn to cook. = A venticinque anni ho deciso di imparare a cucinare.
+I was tired of eating pasta with butter. = Ero stufo di mangiare pasta al burro.
+My aunt offered to teach me, so I started going to her flat on Sundays. = Mia zia si è offerta di insegnarmi, così ho cominciato ad andare da lei la domenica.
+She made me wash my hands and she didn't let me touch anything. = Mi faceva lavare le mani e non mi lasciava toccare niente.
+"I want you to watch," she said. = «Voglio che tu guardi», diceva.
+After a month of watching, I chopped my first onion. = Dopo un mese passato a guardare, ho tagliato la mia prima cipolla.
+I couldn't help crying. = Non ho potuto fare a meno di piangere.
+Next came the sauce, which I kept forgetting to stir. = Poi è toccato al sugo, che continuavo a dimenticarmi di mescolare.
+Once I stopped to answer a message and burnt the whole pan. = Una volta mi sono fermato a rispondere a un messaggio e ho bruciato tutta la padella.
+My aunt tried not to laugh. = Mia zia ha cercato di non ridere.
+Last week I managed to make a whole meal for my family. = La settimana scorsa sono riuscito a preparare un pasto intero per la mia famiglia.
+My father asked for more, and my mother got me to promise to cook every Friday. = Mio padre ha chiesto il bis e mia madre mi ha fatto promettere di cucinare ogni venerdì.
+I'm beginning to regret learning. = Comincio a pentirmi di aver imparato.
+
+### Domande
+? Perché chi racconta ha deciso di imparare? {era stufo di mangiare pasta al burro | voleva fare il cuoco | glielo ha chiesto la madre}
+? Che cosa faceva la zia all'inizio? {non gli lasciava toccare niente | gli lasciava fare tutto | lo mandava a fare la spesa}
+? Perché ha bruciato la padella? {si è fermato a rispondere a un messaggio | si è addormentato | ha alzato troppo il fuoco}
+? Che cosa gli ha fatto promettere la madre? {di cucinare ogni venerdì | di pulire la cucina | di non cucinare più}
+
+### Scrivi
+Racconta come hai imparato a fare qualcosa.
+modello: I started learning to swim when I was six. My father tried to teach me, but I refused to put my head under the water. In the end a friend got me to jump in. I remember being very proud.
+controlla: Almeno tre verbi con `to` e tre con `-ing`?
+controlla: Hai usato `make`, `let` o `want somebody to`?
+
+### Parla
+- Di' che cosa ti ha insegnato qualcuno della famiglia. → My grandmother taught me to make bread.
+- Riassumi il racconto. → The writer decided to learn to cook. At first the aunt didn't let the writer touch anything, but in the end the writer managed to make a whole meal.
+
+### Glossario
+chop = tagliare a pezzi
+sauce = sugo, salsa
+pan = padella, pentola

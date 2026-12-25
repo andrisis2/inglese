@@ -1,0 +1,675 @@
+# Settimana 29 | Il discorso indiretto
+
+## Giorno 197 | He said that...
+obiettivo: Riferire ciò che qualcuno ha detto.
+breve: `She said she was tired.` = Ha detto che era stanca.
+breve: Il verbo fa un passo indietro: `am` diventa `was`, `will` diventa `would`.
+breve: `that` si può togliere.
+breve: Cambiano anche tempo e luogo: `tomorrow` diventa `the next day`.
+extra: Ascolta una persona per un minuto e poi riferisci tre cose che ha detto.
+
+### Lezione
+#### Il passo indietro
+`"I'm tired."` diventa `He said he was tired.`
+
+| Diretto | Riferito |
+|---|---|
+| `am`, `is`, `are` | `was`, `were` |
+| `do`, `does` | `did` |
+| `did`, `have done` | `had done` |
+| `will` | `would` |
+| `can` | `could` |
+
+---
+#### Tempo e luogo
+| Diretto | Riferito |
+|---|---|
+| `today` | `that day` |
+| `tomorrow` | `the next day` |
+| `yesterday` | `the day before` |
+| `here` | `there` |
+
+---
+#### La trappola italiana
+> «Ha detto che sarebbe venuto» è `He said he would come`: non serve un condizionale passato.
+
+Se quello che si riferisce è ancora vero, si può lasciare il presente: `He said London is big.`
+
+### Parole
+that day = quel giorno [espr] | He said he was busy that day. = Ha detto che quel giorno era impegnato.
+the next day = il giorno dopo [espr] | She said she would call the next day. = Ha detto che avrebbe chiamato il giorno dopo.
+the day before = il giorno prima [espr] | He said he'd been ill the day before. = Ha detto che il giorno prima era stato male.
+statement = dichiarazione [n] | The police took my statement. = La polizia ha raccolto la mia dichiarazione.
+mention = accennare a, nominare [v] | He didn't mention the money. = Non ha accennato ai soldi.
+gossip = pettegolezzi [n] | I don't listen to gossip. = Non do retta ai pettegolezzi.
+article = articolo [n] | I read an article about it. = Ho letto un articolo sull'argomento.
+landlord = padrone di casa [n] | Our landlord lives in Spain. = Il nostro padrone di casa abita in Spagna.
+afterwards = dopo, in seguito [avv] | Afterwards, he said he was sorry. = Dopo ha detto che gli dispiaceva.
+
+### Dialogo | What did he say? | Che cos'ha detto?
+Sara: Did you speak to the landlord? = Hai parlato con il padrone di casa?
+Ben: Yes. He said he was very busy. = Sì. Ha detto che era molto impegnato.
+Sara: And the heating? = E il riscaldamento?
+Ben: He said he would send someone the next day. = Ha detto che avrebbe mandato qualcuno il giorno dopo.
+Sara: He said that last week. = L'ha detto anche la settimana scorsa.
+Ben: This time he said the man was already on his way. = Stavolta ha detto che il tecnico era già per strada.
+Sara: Did he mention the rent? = Ha accennato all'affitto?
+Ben: He said it was going up. = Ha detto che sarebbe aumentato.
+Sara: And what did you say? = E tu che cos'hai detto?
+Ben: I said I was too cold to think about it. = Ho detto che avevo troppo freddo per pensarci.
+
+### Domande
+? Che cosa promette il padrone di casa? {di mandare qualcuno il giorno dopo | di abbassare l'affitto | di venire di persona}
+? Che cosa succederà all'affitto? {aumenterà | diminuirà | resterà uguale}
+? Perché Ben non riesce a pensare all'affitto? {ha troppo freddo | è troppo stanco | deve andare al lavoro}
+
+### Frasi
+He said he was very busy. = Ha detto che era molto impegnato.
+She said she would call the next day. = Ha detto che avrebbe chiamato il giorno dopo.
+They said they had never been to Rome. = Hanno detto che non erano mai stati a Roma.
+I said I couldn't come. = Ho detto che non potevo venire.
+He didn't mention the money. = Non ha accennato ai soldi.
+According to the article, prices are going up. = Secondo l'articolo, i prezzi stanno salendo.
+
+### Esercizi
+? "I'm tired." He said he ___ tired. {was | is | will be} = «Sono stanco.» Ha detto che era stanco.
+? "I'll help you." She said she ___ help me. {would | will | does} = «Ti aiuterò.» Ha detto che mi avrebbe aiutato.
+? "I can swim." He said he ___ swim. {could | can | may} = «So nuotare.» Ha detto che sapeva nuotare.
+? "I've lost my keys." He said he ___ lost his keys. {had | has | is} = Ha detto che aveva perso le chiavi.
+? "We're leaving tomorrow." They said they were leaving ___. {the next day | yesterday | the day before} = Hanno detto che partivano il giorno dopo.
+? «Il giorno prima» {the day before | the next day | that day}
+? «Accennare a» {mention | manage | mind}
+? «Padrone di casa» {landlord | flatmate | neighbour}
+> Ha detto che era stanca. → She said she was tired. / She said that she was tired.
+> Ho detto che sarei venuto. → I said I would come. / I said I'd come. / I said that I would come. / I said that I'd come.
+~ He said he had already eaten. = Ha detto che aveva già mangiato.
+~ She said she didn't like coffee. = Ha detto che non le piaceva il caffè.
+@ Paul said he couldn't come that day. → Che cosa ha detto Paul? {che quel giorno non poteva venire | che non sarebbe venuto mai più | che era già arrivato} = Paul ha detto che quel giorno non poteva venire.
+% She said it was too late. = Ha detto che era troppo tardi.
+! He said he will come, but he didn't. → He said he would come, but he didn't. / He said he'd come, but he didn't. = Ha detto che sarebbe venuto, ma non è venuto. // Dopo `said`, `will` diventa `would`.
+! Yesterday she said she is ill. → Yesterday she said she was ill. = Ieri ha detto che stava male. // Il passo indietro: `was`.
+! According the newspaper, it's going to rain. → According to the newspaper, it's going to rain. = Secondo il giornale pioverà. // `according to`.
+! They said me they were hungry. → They said they were hungry. / They told me they were hungry. / They told me that they were hungry. = Hanno detto che avevano fame. // `say` non vuole la persona.
+& wear | were
+
+### Traduci
+He said he was hungry. | He said that he was hungry. = Ha detto che aveva fame.
+She said she would be late. | She said that she would be late. | She said that she'd be late. = Ha detto che sarebbe arrivata tardi.
+They said they were waiting for me. | They said that they were waiting for me. = Hanno detto che mi stavano aspettando.
+I said I had seen the film. | I said that I had seen the film. = Ho detto che il film l'avevo visto.
+According to him, it's easy. = Secondo lui è facile.
+He didn't say anything. = Non ha detto niente.
+
+### Parla
+- Riferisci una cosa che un amico ti ha detto di recente. → My friend said he was looking for a new job.
+- Riferisci una promessa che hai sentito. → My boss said I would get a pay rise next year.
+
+### Scrivi
+Riferisci quattro cose che qualcuno ti ha detto al telefono.
+modello: My sister rang me yesterday. She said she was very well. She said she had found a new flat and that she was moving in May. She also said I could stay with her in the summer.
+controlla: I tempi hanno fatto un passo indietro?
+controlla: Hai cambiato le persone e le parole di tempo?
+
+## Giorno 198 | Say, tell, ask
+obiettivo: Scegliere il verbo giusto per riferire.
+breve: `say something` · `say something to somebody`
+breve: `tell somebody something`
+breve: `ask somebody something` · `ask somebody for something`
+breve: Con `tell` ci vuole la persona: `He told me.`
+extra: Scrivi cinque espressioni con `say` e cinque con `tell`.
+
+### Lezione
+#### Chi ascolta
+| Verbo | Costruzione | Esempio |
+|---|---|---|
+| `say` | cosa | `He said hello.` |
+| `tell` | persona + cosa | `He told me the news.` |
+| `ask` | persona + domanda | `He asked me a question.` |
+
+---
+#### Espressioni fisse
+Con `say`: `hello`, `goodbye`, `sorry`, `thank you`.
+
+Con `tell`: `the truth`, `a lie`, `a story`, `a joke`, `the time`.
+
+---
+`ask somebody something` = chiedere qualcosa a qualcuno, senza `to`.
+
+`ask for` = chiedere per avere: `ask for help`.
+
+### Parole
+say goodbye = salutare (andando via) [v; said, said] | Come and say goodbye to Grandma. = Vieni a salutare la nonna.
+say thank you = ringraziare [v; said, said] | Don't forget to say thank you. = Non dimenticare di ringraziare.
+ask a favour = chiedere un favore [v] | Can I ask a favour? = Posso chiedere un favore?
+ask for help = chiedere aiuto [v] | Don't be afraid to ask for help. = Non avere paura di chiedere aiuto.
+tell the difference = distinguere, notare la differenza [v; told, told] | I can't tell the difference. = Non noto la differenza.
+persuade = convincere [v] | She persuaded me to stay. = Mi ha convinto a restare.
+I must say = devo dire [espr] | I must say, it's very good. = Devo dire che è molto buono.
+it's hard to say = difficile a dirsi [espr] | It's hard to say who will win. = Difficile dire chi vincerà.
+
+### Dialogo | A secret | Un segreto
+Nina: Can I ask you a favour? = Posso chiederti un favore?
+Dan: Sure. What is it? = Certo. Di che si tratta?
+Nina: If I tell you something, will you promise not to tell Tom? = Se ti dico una cosa, prometti di non dirla a Tom?
+Dan: I can keep a secret. = So mantenere un segreto.
+Nina: I've been offered a job in Madrid. = Mi hanno offerto un lavoro a Madrid.
+Dan: Wow! Have you told your boss? = Wow! L'hai detto al tuo capo?
+Nina: I've told my boss, my mother and a man at the bus stop. = L'ho detto al mio capo, a mia madre e a un signore alla fermata dell'autobus.
+Dan: Then why can't I tell Tom? = E allora perché non posso dirlo a Tom?
+Nina: Because he asked me to marry him yesterday. = Perché ieri mi ha chiesto di sposarlo.
+Dan: Oh. What did you say? = Oh. E tu che cos'hai detto?
+Nina: I said I'd tell him on Friday. = Ho detto che glielo dico venerdì.
+
+### Domande
+? Qual è il segreto di Nina? {le hanno offerto un lavoro a Madrid | ha perso il lavoro | va a vivere in campagna}
+? A chi l'ha già detto? {al capo, alla mamma e a uno sconosciuto | solo a Dan | a Tom}
+? Quando darà una risposta a Tom? {venerdì | subito | l'anno prossimo}
+
+### Frasi
+He told me the truth. = Mi ha detto la verità.
+He said goodbye to everyone. = Ha salutato tutti.
+Can I ask you a favour? = Posso chiederti un favore?
+My boss told me off for being late. = Il capo mi ha sgridato perché ero in ritardo.
+I asked him for help. = Gli ho chiesto aiuto.
+Can you tell the difference? = Riesci a distinguerli?
+
+### Esercizi
+? She ___ me that she was tired. {told | said | spoke} = Mi ha detto che era stanca.
+? He ___ that he was hungry. {said | told | asked} = Ha detto che aveva fame.
+? Can you ___ me the time, please? {tell | say | speak} = Mi sa dire l'ora?
+? She ___ hello to everyone. {said | told | asked} = Ha salutato tutti.
+? I asked her ___ help. {for | to | of} = Le ho chiesto aiuto.
+? Don't ___ lies. {tell | say | do} = Non dire bugie.
+? «Sgridare» {tell off | turn off | take off}
+? «Convincere» {persuade | promise | pretend}
+> Mi ha detto il suo nome. → He told me his name. / She told me her name.
+> Devo dirti una cosa. → I've got to tell you something. / I have to tell you something. / I must tell you something. / I need to tell you something.
+~ She didn't say anything to me. = Non mi ha detto niente.
+~ He asked me a difficult question. = Mi ha fatto una domanda difficile.
+@ Tom told Ann that he was leaving. → Chi se ne va? {Tom | Ann | tutti e due} = Tom ha detto ad Ann che se ne andava.
+% Tell me the truth. = Dimmi la verità.
+! He said me the truth. → He told me the truth. = Mi ha detto la verità. // Con la persona: `tell`.
+! She told that she was busy. → She said that she was busy. / She told me that she was busy. / She said she was busy. = Ha detto che era impegnata. // `tell` vuole la persona.
+! I asked to him his name. → I asked him his name. / I asked him what his name was. = Gli ho chiesto come si chiamava. // `ask` senza `to`.
+! Say me what happened. → Tell me what happened. = Raccontami che cosa è successo. // Con la persona: `tell me`.
+& tell | till
+
+### Traduci
+He told me he was tired. | He told me that he was tired. = Mi ha detto che era stanco.
+She said she was from Spain. | She said that she was from Spain. | She said she came from Spain. = Ha detto che veniva dalla Spagna.
+Can I ask you a question? = Posso farti una domanda?
+Tell us a story. = Raccontaci una storia.
+I said goodbye to my friends. = Ho salutato i miei amici.
+Why didn't you tell me? = Perché non me l'hai detto?
+
+### Parla
+- Chiedi un favore a un amico. → Can I ask you a favour? Could you feed my cat this weekend?
+- Di' che cosa hai detto a qualcuno oggi. → I told my boss that I was going to be late.
+
+### Scrivi
+Racconta una notizia che hai sentito, con `said`, `told` e `asked`.
+modello: My neighbour told me that she was moving to Scotland. She said she had found a job there. I asked her when she was leaving, and she said in September.
+controlla: `tell` sempre con la persona?
+controlla: `say` senza persona, oppure con `to`?
+
+### Glossario
+wow = wow
+
+## Giorno 199 | Le domande indirette
+obiettivo: Fare domande cortesi e riferire domande.
+breve: `Can you tell me where the station is?`
+breve: Nella domanda indiretta l'ordine è quello di una frase normale.
+breve: Domande sì/no: `if` oppure `whether`.
+breve: `He asked me where I lived.`
+extra: Trasforma cinque domande dirette in domande cortesi.
+
+### Lezione
+#### Domande cortesi
+| Diretta | Indiretta |
+|---|---|
+| `Where is the station?` | `Do you know where the station is?` |
+| `What time does it open?` | `Can you tell me what time it opens?` |
+| `Is it far?` | `Do you know if it's far?` |
+
+> Nella domanda indiretta niente `do`, `does`, `did`: l'ordine è quello di una frase normale.
+
+---
+#### Riferire una domanda
+`He asked me where I lived.`
+
+`She asked if I liked jazz.`
+
+Per le domande sì/no si usa `if` o `whether`.
+
+### Parole
+I wonder = mi chiedo [espr] | I wonder where he is. = Mi chiedo dove sia.
+loo = bagno (inglese informale) [n] | Where's the loo, please? = Dov'è il bagno, per favore?
+route = percorso, strada [n] | What's the best route to the station? = Qual è la strada migliore per la stazione?
+nearby = qui vicino, nelle vicinanze [avv] | Is there a cafe nearby? = C'è un bar qui vicino?
+ticket office = biglietteria [n] | The ticket office is closed. = La biglietteria è chiusa.
+cloakroom = guardaroba [n] | Leave your coat in the cloakroom. = Lasci il cappotto al guardaroba.
+speak up = parlare più forte [v; spoke, spoken] | Could you speak up, please? = Può parlare più forte, per favore?
+directly = direttamente [avv] | This bus goes directly to the airport. = Questo autobus va direttamente all'aeroporto.
+visitor = visitatore [n] | The museum has many visitors. = Il museo ha molti visitatori.
+any idea = per caso sai [espr] | Have you any idea what time it is? = Hai idea di che ore sono?
+
+### Dialogo | At the museum | Al museo
+Visitor: Excuse me, could you tell me where the loo is? = Scusi, mi può dire dov'è il bagno?
+Guard: It's next to the cloakroom. = È accanto al guardaroba.
+Visitor: And do you know what time the museum closes? = E sa a che ora chiude il museo?
+Guard: At six, but the shop closes earlier. = Alle sei, ma il negozio chiude prima.
+Visitor: I wonder if there's a cafe. = Mi chiedo se ci sia un bar.
+Guard: There is, on the second floor. = C'è, al secondo piano.
+Visitor: Do you know whether it sells hot food? = Sa se serve piatti caldi?
+Guard: I've no idea. I've never had the money to find out. = Non ne ho idea. Non ho mai avuto i soldi per scoprirlo.
+Visitor: One last question: where's the most famous painting? = Un'ultima domanda: dov'è il quadro più famoso?
+Guard: Everybody asks me that. It's behind you. = Me lo chiedono tutti. È dietro di lei.
+
+### Domande
+? Dov'è il bagno? {accanto al guardaroba | al secondo piano | dietro il visitatore}
+? Che cosa chiude prima? {il negozio | il museo | il bar}
+? Dov'è il quadro più famoso? {dietro il visitatore | al secondo piano | accanto al bagno}
+
+### Frasi
+Could you tell me where the station is? = Mi può dire dov'è la stazione?
+Do you know what time it opens? = Sa a che ora apre?
+I wonder if he's at home. = Mi chiedo se sia a casa.
+He asked me where I lived. = Mi ha chiesto dove abitassi.
+She asked if I was hungry. = Mi ha chiesto se avevo fame.
+Have you any idea why she left? = Hai idea del perché sia andata via?
+
+### Esercizi
+? Do you know where ___? {the bank is | is the bank | does the bank} = Sa dov'è la banca?
+? Can you tell me what time it ___? {opens | does open | open} = Mi può dire a che ora apre?
+? He asked me ___ I wanted a drink. {if | that | what} = Mi ha chiesto se volevo da bere.
+? She asked me where I ___. {worked | did work | working} = Mi ha chiesto dove lavoravo.
+? I wonder how much it ___. {costs | does cost | is cost} = Mi chiedo quanto costi.
+? «Qui vicino» {nearby | nearly | next}
+? «Mi chiedo» {I wonder | I want | I wish}
+? «Percorso» {route | roof | rule}
+> Sa dov'è il bagno? → Do you know where the toilet is? / Do you know where the loo is? / Do you know where the bathroom is?
+> Mi ha chiesto come mi chiamavo. → He asked me what my name was. / She asked me what my name was. / He asked me my name. / She asked me my name.
+~ Could you tell me how to get to the station? = Mi può dire come si arriva alla stazione?
+~ I don't know what he wants. = Non so che cosa voglia.
+@ Do you know whether the shop is open on Sundays? → Che cosa si chiede? {se il negozio apre la domenica | dov'è il negozio | quanto costa la spesa} = Sa se il negozio è aperto la domenica?
+% Do you know where my keys are? = Sai dove sono le mie chiavi?
+! Can you tell me where is the station? → Can you tell me where the station is? = Mi può dire dov'è la stazione? // Il verbo va dopo il soggetto.
+! I don't know what does he want. → I don't know what he wants. = Non so che cosa voglia. // Niente `does`.
+! She asked me if did I like it. → She asked me if I liked it. = Mi ha chiesto se mi piaceva. // Dopo `if` l'ordine normale.
+! Do you know what time is it? → Do you know what time it is? = Sai che ore sono? // Soggetto e poi verbo.
+& know | now
+
+### Traduci
+Do you know where the library is? = Sai dov'è la biblioteca?
+Can you tell me what time it is? = Mi può dire che ore sono?
+I wonder why he didn't come. = Mi chiedo perché non sia venuto.
+She asked me if I spoke English. | She asked me whether I spoke English. = Mi ha chiesto se parlavo inglese.
+Do you know if there's a bank nearby? | Do you know if there is a bank nearby? | Do you know if there's a bank near here? = Sa se c'è una banca qui vicino?
+They asked us where we were from. = Ci hanno chiesto di dove eravamo.
+
+### Parla
+- Chiedi cortesemente dov'è la stazione. → Excuse me, could you tell me where the station is?
+- Riferisci una domanda che ti hanno fatto. → Somebody asked me if I knew the way to the museum.
+
+### Scrivi
+Scrivi cinque domande cortesi che faresti arrivando in albergo.
+modello: Could you tell me what time breakfast is? Do you know if there's a car park nearby? I wonder whether the room has a balcony. Can you tell me how far the beach is? Do you know where I can rent a bike?
+controlla: L'ordine delle parole è quello normale?
+controlla: Nessun `do` o `does` nella parte indiretta?
+
+## Giorno 200 | Ordini e richieste riferiti
+obiettivo: Riferire ordini, richieste e consigli con «to».
+breve: `He told me to wait.`
+breve: `She asked me not to be late.`
+breve: La negazione è `not to`.
+breve: `tell`, `ask`, `advise`, `remind`, `warn` + persona + `to`.
+extra: Riferisci tre ordini che hai ricevuto da bambino.
+
+### Lezione
+#### Dall'ordine al discorso indiretto
+| Diretto | Riferito |
+|---|---|
+| `Wait here.` | `He told me to wait there.` |
+| `Please help me.` | `She asked me to help her.` |
+| `Don't be late!` | `She told me not to be late.` |
+
+---
+#### Verbo, persona, to
+`tell`, `ask`, `advise`, `remind`, `warn` + persona + `to` + verbo.
+
+La negazione è `not to`: `He warned me not to touch it.`
+
+> `remind` vuol dire «far ricordare»: `Remind me to call her.` `remember` è ricordarsi da soli.
+
+### Parole
+beg = supplicare, pregare [v] | He begged me not to tell anyone. = Mi ha supplicato di non dirlo a nessuno.
+fasten = allacciare [v] | Please fasten your seat belt. = Allacciate la cintura, per favore.
+officer = agente [n] | The officer asked to see my licence. = L'agente ha chiesto di vedere la mia patente.
+pull over = accostare [v] | Pull over, please. = Accosti, per favore.
+licence = patente, licenza [n] | Can I see your licence, please? = Mi fa vedere la patente, per favore?
+boot = bagagliaio (dell'auto) [n; in America: trunk] | The bags are in the boot. = Le borse sono nel bagagliaio.
+keep off = non calpestare, stare lontano da [v; kept, kept] | Keep off the grass. = Vietato calpestare l'erba.
+gently = delicatamente, con delicatezza [avv] | Close the door gently. = Chiudi la porta piano.
+instruct = dare istruzioni a [v] | We were instructed to wait. = Ci hanno dato l'ordine di aspettare.
+
+### Dialogo | Stopped by the police | Fermato dalla polizia
+Mum: Why are you so late? = Perché arrivi così tardi?
+Leo: A police officer stopped me. = Mi ha fermato un agente di polizia.
+Mum: What? Why? = Cosa? Perché?
+Leo: He told me to pull over and show him my licence. = Mi ha detto di accostare e di mostrargli la patente.
+Mum: And then? = E poi?
+Leo: Then he asked me to open the boot. = Poi mi ha chiesto di aprire il bagagliaio.
+Mum: What was in it? = Che cosa c'era dentro?
+Leo: Your birthday cake. He told me to drive more slowly with it. = La tua torta di compleanno. Mi ha detto di andare più piano con quella dietro.
+Mum: Is it all right? = È tutta intera?
+Leo: He advised me not to look. = Mi ha consigliato di non guardare.
+
+### Domande
+? Chi ha fermato Leo? {un agente di polizia | il papà | un vicino}
+? Che cosa c'era nel bagagliaio? {una torta di compleanno | un regalo | la spesa}
+? Che cosa gli ha consigliato l'agente? {di non guardare la torta | di cambiare macchina | di comprarne un'altra}
+
+### Frasi
+He told me to wait outside. = Mi ha detto di aspettare fuori.
+She asked me to turn the music down. = Mi ha chiesto di abbassare la musica.
+The doctor advised him to rest. = Il medico gli ha consigliato di riposare.
+They warned us not to go there. = Ci hanno avvertiti di non andarci.
+Remind me to ring my mother. = Ricordami di chiamare mia madre.
+He begged me not to tell anyone. = Mi ha supplicato di non dirlo a nessuno.
+
+### Esercizi
+? He told me ___ here. {to wait | wait | waiting} = Mi ha detto di aspettare qui.
+? She asked me ___ late. {not to be | don't be | not being} = Mi ha chiesto di non fare tardi.
+? The officer told the driver to ___ over. {pull | push | put} = L'agente ha detto all'autista di accostare.
+? Remind me ___ the plants some water. {to give | give | giving} = Ricordami di dare acqua alle piante.
+? My father advised me ___ so much money. {not to spend | don't spend | not spending} = Mio padre mi ha consigliato di non spendere tanti soldi.
+? «Allacciare» {fasten | finish | fix}
+? «Bagagliaio» (britannico) {boot | bag | box}
+? «Supplicare» {beg | bring | borrow}
+> Mi ha detto di stare zitto. → He told me to be quiet. / She told me to be quiet. / He told me to keep quiet.
+> Gli ho chiesto di non fumare. → I asked him not to smoke.
+~ The doctor told me not to eat for a day. = Il medico mi ha detto di non mangiare per un giorno.
+~ Please ask him to call me back. = Per favore, chiedigli di richiamarmi.
+@ The guard asked us not to touch anything. → Che cosa ha chiesto la guardia? {di non toccare niente | di uscire | di fare silenzio} = La guardia ci ha chiesto di non toccare niente.
+% She reminded me to lock the door. = Mi ha ricordato di chiudere a chiave.
+! He said me to go. → He told me to go. = Mi ha detto di andare. // Con un ordine: `tell` + persona + `to`.
+! She told me don't be late. → She told me not to be late. = Mi ha detto di non fare tardi. // La negazione è `not to`.
+! I asked him for to help me. → I asked him to help me. = Gli ho chiesto di aiutarmi. // Niente `for`.
+! Remember me to buy milk. → Remind me to buy milk. = Ricordami di comprare il latte. // «Far ricordare» è `remind`.
+& pull | pool
+
+### Traduci
+He asked me to help him. = Mi ha chiesto di aiutarlo.
+She told me not to worry. = Mi ha detto di non preoccuparmi.
+My mother reminded me to take my keys. = Mia madre mi ha ricordato di prendere le chiavi.
+The teacher told us to be quiet. = L'insegnante ci ha detto di fare silenzio.
+I advised him to see a doctor. = Gli ho consigliato di andare dal medico.
+They asked us not to park there. = Ci hanno chiesto di non parcheggiare lì.
+
+### Parla
+- Riferisci un ordine che hai ricevuto. → My boss told me to finish the report before lunch.
+- Riferisci una richiesta gentile. → My neighbour asked me to feed her cat.
+
+### Scrivi
+Racconta una visita dal medico riferendo i suoi consigli.
+modello: I went to the doctor because I had a headache. She told me to drink more water and asked me not to use my phone late at night. She advised me to take a walk every day and reminded me to come back in two weeks.
+controlla: `to` e `not to` al posto giusto?
+controlla: Almeno tre verbi diversi?
+
+### Glossario
+grass = erba
+
+## Giorno 201 | Suggest, promise, refuse, warn
+obiettivo: Riferire con verbi più precisi di «say».
+breve: `He suggested going out.`
+breve: `She promised to call.`
+breve: `He apologised for being late.`
+breve: `suggest` non vuole mai `to`.
+extra: Racconta una discussione usando cinque verbi diversi.
+
+### Lezione
+#### Verbo + to o + -ing
+| Costruzione | Verbi |
+|---|---|
+| + `to` | `promise`, `refuse`, `offer`, `agree`, `threaten` |
+| + `-ing` | `suggest`, `admit`, `deny` |
+| + persona + `to` | `warn`, `advise`, `persuade`, `invite`, `encourage` |
+
+---
+#### Verbo + preposizione + -ing
+| Verbo | Esempio |
+|---|---|
+| `apologise for` | `He apologised for being late.` |
+| `accuse … of` | `She accused him of stealing.` |
+| `insist on` | `They insisted on paying.` |
+| `blame … for` | `Don't blame me for it.` |
+
+---
+> `suggest` non vuole mai `to`: si dice `He suggested going` oppure `He suggested that we go`.
+
+### Parole
+admit = ammettere [v] | He admitted taking the money. = Ha ammesso di aver preso i soldi.
+insist = insistere [v] | She insisted on paying. = Ha insistito per pagare.
+encourage = incoraggiare [v] | My parents encouraged me to study. = I miei mi hanno incoraggiato a studiare.
+accuse = accusare [v] | They accused him of lying. = Lo hanno accusato di mentire.
+threaten = minacciare [v] | He threatened to call the police. = Ha minacciato di chiamare la polizia.
+congratulate = congratularsi con [v] | Everyone congratulated her. = Tutti si sono congratulati con lei.
+blame = dare la colpa a [v] | Don't blame me. = Non dare la colpa a me.
+apologise for = scusarsi di, per [v] | I apologise for the delay. = Mi scuso per il ritardo.
+piece of cake = fetta di torta [n] | Would you like a piece of cake? = Vuoi una fetta di torta?
+
+### Dialogo | Who ate the cake? | Chi ha mangiato la torta?
+Mum: Who ate the cake? = Chi ha mangiato la torta?
+Sam: I didn't! = Io no!
+Mum: Your sister says you did. = Tua sorella dice che sei stato tu.
+Sam: She's accusing me of something she did! = Mi accusa di una cosa che ha fatto lei!
+Mum: Really? She offered to show me your pillow. = Davvero? Si è offerta di farmi vedere il tuo cuscino.
+Sam: All right. I admit eating one piece. = Va bene. Ammetto di averne mangiato un pezzo.
+Mum: One? = Uno?
+Sam: She suggested eating the rest together. = Lei ha proposto di mangiare il resto insieme.
+Mum: I see. And did anyone think of your father? = Capisco. E a vostro padre ci ha pensato qualcuno?
+Sam: We promised to save him the plate. = Abbiamo promesso di lasciargli il piatto.
+
+### Domande
+? Di che cosa accusa Sam la sorella? {di aver mangiato la torta | di aver rotto un piatto | di aver dormito troppo}
+? Che cosa ammette Sam? {di averne mangiato un pezzo | di averla mangiata tutta da solo | di aver mentito al papà}
+? Che cosa hanno lasciato al papà? {il piatto vuoto | una fetta di torta | un biglietto}
+
+### Frasi
+He promised to call me. = Ha promesso di chiamarmi.
+She refused to pay. = Si è rifiutata di pagare.
+They offered to drive us home. = Si sono offerti di portarci a casa.
+He admitted making a mistake. = Ha ammesso di aver sbagliato.
+She insisted on paying for the meal. = Ha insistito per pagare il pasto.
+I warned you not to trust him. = Ti avevo avvertito di non fidarti di lui.
+
+### Esercizi
+? He suggested ___ out for dinner. {going | to go | go} = Ha proposto di andare a cena fuori.
+? She promised ___ early. {to come | coming | come} = Ha promesso di venire presto.
+? He refused ___ the form. {to sign | signing | sign} = Si è rifiutato di firmare il modulo.
+? She apologised ___ shouting. {for | of | to} = Si è scusata di aver urlato.
+? They accused him ___ taking the money. {of | for | to} = Lo hanno accusato di aver preso i soldi.
+? He insisted ___ carrying my bags. {on | in | to} = Ha insistito per portarmi le borse.
+? My friends persuaded me ___ the job. {to take | taking | take} = I miei amici mi hanno convinto ad accettare il lavoro.
+? «Ammettere» {admit | accept | avoid}
+? «Minacciare» {threaten | thank | think}
+> Si è offerto di aiutarmi. → He offered to help me.
+> Ha negato di averlo visto. → He denied seeing him. / He denied seeing it. / She denied seeing it. / She denied seeing him. / He denied that he had seen him. / He denied that he had seen it.
+~ I suggested taking a taxi. = Ho proposto di prendere un taxi.
+~ The boss encouraged me to apply. = Il capo mi ha incoraggiato a candidarmi.
+@ She congratulated him on passing the exam. → Che cos'è successo? {lui ha superato l'esame | lei ha superato l'esame | l'esame è stato annullato} = Si è congratulata con lui per l'esame superato.
+% Don't blame me for it. = Non dare la colpa a me.
+! He suggested to go home. → He suggested going home. / He suggested that we go home. / He suggested we go home. = Ha proposto di andare a casa. // `suggest` mai con `to`.
+! She apologised to be late. → She apologised for being late. = Si è scusata del ritardo. // `apologise for` + `-ing`.
+! He denied to take it. → He denied taking it. = Ha negato di averlo preso. // `deny` + `-ing`.
+! They refused paying. → They refused to pay. = Si sono rifiutati di pagare. // `refuse` + `to`.
+& bag | back
+
+### Traduci
+He promised to help me. = Ha promesso di aiutarmi.
+She suggested going to the beach. | She suggested that we go to the beach. = Ha proposto di andare in spiaggia.
+They refused to answer. = Si sono rifiutati di rispondere.
+I apologised for being late. = Mi sono scusato per il ritardo.
+He admitted that he was wrong. | He admitted he was wrong. = Ha ammesso di avere torto.
+She offered to make the coffee. = Si è offerta di fare il caffè.
+
+### Parla
+- Riferisci una promessa di un amico. → My friend promised to visit me in June.
+- Di' di che cosa ti sei scusato di recente. → I apologised for forgetting my sister's birthday.
+
+### Scrivi
+Racconta una piccola lite con cinque verbi diversi.
+modello: My flatmate accused me of eating his cheese. I denied taking it, but then I admitted eating a little. He refused to speak to me. I offered to buy some more, and he finally agreed to forgive me.
+controlla: `-ing` o `to`, secondo il verbo?
+controlla: Le preposizioni giuste: `of`, `for`, `on`?
+
+### Glossario
+steal = rubare
+delay = ritardo
+
+## Giorno 202 | Riportare una conversazione
+obiettivo: Raccontare una telefonata o una discussione senza ripetere tutto.
+breve: Varia i verbi: `said`, `added`, `explained`, `replied`.
+breve: `She told me about her new job.` = riassumere.
+breve: `Apparently, …` = a quanto pare.
+breve: `explain something to somebody`.
+extra: Dopo una telefonata, riassumila a voce alta in un minuto.
+
+### Lezione
+#### Non solo said
+| Per | Verbo |
+|---|---|
+| aggiungere | `added` |
+| rispondere | `replied` |
+| spiegare | `explained` |
+| alzare la voce | `shouted` |
+| parlare piano | `whispered` |
+
+---
+#### Riassumere
+Non serve riferire ogni parola.
+
+`She told me about her new job.` = Mi ha raccontato del suo nuovo lavoro.
+
+`She asked after my family.` = Ha chiesto notizie della mia famiglia.
+
+---
+#### Segnali utili
+`Apparently, …` · `It seems that…` · `In short, …`
+
+### Parole
+ask after = chiedere notizie di [v] | He always asks after you. = Chiede sempre di te.
+pass on a message = riferire un messaggio [v] | Can you pass on a message? = Puoi riferire un messaggio?
+mutter = borbottare [v] | He muttered something and left. = Ha borbottato qualcosa ed è andato via.
+conversation = conversazione [n] | We had a long conversation. = Abbiamo fatto una lunga conversazione.
+phone call = telefonata [n] | I had a phone call from the bank. = Ho ricevuto una telefonata dalla banca.
+in short = in breve [espr] | In short, the answer is no. = In breve, la risposta è no.
+it seems = sembra, pare [espr] | It seems that nobody knows. = Sembra che nessuno lo sappia.
+row = litigata, scenata [n] | They had a row about money. = Hanno litigato per questioni di soldi.
+none of your business = non sono affari tuoi [espr] | It's none of your business. = Non sono affari tuoi.
+
+### Dialogo | The phone call | La telefonata
+Jo: Who was that on the phone? = Chi era al telefono?
+Raj: My mum. = Mia mamma.
+Jo: You only said "yes" for twenty minutes. = Hai detto solo «sì» per venti minuti.
+Raj: She told me about the neighbours. Apparently, they've bought a horse. = Mi ha raccontato dei vicini. A quanto pare hanno comprato un cavallo.
+Jo: In a flat? = In un appartamento?
+Raj: I asked that. She said it wasn't her business. = L'ho chiesto. Ha detto che non sono affari suoi.
+Jo: Did she ask about me? = Ha chiesto di me?
+Raj: She asked after you and told me to pass on a message. = Ha chiesto tue notizie e mi ha detto di riferirti una cosa.
+Jo: What was it? = Che cosa?
+Raj: I've forgotten. = Me la sono dimenticata.
+
+### Domande
+? Per quanto tempo Raj ha detto solo «sì»? {venti minuti | un'ora | due minuti}
+? Che cosa hanno comprato i vicini, a quanto pare? {un cavallo | una macchina | un appartamento}
+? Che cosa doveva riferire Raj a Jo? {non se lo ricorda più | un invito | la data di un compleanno}
+
+### Frasi
+She asked after my parents. = Ha chiesto notizie dei miei.
+Apparently, they're getting married. = A quanto pare si sposano.
+He explained that the bus was late. = Ha spiegato che l'autobus era in ritardo.
+Can you pass on a message? = Puoi riferire un messaggio?
+In short, they didn't agree. = In breve, non si sono trovati d'accordo.
+She added that she was tired. = Ha aggiunto che era stanca.
+
+### Esercizi
+? "Yes," he ___. {replied | asked | told} = «Sì», rispose.
+? She ___ me about her holiday. {told | said | spoke} = Mi ha raccontato delle vacanze.
+? He ___ that the shop was closed. {explained | explained me | told} = Ha spiegato che il negozio era chiuso.
+? «A quanto pare» {apparently | actually | eventually}
+? «Alla fine» {eventually | actually | possibly}
+? «Borbottare» {mutter | matter | butter}
+? «Litigata» (inglese britannico) {row | rule | road}
+? «Chiedere notizie di» {ask after | ask for | look after}
+> Ha aggiunto che era stanco. → He added that he was tired. / He added he was tired.
+> Puoi dirle che ho chiamato? → Can you tell her that I called? / Can you tell her I called? / Could you tell her I rang? / Can you tell her I rang? / Could you tell her I called?
+~ She asked me how I was. = Mi ha chiesto come stavo.
+~ He told us about his new job. = Ci ha raccontato del suo nuovo lavoro.
+@ Actually, I didn't go to the party. → «Actually» vuol dire: {in realtà | attualmente | alla fine} = In realtà alla festa non ci sono andato.
+% Apparently, he's moving to Spain. = A quanto pare si trasferisce in Spagna.
+! She explained me the rules. → She explained the rules to me. = Mi ha spiegato le regole. // Si dice `explain` qualcosa `to` qualcuno.
+! He replied me quickly. → He replied to me quickly. / He quickly replied to me. = Mi ha risposto in fretta. // `reply to`.
+! Actually I work in a bank, I mean now. → I currently work in a bank. / At the moment I work in a bank. / I'm working in a bank at the moment. = Attualmente lavoro in banca. // `actually` significa «in realtà».
+! They told about their trip. → They told us about their trip. / They talked about their trip. = Ci hanno raccontato del viaggio. // `tell` vuole la persona.
+& bus | boss
+
+### Traduci
+He told me about his family. = Mi ha parlato della sua famiglia.
+She asked me how I was. = Mi ha chiesto come stavo.
+Apparently, the shop is closed. = A quanto pare il negozio è chiuso.
+I explained the problem to him. = Gli ho spiegato il problema.
+He replied that he didn't know. | He replied he didn't know. = Ha risposto che non lo sapeva.
+Can I leave a message? = Posso lasciare un messaggio?
+
+### Parla
+- Riassumi una telefonata di questa settimana. → I rang my friend and she told me about her new flat.
+- Riferisci un pettegolezzo innocente. → Apparently, my neighbours have bought a new dog.
+
+### Scrivi
+Riassumi una conversazione in cinque o sei frasi.
+modello: Yesterday I had a long phone call with my grandmother. She asked after the whole family. She explained that she had joined a dancing class and added that she was the youngest there. I asked if she was joking. She replied that she never joked about dancing.
+controlla: Almeno quattro verbi diversi per riferire?
+controlla: I tempi al passato?
+
+### Glossario
+whole = intero, tutto
+joking = scherzando
+joked = scherzava
+
+## Giorno 203 | Ripasso · What did she say?
+obiettivo: Rivedere il discorso indiretto leggendo un racconto.
+
+### Lettura | What did she say? | Che cos'ha detto?
+My grandfather is a little deaf, and my grandmother speaks very quietly. = Mio nonno è un po' sordo e mia nonna parla pianissimo.
+So at family dinners I have to repeat everything. = Così alle cene di famiglia mi tocca ripetere tutto.
+"What did she say?" he asks. = «Che cos'ha detto?», chiede lui.
+"She said the soup was hot," I tell him. = «Ha detto che la zuppa scotta», gli dico.
+Then she mutters something about his manners. = Poi lei borbotta qualcosa sulle sue maniere.
+"She asked you not to eat with your mouth open." = «Ti ha chiesto di non mangiare a bocca aperta.»
+Last Sunday she whispered something to me and told me not to repeat it. = Domenica scorsa mi ha sussurrato una cosa e mi ha detto di non ripeterla.
+Of course, my grandfather asked what she had said. = Naturalmente il nonno ha chiesto che cosa avesse detto.
+I explained that it was a secret. = Gli ho spiegato che era un segreto.
+He smiled and replied that he had heard every word. = Lui ha sorriso e ha risposto che aveva sentito ogni parola.
+Apparently, he isn't as deaf as we thought. = A quanto pare non è sordo come credevamo.
+
+### Domande
+? Perché chi racconta deve ripetere tutto? {il nonno è un po' sordo e la nonna parla piano | il nonno non capisce l'inglese | la nonna non vuole parlare}
+? Che cosa chiede la nonna a proposito delle maniere? {di non mangiare a bocca aperta | di lavarsi le mani | di non parlare a tavola}
+? Che cosa aveva sussurrato la nonna? {un segreto | una barzelletta | il menù}
+? Che cosa si scopre alla fine? {il nonno ci sente meglio di quanto si credeva | il nonno non sente più niente | anche la nonna è sorda}
+
+### Scrivi
+Racconta un episodio di famiglia in cui qualcuno ha detto qualcosa di divertente.
+modello: Last Christmas my little cousin asked why my uncle had no hair. My aunt told him to be quiet. My uncle laughed and replied that he had lost it looking for his keys.
+controlla: Almeno un ordine riferito e una domanda riferita?
+controlla: Il passo indietro dei tempi?
+
+### Parla
+- Riferisci al nonno una frase della nonna. → She said the soup was hot.
+- Riassumi il racconto in tre frasi. → The grandfather doesn't hear well, so the writer repeats everything. One day the grandmother told a secret. The grandfather had heard it all.
+
+### Glossario
+deaf = sordo
+manners = maniere, educazione
+writer = chi scrive, scrittore

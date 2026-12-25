@@ -1,0 +1,729 @@
+# Settimana 39 | Raccontare bene
+
+## Giorno 267 | Il past perfect continuous
+obiettivo: Dire da quanto una cosa andava avanti prima di un'altra.
+breve: `had been` + `-ing`.
+breve: Indica la durata prima di un momento del passato.
+breve: `She'd been waiting for an hour when he arrived.`
+breve: Spiega le tracce: `His eyes were red: he'd been crying.`
+extra: Ripensa a ieri sera: che cosa andava avanti da un po'?
+
+### Lezione
+#### La forma
+| Soggetto | Costruzione |
+|---|---|
+| I, you, he, she, we, they | `had been` + `-ing` |
+
+`'d been working` nel parlato.
+
+---
+#### Risultato o durata
+| Che cosa conta | Esempio |
+|---|---|
+| il risultato | `She had written three letters.` |
+| la durata | `She had been writing all morning.` |
+
+---
+#### Con for e since
+`We had been driving for six hours.`
+
+`He had been ill since Easter.`
+
+> I verbi di stato (`know`, `be`, `like`) restano senza `-ing`: `I had known her for years.`
+
+### Parole
+breathless = senza fiato [agg] | She arrived breathless. = È arrivata senza fiato.
+sweat = sudare [v] | I was sweating after the run. = Sudavo dopo la corsa.
+rehearse = fare le prove [v] | The band rehearses on Fridays. = La band fa le prove il venerdì.
+sunburnt = scottato dal sole [agg] | Her nose was sunburnt. = Aveva il naso scottato.
+stiff = rigido, indolenzito [agg] | My legs were stiff after the walk. = Avevo le gambe indolenzite dopo la camminata.
+worn out = sfinito [agg] | The children were worn out. = I bambini erano sfiniti.
+pace up and down = camminare avanti e indietro [v] | He was pacing up and down. = Camminava avanti e indietro.
+tremble = tremare [v] | Her hands were trembling. = Le tremavano le mani.
+drained = svuotato, senza energie [agg] | I felt completely drained. = Mi sentivo completamente svuotato.
+
+### Dialogo | At last | Finalmente
+Chris: Sorry! Have you been waiting long? = Scusa! Aspetti da molto?
+Sara: I had been waiting for fifty minutes when the waiter asked me to order or leave. = Aspettavo da cinquanta minuti quando il cameriere mi ha chiesto di ordinare o andarmene.
+Chris: I've been running. Look, I'm breathless. = Ho corso. Guarda, sono senza fiato.
+Sara: You've just climbed two stairs. = Hai appena salito due gradini.
+Chris: Before that, I'd been looking for my keys. = Prima stavo cercando le chiavi.
+Sara: Your eyes look funny. Had you been sleeping? = Hai gli occhi strani. Stavi dormendo?
+Chris: I had been thinking with my eyes closed. = Stavo pensando a occhi chiusi.
+Sara: For how long? = Per quanto tempo?
+Chris: Since about lunch. = Più o meno da pranzo.
+Sara: Then you've saved enough energy to pay for dinner. = Allora hai risparmiato abbastanza energie per offrire la cena.
+
+### Domande
+? Da quanto aspettava Sara? {da cinquanta minuti | da cinque minuti | da un'ora e mezza}
+? Che cosa faceva Chris prima di uscire? {cercava le chiavi e dormiva | lavorava fino a tardi | faceva la spesa}
+? Chi offrirà la cena? {Chris | Sara | il cameriere}
+
+### Frasi
+I had been walking for hours when I found the village. = Camminavo da ore quando ho trovato il paese.
+She was sunburnt because she'd been lying in the sun. = Era scottata perché era stata stesa al sole.
+They had been rehearsing all week. = Avevano fatto le prove tutta la settimana.
+How long had you been living there before you moved? = Da quanto abitavi lì prima di trasferirti?
+He was worn out: he'd been working since six. = Era sfinito: lavorava dalle sei.
+It had been raining all night. = Aveva piovuto tutta la notte.
+
+### Esercizi
+? I ___ for an hour when the bus finally came. {had been waiting | have been waiting | am waiting} = Aspettavo da un'ora quando finalmente è arrivato l'autobus.
+? His clothes were dirty: he ___ in the garden. {had been working | has worked | is working} = Aveva i vestiti sporchi: aveva lavorato in giardino.
+? How long ___ you been studying before the exam? {had | have | did} = Da quanto studiavi prima dell'esame?
+? By the time she arrived, we ___ three pizzas. {had eaten | had been eating | were eating} = Quando è arrivata avevamo già mangiato tre pizze.
+? They were breathless because they ___. {had been running | had ran | have run} = Erano senza fiato perché avevano corso.
+? «Indolenzito» {stiff | staff | stuff}
+? «Sfinito» {worn out | worn in | turned out}
+? «Tremare» {tremble | travel | trouble}
+> Aspettavo da due ore quando ha chiamato. (lui) → I had been waiting for two hours when he called. / I'd been waiting for two hours when he called. / I had been waiting for two hours when he rang. / I'd been waiting for two hours when he rang.
+> Aveva pianto. (lei, si vedeva dagli occhi) → She had been crying. / She'd been crying.
+~ My legs hurt because I had been cycling all day. = Mi facevano male le gambe perché avevo pedalato tutto il giorno.
+~ We had been talking for a while before I noticed the time. = Parlavamo da un po' quando mi sono accorto dell'ora.
+@ He had been sleeping. → Che cosa si capisce? {stava dormendo prima di quel momento | sta dormendo adesso | andrà a dormire} = Aveva dormito.
+% The road was wet: it had been raining. = La strada era bagnata: aveva piovuto.
+! I had been knowing her for years. → I had known her for years. / I'd known her for years. = La conoscevo da anni. // `know` non va in `-ing`.
+! She was tired because she has been driving all day. → She was tired because she had been driving all day. = Era stanca perché aveva guidato tutto il giorno. // Nel passato: `had been`.
+! How long you had been waiting? → How long had you been waiting? = Da quanto aspettavi? // Nella domanda `had` va prima del soggetto.
+! I was waiting for an hour when he arrived. → I had been waiting for an hour when he arrived. / I'd been waiting for an hour when he arrived. = Aspettavo da un'ora quando è arrivato. // Durata prima di un altro fatto: past perfect continuous.
+& been | bin
+
+### Traduci
+I had been studying for three hours. = Studiavo da tre ore.
+He had been working there since June. = Lavorava lì da giugno.
+They had been arguing. = Avevano litigato.
+It had been snowing all day. = Aveva nevicato tutto il giorno.
+How long had you been waiting? = Da quanto aspettavi?
+She was out of breath because she had been running. = Aveva il fiatone perché aveva corso.
+
+### Parla
+- Spiega perché ieri sera eri stanco. → I had been standing all day and I had been running after the bus.
+- Racconta una lunga attesa. → We had been waiting for two hours when they finally opened the doors.
+
+### Scrivi
+Spiega perché qualcuno era ridotto male.
+modello: When Tom arrived he looked terrible. His shoes were muddy and he was out of breath. He had been looking for his dog since early morning. He had been shouting its name, so he had a sore throat.
+controlla: `had been` + `-ing` per la durata?
+controlla: Il passato semplice per il momento dell'arrivo?
+
+### Glossario
+funny = strano, buffo
+while = un po' di tempo
+
+## Giorno 268 | I tempi narrativi insieme
+obiettivo: Raccontare usando quattro tempi del passato.
+breve: I fatti principali: passato semplice.
+breve: Lo sfondo: past continuous.
+breve: Quello che era già successo: past perfect.
+breve: Quello che andava avanti da prima: past perfect continuous.
+extra: Racconta a voce un episodio di quando eri piccolo.
+
+### Lezione
+#### Chi fa che cosa
+| Tempo | A che cosa serve |
+|---|---|
+| passato semplice | i fatti, in ordine |
+| past continuous | lo sfondo |
+| past perfect | il prima |
+| past perfect continuous | la durata prima |
+
+---
+#### Un esempio
+`I was walking home` (sfondo) `when I saw my old teacher` (fatto). `I hadn't seen her for years` (prima). `She had been living abroad` (durata).
+
+---
+#### I passaggi
+`Shortly after…` · `Before long…` · `From then on…`
+
+> Non serve usare sempre il past perfect: se l'ordine è chiaro, basta il passato semplice.
+
+### Parole
+shortly after = poco dopo [espr] | Shortly after, it started to snow. = Poco dopo ha cominciato a nevicare.
+before long = di lì a poco [espr] | Before long, everyone was dancing. = Di lì a poco ballavano tutti.
+all at once = tutt'a un tratto [espr] | All at once the lights went out. = Tutt'a un tratto si sono spente le luci.
+from then on = da allora in poi [espr] | From then on, we were friends. = Da allora in poi siamo stati amici.
+as it turned out = come poi si è scoperto [espr] | As it turned out, he was right. = Alla fine aveva ragione lui.
+out of the blue = di punto in bianco [espr] | She rang me out of the blue. = Mi ha telefonato di punto in bianco.
+no longer = non più [avv] | He no longer lives there. = Non abita più lì.
+the previous day = il giorno prima [espr] | I'd seen him the previous day. = L'avevo visto il giorno prima.
+the following day = il giorno dopo [espr] | They left the following day. = Sono partiti il giorno dopo.
+
+### Dialogo | The goat | La capra
+Mum: So what happened? = Allora, che cos'è successo?
+Ben: I was walking home when, out of the blue, a goat appeared. = Stavo tornando a casa quando, di punto in bianco, è spuntata una capra.
+Mum: A goat? = Una capra?
+Ben: It had escaped from the farm the previous day. = Era scappata dalla fattoria il giorno prima.
+Mum: How do you know? = E come lo sai?
+Ben: As it turned out, it was wearing a name tag. = Ho scoperto che aveva una targhetta.
+Mum: And what did you do? = E tu che cos'hai fatto?
+Ben: I gave it my sandwich. = Le ho dato il mio panino.
+Mum: And? = E poi?
+Ben: Before long it was following me. = Di lì a poco mi seguiva.
+Mum: Where is it now? = E adesso dov'è?
+Ben: In your flower bed. = Nella tua aiuola.
+Mum: Out! Both of you! = Fuori! Tutti e due!
+
+### Domande
+? Che animale ha incontrato Ben? {una capra | un cane | un cavallo}
+? Da dove era scappata? {da una fattoria | da un circo | da un giardino}
+? Dov'è adesso? {nell'aiuola della mamma | in cucina | al parco}
+
+### Frasi
+We were having dinner when the phone rang. = Stavamo cenando quando è squillato il telefono.
+When I got there, the shop had already closed. = Quando sono arrivato, il negozio aveva già chiuso.
+He no longer trusted anyone. = Non si fidava più di nessuno.
+Shortly after, the police arrived. = Poco dopo è arrivata la polizia.
+From then on, she never drove at night. = Da allora in poi non ha più guidato di notte.
+Out of the blue, he offered me a job. = Di punto in bianco mi ha offerto un lavoro.
+
+### Esercizi
+? While I ___ dinner, someone knocked at the door. {was cooking | cooked | had cooked} = Mentre cucinavo, hanno bussato.
+? When we got to the station, the train ___. {had left | has left | was leave} = Quando siamo arrivati in stazione, il treno era partito.
+? Her eyes were red because she ___. {had been crying | has cried | cries} = Aveva gli occhi rossi perché aveva pianto.
+? Suddenly the lights ___ out. {went | had been going | were gone} = All'improvviso si sono spente le luci.
+? It was late and the streets ___ empty. {were | had been being | are} = Era tardi e le strade erano vuote.
+? «Di punto in bianco» {out of the blue | in the end | out of order}
+? «Non più» {no longer | not yet | no way}
+? «Il giorno dopo» {the following day | the previous day | the other day}
+> Dormivo quando ha suonato il campanello. → I was sleeping when the doorbell rang. / I was asleep when the doorbell rang.
+> Poco dopo se ne sono andati. → Shortly after, they left. / Shortly afterwards, they left. / Soon after, they left.
+~ The film had already started when we sat down. = Il film era già cominciato quando ci siamo seduti.
+~ I was looking for my keys while they were waiting outside. = Cercavo le chiavi mentre loro aspettavano fuori.
+@ By then he had given up. → Quando ha rinunciato? {prima di quel momento | dopo quel momento | non ha rinunciato} = Ormai aveva rinunciato.
+% As it turned out, we didn't need the tickets. = Alla fine i biglietti non ci servivano.
+! When I arrived, they already left. → When I arrived, they had already left. = Quando sono arrivato erano già andati via. // Prima di un fatto passato: `had`.
+! I had seen him yesterday in the park. → I saw him yesterday in the park. / I saw him in the park yesterday. = L'ho visto ieri al parco. // Senza un altro fatto, passato semplice.
+! While I walked home, it was starting to rain. → While I was walking home, it started to rain. = Mentre tornavo a casa ha cominciato a piovere. // Sfondo in `-ing`, fatto al passato semplice.
+! He didn't work there no longer. → He no longer worked there. / He didn't work there any longer. = Non lavorava più lì. // Una sola negazione.
+& walk | woke
+
+### Traduci
+I was reading when you called. = Stavo leggendo quando hai chiamato.
+She had already gone home. = Era già andata a casa.
+It was snowing and we couldn't see anything. = Nevicava e non vedevamo niente.
+He had been travelling for months. = Viaggiava da mesi.
+The following day, I went back. = Il giorno dopo sono tornato.
+We no longer live there. = Non abitiamo più lì.
+
+### Parla
+- Racconta un incontro inaspettato usando tempi diversi. → I was waiting for the bus when I saw an old friend. I hadn't seen her for years.
+- Di' che cosa stavi facendo quando è successo qualcosa. → I was cooking when the lights went out.
+
+### Scrivi
+Racconta un episodio curioso usando i quattro tempi.
+modello: Last winter I was walking in the mountains when it started to snow. I had forgotten my map and I had been walking for hours. Shortly after, I saw a light. As it turned out, it was a small hotel, and the owners invited me in.
+controlla: Passato semplice per i fatti, `-ing` per lo sfondo?
+controlla: `had` per quello che era successo prima?
+
+### Glossario
+goat = capra
+name tag = targhetta
+following = che segue
+both of you = tutti e due
+
+## Giorno 269 | Scrivere un racconto
+obiettivo: Costruire un racconto con un inizio, un colpo di scena e un finale.
+breve: La prima riga deve agganciare.
+breve: Lo sfondo in `-ing`, i fatti al passato.
+breve: Il colpo di scena: `Suddenly…`, `Out of the blue…`
+breve: Un finale che chiude o sorprende.
+extra: Scrivi la prima riga di tre storie diverse.
+
+### Lezione
+#### Cinque passi
+1. l'inizio che aggancia 2. lo sfondo 3. il problema 4. il colpo di scena 5. il finale
+
+---
+#### Frasi per cominciare
+`It was the coldest night of the year.`
+
+`I should never have opened that letter.`
+
+`Nobody noticed when the lights went out.`
+
+---
+#### Frasi per chiudere
+`From then on, nothing was the same.`
+
+`I never found out who had sent it.`
+
+> Mostra, non spiegare: `Her hands were trembling` dice più di `She was nervous`.
+
+### Parole
+opening = inizio, incipit [n] | The opening is very good. = L'inizio è molto bello.
+twist = colpo di scena [n] | There's a twist at the end. = Alla fine c'è un colpo di scena.
+narrator = narratore [n] | The narrator is a child. = Il narratore è un bambino.
+suspense = suspense [n] | The film is full of suspense. = Il film è pieno di suspense.
+storyline = trama [n] | The storyline is simple. = La trama è semplice.
+hook = gancio; attacco che cattura [n] | Your first line needs a hook. = La tua prima riga deve catturare.
+cliffhanger = finale in sospeso [n] | The episode ends on a cliffhanger. = La puntata finisce in sospeso.
+flashback = salto nel passato, flashback [n] | The film uses a lot of flashbacks. = Il film usa molti flashback.
+moral = morale (di una storia) [n] | What's the moral of the story? = Qual è la morale della storia?
+
+### Dialogo | The writing class | Il corso di scrittura
+Olga: Read me your opening. = Leggimi il tuo inizio.
+Raj: "I woke up. I had breakfast. I went to work." = «Mi sono svegliato. Ho fatto colazione. Sono andato al lavoro.»
+Olga: Where's the hook? = Dov'è il gancio?
+Raj: There's a twist on page nine. = C'è un colpo di scena a pagina nove.
+Olga: Nobody will get to page nine. = Nessuno arriverà a pagina nove.
+Raj: The twist is that it was Saturday. = Il colpo di scena è che era sabato.
+Olga: So why did you go to work? = E allora perché sei andato al lavoro?
+Raj: That's the suspense. = È quella la suspense.
+Olga: Start with the empty office and a phone ringing. = Comincia dall'ufficio vuoto e da un telefono che squilla.
+Raj: Who's calling? = Chi chiama?
+Olga: That's your cliffhanger. = Quello è il tuo finale in sospeso.
+Raj: Can I keep the breakfast? = La colazione posso tenerla?
+
+### Domande
+? Qual è il problema dell'inizio di Raj? {non cattura chi legge | è troppo lungo | è scritto al presente}
+? Qual è il colpo di scena? {era sabato | l'ufficio era vuoto | non aveva fatto colazione}
+? Che cosa consiglia Olga? {di cominciare dall'ufficio vuoto con un telefono che squilla | di togliere il finale | di scrivere al presente}
+
+### Frasi
+It was the coldest night of the year. = Era la notte più fredda dell'anno.
+The story is told by a child. = La storia è raccontata da un bambino.
+What happened next changed everything. = Quello che è successo dopo ha cambiato tutto.
+I didn't expect the ending at all. = Il finale non me l'aspettavo proprio.
+The first line has to catch the reader. = La prima riga deve catturare il lettore.
+Nobody knew who had sent the letter. = Nessuno sapeva chi avesse mandato la lettera.
+
+### Esercizi
+? The first sentence needs a ___. {hook | book | look} = La prima frase ha bisogno di un gancio.
+? There's a surprising ___ at the end. {twist | trip | test} = Alla fine c'è un colpo di scena sorprendente.
+? The episode ends ___ a cliffhanger. {on | at | by} = La puntata finisce in sospeso.
+? The story is told ___ a child. {by | from | of} = La storia è raccontata da un bambino.
+? He opened the box and ___ inside. {looked | had looked | was looked} = Ha aperto la scatola e ha guardato dentro.
+? «Narratore» {narrator | neighbour | nurse}
+? «Trama» {storyline | headline | deadline}
+? «Morale (della storia)» {moral | model | mood}
+? «Salto nel passato» {flashback | footprint | background}
+> Il finale è stato una sorpresa. → The ending was a surprise.
+> Chi è il narratore? → Who is the narrator? / Who's the narrator?
+~ The story begins on a dark winter night. = La storia comincia in una buia notte d'inverno.
+~ I couldn't stop reading because of the suspense. = Non riuscivo a smettere di leggere per la suspense.
+@ To be continued. → Che cosa vuol dire? {continua (la prossima volta) | è finito | va riletto} = Continua.
+% The door opened, but nobody was there. = La porta si è aperta, ma non c'era nessuno.
+! The story talks about a boy. → The story is about a boy. = La storia parla di un ragazzo. // `be about`.
+! The finale of the book is very beautiful. → The ending of the book is very good. / The ending of the book is lovely. = Il finale del libro è bellissimo. // `ending`; `finale` è di uno spettacolo.
+! He told that he was tired. → He said that he was tired. / He told me that he was tired. = Ha detto che era stanco. // `tell` vuole la persona.
+! In the end of the story, she comes back. → At the end of the story, she comes back. = Alla fine della storia lei torna. // `at the end of`.
+& twist | twice
+
+### Traduci
+Once upon a time there was a girl. = C'era una volta una ragazza.
+The ending was very sad. = Il finale era molto triste.
+What happens next? = Che cosa succede dopo?
+I'm writing a short story. = Sto scrivendo un racconto.
+Do you know how it ends? = Sai come va a finire?
+The first page is the most important. = La prima pagina è la più importante.
+
+### Parla
+- Inizia una storia in modo che catturi. → The phone rang at three in the morning, and it was my own number.
+- Di' come finisce un libro o un film che ti ha sorpreso. → At the end, we discover that the narrator was a ghost.
+
+### Scrivi
+Scrivi un racconto di sei o sette frasi.
+modello: It was a cold night and the last bus had gone. I was walking home when I heard footsteps behind me. I started to walk faster, and so did the footsteps. At last I turned round. A small dog was holding my glove in its mouth. It had been following me for a mile.
+controlla: C'è un gancio all'inizio?
+controlla: Un colpo di scena e un finale?
+
+### Glossario
+once upon a time = c'era una volta
+reader = lettore
+continued = continuato
+ghost = fantasma
+find out = scoprire
+sentence = frase
+mile = miglio
+
+## Giorno 270 | Aggettivi forti e intensificatori
+obiettivo: Dire le cose con più forza e più precisione.
+breve: Aggettivi forti: `starving`, `furious`, `terrified`.
+breve: Con i forti si usa `absolutely`, non `very`.
+breve: Con quelli normali: `very`, `extremely`.
+breve: `really` va con tutti.
+extra: Commenta tre cose di oggi con aggettivi forti.
+
+### Lezione
+#### Dal normale al forte
+| Normale | Forte |
+|---|---|
+| `very hungry` | `starving` |
+| `very angry` | `furious` |
+| `very scared` | `terrified` |
+| `very happy` | `delighted`, `thrilled` |
+| `very sad` | `devastated` |
+
+---
+#### Gli intensificatori
+| Parola | Con |
+|---|---|
+| `very`, `extremely` | aggettivi normali |
+| `absolutely`, `utterly` | aggettivi forti |
+| `really`, `incredibly` | quasi tutti |
+
+---
+#### Il tono
+Gli inglesi a volte dicono meno: `I'm a bit annoyed` può voler dire `I'm furious`.
+
+> `very freezing` non si dice: si dice `absolutely freezing`.
+
+### Parole
+starving = affamatissimo [agg] | I'm starving. = Ho una fame da lupi.
+furious = furibondo [agg] | My father was furious. = Mio padre era furibondo.
+terrified = terrorizzato [agg] | She's terrified of spiders. = Ha il terrore dei ragni.
+delighted = felicissimo [agg] | We were delighted. = Eravamo felicissimi.
+devastated = distrutto, affranto [agg] | He was devastated by the news. = La notizia l'ha distrutto.
+thrilled = al settimo cielo [agg] | I was thrilled to get the job. = Ero al settimo cielo per il lavoro.
+deafening = assordante [agg] | The noise was deafening. = Il rumore era assordante.
+dreadful = terribile, pessimo [agg] | The service was dreadful. = Il servizio era pessimo.
+marvellous = meraviglioso [agg] | We had a marvellous time. = Ci siamo divertiti moltissimo.
+absolutely = assolutamente [avv] | It's absolutely true. = È assolutamente vero.
+utterly = del tutto, completamente [avv] | It's utterly impossible. = È del tutto impossibile.
+extremely = estremamente [avv] | It's extremely hot. = Fa estremamente caldo.
+
+### Dialogo | Home from the holiday | Di ritorno dalle vacanze
+Jo: How was the trip? Good? = Com'è andata la vacanza? Bene?
+Tom: Good? It was absolutely marvellous. = Bene? Assolutamente meravigliosa.
+Jo: And the hotel? = E l'albergo?
+Tom: Utterly dreadful. = Un disastro totale.
+Jo: Really? = Davvero?
+Tom: The music was deafening and I was furious. = La musica era assordante e io ero furibondo.
+Jo: Was the food good, at least? = Almeno si mangiava bene?
+Tom: I was starving. They served one olive. = Avevo una fame da lupi. Servivano un'oliva.
+Jo: Why do you say it was marvellous, then? = E allora perché dici che è stata meravigliosa?
+Tom: Because we came home. = Perché siamo tornati a casa.
+Jo: I'm delighted for you. = Sono felicissima per te.
+Tom: So was the man at the hotel desk. = Anche quello alla reception.
+
+### Domande
+? Com'era l'albergo? {un disastro | meraviglioso | tranquillo}
+? Perché Tom era furibondo? {per la musica assordante | per il prezzo | per il cibo freddo}
+? Che cosa è stato meraviglioso? {tornare a casa | l'albergo | la cena}
+
+### Frasi
+I'm absolutely starving. = Muoio di fame.
+The film was utterly ridiculous. = Il film era del tutto ridicolo.
+She was delighted with her present. = Era felicissima del regalo.
+We were terrified of the dog. = Avevamo il terrore del cane.
+The music in the club was deafening. = La musica nel locale era assordante.
+He was devastated when the team lost. = Era distrutto quando la squadra ha perso.
+
+### Esercizi
+? It's ___ freezing in here. {absolutely | very | fairly} = Qui dentro si gela proprio.
+? I'm very ___. {tired | exhausted | furious} = Sono molto stanco.
+? The view was ___ marvellous. {absolutely | very | a bit} = La vista era assolutamente meravigliosa.
+? He was extremely ___. {angry | furious | starving} = Era estremamente arrabbiato.
+? She was ___ when she won. {delighted | devastated | dreadful} = Era felicissima quando ha vinto.
+? «Furibondo» {furious | famous | curious}
+? «Assordante» {deafening | deadline | delighted}
+? «Meraviglioso» {marvellous | miserable | nervous}
+? «Affamatissimo» {starving | freezing | boiling}
+> Sono assolutamente sfinito. → I'm absolutely exhausted. / I am absolutely exhausted.
+> È una notizia terribile. → That's dreadful news. / It's dreadful news. / That's terrible news. / It's terrible news.
+~ The concert was so loud that it was painful. = Il concerto era così forte da far male.
+~ I'm really pleased to see you again. = Sono davvero contento di rivederti.
+@ I'm not exactly thrilled. → Come si sente chi parla? {non è affatto contento | è felicissimo | non è sorpreso} = Non è che faccia i salti di gioia.
+% It was a truly marvellous evening. = È stata una serata davvero meravigliosa.
+! It's very freezing today. → It's absolutely freezing today. / It's freezing today. / It's very cold today. = Oggi si gela. // Con `freezing` niente `very`.
+! I'm absolutely tired. → I'm absolutely exhausted. / I'm very tired. = Sono sfinito. // `absolutely` vuole un aggettivo forte.
+! The film was boring and I was very boring. → The film was boring and I was very bored. = Il film era noioso e mi annoiavo molto. // `-ed` per chi prova, `-ing` per la cosa.
+! She's so much happy. → She's so happy. / She is so happy. = È così felice. // Davanti a un aggettivo: `so`.
+& very | berry
+
+### Traduci
+I'm starving. = Ho una fame da lupi.
+It's boiling today. = Oggi si muore di caldo.
+He was furious with me. = Era furibondo con me.
+That's absolutely true. = È assolutamente vero.
+We're delighted you came. = Siamo felicissimi che tu sia venuto.
+It was a really dreadful day. = È stata una giornata davvero tremenda.
+
+### Parla
+- Descrivi il tempo e come stai con aggettivi forti. → It's absolutely boiling and I'm utterly exhausted.
+- Racconta una notizia che ti ha reso felicissimo. → I was thrilled when I heard that my sister was getting married.
+
+### Scrivi
+Racconta una giornata con quattro aggettivi forti.
+modello: Yesterday was absolutely dreadful. The office was boiling, my boss was furious and I was starving by eleven. In the evening my friends took me out, and I was delighted. We heard a marvellous band.
+controlla: Nessun `very` davanti agli aggettivi forti?
+controlla: Almeno due intensificatori diversi?
+
+### Glossario
+olive = oliva
+at least = almeno
+painful = doloroso
+truly = davvero
+exactly = esattamente, proprio
+
+## Giorno 271 | Hardly, barely, nearly
+obiettivo: Dire «quasi», «a malapena», «per un pelo».
+breve: `hardly`, `barely` = a malapena (la frase è già negativa).
+breve: `nearly`, `almost` = quasi.
+breve: `only just` = per un pelo.
+breve: `hardly ever` = quasi mai.
+extra: Di' tre cose che non fai quasi mai.
+
+### Lezione
+#### Tre idee diverse
+| Parola | Esempio | Senso |
+|---|---|---|
+| `nearly`, `almost` | `I nearly fell.` | stavo per cadere |
+| `barely`, `hardly` | `I could barely see.` | vedevo a malapena |
+| `only just` | `We only just caught it.` | per un pelo |
+
+---
+#### Con hardly
+`hardly any` = quasi niente · `hardly ever` = quasi mai · `hardly anyone` = quasi nessuno
+
+---
+#### Hard e hardly
+`He works hard.` = lavora sodo.
+
+`He hardly works.` = non lavora quasi per niente.
+
+> `hardly` non è l'avverbio di `hard`.
+
+### Parole
+barely = a malapena [avv] | I can barely hear you. = Ti sento a malapena.
+scarcely = appena, quasi per niente [avv] | I scarcely know him. = Lo conosco appena.
+narrowly = per poco [avv] | We narrowly missed the lorry. = Abbiamo evitato il camion per poco.
+only just = per un pelo [espr] | We only just made it. = Ce l'abbiamo fatta per un pelo.
+close call = scampato pericolo [n] | That was a close call! = C'è mancato poco!
+stumble = inciampare [v] | He stumbled on the stairs. = È inciampato sulle scale.
+lose your balance = perdere l'equilibrio [v; lost, lost] | I lost my balance on the ladder. = Ho perso l'equilibrio sulla scala.
+by a whisker = per un soffio [espr] | They won by a whisker. = Hanno vinto per un soffio.
+survive = sopravvivere [v] | The plant barely survived the winter. = La pianta è sopravvissuta a malapena all'inverno.
+
+### Dialogo | The ladder | La scala
+Meg: You're very quiet. What happened? = Sei molto silenzioso. Che è successo?
+Rob: I nearly died. = Stavo per morire.
+Meg: What? = Cosa?
+Rob: I was up the ladder and I lost my balance. = Ero sulla scala e ho perso l'equilibrio.
+Meg: How high was it? = Quanto in alto?
+Rob: I could barely see the floor. = Vedevo appena il pavimento.
+Meg: That's the little ladder from the kitchen. = È la scaletta della cucina.
+Rob: I only just managed to hold on. = Mi sono tenuto per un pelo.
+Meg: It's got two steps. = Ha due gradini.
+Rob: I scarcely had time to think. = Non ho quasi avuto il tempo di pensare.
+Meg: And the light bulb? = E la lampadina?
+Rob: I hardly like to say. = Non oso quasi dirlo.
+
+### Domande
+? Che cosa è successo a Rob? {ha perso l'equilibrio sulla scala | è caduto dal tetto | è inciampato per strada}
+? Quanti gradini ha la scala? {due | dieci | venti}
+? Di che cosa non vuole parlare? {della lampadina | del ginocchio | del gatto}
+
+### Frasi
+I could hardly believe my eyes. = Non potevo credere ai miei occhi.
+She nearly missed her flight. = Ha quasi perso il volo.
+We hardly ever see each other now. = Ormai non ci vediamo quasi mai.
+The car narrowly missed a tree. = La macchina ha evitato un albero per poco.
+I had barely sat down when the bell rang. = Mi ero appena seduto quando è suonato il campanello.
+That was a close call! = C'è mancato poco!
+
+### Esercizi
+? I was so tired that I could ___ keep my eyes open. {hardly | hard | nearly not} = Ero così stanco che tenevo gli occhi aperti a malapena.
+? He ___ fell, but I caught him. {nearly | hardly | barely ever} = Stava per cadere, ma l'ho preso.
+? She works ___: twelve hours a day. {hard | hardly | scarcely} = Lavora sodo: dodici ore al giorno.
+? There was ___ anyone in the cinema. {hardly | nearly | just} = Al cinema non c'era quasi nessuno.
+? We ___ just caught the last bus. {only | ever | hardly} = Abbiamo preso l'ultimo autobus per un pelo.
+? «Per un soffio» {by a whisker | by accident | by chance}
+? «Inciampare» {stumble | snore | spill}
+? «Sopravvivere» {survive | surprise | suppose}
+> Non ci vedo quasi. → I can hardly see. / I can barely see.
+> Sono quasi caduto. → I nearly fell. / I almost fell.
+~ I hardly slept at all last night. = Stanotte non ho quasi chiuso occhio.
+~ He only just survived the accident. = È sopravvissuto all'incidente per un pelo.
+@ I can barely afford the rent. → Che cosa vuol dire? {fa fatica a pagare l'affitto | non paga l'affitto | l'affitto è molto basso} = Arrivo a stento a pagare l'affitto.
+% We hardly know each other. = Ci conosciamo appena.
+! I can't hardly hear you. → I can hardly hear you. = Ti sento a malapena. // `hardly` è già negativo.
+! He works hardly. → He works hard. = Lavora sodo. // `hardly` vuol dire «quasi per niente».
+! I was near to fall. → I nearly fell. / I almost fell. = Stavo per cadere. // `nearly` + passato.
+! She almost never doesn't call. → She almost never calls. / She hardly ever calls. = Non chiama quasi mai. // Una sola negazione.
+& fell | fail
+
+### Traduci
+I almost forgot. = Quasi me ne dimenticavo.
+We hardly ever go out. = Non usciamo quasi mai.
+There's hardly any time. = Non c'è quasi più tempo.
+He barely spoke. = Ha aperto bocca a malapena.
+It was nearly midnight. = Era quasi mezzanotte.
+I only just arrived in time. = Sono arrivato in tempo per un pelo.
+
+### Parla
+- Racconta un quasi incidente. → I nearly fell off my bike. It was a close call.
+- Di' tre cose che non fai quasi mai. → I hardly ever watch TV and I scarcely drink coffee.
+
+### Scrivi
+Racconta una volta in cui ti è andata bene per un pelo.
+modello: Last week I only just caught my train. I had barely woken up when I saw the time. I nearly forgot my bag, and I could hardly breathe when I sat down. That was a close call!
+controlla: `nearly`, `barely` o `only just` al posto giusto?
+controlla: Niente doppia negazione con `hardly`?
+
+### Glossario
+light bulb = lampadina
+hold on = tenersi
+floor = pavimento
+
+## Giorno 272 | By the time, no sooner...
+obiettivo: Mettere in ordine fatti vicinissimi nel tempo.
+breve: `by the time` = quando ormai.
+breve: `No sooner had I … than …` = non appena.
+breve: `Hardly had I … when …`
+breve: `the moment` = nell'istante in cui.
+extra: Racconta una coincidenza di tempi successa davvero.
+
+### Lezione
+#### Quando ormai
+`By the time we arrived, they had left.`
+
+Il fatto più vecchio va al past perfect.
+
+---
+#### Non appena
+| Struttura | Esempio |
+|---|---|
+| `no sooner had … than` | `No sooner had I sat down than the phone rang.` |
+| `hardly had … when` | `Hardly had we started when it rained.` |
+
+Dopo `no sooner` e `hardly` all'inizio, l'ordine è quello di una domanda: `had I`.
+
+---
+#### Più semplice
+`The moment I saw him, I knew.`
+
+`As soon as I sat down, the phone rang.`
+
+> Le forme con `no sooner` sono da racconto scritto; parlando si usa `as soon as`.
+
+### Parole
+no sooner … than = non appena [espr] | No sooner had we left than it rained. = Non appena siamo usciti è piovuto.
+the moment = non appena [cong] | Call me the moment you arrive. = Chiamami non appena arrivi.
+the instant = nell'istante in cui [cong] | The instant I saw her, I knew. = Nell'istante in cui l'ho vista ho capito.
+in the meantime = nel frattempo [espr] | In the meantime, have a coffee. = Nel frattempo prendi un caffè.
+just in time = appena in tempo [espr] | We arrived just in time. = Siamo arrivati appena in tempo.
+in the nick of time = all'ultimo secondo [espr] | Help came in the nick of time. = I soccorsi sono arrivati all'ultimo secondo.
+doze off = appisolarsi [v] | I dozed off on the sofa. = Mi sono appisolato sul divano.
+pull out = partire (di un treno dalla stazione) [v] | The train was pulling out. = Il treno stava partendo.
+wave goodbye = salutare con la mano [v; waved, waved] | She waved goodbye from the window. = Ha salutato con la mano dal finestrino.
+
+### Dialogo | At the station | In stazione
+Ann: Did you see Kim off? = Hai accompagnato Kim al treno?
+Leo: Just. No sooner had we reached the platform than the train started moving. = Appena appena. Non appena arrivati sul binario il treno si è mosso.
+Ann: So she missed it? = Quindi l'ha perso?
+Leo: She jumped on in the nick of time. = È saltata su all'ultimo secondo.
+Ann: Did you wave goodbye? = L'hai salutata?
+Leo: I was still holding her suitcase. = Avevo ancora in mano la sua valigia.
+Ann: What did you do? = E che cos'hai fatto?
+Leo: I ran. The moment she opened the window, I threw it. = Ho corso. Nell'istante in cui ha aperto il finestrino, l'ho lanciata.
+Ann: And? = E allora?
+Leo: By the time it landed, I'd realised it was the wrong window. = Quando è atterrata avevo già capito che era il finestrino sbagliato.
+Ann: Who's got the suitcase now? = E adesso la valigia chi ce l'ha?
+Leo: A very surprised man on his way to Scotland. = Un signore molto sorpreso diretto in Scozia.
+
+### Domande
+? Kim ha preso il treno? {sì, all'ultimo secondo | no | sì, con grande anticipo}
+? Che cosa aveva ancora in mano Leo? {la valigia di Kim | il biglietto | un caffè}
+? Chi ha adesso la valigia? {un signore diretto in Scozia | Kim | Leo}
+
+### Frasi
+By the time we got there, the shop had shut. = Quando siamo arrivati il negozio era ormai chiuso.
+No sooner had I got into bed than the phone rang. = Ero appena entrato nel letto che è squillato il telefono.
+The moment I heard his voice, I knew something was wrong. = Non appena ho sentito la sua voce ho capito che qualcosa non andava.
+We caught the train just in time. = Abbiamo preso il treno appena in tempo.
+In the meantime, I'll make some tea. = Nel frattempo preparo il tè.
+I'd dozed off before the film had even started. = Mi ero addormentato prima ancora che il film cominciasse.
+
+### Esercizi
+? No sooner had we left ___ it started to rain. {than | when | that} = Non appena usciti è cominciato a piovere.
+? Hardly had I closed my eyes ___ the alarm rang. {when | than | that} = Avevo appena chiuso gli occhi quando è suonata la sveglia.
+? By the time you read this, I ___ left. {will have | would have | had been} = Quando leggerai queste righe sarò già partito.
+? No sooner ___ sat down than somebody knocked. {had I | I had | did I} = Non appena seduto, hanno bussato.
+? Call me the ___ you arrive. {moment | movement | month} = Chiamami non appena arrivi.
+? «Appisolarsi» {doze off | show off | get off}
+? «Nel frattempo» {in the meantime | in the end | on time}
+? «All'ultimo secondo» {in the nick of time | in the meantime | at that time}
+> Quando siamo arrivati, il film era già cominciato. → By the time we arrived, the film had started. / By the time we arrived, the film had already started. / By the time we got there, the film had already started. / When we arrived, the film had already started.
+> Nel frattempo, siediti. → In the meantime, sit down. / In the meantime, have a seat.
+~ The train was pulling out as we ran onto the platform. = Il treno stava partendo mentre correvamo sul binario.
+~ She was still waving goodbye when the bus turned the corner. = Stava ancora salutando quando l'autobus ha girato l'angolo.
+@ You arrived just in time. → Com'è andata? {sei arrivato per un soffio, ma in tempo | sei arrivato tardi | sei arrivato con largo anticipo} = Sei arrivato appena in tempo.
+% The moment she saw me, she started to laugh. = Appena mi ha visto si è messa a ridere.
+! No sooner I had sat down than the phone rang. → No sooner had I sat down than the phone rang. = Ero appena seduto che è squillato il telefono. // Dopo `no sooner`, `had I`.
+! By the time we arrived, they left. → By the time we arrived, they had left. = Quando siamo arrivati se n'erano andati. // Past perfect.
+! Call me as soon as you will arrive. → Call me as soon as you arrive. = Chiamami appena arrivi. // Dopo `as soon as` il presente.
+! No sooner had I arrived when it started. → No sooner had I arrived than it started. = Ero appena arrivato quando è cominciato. // `no sooner … than`.
+& time | team
+
+### Traduci
+As soon as I got home, I went to bed. = Appena arrivato a casa sono andato a letto.
+By the time she called, I had gone out. = Quando ha chiamato ero ormai uscito.
+We arrived just in time. = Siamo arrivati appena in tempo.
+I fell asleep on the train. = Mi sono addormentato in treno.
+Meanwhile, the water was getting cold. = Intanto l'acqua si raffreddava.
+Let me know as soon as you can. = Fammi sapere appena puoi.
+
+### Parla
+- Racconta una cosa successa «non appena». → No sooner had I washed the car than it began to rain.
+- Di' che cosa avevi già fatto a una certa ora di ieri. → By the time my family woke up, I had already made breakfast.
+
+### Scrivi
+Racconta una partenza di corsa.
+modello: Yesterday I overslept. By the time I reached the station, the train was already pulling out. No sooner had I sat down on a bench than the next one arrived. I got on just in time, and then I dozed off.
+controlla: Un `by the time` con il past perfect?
+controlla: Un `no sooner … than` o un `the moment`?
+
+### Glossario
+see off = accompagnare alla partenza
+jumped on = è saltata su
+landed = atterrato
+on his way to = diretto a
+bench = panchina
+even = perfino, ancora
+onto = su, sopra
+
+## Giorno 273 | Ripasso · The last train home
+obiettivo: Rivedere i tempi del racconto leggendo una storia di una notte in treno.
+
+### Lettura | The last train home | L'ultimo treno per casa
+It had been snowing all evening, and the last train was nearly an hour late. = Aveva nevicato tutta la sera e l'ultimo treno aveva quasi un'ora di ritardo.
+By the time it arrived, I could barely feel my fingers. = Quando è arrivato non mi sentivo quasi più le dita.
+The carriage was empty except for an old man who was reading with a torch. = La carrozza era vuota, a parte un vecchio che leggeva con una torcia.
+No sooner had I sat down than the lights went out. = Non appena mi sono seduto, le luci si sono spente.
+"They always do that," said the old man, without looking up. = «Lo fanno sempre», ha detto il vecchio senza alzare gli occhi.
+He had been travelling on that line for forty years, he told me, ever since he started work. = Viaggiava su quella linea da quarant'anni, mi ha detto, da quando aveva cominciato a lavorare.
+We talked until I hardly noticed the cold. = Abbiamo parlato tanto che quasi non sentivo più il freddo.
+He told me about his wife, who had once been the voice that announced the stations. = Mi ha parlato di sua moglie, che un tempo era la voce che annunciava le stazioni.
+She had died in the spring. = Era morta in primavera.
+The recording was still being used, and he took the last train to hear her. = La registrazione la usavano ancora, e lui prendeva l'ultimo treno per sentirla.
+"Next stop, Millbrook," said a warm voice above our heads. = «Prossima fermata, Millbrook», ha detto una voce calda sopra di noi.
+He closed his eyes, and I looked out of the window until my own stop came. = Lui ha chiuso gli occhi e io ho guardato fuori dal finestrino fino alla mia fermata.
+
+### Domande
+? Perché il treno era in ritardo, probabilmente? {nevicava da tutta la sera | c'era uno sciopero | si era rotto il motore}
+? Che cosa faceva il vecchio? {leggeva con una torcia | dormiva | controllava i biglietti}
+? Chi era la voce delle stazioni? {sua moglie | sua figlia | un'attrice famosa}
+? Perché prende l'ultimo treno? {per sentire la voce di lei | per andare al lavoro | perché costa meno}
+
+### Scrivi
+Racconta un viaggio in cui hai incontrato qualcuno.
+modello: I had been driving for hours when I stopped at a small cafe. A woman was sitting alone. We started to talk, and before long I knew that she had walked there from the next village, as she did every morning.
+controlla: I quattro tempi del passato?
+controlla: Un `by the time`, un `no sooner` o un `hardly`?
+
+### Parla
+- Racconta la storia con parole tue in cinque frasi. → A man takes the last train to hear a voice. It was his wife's. She announced the stations before she died.
+- Di' quale frase ti ha colpito e perché. → The last one, because he just closes his eyes and listens.
+
+### Glossario
+except for = a parte
+carriage = carrozza
+looking up = alzare gli occhi
+line = linea
+ever since = fin da quando
+recording = registrazione
+being used = usata
+Millbrook = Millbrook
+above = sopra
+own = proprio

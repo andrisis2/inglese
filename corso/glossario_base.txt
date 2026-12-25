@@ -279,3 +279,36 @@ humour = umorismo (sense of humour = senso dell'umorismo)
 trash = spazzatura (inglese americano)
 uk = Regno Unito
 merry = allegro (Merry Christmas = buon Natale)
+blurt = lasciarsi scappare (blurt out)
+bright = luminoso; acceso (di colore)
+hindsight = senno di poi (in hindsight = col senno di poi)
+inspector = controllore, ispettore
+nerves = nervi (get on somebody's nerves = dare sui nervi)
+plunge = tuffo (take the plunge = fare il grande passo)
+shame = vergogna; peccato (it's a shame = è un peccato)
+temper = carattere, pazienza (lose your temper = perdere le staffe)
+backup = riserva (backup plan = piano di riserva)
+bound = destinato (bound to = succederà di certo)
+odds = probabilità (the odds are = ci sono buone probabilità)
+shot = colpo, tiro (a long shot = un tentativo con poche speranze)
+balance = equilibrio
+carriage = carrozza
+dozed = appisolato (doze off = appisolarsi)
+except = tranne (except for = a parte)
+incredibly = incredibilmente
+instant = istante (the instant = nell'istante in cui)
+meantime = nel frattempo (in the meantime)
+pacing = che cammina avanti e indietro (pace up and down)
+previous = precedente
+shortly = di lì a poco (shortly after = poco dopo)
+upon = sopra (once upon a time = c'era una volta)
+whisker = baffo (by a whisker = per un soffio)
+addition = aggiunta (in addition = in più)
+artificial = artificiale
+contrary = contrario (on the contrary = al contrario)
+intelligence = intelligenza
+system = sistema
+translation = traduzione
+virtual = virtuale
+nutshell = guscio di noce (in a nutshell = in poche parole)
+thoughts = pensieri (have second thoughts = avere dei ripensamenti)

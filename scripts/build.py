@@ -37,7 +37,7 @@ paola roberto stefano francesca sofia giovanni alessandro valentina federico sil
 brown smith jones taylor wilson evans green white black
 rossi bianchi conti verdi hans carlos yuki kat cate tim ted joan jon schmidt smyth
 london rome milan york manchester oxford cambridge brighton bristol liverpool edinburgh glasgow dublin
-naples turin venice florence bologna palermo verona bari
+naples turin venice florence bologna palermo verona bari cardiff kent florida
 england scotland wales ireland italy france spain germany europe america australia canada japan china india brazil
 paris madrid berlin tokyo sydney boston
 """.split())
@@ -70,7 +70,8 @@ forbid forbade forbidden; forgive forgave forgiven; mistake mistook mistaken; ov
 spring sprang sprung; withdraw withdrew withdrawn; spin spun; shrink shrank shrunk; swell swollen; sting stung; arise arose arisen; overtake overtook overtaken; undergo underwent undergone; overhear overheard; mislead misled; broadcast; forecast; stink stank stunk; wind wound; shine shone; show showed shown; sew sewn; sow sown; mow mown;
 saw sawn; prove proven; lay laid; bet; burst; cast; knit; thrust; upset; kneel knelt; leap leapt; lean leant;
 creep crept; weep wept; sweep swept; kneel; grind ground; wring wrung; cling clung; fling flung; sling slung;
-misunderstand misunderstood; rewrite rewrote rewritten; redo redid redone; sublet sublet sublet
+misunderstand misunderstood; rewrite rewrote rewritten; redo redid redone; sublet sublet sublet; oversleep overslept;
+unwind unwound
 """
 for _riga in _VERBI_IRR.split(';'):
     _p = _riga.split()

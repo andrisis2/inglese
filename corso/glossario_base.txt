@@ -259,3 +259,23 @@ skive = marinare la scuola
 zebra = zebra
 cyclist = ciclista
 officer = agente
+concerned = preoccupato (as far as I'm concerned = per quanto mi riguarda)
+due = dovuto (due to = a causa di)
+instance = caso, esempio (for instance = per esempio)
+spite = dispetto (in spite of = nonostante)
+sum = somma (to sum up = riassumendo)
+viral = virale
+bungee = elastico (bungee jumping = salto con l'elastico)
+cope = farcela (cope with = reggere, affrontare)
+fact = fatto (in fact = in effetti)
+refer = mandare, indirizzare (da uno specialista)
+global = globale (global warming = riscaldamento globale)
+hall = sala; (town hall) municipio
+raise = alzare, sollevare (raise money = raccogliere fondi)
+distance = distanza (walking distance = distanza a piedi)
+bonfire = falò (Bonfire Night = la notte dei falò)
+eve = vigilia (New Year's Eve = la notte di Capodanno)
+humour = umorismo (sense of humour = senso dell'umorismo)
+trash = spazzatura (inglese americano)
+uk = Regno Unito
+merry = allegro (Merry Christmas = buon Natale)

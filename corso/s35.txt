@@ -1,0 +1,758 @@
+# Settimana 35 | Ambiente e società
+
+## Giorno 239 | Il clima che cambia
+obiettivo: Parlare di ambiente e di che cosa si può fare.
+breve: `climate change` = cambiamento climatico.
+breve: `is rising`, `is getting warmer`: il mondo che cambia.
+breve: `If we don't act, …`: il primo condizionale.
+breve: `protect`, `save`, `waste`.
+extra: Scrivi tre cose che fai per l'ambiente.
+
+### Lezione
+#### Che cosa sta succedendo
+| Inglese | Italiano |
+|---|---|
+| `The climate is changing.` | Il clima sta cambiando. |
+| `Sea levels are rising.` | Il livello del mare sta salendo. |
+| `The glaciers are melting.` | I ghiacciai si stanno sciogliendo. |
+
+---
+#### Cause e rimedi
+`Cars pollute the air.`
+
+`We should use more renewable energy.`
+
+`If we don't act now, it will get worse.`
+
+---
+#### Il passivo nelle notizie
+`Many forests are being destroyed.`
+
+`Some species have been lost for ever.`
+
+> `environment` è l'ambiente; `environmental` è l'aggettivo: `an environmental problem`.
+
+### Parole
+climate = clima [n] | The climate here is very mild. = Il clima qui è molto mite.
+environment = ambiente [n] | We must protect the environment. = Dobbiamo proteggere l'ambiente.
+global warming = riscaldamento globale [espr] | Global warming affects everyone. = Il riscaldamento globale riguarda tutti.
+emissions = emissioni [n; plurale] | We need to cut emissions. = Bisogna tagliare le emissioni.
+drought = siccità [n] | The drought lasted all summer. = La siccità è durata tutta l'estate.
+heatwave = ondata di caldo [n] | There's a heatwave in Italy. = In Italia c'è un'ondata di caldo.
+rise = salire, aumentare (come nome: aumento) [v; rose, risen] | Temperatures are rising. = Le temperature stanno salendo.
+protect = proteggere [v] | The law protects these birds. = La legge protegge questi uccelli.
+species = specie [n; plurale uguale] | Many species are in danger. = Molte specie sono in pericolo.
+renewable = rinnovabile [agg] | Wind is a renewable source of energy. = Il vento è una fonte di energia rinnovabile.
+recycling = riciclaggio, raccolta differenziata [n] | The recycling goes out on Monday. = La differenziata si porta fuori il lunedì.
+
+### Dialogo | Bin day | Il giorno della spazzatura
+Leo: Which bin is it this week? = Quale bidone tocca questa settimana?
+Jo: The green one. Recycling. = Quello verde. La differenziata.
+Leo: Does this box go in it? = Questa scatola ci va?
+Jo: Paper, yes. The pizza inside, no. = La carta sì. La pizza che c'è dentro no.
+Leo: I was saving that. = La stavo conservando.
+Jo: For a week? = Per una settimana?
+Leo: I hate wasting food. It's bad for the environment. = Detesto sprecare il cibo. Fa male all'ambiente.
+Jo: So is food poisoning. = Anche l'intossicazione alimentare fa male.
+Leo: You're worried about the planet, aren't you? = Il pianeta ti preoccupa, vero?
+Jo: Right now I'm worried about the smell in the kitchen. = In questo momento mi preoccupa la puzza in cucina.
+Leo: That's local warming. = Quello è riscaldamento locale.
+
+### Domande
+? Che cosa raccolgono questa settimana? {la differenziata | l'organico | niente}
+? Che cosa c'è dentro la scatola? {una pizza | dei giornali | delle bottiglie}
+? Che cosa preoccupa Jo in questo momento? {la puzza in cucina | il riscaldamento globale | il bidone verde}
+
+### Frasi
+Climate change is the biggest problem of our time. = Il cambiamento climatico è il problema più grande del nostro tempo.
+The summers are getting hotter. = Le estati diventano sempre più calde.
+We all need to waste less water. = Dobbiamo tutti sprecare meno acqua.
+This animal is a protected species. = Questo animale è una specie protetta.
+More and more people are using renewable energy. = Sempre più persone usano energia rinnovabile.
+If we don't act now, it'll be too late. = Se non agiamo adesso, sarà troppo tardi.
+
+### Esercizi
+? The temperature has ___ by two degrees. {risen | rose | rise} = La temperatura è salita di due gradi.
+? We need to protect the ___. {environment | environmental | environmentally} = Dobbiamo proteggere l'ambiente.
+? Many forests are ___ destroyed. {being | been | be} = Molte foreste vengono distrutte.
+? If we don't stop, it ___ worse. {will get | would get | got} = Se non ci fermiamo, peggiorerà.
+? It's getting hotter and ___. {hotter | hot | more hot} = Fa sempre più caldo.
+? Wind and sun are ___ sources of energy. {renewable | rubbish | recycled} = Vento e sole sono fonti di energia rinnovabili.
+? «Siccità» {drought | flood | heatwave}
+? «Ondata di caldo» {heatwave | global warming | headline}
+? «Specie» {species | spaces | specialist}
+> Il clima sta cambiando. → The climate is changing.
+> Dovremmo riciclare di più. → We should recycle more.
+~ Sea levels are rising faster than before. = Il livello del mare sale più in fretta di prima.
+~ What can we do to save energy? = Che cosa possiamo fare per risparmiare energia?
+@ Please don't throw your rubbish in the river. → Che cosa chiede? {di non buttare i rifiuti nel fiume | di non fare il bagno | di non pescare} = Si prega di non gettare rifiuti nel fiume.
+% Pollution is a problem in big cities. = L'inquinamento è un problema nelle grandi città.
+! We must protect the ambient. → We must protect the environment. = Dobbiamo proteggere l'ambiente. // `environment`; `ambient` è un'altra cosa.
+! The climate is change. → The climate is changing. = Il clima sta cambiando. // Present continuous: `-ing`.
+! The sea level has raised. → The sea level has risen. = Il livello del mare si è alzato. // `rise, rose, risen` non vuole oggetto.
+! If we will not act, it will be late. → If we don't act, it will be late. / If we don't act, it'll be late. = Se non agiamo, sarà tardi. // Dopo `if`, il presente.
+& rise | rice
+
+### Traduci
+The climate is very hot here. = Qui il clima è molto caldo.
+We waste too much food. = Sprechiamo troppo cibo.
+Do you recycle plastic? = Ricicli la plastica?
+The ice is melting. = Il ghiaccio si sta sciogliendo.
+It rained a lot last year. = L'anno scorso è piovuto molto.
+We must protect these animals. = Dobbiamo proteggere questi animali.
+
+### Parla
+- Di' che cosa fai tu per l'ambiente. → I recycle, I take short showers and I walk when I can.
+- Spiega un problema ambientale del tuo paese. → In Italy the summers are getting hotter and there is often a drought.
+
+### Scrivi
+Scrivi un breve appello per l'ambiente nella tua città.
+modello: Our city has a problem with pollution. Too many people drive short distances. If we walk or cycle more, the air will be cleaner. We could also plant more trees. Small changes can make a difference.
+controlla: Un primo condizionale con `if`?
+controlla: Almeno un `should` o `could`?
+
+### Glossario
+climate change = cambiamento climatico
+affects = riguarda, tocca
+distances = distanze
+levels = livelli
+level = livello
+pollute = inquinare
+glaciers = ghiacciai
+environmental = ambientale
+mild = mite
+poisoning = intossicazione, avvelenamento
+smell = puzza, odore
+act = agire
+air = aria
+ambient = ambientale, circostante
+
+## Giorno 240 | Città e campagna
+obiettivo: Confrontare la vita in città, in periferia e in campagna.
+breve: `suburb` = quartiere residenziale di periferia.
+breve: `compared with` = rispetto a.
+breve: `not as … as` = non così … come.
+breve: `There's nothing to do.` = non c'è niente da fare.
+extra: Descrivi dove vivi e dove vorresti vivere.
+
+### Lezione
+#### Dove si abita
+| Inglese | Italiano |
+|---|---|
+| `city centre` | centro città |
+| `suburbs` | periferia residenziale |
+| `outskirts` | margini della città |
+| `countryside` | campagna |
+
+---
+#### Confrontare
+`Compared with London, Bath is small.`
+
+`The country isn't as noisy as the city.`
+
+`You need a car more than in town.`
+
+---
+#### Pro e contro
+`It's peaceful, but it can be lonely.`
+
+`Everything's on the doorstep.` = tutto è a due passi.
+
+> `country` è «paese» o «campagna»: `I live in the country.` = vivo in campagna.
+
+### Parole
+suburb = quartiere di periferia [n] | We live in a quiet suburb. = Abitiamo in un tranquillo quartiere di periferia.
+outskirts = margini della città [n; plurale] | The factory is on the outskirts of town. = La fabbrica è ai margini della città.
+rural = rurale, di campagna [agg] | She grew up in a rural area. = È cresciuta in una zona di campagna.
+urban = urbano [agg] | Urban life is stressful. = La vita in città è stressante.
+commuter = pendolare [n] | The trains are full of commuters. = I treni sono pieni di pendolari.
+isolated = isolato [agg] | The farm is very isolated. = La fattoria è molto isolata.
+facilities = servizi, strutture [n; plurale] | The town has good sports facilities. = La città ha buone strutture sportive.
+cost of living = costo della vita [espr] | The cost of living is high here. = Qui il costo della vita è alto.
+compared with = rispetto a [espr] | Compared with Rome, it's tiny. = Rispetto a Roma è minuscolo.
+green space = area verde [espr] | There isn't much green space. = Non ci sono molte aree verdi.
+
+### Dialogo | Moving to the country | Andare a vivere in campagna
+Sara: We're moving to the country. = Andiamo a vivere in campagna.
+Kim: Really? I thought you loved the city. = Davvero? Credevo che amassi la città.
+Sara: I did, until the neighbours bought a drum. = La amavo, finché i vicini non hanno comprato un tamburo.
+Kim: Won't you feel isolated? = Non ti sentirai isolata?
+Sara: There's a shop, a pub and a bus. = C'è un negozio, un pub e un autobus.
+Kim: How often is the bus? = Ogni quanto passa l'autobus?
+Sara: On Tuesdays. = Il martedì.
+Kim: And your job? = E il lavoro?
+Sara: I'll work from home, if the internet works. = Lavorerò da casa, se internet funziona.
+Kim: Does it? = Funziona?
+Sara: From the top of the hill. = In cima alla collina.
+
+### Domande
+? Perché Sara lascia la città? {per i vicini rumorosi | per il lavoro | per il costo della vita}
+? Ogni quanto passa l'autobus? {il martedì | ogni ora | una volta al mese}
+? Dove funziona internet? {in cima alla collina | al pub | in cucina}
+
+### Frasi
+Life in the country is slower than in the city. = La vita in campagna è più lenta che in città.
+The suburbs aren't as lively as the centre. = La periferia non è vivace come il centro.
+Many people commute to work from the suburbs. = Molti vanno al lavoro dalla periferia.
+Compared with last year, rents are much higher. = Rispetto all'anno scorso, gli affitti sono molto più alti.
+There's nothing to do in the evenings. = La sera non c'è niente da fare.
+Everything I need is within walking distance. = Tutto quello che mi serve è raggiungibile a piedi.
+
+### Esercizi
+? The village isn't ___ noisy as the town. {as | so much | than} = Il paese non è rumoroso come la città.
+? Compared ___ Milan, this town is tiny. {with | of | than} = Rispetto a Milano, questa città è minuscola.
+? We live ___ the outskirts of Bristol. {on | in | at} = Abitiamo alla periferia di Bristol.
+? I grew up in a ___ area, on a farm. {rural | urban | royal} = Sono cresciuto in una zona di campagna, in una fattoria.
+? The cost ___ living is very high. {of | for | to} = Il costo della vita è molto alto.
+? There are ___ facilities for young people. {few | little | a little} = Ci sono pochi servizi per i giovani.
+? «Pendolare» {commuter | computer | customer}
+? «Isolato» {isolated | crowded | isn't late}
+? «Periferia residenziale» {suburb | subway | surgery}
+> Vivo in campagna. → I live in the country. / I live in the countryside.
+> La città è più comoda della campagna. → The city is more convenient than the country. / The city is more convenient than the countryside. / Town is more convenient than the country.
+~ There isn't as much traffic as there used to be. = Non c'è più tanto traffico quanto una volta.
+~ I'd rather live near the sea than in a big city. = Preferirei vivere vicino al mare che in una grande città.
+@ Everything's on the doorstep. → Com'è la posizione? {comoda: tutto è vicino | scomoda: tutto è lontano | rumorosa: c'è traffico} = È tutto a due passi.
+% The neighbourhood is very safe. = Il quartiere è molto sicuro.
+! I live in countryside. → I live in the countryside. / I live in the country. = Vivo in campagna. // Serve `the`.
+! The life in the city is expensive. → Life in the city is expensive. = La vita in città è cara. // In generale, senza `the`.
+! It's not so quiet like my village. → It's not as quiet as my village. / It isn't as quiet as my village. = Non è tranquillo come il mio paese. // `as … as`.
+! I'd rather to live in town. → I'd rather live in town. = Preferirei vivere in città. // `would rather` senza `to`.
+& live | leave
+
+### Traduci
+I live near the city centre. = Abito vicino al centro.
+The village is very peaceful. = Il paese è molto tranquillo.
+There's too much traffic. = C'è troppo traffico.
+Rents are higher in town. = In città gli affitti sono più alti.
+It takes me an hour to get to work. = Ci metto un'ora per arrivare al lavoro.
+I'd like to have a garden. = Mi piacerebbe avere un giardino.
+
+### Parla
+- Descrivi il posto dove vivi. → I live in a suburb of Naples. It's quieter than the centre, but there isn't much to do.
+- Confronta città e campagna. → The country is more peaceful, but you can't live there without a car.
+
+### Scrivi
+Confronta due posti che conosci.
+modello: I grew up in a village and now I live in a city. The village was peaceful, but rather isolated. In the city there are more facilities, although the cost of living is much higher. Compared with my village, the city is noisy, but it's never boring.
+controlla: Almeno due confronti?
+controlla: Un `but` o un `although`?
+
+### Glossario
+doorstep = soglia di casa
+stressful = stressante
+drum = tamburo
+hill = collina
+area = zona
+walking distance = distanza a piedi
+within = entro, a
+
+## Giorno 241 | The more, the better
+obiettivo: Dire che due cose cambiano insieme.
+breve: `The more you practise, the better you get.`
+breve: `The sooner, the better.` = prima è, meglio è.
+breve: `The … the …`: tutte e due le parti cominciano con `the`.
+breve: `more and more` = sempre di più.
+extra: Inventa tre frasi con «più … più …» sulla tua vita.
+
+### Lezione
+#### Più … più …
+| Struttura | Esempio |
+|---|---|
+| the + comparativo, the + comparativo | `The older I get, the less I sleep.` |
+
+`the` · comparativo · soggetto · verbo
+
+---
+#### Nelle due parti
+`The more I study, the more I forget.`
+
+`The earlier we leave, the sooner we'll arrive.`
+
+---
+#### Cambiare a poco a poco
+`It's getting easier and easier.`
+
+`My English is slowly getting better.`
+
+> In italiano «più si studia, più si impara»; in inglese: `The more you study, the more you learn.`
+
+### Parole
+sooner = più presto [avv] | I can't come any sooner. = Non riesco a venire prima.
+gradually = gradualmente, a poco a poco [avv] | My English is gradually improving. = Il mio inglese migliora a poco a poco.
+rapidly = rapidamente [avv] | The city is growing rapidly. = La città sta crescendo rapidamente.
+steadily = costantemente, in modo regolare [avv] | Prices rose steadily. = I prezzi sono saliti costantemente.
+confidence = fiducia in sé, sicurezza [n] | Speaking gives you confidence. = Parlare ti dà sicurezza.
+fluent = fluente, che parla bene [agg] | She's fluent in French. = Parla francese correntemente.
+effort = sforzo, impegno [n] | It takes a lot of effort. = Ci vuole molto impegno.
+demanding = impegnativo, esigente [agg] | Nursing is a demanding job. = Fare l'infermiere è un lavoro impegnativo.
+rewarding = gratificante [agg] | Teaching is very rewarding. = Insegnare è molto gratificante.
+the sooner the better = prima è, meglio è [espr] | Call her, the sooner the better. = Chiamala, prima è meglio è.
+
+### Dialogo | The more the merrier | Più siamo, meglio è
+Tom: Can my brother come on Saturday? = Sabato può venire mio fratello?
+Ann: Of course. The more the merrier. = Certo. Più siamo, meglio è.
+Tom: And his girlfriend? = E la sua ragazza?
+Ann: Why not? = Perché no?
+Tom: And her parents, who are staying with them? = E i genitori di lei, che stanno da loro?
+Ann: The more people come, the less food there is for each. = Più gente viene, meno cibo c'è per ciascuno.
+Tom: They could bring something. = Potrebbero portare qualcosa.
+Ann: What do they cook? = Che cosa cucinano?
+Tom: The mother makes an excellent cake. = La madre fa una torta ottima.
+Ann: Then the sooner they arrive, the better. = Allora prima arrivano, meglio è.
+
+### Domande
+? Chi vuole portare Tom? {il fratello e altre persone | solo i suoi genitori | un collega}
+? Qual è il problema di Ann? {più gente viene, meno cibo c'è per ciascuno | la casa è troppo piccola | non sa cucinare}
+? Che cosa sa fare la madre della ragazza? {una torta ottima | una buona pizza | il caffè}
+
+### Frasi
+The more you practise, the more confident you feel. = Più ti eserciti, più ti senti sicuro.
+The sooner you start, the better. = Prima cominci, meglio è.
+The longer I wait, the angrier I get. = Più aspetto, più mi arrabbio.
+Her English is getting better and better. = Il suo inglese migliora sempre di più.
+The less you worry, the better you sleep. = Meno ti preoccupi, meglio dormi.
+The bigger the city, the higher the rents. = Più grande è la città, più alti sono gli affitti.
+
+### Esercizi
+? The more you read, ___ you learn. {the more | more | the most} = Più leggi, più impari.
+? The ___ you leave, the sooner you'll get there. {earlier | early | earliest} = Prima parti, prima arrivi.
+? ___ older I get, the less I care. {The | As | So} = Più invecchio, meno mi importa.
+? It's getting colder and ___. {colder | cold | more cold} = Fa sempre più freddo.
+? When do you want it? The ___ the better. {sooner | soon | soonest} = Quando lo vuole? Prima è meglio è.
+? The more expensive the car, the ___ it is to repair. {harder | hard | hardest} = Più è cara la macchina, più è difficile ripararla.
+? «Fluente, che parla bene» {fluent | flat | fluffy}
+? «Gratificante» {rewarding | demanding | recycling}
+? «A poco a poco» {gradually | rapidly | mainly}
+> Più studio, più capisco. → The more I study, the more I understand.
+> Prima è, meglio è. → The sooner, the better. / The sooner the better.
+~ The harder you work, the more you earn. = Più lavori sodo, più guadagni.
+~ The more I think about it, the less I like it. = Più ci penso, meno mi piace.
+@ The fewer, the better. → Che cosa vuol dire? {meno sono, meglio è | più sono, meglio è | sono troppo pochi} = Meno sono, meglio è.
+% More and more people are working from home. = Sempre più persone lavorano da casa.
+! More you study, more you learn. → The more you study, the more you learn. = Più studi, più impari. // Con `the` in tutte e due le parti.
+! The more I wait, the more I am nervous. → The more I wait, the more nervous I get. / The longer I wait, the more nervous I get. / The more I wait, the more nervous I am. = Più aspetto, più mi agito. // `the more` + aggettivo insieme.
+! It's always more difficult. → It's getting more and more difficult. / It's more and more difficult. = È sempre più difficile. // «Sempre più» = `more and more`.
+! She speaks fluent the English. → She speaks fluent English. = Parla un inglese fluente. // Le lingue senza `the`.
+& fluent | fluid
+
+### Traduci
+The sooner, the better. | The sooner the better. = Prima è, meglio è.
+The more I sleep, the more tired I am. | The more I sleep, the more tired I feel. = Più dormo, più sono stanco.
+My English is getting better. = Il mio inglese sta migliorando.
+It's getting more and more expensive. = Sta diventando sempre più caro.
+Her job is very demanding. = Il suo lavoro è molto impegnativo.
+I don't have much confidence. | I haven't got much confidence. = Non ho molta sicurezza in me.
+
+### Parla
+- Di' come cambia il tuo inglese. → The more I listen, the easier it gets. My confidence is gradually growing.
+- Di' una cosa che, più la fai, meno ti piace. → The more I clean the house, the less I like it.
+
+### Scrivi
+Scrivi un consiglio a chi comincia a studiare inglese, con «the …, the …».
+modello: The most important thing is to start. The more you listen, the faster you'll understand. The less you worry about mistakes, the more you'll speak. It takes effort, but it's very rewarding, and you'll gradually feel more confident.
+controlla: Due frasi con `the … the …`?
+controlla: Un avverbio come `gradually` o `rapidly`?
+
+### Glossario
+merrier = più allegro
+the more the merrier = più siamo, meglio è
+repair = riparare
+each = ciascuno
+
+## Giorno 242 | Comparativi avanzati
+obiettivo: Confrontare con precisione: molto di più, un po' di meno, il doppio.
+breve: `much`, `far`, `a lot` + comparativo.
+breve: `a bit`, `slightly` + comparativo.
+breve: `twice as big as` = grande il doppio.
+breve: `by far the best` = di gran lunga il migliore.
+extra: Confronta due telefoni, due film o due città.
+
+### Lezione
+#### Quanto di più
+| Differenza | Esempio |
+|---|---|
+| grande | `much bigger`, `far more expensive` |
+| piccola | `a bit older`, `slightly cheaper` |
+| nessuna | `just as good` |
+
+> Mai `more better` e mai `very bigger`: si dice `much bigger`.
+
+---
+#### Doppio e metà
+`This flat is twice as big as mine.`
+
+`It costs half as much.`
+
+---
+#### Il massimo
+`It's by far the best film.`
+
+`This one is nowhere near as good.` = non è neanche lontanamente così buono.
+
+### Parole
+slightly = leggermente [avv] | It's slightly cheaper. = È leggermente più economico.
+far = molto, di gran lunga (con i comparativi) [avv] | This one is far better. = Questo è molto meglio.
+by far = di gran lunga [espr] | She's by far the best. = È di gran lunga la migliore.
+nowhere near = neanche lontanamente [espr] | It's nowhere near as good. = Non è neanche lontanamente così buono.
+twice as = il doppio di [espr] | It's twice as long. = È lungo il doppio.
+half as = la metà di [espr] | It's half as expensive. = Costa la metà.
+different from = diverso da [espr] | My life is different from yours. = La mia vita è diversa dalla tua.
+considerably = notevolmente [avv] | Rents are considerably higher. = Gli affitti sono notevolmente più alti.
+
+### Dialogo | Choosing a flat | Scegliere un appartamento
+Meg: The first flat is much bigger. = Il primo appartamento è molto più grande.
+Chris: It's also twice as expensive. = È anche caro il doppio.
+Meg: The second one is slightly cheaper. = Il secondo costa leggermente meno.
+Chris: And considerably darker. = Ed è notevolmente più buio.
+Meg: The third is by far the nicest. = Il terzo è di gran lunga il più bello.
+Chris: It's two hours from the office. = È a due ore dall'ufficio.
+Meg: Far better for your reading. = Molto meglio per le tue letture.
+Chris: Is there a fourth? = Ce n'è un quarto?
+Meg: There's my mother's spare room. = C'è la stanza degli ospiti di mia madre.
+Chris: Suddenly the first one looks cheap. = All'improvviso il primo sembra a buon mercato.
+
+### Domande
+? Qual è il problema del primo appartamento? {costa il doppio | è buio | è lontano}
+? Quale appartamento piace di più a Meg? {il terzo | il primo | il secondo}
+? Che cos'è la quarta possibilità? {la stanza degli ospiti della madre di Meg | un monolocale in centro | restare dove sono}
+
+### Frasi
+This phone is far better than my old one. = Questo telefono è molto meglio di quello vecchio.
+The journey is slightly longer by bus. = In autobus il viaggio è un po' più lungo.
+London is twice as expensive as my city. = Londra è cara il doppio della mia città.
+It's by far the best meal I've had this year. = È di gran lunga il miglior pasto che ho fatto quest'anno.
+Her new job is nowhere near as stressful. = Il suo nuovo lavoro non è neanche lontanamente così stressante.
+The reality was very different from the photos. = La realtà era molto diversa dalle foto.
+
+### Esercizi
+? This one is ___ better. {much | very | more} = Questo è molto meglio.
+? It's ___ far the best. {by | for | of} = È di gran lunga il migliore.
+? My bag is twice ___ heavy as yours. {as | so | than} = La mia borsa pesa il doppio della tua.
+? He's a bit ___ than me. {older | more old | oldest} = È un po' più vecchio di me.
+? The sequel is nowhere ___ as good. {near | close | next} = Il seguito non è neanche lontanamente così bello.
+? Italy is very different ___ England. {from | than | by} = L'Italia è molto diversa dall'Inghilterra.
+? «Leggermente» {slightly | slowly | suddenly}
+? «Notevolmente» {considerably | carelessly | comfortably}
+? «La metà di» {half as | twice as | just as}
+> È molto più caro. → It's much more expensive. / It's far more expensive. / It's a lot more expensive. / It is much more expensive.
+> Sei di gran lunga il migliore. → You're by far the best. / You are by far the best.
+~ This exercise is just as hard as the last one. = Questo esercizio è difficile quanto l'ultimo.
+~ My flat is half the size of yours. = Il mio appartamento è grande la metà del tuo.
+@ It's not a patch on the original. → Com'è? {molto peggio dell'originale | uguale all'originale | meglio dell'originale} = Non è neanche paragonabile all'originale.
+% The new one is far more comfortable. = Quello nuovo è molto più comodo.
+! It's very bigger than mine. → It's much bigger than mine. / It's far bigger than mine. / It's a lot bigger than mine. = È molto più grande del mio. // Con i comparativi: `much`, `far`, `a lot`.
+! This one is more cheaper. → This one is cheaper. / This one is much cheaper. = Questo è più economico. // Niente `more` con `-er`.
+! He earns the double of me. → He earns twice as much as me. / He earns twice as much as I do. = Guadagna il doppio di me. // `twice as much as`.
+! It's the better by far. → It's the best by far. / It's by far the best. = È di gran lunga il migliore. // Fra tutti: il superlativo.
+& far | fur
+
+### Traduci
+My car is a bit older than yours. = La mia macchina è un po' più vecchia della tua.
+It's much warmer today. = Oggi fa molto più caldo.
+This hotel is twice as expensive. = Questo albergo costa il doppio.
+She's just as tall as me. = È alta quanto me.
+It's by far the best restaurant. = È di gran lunga il migliore ristorante.
+The film is different from the book. = Il film è diverso dal libro.
+
+### Parla
+- Confronta due mezzi di trasporto. → The train is far more comfortable than the bus, but it's twice as expensive.
+- Di' qual è la cosa migliore della tua città. → The food is by far the best thing about my town.
+
+### Scrivi
+Scegli fra due cose e spiega perché, con confronti precisi.
+modello: I compared two phones. The first is much lighter and slightly cheaper. The second has a far better camera, but it's nearly twice as expensive. I'm going to buy the first one: the camera is nowhere near as good, but I hardly ever take photos.
+controlla: Almeno tre modificatori (`much`, `slightly`, `twice as`…)?
+controlla: La scelta finale è motivata?
+
+### Glossario
+fur = pelliccia
+sequel = seguito
+original = originale
+patch = toppa; (not a patch on) neanche paragonabile a
+spare room = stanza degli ospiti
+size = grandezza, dimensioni
+camera = fotocamera
+reality = realtà
+
+## Giorno 243 | Problemi sociali
+obiettivo: Parlare di povertà, casa e solitudine.
+breve: `the poor`, `the homeless`, `the elderly`: aggettivi che indicano un gruppo.
+breve: `can't afford to` = non potersi permettere di.
+breve: `people who …` = le persone che …
+breve: `Something should be done.` = bisogna fare qualcosa.
+extra: Scegli un problema del tuo paese e spiegalo in tre frasi.
+
+### Lezione
+#### I gruppi
+| Inglese | Italiano |
+|---|---|
+| `the poor` | i poveri |
+| `the elderly` | gli anziani |
+| `the homeless` | i senzatetto |
+| `the unemployed` | i disoccupati |
+
+Il verbo va al plurale: `The elderly are often lonely.`
+
+---
+#### Il problema
+`Many young people can't afford to rent.`
+
+`More and more families use food banks.`
+
+---
+#### La soluzione
+`The government should build more homes.`
+
+`Something needs to be done.`
+
+> `The poor` non è «il povero»: per una persona sola si dice `a poor man` o `a poor person`.
+
+### Parole
+poverty = povertà [n] | Millions of people live in poverty. = Milioni di persone vivono in povertà.
+homeless = senza casa, senzatetto [agg] | He was homeless for a year. = È rimasto senza casa per un anno.
+unemployment = disoccupazione [n] | Unemployment is falling. = La disoccupazione sta calando.
+unemployed = disoccupato [agg] | She's been unemployed since May. = È disoccupata da maggio.
+inequality = disuguaglianza [n] | Inequality is growing. = La disuguaglianza cresce.
+housing = alloggi, case [n] | The city needs cheap housing. = La città ha bisogno di case a basso costo.
+discrimination = discriminazione [n] | Discrimination is against the law. = La discriminazione è contro la legge.
+community = comunità [n] | The club helps the whole community. = Il circolo aiuta tutta la comunità.
+refugee = rifugiato, profugo [n] | The town welcomed the refugees. = La città ha accolto i profughi.
+issue = questione, problema [n] | Housing is a big issue. = La casa è una questione importante.
+tackle = affrontare (un problema) [v] | We need to tackle this issue. = Dobbiamo affrontare questo problema.
+
+### Dialogo | The empty building | Il palazzo vuoto
+Raj: That building has been empty for five years. = Quel palazzo è vuoto da cinque anni.
+Clare: And people are sleeping outside it. = E c'è gente che ci dorme davanti.
+Raj: Somebody should do something. = Qualcuno dovrebbe fare qualcosa.
+Clare: There's a meeting at the town hall on Monday. = Lunedì c'è una riunione in municipio.
+Raj: Will it change anything? = Cambierà qualcosa?
+Clare: Not if nobody goes. = Se non ci va nessuno, no.
+Raj: I'm not very good at speaking in public. = Non sono molto bravo a parlare in pubblico.
+Clare: You've been complaining about that building for five years. = Di quel palazzo ti lamenti da cinque anni.
+Raj: That's to you. = Con te.
+Clare: Then say the same thing to the mayor, but politely. = Allora di' le stesse cose al sindaco, ma con garbo.
+
+### Domande
+? Da quanto tempo è vuoto il palazzo? {da cinque anni | da un anno | da lunedì}
+? Che cosa c'è lunedì? {una riunione in municipio | uno sciopero | un concerto}
+? Che cosa consiglia Clare? {di dire le stesse cose al sindaco, con garbo | di scrivere a un giornale | di non pensarci più}
+
+### Frasi
+Many families can't afford to heat their homes. = Molte famiglie non possono permettersi di riscaldare la casa.
+The elderly often feel lonely. = Gli anziani si sentono spesso soli.
+Unemployment has risen since last year. = La disoccupazione è aumentata dall'anno scorso.
+The government should build more cheap homes. = Il governo dovrebbe costruire più case a basso costo.
+Something needs to be done about it. = Bisogna fare qualcosa.
+People who lose their jobs need support. = Chi perde il lavoro ha bisogno di aiuto.
+
+### Esercizi
+? The ___ need more help. {homeless | homelesses | homeless people's} = I senzatetto hanno bisogno di più aiuto.
+? The elderly ___ often lonely. {are | is | has} = Gli anziani sono spesso soli.
+? They can't afford ___ a house. {to buy | buying | buy} = Non possono permettersi di comprare una casa.
+? Something needs to ___ done. {be | been | being} = Bisogna fare qualcosa.
+? We must tackle this ___. {issue | tissue | message} = Dobbiamo affrontare questa questione.
+? She's ___ unemployed since May. {been | being | be} = È disoccupata da maggio.
+? «Povertà» {poverty | property | pottery}
+? «Disuguaglianza» {inequality | insurance | injury}
+? «Profugo» {refugee | referee | refund}
+> La disoccupazione è un problema serio. → Unemployment is a serious problem. / Unemployment is a serious issue.
+> Non posso permettermi di vivere qui. → I can't afford to live here. / I cannot afford to live here.
+~ The number of homeless people has been rising. = Il numero dei senzatetto è in aumento.
+~ Everyone should be treated in the same way. = Tutti dovrebbero essere trattati allo stesso modo.
+@ Spare any change? → Chi parla probabilmente… {chiede qualche moneta | offre il resto | vuole cambiare posto} = Ha qualche spicciolo?
+% The community needs more cheap housing. = La comunità ha bisogno di più case a basso costo.
+! The poors need help. → The poor need help. / Poor people need help. = I poveri hanno bisogno di aiuto. // `the poor`, senza `s`.
+! People is angry about it. → People are angry about it. = La gente è arrabbiata per questo. // `people` è plurale.
+! Many young can't afford a flat. → Many young people can't afford a flat. = Molti giovani non possono permettersi un appartamento. // Serve `people`.
+! The government must to do something. → The government must do something. = Il governo deve fare qualcosa. // Dopo `must` niente `to`.
+& work | walk
+
+### Traduci
+He lost his job and his home. = Ha perso il lavoro e la casa.
+We need more houses. = Ci servono più case.
+Many people are unemployed. = Molte persone sono disoccupate.
+It's a very serious problem. = È un problema molto grave.
+The government has to help. = Il governo deve aiutare.
+Old people often live alone. | Elderly people often live alone. = Gli anziani vivono spesso da soli.
+
+### Parla
+- Presenta un problema della tua zona. → In my town the biggest issue is that young people can't afford to rent.
+- Proponi una soluzione. → The council should use empty buildings for people who need a home.
+
+### Scrivi
+Scrivi una lettera breve al sindaco su un problema.
+modello: Dear Mayor, I'm writing about the empty building in Station Road. It has been closed for five years, while some people are sleeping outside. I believe it could be used as a shelter. I hope the council will tackle this issue soon. Yours faithfully.
+controlla: Il present perfect per dire da quanto tempo?
+controlla: Una proposta con `could` o `should`?
+
+### Glossario
+welcomed = ha accolto, hanno accolto
+town hall = municipio
+heat = riscaldare
+treated = trattato
+spare any change = ha qualche spicciolo
+yours faithfully = distinti saluti
+
+## Giorno 244 | Il volontariato
+obiettivo: Raccontare come si può dare una mano.
+breve: `volunteer at` = fare volontariato presso.
+breve: `raise money for` = raccogliere fondi per.
+breve: `make a difference` = contare, fare la differenza.
+breve: `What I like is …` = quello che mi piace è …
+extra: Immagina di fare volontariato: che cosa sceglieresti?
+
+### Lezione
+#### Le attività
+| Inglese | Italiano |
+|---|---|
+| `volunteer at a shelter` | fare volontariato in un rifugio |
+| `raise money` | raccogliere fondi |
+| `collect food` | raccogliere cibo |
+| `donate clothes` | donare vestiti |
+
+---
+#### Perché lo faccio
+`It makes me feel useful.`
+
+`What I love is meeting people.`
+
+`It's rewarding to see the results.`
+
+---
+#### Invitare gli altri
+`Why don't you join us?`
+
+`We're looking for volunteers.`
+
+`Even one hour a week helps.`
+
+> `raise money` (raccogliere) e `rise` (salire) non sono la stessa cosa.
+
+### Parole
+food bank = banco alimentare [n] | She volunteers at a food bank. = Fa volontariato al banco alimentare.
+donation = donazione, offerta [n] | Thank you for your donation. = Grazie per la sua offerta.
+raise money = raccogliere fondi [v; raised, raised] | We raised money for the hospital. = Abbiamo raccolto fondi per l'ospedale.
+fundraising = raccolta fondi [n] | The school has a fundraising event. = La scuola fa un evento per raccogliere fondi.
+sponsored = sponsorizzato (di beneficenza) [agg] | I'm doing a sponsored walk. = Faccio una camminata di beneficenza.
+make a difference = contare, fare la differenza [v; made, made] | Every pound makes a difference. = Ogni sterlina conta.
+club = circolo, club, società [n] | I belong to a chess club. = Faccio parte di un circolo di scacchi.
+event = evento [n] | The event raised two hundred pounds. = L'evento ha raccolto duecento sterline.
+worthwhile = che vale la pena, utile [agg] | It's worthwhile work. = È un lavoro che vale la pena.
+lonely = solo, che si sente solo [agg] | Some old people are very lonely. = Alcuni anziani sono molto soli.
+
+### Dialogo | A sponsored walk | La camminata di beneficenza
+Nina: Will you sponsor me? = Mi fai da sponsor?
+Ben: What are you doing? = Che cosa fai?
+Nina: A sponsored walk for the food bank. Thirty kilometres. = Una camminata di beneficenza per il banco alimentare. Trenta chilometri.
+Ben: Thirty? You drive to the postbox. = Trenta? Tu vai in macchina alla buca delle lettere.
+Nina: That's why people will pay more. = Proprio per questo la gente pagherà di più.
+Ben: How much do you want? = Quanto vuoi?
+Nina: Fifty pence a kilometre. = Cinquanta pence a chilometro.
+Ben: I'll give you a pound a kilometre. = Te ne do una di sterlina a chilometro.
+Nina: Really? = Davvero?
+Ben: I'm sure you won't get past the third. = Sono sicuro che non passi il terzo.
+Nina: Now I've got to finish. = Adesso devo arrivare in fondo per forza.
+
+### Domande
+? Per che cosa cammina Nina? {per il banco alimentare | per la scuola | per un ospedale}
+? Quanto offre Ben al chilometro? {una sterlina | cinquanta pence | tre sterline}
+? Perché Ben offre tanto? {pensa che lei si fermerà presto | ama la camminata | ha vinto dei soldi}
+
+### Frasi
+I volunteer at a food bank on Saturdays. = Il sabato faccio volontariato al banco alimentare.
+We're raising money for a children's hospital. = Stiamo raccogliendo fondi per un ospedale pediatrico.
+Even a small donation makes a difference. = Anche una piccola offerta conta.
+What I like most is meeting new people. = Quello che mi piace di più è conoscere gente nuova.
+It's rewarding to help others. = Aiutare gli altri è gratificante.
+Would you like to join us? = Vuoi unirti a noi?
+
+### Esercizi
+? We're ___ money for a new playground. {raising | rising | rushing} = Raccogliamo fondi per un nuovo parco giochi.
+? She volunteers ___ a shelter for animals. {at | to | on} = Fa volontariato in un rifugio per animali.
+? Every pound ___ a difference. {makes | does | gives} = Ogni sterlina conta.
+? What I enjoy ___ working with children. {is | are | it is} = Quello che mi piace è lavorare con i bambini.
+? Why don't you ___ us? {join | joint | enjoy} = Perché non ti unisci a noi?
+? It's ___ to see how happy they are. {rewarding | rewarded | reward} = È gratificante vedere quanto sono contenti.
+? «Offerta, donazione» {donation | decision | direction}
+? «Raccolta fondi» {fundraising | recycling | advertising}
+? «Che vale la pena» {worthwhile | worthless | worried}
+> Faccio volontariato una volta a settimana. → I volunteer once a week. / I do voluntary work once a week.
+> Abbiamo raccolto cento sterline. → We raised a hundred pounds. / We've raised a hundred pounds. / We raised one hundred pounds.
+~ They organise events to help lonely people. = Organizzano eventi per aiutare le persone sole.
+~ I'd like to give something back to the community. = Vorrei restituire qualcosa alla comunità.
+@ All donations welcome. → Che cosa dice il cartello? {le offerte sono gradite | è obbligatorio pagare | non si accettano soldi} = Ogni offerta è gradita.
+% We need more volunteers this winter. = Quest'inverno ci servono più volontari.
+! I do volunteer in a shelter. → I volunteer at a shelter. / I do voluntary work at a shelter. = Faccio volontariato in un rifugio. // `volunteer` è il verbo.
+! They rise money for charity. → They raise money for charity. = Raccolgono fondi per beneficenza. // `raise` ha un oggetto.
+! It makes me to feel useful. → It makes me feel useful. = Mi fa sentire utile. // `make` + persona + verbo senza `to`.
+! I want that you join us. → I want you to join us. / I'd like you to join us. = Voglio che ti unisca a noi. // `want` + persona + `to`.
+& raise | rise
+
+### Traduci
+I'd like to help. = Vorrei dare una mano.
+We collect food for poor families. = Raccogliamo cibo per le famiglie povere.
+How can I help you? = Come posso aiutarti?
+She gives money to charity every month. = Ogni mese dà soldi in beneficenza.
+They need more volunteers. = Hanno bisogno di più volontari.
+It's a very worthwhile project. = È un progetto che vale davvero la pena.
+
+### Parla
+- Di' come vorresti aiutare la tua comunità. → I'd like to volunteer at an animal shelter at weekends.
+- Invita un amico a un evento di beneficenza. → We're having a fundraising dinner on Friday. Would you like to come?
+
+### Scrivi
+Scrivi un volantino per cercare volontari.
+modello: Can you spare two hours a week? The Park Road food bank is looking for volunteers. You don't need any experience, just a smile. It's rewarding and you'll meet lovely people. Every hour makes a difference. Come on Saturday at ten.
+controlla: Un invito chiaro?
+controlla: Ci sono giorno e ora?
+
+### Glossario
+voluntary = volontario
+sponsor = sponsorizzare
+postbox = buca delle lettere
+pence = penny (plurale)
+chess = scacchi
+project = progetto
+
+## Giorno 245 | Ripasso · The street that grew a garden
+obiettivo: Rivedere ambiente e società leggendo la storia di una strada.
+
+### Lettura | The street that grew a garden | La strada che ha fatto crescere un giardino
+Three years ago, Bridge Street was the sort of place where nobody stopped. = Tre anni fa Bridge Street era il genere di posto dove nessuno si fermava.
+There was a car park, a few bins and an empty piece of land full of rubbish. = C'erano un parcheggio, qualche bidone e un pezzo di terra vuoto pieno di rifiuti.
+Then a retired teacher planted six tomato plants there, without asking anyone. = Poi una maestra in pensione ci ha piantato sei piante di pomodoro, senza chiedere a nessuno.
+The first week, two were stolen. = La prima settimana ne hanno rubate due.
+The second week, someone left three new ones. = La seconda qualcuno ne ha lasciate tre nuove.
+Neighbours who had never spoken to each other started to bring tools, seeds and biscuits. = Vicini che non si erano mai parlati hanno cominciato a portare attrezzi, semi e biscotti.
+The more people joined, the more the garden grew. = Più gente si univa, più il giardino cresceva.
+Today it feeds a local food bank, and children from the school come to learn where vegetables come from. = Oggi rifornisce un banco alimentare del posto, e i bambini della scuola vengono a imparare da dove arrivano le verdure.
+The street is noticeably cleaner, and some residents say it feels far safer. = La strada è visibilmente più pulita, e alcuni residenti dicono che sembra molto più sicura.
+The council, which had wanted to build a second car park, has changed its mind. = Il comune, che voleva costruire un secondo parcheggio, ha cambiato idea.
+"I didn't have a plan," the teacher says. "I just had too many tomatoes." = «Non avevo un piano», dice la maestra. «Avevo solo troppi pomodori.»
+
+### Domande
+? Com'era Carter Street tre anni fa? {un posto dove nessuno si fermava | un quartiere pieno di giardini | una zona di negozi}
+? Che cosa è successo alle prime piante? {due sono state rubate | sono tutte morte | sono state tolte dal comune}
+? A chi va il raccolto oggi? {a un banco alimentare del posto | a un supermercato | solo alla maestra}
+? Che cosa ha fatto il comune? {ha cambiato idea sul parcheggio | ha chiuso il giardino | ha costruito un parcheggio}
+
+### Scrivi
+Che cosa cambieresti nella tua strada? Perché?
+modello: I would plant some trees along my street. It's very hot in summer and there isn't any shade. The greener a street is, the more people want to walk in it. I think my neighbours would help if somebody started.
+controlla: Il condizionale con `would`?
+controlla: Una frase con `the …, the …` o un comparativo?
+
+### Parla
+- Racconta la storia del giardino in tre frasi. → A teacher planted some tomatoes on empty land. Neighbours joined her. Now the garden helps a food bank.
+- Di' quale problema della tua zona affronteresti. → I'd tackle the rubbish in the park.
+
+### Glossario
+land = terra, terreno
+sort of = genere di, tipo di
+seeds = semi
+residents = residenti
+noticeably = visibilmente
+shade = ombra
+along = lungo
+feeds = rifornisce, sfama

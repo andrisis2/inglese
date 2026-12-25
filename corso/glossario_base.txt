@@ -55,3 +55,120 @@ very = molto
 here = qui
 there = lì
 sick = malato; (feel sick) avere la nausea
+# parole che nel corso compaiono solo dentro espressioni
+ache = dolore, male
+afraid = (I'm afraid) mi dispiace, temo; spaventato
+age = età
+ages = secoli (for ages = da un sacco di tempo)
+air = aria
+aisle = corridoio (in aereo, al cinema)
+around = in giro, intorno
+asleep = addormentato
+assistant = assistente (shop assistant = commesso)
+attendant = assistente (di volo)
+balloon = palloncino; mongolfiera
+belt = cintura
+bit = pezzetto (a bit = un po')
+brush = spazzolare, lavare (i denti)
+business = affari, attività, lavoro
+camping = campeggio
+cannot = non potere, non riuscire
+care = cura, attenzione
+centre = centro
+check-in = accettazione (in aeroporto)
+clear = chiaro; (clear the table) sparecchiare
+club = club, associazione
+conditioning = condizionamento (air conditioning = aria condizionata)
+crazy = pazzo
+credit = credito
+cycling = andare in bici, ciclismo
+deal = affare; (deal with) occuparsi di
+diving = immersioni
+down = giù
+else = altro
+excuse = scusare; scusa
+few = pochi (a few = alcuni)
+fill = riempire; compilare
+fresh = fresco
+front = davanti (in front of = di fronte a)
+grow = crescere
+grew = crescere (passato di grow)
+ground = terra; (ground floor) piano terra
+guide = guida
+half = mezzo, metà
+hardly = a malapena
+hold = tenere (hold on = aspettare)
+hot-air = ad aria calda (hot-air balloon = mongolfiera)
+housework = faccende di casa
+how = come
+how's = com'è, come va
+hurry = fretta; sbrigarsi
+ice = ghiaccio (ice cream = gelato)
+jet = aereo a reazione (jet lag = mal di fuso)
+lag = ritardo (jet lag = mal di fuso)
+keen = appassionato
+let = lasciare (let's = facciamo)
+lie-in = dormita fino a tardi
+list = lista
+lock = chiudere a chiave
+lot = (a lot) molto, tanto
+main = principale
+matter = problema (What's the matter? = che cosa c'è?)
+mess = disordine, confusione
+mind = dispiacere; mente
+moment = momento
+nap = pisolino
+off = via, spento (turn off = spegnere)
+ought = (ought to) dovresti
+out = fuori
+over = sopra; finito (over there = laggiù)
+parent = genitore
+peace = pace
+pence = penny (plurale)
+peoples = popoli
+pick = scegliere, raccogliere (pick up = andare a prendere)
+plenty = (plenty of) un sacco di
+point = punto
+police = polizia
+pool = piscina
+pop = uscire un attimo (pop out)
+possible = possibile
+property = proprietà (lost property = oggetti smarriti)
+quarter = quarto (d'ora)
+rather = piuttosto (I'd rather = preferirei)
+reclaim = recuperare (baggage reclaim = ritiro bagagli)
+regards = saluti
+remote = remoto (remote control = telecomando)
+responsible = responsabile
+round = intorno; (come round) passare a trovare
+same = stesso
+scarves = sciarpe (plurale di scarf)
+scuba = (scuba diving) immersioni con le bombole
+shall = devo…?, facciamo…? (Shall I…?, Shall we…?)
+shut = chiudere
+sightseeing = visitare la città, i monumenti
+snorkelling = fare snorkeling
+sore = dolorante (sore throat = mal di gola)
+sort = tipo (sort out = sistemare)
+sparkling = frizzante
+switch = (switch on/off) accendere, spegnere
+syrup = sciroppo
+test = test, esame
+thank = ringraziare (thank you = grazie)
+throat = gola
+through = attraverso (put through = passare al telefono)
+throw = lanciare (throw away = buttare)
+to-do = (to-do list) cose da fare
+up = su
+vatican = Vaticano
+wake = svegliare, svegliarsi
+woke = svegliarsi (passato di wake)
+washing-up = i piatti da lavare
+wishes = auguri, desideri
+would = (condizionale) -rei, -resti…
+# numeri composti e ordinali
+twenty-first = ventunesimo
+twenty-third = ventitreesimo
+twenty-pound = da venti sterline
+bump = urtare (bump into = incontrare per caso)
+hang = appendere (hang out = passare il tempo, hang up = riattaccare)

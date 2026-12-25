@@ -1,0 +1,716 @@
+# Settimana 17 | Cosa stavi facendo?
+
+## Giorno 113 | Il past continuous
+obiettivo: Dire che cosa stavi facendo in un momento del passato.
+breve: `was` / `were` + verbo in `-ing`.
+breve: `I was sleeping at midnight.` = A mezzanotte dormivo.
+breve: Negativa `wasn't / weren't` + `-ing`; domanda `Were you working?`
+breve: I verbi di stato (`know, like, want`) restano al past simple.
+extra: Pensa a ieri alle 8, alle 13 e alle 20: che cosa stavi facendo?
+
+### Lezione
+#### Come si forma
+| Soggetto | `be` al passato | verbo |
+|---|---|---|
+| `I, he, she, it` | `was` | `working` |
+| `you, we, they` | `were` | `working` |
+
+Negativa: `I wasn't working.` · Domanda: `Were you working?`
+
+---
+#### Quando si usa
+Per un'azione in corso in un momento del passato: `At eight o'clock I was having dinner.` = Alle otto stavo cenando.
+
+---
+#### In italiano
+Spesso è un imperfetto: `It was raining.` = Pioveva.
+
+`The sun was shining and people were sitting outside.` = Splendeva il sole e la gente stava seduta fuori.
+
+---
+#### I verbi di stato
+`know, like, want, need, believe` non vanno al continuo: `I knew the answer.` (non `I was knowing`)
+
+### Parole
+knock = bussare [v] | Someone was knocking at the door. = Qualcuno stava bussando alla porta.
+doorbell = campanello [n] | The doorbell rang at midnight. = A mezzanotte è suonato il campanello.
+fall asleep = addormentarsi [v; fell, fallen] | I was falling asleep. = Mi stavo addormentando.
+have a nap = fare un pisolino [v] | Dad was having a nap. = Papà stava facendo un pisolino.
+yawn = sbadigliare [v] | Why are you yawning? = Perché sbadigli?
+stare = fissare [v] | He was staring at me. = Mi fissava.
+bark = abbaiare [v] | The dog was barking all night. = Il cane ha abbaiato tutta la notte.
+shine = splendere [v; shone, shone] | The sun was shining. = Splendeva il sole.
+blow = soffiare [v; blew, blown] | The wind was blowing hard. = Il vento soffiava forte.
+pour = diluviare; versare [v] | It was pouring with rain. = Diluviava.
+hang out = passare il tempo, stare in giro [v; hung, hung] | We were hanging out in the park. = Eravamo al parco a far passare il tempo.
+queue = fare la fila [v] | We were queuing for tickets. = Facevamo la fila per i biglietti.
+lie = stare sdraiato [v; lay, lain] | I was lying on the sofa. = Ero sdraiato sul divano.
+wait for = aspettare [v] | I was waiting for the bus. = Aspettavo l'autobus.
+
+### Dialogo | Where were you? | Dov'eri?
+Mum: I called you at six. Why didn't you answer? = Ti ho chiamato alle sei. Perché non hai risposto?
+Tom: Sorry! I was having a shower. = Scusa! Stavo facendo la doccia.
+Mum: And at seven? I called again. = E alle sette? Ho richiamato.
+Tom: At seven I was cooking. I didn't hear the phone. = Alle sette cucinavo. Non ho sentito il telefono.
+Mum: You were cooking? = Tu cucinavi?
+Tom: Yes! And the dog was barking and the radio was playing. = Sì! E il cane abbaiava e la radio andava.
+Mum: What about your sister? = E tua sorella?
+Tom: She was having a nap on the sofa. = Faceva un pisolino sul divano.
+Mum: At seven in the evening? = Alle sette di sera?
+Tom: She was very tired. She was yawning all afternoon. = Era stanchissima. Ha sbadigliato tutto il pomeriggio.
+
+### Domande
+? Che cosa faceva Tom alle sei? {la doccia | cucinava | dormiva}
+? Perché non ha sentito il telefono alle sette? {stava cucinando e c'era rumore | era sotto la doccia | stava dormendo}
+? Che cosa faceva la sorella? {un pisolino | i compiti | la doccia}
+
+### Frasi
+What were you doing at eight o'clock? = Che cosa facevi alle otto?
+I was watching a film at ten o'clock. = Alle dieci stavo guardando un film.
+It was raining all morning. = Ha piovuto tutta la mattina.
+They weren't listening to me. = Non mi stavano ascoltando.
+Were you sleeping? = Stavi dormendo?
+The children were playing in the garden. = I bambini stavano giocando in giardino.
+What was she wearing? = Che cosa indossava?
+
+### Esercizi
+? I ___ sleeping at midnight. {was | were | am} = A mezzanotte dormivo.
+? They ___ playing football. {were | was | did} = Stavano giocando a calcio.
+? «Sbadigliare» {yawn | bark | knock}
+? «Abbaiare» {bark | blow | shine}
+? The sun was ___. {shining | shine | shone} = Splendeva il sole.
+? ___ you working at seven? {Were | Was | Did} = Alle sette lavoravi?
+? «Bussare» {knock | stare | queue}
+> Che cosa stavi facendo? → What were you doing?
+> Non stavo dormendo. → I wasn't sleeping. / I was not sleeping.
+~ He was waiting for the bus outside the station. = Aspettava l'autobus fuori dalla stazione.
+~ What were your parents doing last night? = Che cosa facevano i tuoi ieri sera?
+@ At nine I was still working. → Che cosa faceva alle nove? {lavorava ancora | dormiva | cenava} = Alle nove stavo ancora lavorando.
+% It was pouring with rain. = Diluviava.
+! I was knowing the answer. → I knew the answer. = Sapevo la risposta. // I verbi di stato non vanno al continuo.
+! They was talking. → They were talking. = Stavano parlando. // `they` + `were`.
+! What you were doing? → What were you doing? = Che cosa facevi? // Nella domanda `were` va prima del soggetto.
+! She was cook dinner. → She was cooking dinner. = Stava preparando la cena. // `was` + `-ing`.
+& were | where
+
+### Traduci
+At midnight we were still talking. = A mezzanotte stavamo ancora parlando.
+Why were you crying? = Perché piangevi?
+He wasn't driving fast. = Non guidava veloce.
+The phone was ringing all day. = Il telefono ha squillato tutto il giorno.
+I was lying on the beach this time last week. = La settimana scorsa a quest'ora ero sdraiato in spiaggia.
+What was your father cooking? = Che cosa stava cucinando tuo padre?
+
+### Parla
+- Di' che cosa stavi facendo ieri alle nove di sera. → At nine o'clock yesterday evening I was watching TV.
+- Chiedi a qualcuno che cosa faceva ieri sera. → What were you doing last night?
+
+### Scrivi
+Descrivi una scena: che cosa stava succedendo intorno a te ieri pomeriggio?
+modello: Yesterday at four o'clock I was sitting in a cafe. It was raining and people were running outside. A man was reading a newspaper and two girls were laughing. The waiter was carrying a big cake.
+controlla: `was / were` + `-ing`?
+controlla: I verbi di stato al past simple?
+
+## Giorno 114 | When e while
+obiettivo: Raccontare un'azione che ne interrompe un'altra.
+breve: `while` + past continuous per l'azione lunga.
+breve: `when` + past simple per quella che interrompe.
+breve: `I was cooking when the phone rang.`
+breve: Due azioni lunghe insieme: `While I was cooking, he was reading.`
+extra: Racconta un piccolo imprevisto di oggi usando `when`.
+
+### Lezione
+#### Due azioni
+| Azione lunga | Azione breve |
+|---|---|
+| `I was walking home` | `when I saw Anna.` |
+| `While I was sleeping,` | `the phone rang.` |
+
+---
+#### L'ordine
+Si può cominciare dall'una o dall'altra. Se la frase comincia con `when` o `while`, ci vuole la virgola:
+
+`When I arrived, they were eating.`
+
+`While I was waiting, I read the news.`
+
+---
+#### Tutte e due lunghe
+`While I was studying, my sister was playing the piano.`
+
+---
+#### Confronta
+`When he arrived, we were having dinner.` (stavamo già cenando)
+
+`When he arrived, we had dinner.` (abbiamo cenato dopo il suo arrivo)
+
+### Parole
+while = mentre [cong] | While I was cooking, he was reading. = Mentre cucinavo, lui leggeva.
+meanwhile = nel frattempo [avv] | Meanwhile, Anna was waiting outside. = Nel frattempo Anna aspettava fuori.
+just as = proprio mentre, proprio quando [cong] | The phone rang just as I was leaving. = Il telefono ha squillato proprio mentre uscivo.
+at that moment = in quel momento [espr] | At that moment the door opened. = In quel momento si è aperta la porta.
+interrupt = interrompere [v] | Sorry to interrupt you. = Scusa se ti interrompo.
+notice = notare, accorgersi di [v] | I didn't notice the sign. = Non ho notato il cartello.
+realise = rendersi conto [v; in America: realize] | I realised I was lost. = Mi sono reso conto che mi ero perso.
+slip = scivolare [v] | She slipped in the shower. = È scivolata sotto la doccia.
+trip over = inciampare in [v] | I tripped over the cat. = Sono inciampato nel gatto.
+spill = rovesciare (un liquido) [v; spilt, spilt] | He spilt coffee on his shirt. = Si è rovesciato il caffè sulla camicia.
+drop = far cadere [v] | I dropped my phone. = Mi è caduto il telefono.
+bump into = incontrare per caso [v] | I bumped into an old friend. = Ho incontrato per caso un vecchio amico.
+knock over = rovesciare, far cadere urtando [v] | The dog knocked over the lamp. = Il cane ha rovesciato la lampada.
+break down = guastarsi [v; broke, broken] | The car broke down near the station. = La macchina si è guastata vicino alla stazione.
+lock yourself out = chiudersi fuori [v] | I've locked myself out. = Mi sono chiuso fuori.
+
+### Dialogo | What a morning! | Che mattinata!
+Amy: You look terrible! What happened? = Hai una faccia! Che cosa è successo?
+Leo: I had a very bad morning. = Ho avuto una mattinata terribile.
+Amy: Tell me. = Racconta.
+Leo: While I was having breakfast, I spilt coffee on my shirt. = Mentre facevo colazione, mi sono rovesciato il caffè sulla camicia.
+Amy: Oh no! = Oh no!
+Leo: Then I tripped over my flatmate's bag while I was leaving. = Poi, mentre uscivo, sono inciampato nella borsa del mio coinquilino.
+Amy: Did you hurt yourself? = Ti sei fatto male?
+Leo: A bit. And just as I got to the bus stop, the bus left! = Un po'. E proprio quando sono arrivato alla fermata, l'autobus è partito!
+Amy: So what did you do? = E che cosa hai fatto?
+Leo: I was walking to work when it started to rain. = Stavo andando al lavoro a piedi quando ha cominciato a piovere.
+
+### Domande
+? Che cosa è successo a colazione? {si è rovesciato il caffè | ha rotto una tazza | si è alzato tardi}
+? In che cosa è inciampato? {nella borsa del coinquilino | nel gatto | in una scarpa}
+? Che cosa è successo mentre andava al lavoro a piedi? {ha cominciato a piovere | ha incontrato un amico | si è perso}
+
+### Frasi
+I was walking home when I saw an accident. = Tornavo a casa a piedi quando ho visto un incidente.
+While we were watching the film, the lights went out. = Mentre guardavamo il film, è andata via la luce.
+He broke his leg while he was skiing. = Si è rotto una gamba mentre sciava.
+What were you doing when I called? = Che cosa facevi quando ti ho chiamato?
+I didn't notice that it was raining. = Non mi sono accorto che pioveva.
+Sorry to interrupt, but your taxi is here. = Scusate se interrompo, ma è arrivato il taxi.
+
+### Esercizi
+? ___ I was cooking, the phone rang. {While | During | Meanwhile} = Mentre cucinavo, ha squillato il telefono.
+? I was reading when the door ___. {opened | was open | opening} = Stavo leggendo quando la porta si è aperta.
+? While they ___, someone took their bags. {were swimming | swim | are swimming} = Mentre nuotavano, qualcuno ha preso le loro borse.
+? «Inciampare» {trip over | slip | knock over}
+? «Rovesciare un liquido» {spill | drop | spell}
+? «Nel frattempo» {meanwhile | while | just as}
+> Mentre dormivo, è suonato il campanello. → While I was sleeping, the doorbell rang. / The doorbell rang while I was sleeping.
+> Mi è caduto il telefono. → I dropped my phone. / I have dropped my phone. / I've dropped my phone.
+~ When I arrived, everybody was dancing. = Quando sono arrivato, stavano tutti ballando.
+~ The car broke down while we were going to the airport. = La macchina si è guastata mentre andavamo all'aeroporto.
+@ I was having a shower when you called. → Perché non ha risposto? {era sotto la doccia | dormiva | era al lavoro} = Quando hai chiamato ero sotto la doccia.
+% While I was waiting, I had a coffee. = Mentre aspettavo, ho preso un caffè.
+! When I was arriving, he left. → When I arrived, he left. = Quando sono arrivato, è andato via. // Azione breve: past simple.
+! I was cooking when the phone was ringing. → I was cooking when the phone rang. = Cucinavo quando ha squillato il telefono. // Lo squillo interrompe: past simple.
+! While I watched TV, she arrived. → While I was watching TV, she arrived. = Mentre guardavo la TV, è arrivata. // `while` + azione lunga al continuo.
+! I've dropped on the stairs. → I fell on the stairs. / I've fallen on the stairs. = Sono caduto sulle scale. // `drop` è far cadere qualcosa; cadere è `fall`.
+& sleep | slip
+
+### Traduci
+I was going out when it started to snow. = Stavo uscendo quando ha cominciato a nevicare.
+While you were shopping, I cleaned the house. = Mentre facevi la spesa, ho pulito la casa.
+She bumped into her boss at the supermarket. = Ha incontrato per caso il suo capo al supermercato.
+What were they doing when the police arrived? = Che cosa facevano quando è arrivata la polizia?
+He didn't notice me. = Non mi ha notato.
+The lights went out just as we were having dinner. = È andata via la luce proprio mentre cenavamo.
+
+### Parla
+- Racconta un piccolo incidente in casa. → While I was cooking, I burnt my hand.
+- Chiedi a un amico che cosa faceva quando l'hai chiamato. → What were you doing when I called you?
+
+### Scrivi
+Racconta una mattina in cui è andato tutto storto.
+modello: Yesterday everything went wrong. While I was having a shower, the water turned cold. While I was getting dressed, I noticed a hole in my jumper. When I arrived at the bus stop, my bus was leaving. Then, while I was running after it, I dropped my keys!
+controlla: Past continuous per le azioni lunghe?
+controlla: Past simple per quello che succede all'improvviso?
+
+### Glossario
+myself = me stesso, mi
+yourself = te stesso, ti
+
+## Giorno 115 | Raccontare un incidente
+obiettivo: Raccontare com'è successo un incidente e chi si è fatto male.
+breve: `What happened?` – `I fell off my bike.`
+breve: `Nobody was hurt.` = Non si è fatto male nessuno.
+breve: `It wasn't my fault.` = Non è stata colpa mia.
+breve: Con le parti del corpo il possessivo: `I broke my arm.`
+extra: Racconta a qualcuno un piccolo incidente che ti è capitato.
+
+### Lezione
+#### Il racconto in tre mosse
+1. La scena (past continuous): `I was riding my bike. It was raining.`
+2. Il fatto (past simple): `A car stopped suddenly and I fell off.`
+3. Le conseguenze: `I broke my wrist.`
+
+---
+#### Il corpo vuole il possessivo
+`I hurt my knee.` (non `I hurt the knee`) · `She cut her finger.`
+
+---
+#### Frasi utili
+| Inglese | Italiano |
+|---|---|
+| `Are you all right?` | Stai bene? |
+| `Call an ambulance.` | Chiama un'ambulanza. |
+| `It wasn't my fault.` | Non è colpa mia. |
+| `Nobody was hurt.` | Nessun ferito. |
+
+### Parole
+crash = incidente (d'auto) [n] | There was a crash on the motorway. = C'è stato un incidente in autostrada.
+motorway = autostrada [n; in America: highway] | The motorway is closed. = L'autostrada è chiusa.
+crash into = andare a sbattere contro [v] | The car crashed into a tree. = L'auto è andata a sbattere contro un albero.
+knock down = investire (una persona) [v] | A motorbike almost knocked me down. = Una moto mi ha quasi investito.
+fall off = cadere da [v; fell, fallen] | He fell off his bike. = È caduto dalla bici.
+bleed = sanguinare [v; bled, bled] | Your nose is bleeding. = Ti sanguina il naso.
+bruise = livido [n] | I've got a big bruise on my leg. = Ho un grosso livido sulla gamba.
+bandage = benda, fasciatura [n] | The nurse put a bandage on my hand. = L'infermiera mi ha fasciato la mano.
+wrist = polso [n] | She broke her wrist. = Si è rotta il polso.
+helmet = casco [n] | Always wear a helmet. = Metti sempre il casco.
+pavement = marciapiede [n; in America: sidewalk] | Stay on the pavement. = Resta sul marciapiede.
+brake = frenare [v] | He braked suddenly. = Ha frenato all'improvviso.
+speed = velocità [n] | What speed were you going? = A che velocità andavi?
+witness = testimone [n] | Were there any witnesses? = C'erano testimoni?
+damage = danno, danni [n] | There's no damage to the car. = La macchina non ha danni.
+injured = ferito [agg] | Two people were injured. = Due persone sono rimaste ferite.
+fault = colpa [n] | It wasn't my fault. = Non è stata colpa mia.
+police officer = agente di polizia [n] | A police officer asked me some questions. = Un agente mi ha fatto delle domande.
+
+### Dialogo | At the hospital | In ospedale
+Nurse: What happened to you? = Che cosa le è successo?
+Marco: I fell off my bike. = Sono caduto dalla bici.
+Nurse: How did it happen? = Com'è successo?
+Marco: I was cycling to work when a car door opened. = Andavo al lavoro in bici quando si è aperta la portiera di una macchina.
+Nurse: Were you wearing a helmet? = Portava il casco?
+Marco: Yes, luckily. But I crashed into the door and hurt my wrist. = Sì, per fortuna. Ma sono andato a sbattere contro la portiera e mi sono fatto male al polso.
+Nurse: Can you move your fingers? = Riesce a muovere le dita?
+Marco: Yes, but it hurts a lot. = Sì, ma fa molto male.
+Nurse: I don't think it's broken, but we'll take an X-ray. = Non credo sia rotto, ma facciamo una radiografia.
+Marco: And what about my bike? = E la mia bici?
+Nurse: I'm a nurse, not a mechanic! = Sono un'infermiera, non un meccanico!
+
+### Domande
+? Come andava al lavoro Marco? {in bicicletta | in macchina | a piedi}
+? Contro che cosa è andato a sbattere? {contro la portiera di una macchina | contro un albero | contro un autobus}
+? Che cosa gli fa male? {il polso | la gamba | la testa}
+
+### Frasi
+Are you all right? Do you need an ambulance? = Stai bene? Ti serve un'ambulanza?
+I fell off a chair and broke my arm. = Sono caduto da una sedia e mi sono rotto un braccio.
+A car crashed into our garden wall. = Un'auto è andata a sbattere contro il muro del nostro giardino.
+Luckily, nobody was hurt. = Per fortuna non si è fatto male nessuno.
+The police officer took our names. = L'agente ha preso i nostri nomi.
+It wasn't my fault: the light was green. = Non è stata colpa mia: il semaforo era verde.
+
+### Esercizi
+? «Sono caduto dalla bici.» {I fell off my bike. | I fell of my bike. | I fell from the bike off.}
+? I broke ___ arm. {my | the | a} = Mi sono rotto un braccio.
+? Your knee is ___. {bleeding | bled | bleed} = Ti sanguina il ginocchio.
+? «Livido» {bruise | bandage | damage}
+? «Testimone» {witness | fault | driver}
+? «Marciapiede» {pavement | motorway | floor}
+? Nobody was ___ in the crash. {hurt | hurted | hurting} = Nell'incidente non si è fatto male nessuno.
+> Mi sono tagliato un dito. → I cut my finger. / I've cut my finger. / I have cut my finger.
+> Chiama un'ambulanza! → Call an ambulance!
+~ He was driving too fast and he crashed into a bus. = Guidava troppo veloce ed è andato a sbattere contro un autobus.
+~ Were there any witnesses to the accident? = C'erano testimoni dell'incidente?
+@ The car behind us didn't brake in time. → Che cosa è successo? {l'auto dietro non ha frenato in tempo | hanno frenato troppo presto | si sono rotti i freni} = L'auto dietro di noi non ha frenato in tempo.
+% It wasn't your fault. = Non è stata colpa tua.
+! I broke the leg. → I broke my leg. / I've broken my leg. = Mi sono rotto la gamba. // Con le parti del corpo ci vuole il possessivo.
+! It wasn't my guilt. → It wasn't my fault. = Non è stata colpa mia. // La colpa di un incidente è `fault`.
+! A car invested me. → A car knocked me down. = Mi ha investito una macchina. // «Investire» un pedone: `knock down`.
+! I fell down from my bike. → I fell off my bike. = Sono caduto dalla bici. // Cadere da: `fall off`.
+& fall | full
+
+### Traduci
+Are you hurt? = Ti sei fatto male?
+She fell off her horse. = È caduta da cavallo.
+There was a bad crash near my house. = C'è stato un brutto incidente vicino a casa mia.
+You should always wear a helmet. = Dovresti sempre mettere il casco.
+The driver didn't see the red light. = L'autista non ha visto il semaforo rosso.
+My nose was bleeding. = Mi sanguinava il naso.
+
+### Parla
+- Racconta che cosa ti è successo. → I was riding my bike when a dog ran in front of me, and I fell off.
+- Chiedi a qualcuno se sta bene. → Are you all right? Can you stand up?
+
+### Scrivi
+Racconta un incidente (vero o inventato): la scena, il fatto, le conseguenze.
+modello: Last winter I was walking to the station. It was snowing and I was carrying two heavy bags. Suddenly I slipped and fell. I hurt my wrist and I had a big bruise on my leg. A nice woman helped me to stand up.
+controlla: Past continuous per la scena, past simple per i fatti?
+controlla: Il possessivo con le parti del corpo?
+
+### Glossario
+X-ray = radiografia
+luckily = per fortuna
+
+## Giorno 116 | Will per promettere e offrire
+obiettivo: Offrire aiuto, promettere e decidere sul momento con `will`.
+breve: Offerta: `I'll help you.` · `Shall I open the window?`
+breve: Promessa: `I won't tell anyone.`
+breve: Decisione del momento: `The phone's ringing. I'll get it.`
+breve: Richiesta: `Will you help me?`
+extra: Offri aiuto in inglese a qualcuno di casa, almeno tre volte.
+
+### Lezione
+#### Will deciso sul momento
+Quando decidi mentre parli: `The phone's ringing. I'll get it.` = Squilla il telefono: rispondo io.
+
+---
+#### Offrire, promettere, chiedere
+| Uso | Esempio |
+|---|---|
+| offerta | `I'll carry your bag.` |
+| promessa | `I'll call you tonight.` |
+| richiesta | `Will you shut the door?` |
+| rifiuto | `The car won't start.` |
+
+---
+#### Shall I…?
+Per offrirsi con garbo: `Shall I make some tea?` = Faccio un po' di tè?
+
+---
+#### In italiano
+Spesso usiamo il presente: `I'll do it.` = Lo faccio io.
+
+### Parole
+let me = lascia che…, fammi… [espr] | Let me carry that. = Lascia che lo porti io.
+give somebody a hand = dare una mano a qualcuno [v; gave, given] | Can you give me a hand? = Mi dai una mano?
+leave it to me = ci penso io [espr] | Don't worry, leave it to me. = Tranquillo, ci penso io.
+do somebody a favour = fare un favore a qualcuno [v; did, done] | Will you do me a favour? = Mi fai un favore?
+on my way = sto arrivando, sono per strada [espr] | I'm on my way. = Sto arrivando.
+don't worry = tranquillo, non preoccuparti [espr] | Don't worry, I'll pay. = Tranquillo, pago io.
+remind = ricordare (a qualcuno) [v] | Remind me to call the bank. = Ricordami di chiamare la banca.
+fix = aggiustare, sistemare [v] | I'll fix your bike. = Ti aggiusto la bici.
+fetch = andare a prendere [v] | I'll fetch the chairs. = Vado a prendere le sedie.
+deliver = consegnare [v] | They'll deliver the sofa on Monday. = Consegnano il divano lunedì.
+swear = giurare [v; swore, sworn] | I swear I won't tell anyone. = Giuro che non lo dico a nessuno.
+volunteer = offrirsi volontario [v] | I'll volunteer! = Mi offro io!
+right away = subito [espr] | I'll do it right away. = Lo faccio subito.
+anytime = quando vuoi [avv] | Thanks for your help. Anytime! = Grazie dell'aiuto. Quando vuoi!
+trust me = fidati di me [espr] | Trust me, it'll be fine. = Fidati, andrà bene.
+
+### Dialogo | Moving day | Il giorno del trasloco
+Sara: These boxes are so heavy! = Queste scatole pesano tantissimo!
+Dan: Let me carry them. = Lascia che le porti io.
+Sara: Thanks. Will you do me a favour too? = Grazie. Mi fai anche un favore?
+Dan: Of course. What is it? = Certo. Di che si tratta?
+Sara: Can you fix the lamp in the bedroom? = Puoi aggiustare la lampada in camera?
+Dan: Leave it to me. I'll do it right away. = Ci penso io. Lo faccio subito.
+Sara: And the new sofa? = E il divano nuovo?
+Dan: Don't worry, they'll deliver it at four. = Tranquilla, lo consegnano alle quattro.
+Sara: Shall I make some tea? = Faccio un po' di tè?
+Dan: Yes, please! And I won't say no to a biscuit. = Sì, grazie! E non dico di no a un biscotto.
+
+### Domande
+? Che cosa porta Dan? {le scatole | la lampada | il divano}
+? Che cosa deve aggiustare? {una lampada | il divano | una sedia}
+? Quando consegnano il divano? {alle quattro | domani | lunedì}
+
+### Frasi
+I'll give you a hand with the shopping. = Ti do una mano con la spesa.
+Shall I call a taxi? = Chiamo un taxi?
+I promise I won't be late. = Prometto che non farò tardi.
+Will you remind me tomorrow? = Me lo ricordi domani?
+Don't worry, I'll look after your cat. = Tranquillo, al gatto ci penso io.
+The car won't start. = La macchina non parte.
+
+### Esercizi
+? That bag looks heavy. ___ help you. {I'll | I'm going to | I} = Quella borsa sembra pesante. Ti aiuto.
+? The phone is ringing. ___ get it. {I'll | I'm getting | I get} = Squilla il telefono. Rispondo io.
+? ___ I carry your suitcase? {Shall | Will | Do} = Ti porto la valigia?
+? Do me a ___. {favour | hand | help} = Fammi un favore.
+? «Ricordami di chiamare.» {Remind me to call. | Remember me to call. | Remind me calling.}
+? I swear I ___ tell anyone. {won't | don't | am not} = Giuro che non lo dirò a nessuno.
+? «Consegnare» {deliver | fetch | fix}
+> Ci penso io. → Leave it to me. / I'll do it. / I'll take care of it.
+> Ti chiamo stasera, te lo prometto. → I'll call you tonight, I promise. / I'll call you this evening, I promise. / I promise I'll call you tonight. / I promise I'll call you this evening.
+~ Can you give me a hand with these boxes? = Mi dai una mano con queste scatole?
+~ Don't worry, I'll be there at eight. = Tranquillo, sarò lì alle otto.
+@ I'm on my way. → Dov'è? {sta arrivando | è ancora a casa | è già arrivato} = Sto arrivando.
+% Shall I make you a sandwich? = Ti preparo un panino?
+! Don't worry, I help you. → Don't worry, I'll help you. = Tranquillo, ti aiuto. // Offerta decisa sul momento: `will`.
+! Remember me to send the email. → Remind me to send the email. = Ricordami di mandare la mail. // «Ricordare a qualcuno» è `remind`.
+! Will I open the door? → Shall I open the door? = Apro la porta? // Per offrirsi: `Shall I…?`
+! I'll make you a favour. → I'll do you a favour. = Ti faccio un favore. // «Fare un favore» è `do a favour`.
+& won't | want
+
+### Traduci
+I'll pay for the coffee. = Il caffè lo pago io.
+Will you help me with dinner? = Mi aiuti con la cena?
+We won't forget you. = Non ti dimenticheremo.
+Let me show you the way. = Lascia che ti mostri la strada.
+I'll fetch your coat. = Vado a prenderti il cappotto.
+He'll fix it tomorrow. = Lo aggiusta domani.
+
+### Parla
+- Offri aiuto a chi porta una valigia. → Let me give you a hand. I'll carry that.
+- Fai una promessa a un amico. → I promise I'll write to you every week.
+
+### Scrivi
+Un amico è malato: scrivigli che cosa farai per aiutarlo.
+modello: Hi Paul, I'm sorry you're ill! Don't worry about anything. I'll do your shopping this afternoon and I'll bring you some soup. Shall I take your dog for a walk too? I'll call you at six. Get better soon! Marta
+controlla: `will` per offerte e promesse?
+controlla: `Shall I…?` per offrirti con garbo?
+
+## Giorno 117 | Il primo periodo ipotetico
+obiettivo: Parlare di condizioni possibili e delle loro conseguenze.
+breve: `If` + present simple, `will` + verbo.
+breve: `If it rains, we'll stay at home.`
+breve: Dopo `if` niente `will`: `if it rains`, non `if it will rain`.
+breve: `unless` = a meno che non, se non.
+extra: Di' tre cose che farai se domani hai tempo.
+
+### Lezione
+#### La forma
+| Condizione | Conseguenza |
+|---|---|
+| `If` + present simple | `will` + verbo |
+| `If you study,` | `you'll pass.` |
+
+---
+#### L'ordine e la virgola
+`If it rains, we'll take the bus.` (con la virgola)
+
+`We'll take the bus if it rains.` (senza virgola)
+
+---
+#### In italiano
+Diciamo «se piove» ma anche «se pioverà»: in inglese dopo `if` ci vuole sempre il presente.
+
+---
+#### Unless
+`unless` vuol dire «se non»: `You'll be late unless you hurry.` = Farai tardi se non ti sbrighi.
+
+---
+#### Anche con can e l'imperativo
+`If you finish early, you can go.` · `If you see Tom, tell him to call me.`
+
+### Parole
+unless = a meno che non, se non [cong] | I won't go unless you come. = Non vado se non vieni tu.
+otherwise = altrimenti [avv] | Hurry up, otherwise we'll be late. = Sbrigati, altrimenti facciamo tardi.
+wet = bagnato [agg] | My shoes are wet. = Ho le scarpe bagnate.
+dry = asciutto, secco [agg] | Is your coat dry? = Il cappotto è asciutto?
+get wet = bagnarsi [v; got, got] | Take an umbrella or you'll get wet. = Prendi l'ombrello o ti bagni.
+raincoat = impermeabile [n] | Don't forget your raincoat. = Non dimenticare l'impermeabile.
+in a hurry = di fretta [espr] | Sorry, I'm in a hurry. = Scusa, ho fretta.
+fine = multa [n] | He got a fine for speeding. = Ha preso una multa per eccesso di velocità.
+warn = avvertire [v] | I warned him, but he didn't listen. = L'ho avvertito, ma non mi ha ascoltato.
+risk = rischiare [v] | Don't risk it. = Non rischiare.
+flood = alluvione, allagamento [n] | The floods closed the road. = L'alluvione ha bloccato la strada.
+thunder = tuono [n] | I hate thunder. = Odio i tuoni.
+lightning = fulmini, lampi [n] | There was thunder and lightning all night. = Tuoni e fulmini tutta la notte.
+shelter = riparo [n] | We found shelter under a tree. = Abbiamo trovato riparo sotto un albero.
+look out = fare attenzione [v] | Look out! There's a car! = Attento! C'è una macchina!
+
+### Dialogo | If it rains | Se piove
+Jack: Are we still having the picnic tomorrow? = Domani il picnic si fa?
+Lily: If the weather's good, yes. = Se il tempo è bello, sì.
+Jack: And if it rains? = E se piove?
+Lily: If it rains, we'll eat at my house. = Se piove, mangiamo a casa mia.
+Jack: What will we do if there's a storm? = E se c'è un temporale?
+Lily: If there's a storm, we'll watch a film. = Se c'è un temporale, guardiamo un film.
+Jack: I'll bring the drinks. = Porto io da bere.
+Lily: Bring a raincoat too, otherwise you'll get wet. = Porta anche l'impermeabile, altrimenti ti bagni.
+Jack: Unless you come to pick me up by car! = A meno che tu non venga a prendermi in macchina!
+Lily: If you ask nicely, I will. = Se me lo chiedi per bene, vengo.
+
+### Domande
+? Che cosa succede se piove? {mangiano a casa di Lily | annullano tutto | vanno al cinema}
+? Che cosa porta Jack? {le bibite | il cibo | una coperta}
+? Come vuole andare Jack? {in macchina con Lily | a piedi | in autobus}
+
+### Frasi
+If you hurry, you'll catch the train. = Se ti sbrighi, prendi il treno.
+We'll stay in if it's cold. = Se fa freddo restiamo in casa.
+If you don't eat something, you'll feel dizzy. = Se non mangi qualcosa, ti girerà la testa.
+What will you do if you miss the last bus? = Che cosa fai se perdi l'ultimo autobus?
+I won't call unless there's a problem. = Non chiamo a meno che non ci sia un problema.
+If you see Anna, say hello from me. = Se vedi Anna, salutala da parte mia.
+
+### Esercizi
+? If it ___ tomorrow, we'll stay at home. {rains | will rain | rain} = Se domani piove, restiamo a casa.
+? If you study, you ___ the exam. {will pass | pass | passed} = Se studi, passi l'esame.
+? ___ you hurry, you'll be late. {Unless | If | Otherwise} = Se non ti sbrighi, farai tardi.
+? «Altrimenti» {otherwise | unless | other way}
+? «Bagnato» {wet | dry | rainy}
+? If I ___ time, I'll call you. {have | will have | am having} = Se ho tempo, ti chiamo.
+? «Ho fretta.» {I'm in a hurry. | I have a hurry. | I'm with hurry.}
+> Se piove, prendo l'ombrello. → If it rains, I'll take an umbrella. / If it rains, I will take an umbrella. / I'll take an umbrella if it rains. / If it rains, I'll take the umbrella. / I'll take the umbrella if it rains. / If it rains, I'll take my umbrella. / I'll take my umbrella if it rains.
+> Se non ti piace, non mangiarlo. → If you don't like it, don't eat it. / Don't eat it if you don't like it.
+~ If you leave now, you'll get there on time. = Se parti adesso, arrivi in orario.
+~ You won't learn unless you practise every day. = Non impari se non ti eserciti ogni giorno.
+@ If you park there, you'll get a fine. → Perché non deve parcheggiare lì? {rischia la multa | è troppo lontano | non c'è posto} = Se parcheggi lì, ti fanno la multa.
+% If you're tired, go to bed. = Se sei stanco, va' a letto.
+! If it will rain, we stay at home. → If it rains, we'll stay at home. = Se pioverà, resteremo a casa. // Dopo `if` il presente; `will` va nella conseguenza.
+! If you'll call me, I come. → If you call me, I'll come. = Se mi chiami, vengo. // `if` + presente, poi `will`.
+! Unless you don't hurry, you'll be late. → Unless you hurry, you'll be late. / If you don't hurry, you'll be late. = Se non ti sbrighi, farai tardi. // `unless` è già negativo.
+! If you take a coat, you don't will be cold. → If you take a coat, you won't be cold. = Se prendi il cappotto, non avrai freddo. // La negazione di `will` è `won't`.
+& wet | wait
+
+### Traduci
+If I finish early, I'll come to your house. = Se finisco presto, vengo da te.
+Where will you go if you win some money? = Dove andrai se vinci dei soldi?
+We'll be late unless we take a taxi. = Faremo tardi se non prendiamo un taxi.
+If you need help, ask me. = Se ti serve aiuto, chiedimelo.
+Look out! The floor is wet. = Attento! Il pavimento è bagnato.
+If you don't sleep, you'll be tired tomorrow. = Se non dormi, domani sarai stanco.
+
+### Parla
+- Di' che cosa farai se domani fa bel tempo. → If it's sunny tomorrow, I'll go for a walk.
+- Avverti un amico che è in ritardo. → If you don't hurry, you'll miss the train.
+
+### Scrivi
+Scrivi sei frasi con `if` sul prossimo fine settimana.
+modello: If the weather is nice, I'll go to the seaside. If it rains, I'll stay in and cook. I'll call my friends if I finish work early. If Marco comes, we'll watch the match. I won't get up early unless I have to. If I'm not too tired, I'll go running.
+controlla: Presente dopo `if`, `will` nella conseguenza?
+controlla: La virgola quando `if` è all'inizio?
+
+### Glossario
+speeding = eccesso di velocità
+nicely = per bene, gentilmente
+
+## Giorno 118 | When e as soon as per il futuro
+obiettivo: Dire quando farai qualcosa nel futuro.
+breve: Dopo `when, as soon as, before, after, until` il presente, anche per il futuro.
+breve: `I'll call you when I get home.`
+breve: `as soon as` = appena.
+breve: `until` = finché non, senza negazione.
+extra: Di' che cosa farai appena torni a casa.
+
+### Lezione
+#### Il presente per il futuro
+| Parola | Esempio |
+|---|---|
+| `when` | `When he arrives, we'll eat.` |
+| `as soon as` | `I'll text you as soon as I land.` |
+| `before` | `Call me before you leave.` |
+| `after` | `We'll talk after the film ends.` |
+| `until` | `I'll wait until you're ready.` |
+
+---
+#### When o if?
+`When I see Tom, I'll tell him.` (lo vedrò di sicuro)
+
+`If I see Tom, I'll tell him.` (non so se lo vedrò)
+
+---
+#### Until
+In italiano «finché non», ma in inglese niente negazione: `Wait until I come back.`
+
+### Parole
+as soon as = appena, non appena [cong] | I'll call as soon as I can. = Chiamo appena posso.
+before = prima che, prima di [cong] | Wash your hands before you eat. = Lavati le mani prima di mangiare.
+after = dopo che, dopo [cong] | We'll go out after we eat. = Usciamo dopo mangiato.
+until = finché non [cong] | Stay here until I call you. = Resta qui finché non ti chiamo.
+let somebody know = far sapere a qualcuno [v; let, let] | Let me know when you arrive. = Fammi sapere quando arrivi.
+get back = tornare, rientrare [v; got, got] | What time will you get back? = A che ora torni?
+set off = mettersi in viaggio, partire [v; set, set] | We'll set off at seven. = Partiamo alle sette.
+on the way = per strada, lungo la strada [espr] | I'll buy some bread on the way. = Compro il pane per strada.
+sort out = sistemare, risolvere [v] | I'll sort it out tomorrow. = Lo sistemo domani.
+pay back = restituire (dei soldi) [v; paid, paid] | I'll pay you back on Friday. = Te li ridò venerdì.
+hand in = consegnare (un compito) [v] | Hand in your essay after the lesson. = Consegna il tema dopo la lezione.
+by Monday = entro lunedì [espr] | I need it by Monday. = Mi serve entro lunedì.
+in a minute = tra un attimo [espr] | I'll be ready in a minute. = Sono pronto tra un attimo.
+sooner or later = prima o poi [espr] | Sooner or later you'll find a job. = Prima o poi troverai un lavoro.
+once = una volta che [cong] | Once you try it, you'll love it. = Una volta provato, ti piacerà un sacco.
+
+### Dialogo | Leaving | In partenza
+Dad: What time are you setting off? = A che ora partite?
+Eva: As soon as Nick gets back from work. = Appena Nick torna dal lavoro.
+Dad: Will you call me when you get there? = Mi chiami quando arrivate?
+Eva: I'll text you as soon as we arrive. = Ti scrivo appena arriviamo.
+Dad: And before you go, can you pay me back? = E prima di andare, puoi ridarmi i soldi?
+Eva: Oh yes. Here you are. = Ah sì. Ecco.
+Dad: Thank you. Don't drive until you've had a coffee. = Grazie. Non guidate finché non avete preso un caffè.
+Eva: Dad, Nick will drive, not me. = Papà, guida Nick, non io.
+Dad: Then tell him to be careful on the way. = Allora digli di stare attento per strada.
+Eva: I will. Don't worry! = Lo farò. Tranquillo!
+
+### Domande
+? Quando partono? {appena Nick torna dal lavoro | alle sette | domani mattina}
+? Che cosa farà Eva appena arrivati? {scriverà al papà | chiamerà Nick | berrà un caffè}
+? Chi guida? {Nick | Eva | il papà}
+
+### Frasi
+I'll tell you when I know. = Te lo dico quando lo so.
+As soon as the film ends, we'll go to bed. = Appena finisce il film andiamo a letto.
+Let me know if you can't come. = Fammi sapere se non puoi venire.
+I'll wait here until you get back. = Ti aspetto qui finché non torni.
+Have a shower before you go out. = Fatti la doccia prima di uscire.
+We'll sort it out after the holidays. = Lo sistemiamo dopo le vacanze.
+
+### Esercizi
+? I'll call you when I ___ home. {get | will get | got} = Ti chiamo quando arrivo a casa.
+? As soon as she ___, we'll start. {arrives | will arrive | arrive} = Appena arriva, cominciamo.
+? Wait here until I ___ back. {come | will come | came} = Aspetta qui finché non torno.
+? ___ I see him, I'll tell him. (lo vedrò di sicuro) {When | If | Unless} = Quando lo vedo glielo dico.
+? «Prima o poi» {sooner or later | before or after | first or then}
+? «Restituire i soldi» {pay back | give up | hand in}
+? «Mettersi in viaggio» {set off | set up | get off}
+> Fammi sapere quando arrivi. → Let me know when you arrive. / Let me know when you get there. / Let me know when you get in.
+> Appena posso ti scrivo. → I'll write to you as soon as I can. / As soon as I can, I'll write to you. / I'll text you as soon as I can. / As soon as I can, I'll text you. / I'll write as soon as I can.
+~ We won't eat until everybody is here. = Non mangiamo finché non ci sono tutti.
+~ Will you lock the door after you leave? = Chiudi la porta a chiave quando esci?
+@ I'll pay you back when I get my salary. → Quando restituirà i soldi? {quando prende lo stipendio | domani | mai} = Te li ridò quando prendo lo stipendio.
+% Call me as soon as you land. = Chiamami appena atterri.
+! I'll call you when I will arrive. → I'll call you when I arrive. = Ti chiamo quando arriverò. // Dopo `when` il presente.
+! Wait until I don't come back. → Wait until I come back. = Aspetta finché non torno. // Con `until` niente negazione.
+! As soon as I'll finish, I'll help you. → As soon as I finish, I'll help you. = Appena finisco ti aiuto. // `as soon as` + presente.
+! I'll be there by two hours. → I'll be there in two hours. = Sarò lì tra due ore. // `by` è «entro» una scadenza; «tra due ore» è `in`.
+& back | bag
+
+### Traduci
+Before you go to bed, switch off the lights. = Prima di andare a letto, spegni le luci.
+When you see the church, turn left. = Quando vedi la chiesa, gira a sinistra.
+I'll stay with you until your taxi arrives. = Resto con te finché non arriva il taxi.
+As soon as I have news, I'll let you know. = Appena ho notizie, ti faccio sapere.
+We'll set off early to avoid the traffic. = Partiamo presto per evitare il traffico.
+Sooner or later he'll understand. = Prima o poi capirà.
+
+### Parla
+- Di' a un amico quando lo chiamerai. → I'll call you when I finish work.
+- Di' che cosa farai appena arrivi a casa. → As soon as I get home, I'll have a shower.
+
+### Scrivi
+Descrivi i tuoi programmi di stasera con `when`, `as soon as`, `before`, `until`.
+modello: As soon as I finish work, I'll go to the gym. Before I go home, I'll buy something for dinner. When I get in, I'll have a shower. After we eat, we'll watch a film. I won't go to bed until I finish my book.
+controlla: Il presente dopo le parole di tempo?
+controlla: `until` senza negazione?
+
+## Giorno 119 | Ripasso · The night the lights went out
+obiettivo: Rivedere past continuous e condizioni leggendo di una sera senza luce.
+
+### Lettura | The night the lights went out | La sera in cui è andata via la luce
+It was a Friday evening in November, and it was pouring with rain. = Era un venerdì sera di novembre e diluviava.
+I was cooking pasta and my flatmate was watching a film. = Io cucinavo la pasta e il mio coinquilino guardava un film.
+Suddenly there was a loud noise, and all the lights went out. = All'improvviso c'è stato un forte rumore e sono andate via tutte le luci.
+The whole street was dark. = Tutta la strada era buia.
+"Don't move!" I said. "If you walk around, you'll fall over something." = «Non muoverti!», ho detto. «Se giri per casa, inciampi in qualcosa».
+We found a torch in a drawer, but it didn't work. = In un cassetto abbiamo trovato una torcia, ma non funzionava.
+While my flatmate was looking for his phone, he knocked over a glass of water. = Mentre cercava il telefono, il mio coinquilino ha rovesciato un bicchiere d'acqua.
+Then the doorbell rang. It was our neighbour, an elderly man who lives alone. = Poi è suonato il campanello. Era il nostro vicino, un signore anziano che vive da solo.
+He was carrying two candles and a bag of food. = Aveva in mano due candele e un sacchetto di cibo.
+"I was cooking when the lights went out," he said. "Can I eat with you?" = «Stavo cucinando quando è andata via la luce», ha detto. «Posso mangiare con voi?»
+We sat on the floor and ate cold pasta by candlelight. = Ci siamo seduti per terra e abbiamo mangiato pasta fredda a lume di candela.
+He told us stories until the lights came back on. = Ci ha raccontato storie finché non è tornata la luce.
+It was the best Friday of the winter. = È stato il venerdì più bello dell'inverno.
+
+### Domande
+? Che cosa faceva chi racconta quando è andata via la luce? {cucinava la pasta | guardava un film | dormiva}
+? Che cosa ha rovesciato il coinquilino? {un bicchiere d'acqua | una candela | la pasta}
+? Chi ha suonato alla porta? {un vicino anziano | un amico | un agente di polizia}
+? Come hanno mangiato? {per terra, a lume di candela | al ristorante | in cucina con la luce}
+
+### Scrivi
+Racconta una sera in cui un imprevisto è diventato una bella serata.
+modello: One evening we were driving home when our car broke down. It was snowing and we didn't have a signal. A farmer saw us and invited us to his house. While we were waiting for the mechanic, we had hot soup and played cards.
+controlla: Past continuous e past simple insieme?
+controlla: `when` e `while` al posto giusto?
+
+### Parla
+- Racconta l'ultima volta che è andata via la luce o internet. → Last month the internet stopped working while I was studying.
+- Descrivi la scena di una serata speciale. → We were sitting on the floor and the candles were burning.
+
+### Glossario
+loud = forte, rumoroso
+torch = torcia
+candlelight = lume di candela

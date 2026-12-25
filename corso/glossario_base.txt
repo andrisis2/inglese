@@ -338,3 +338,53 @@ mad = matto (drive someone mad = fare impazzire)
 reacts = reagisce
 stems = deriva (stem from = derivare da)
 react = reagire
+attention = attenzione
+bitterly = amaramente
+complete = completo, vero e proprio
+dumps = giù (down in the dumps = giù di morale)
+edge = bordo (on edge = nervoso)
+foul = scorretto, sporco (foul play = delitto)
+fully = pienamente
+heavily = forte, molto
+kill = uccidere (kill time = ammazzare il tempo)
+phase = fase (phase out = eliminare a poco a poco)
+phased = eliminato a poco a poco
+phrase = espressione, frase
+rub = strofinare (rub off on = contagiare)
+rubbed = strofinato
+rubbing = che contagia, strofinando
+splash = schizzare (splash out = fare una spesa pazza)
+splashed = schizzato; speso tanto
+tether = pastoia (at the end of your tether = allo stremo)
+track = traccia, binario (track down = rintracciare)
+tracked = rintracciato
+warehouse = magazzino
+competitively = in modo competitivo
+creatively = in modo creativo
+enrich = arricchire
+group = gruppo
+length = lunghezza
+perform = eseguire, esibirsi
+productively = in modo produttivo
+regular = regolare
+untidy = disordinato
+vocabulary = lessico
+wonderfully = meravigliosamente
+beyond = oltre
+continuous = continuo (past continuous = passato progressivo)
+correctly = correttamente
+differ = dissentire, essere diverso
+extent = misura (to some extent = in una certa misura)
+final = ultimo, finale
+funnily = in modo strano (funnily enough = guarda caso)
+gist = il succo, il senso (get the gist = afferrare il senso)
+respect = rispetto
+simply = semplicemente
+totally = totalmente
+penguin = pinguino
+shake = stringere, scuotere
+australian = australiano
+content = contenuto (content word = parola piena)
+mickey = (take the mickey = prendere in giro)
+native = nativo (native speaker = madrelingua)
+grab = prendere al volo

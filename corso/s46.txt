@@ -1,0 +1,794 @@
+# Settimana 46 | Formare parole
+
+## Giorno 316 | Prefissi negativi
+obiettivo: Formare il contrario di una parola con i prefissi.
+breve: `un-`, `in-`, `dis-` = il contrario.
+breve: `im-` davanti a `m` e `p`: `impatient`.
+breve: `ir-` davanti a `r`, `il-` davanti a `l`.
+breve: `mis-` = male, `under-` = troppo poco.
+extra: Trova in un giornale cinque parole con un prefisso negativo.
+
+### Lezione
+#### I prefissi del «non»
+| Prefisso | Esempi |
+|---|---|
+| `un-` | `unbelievable`, `untidy` |
+| `in-` | `incomplete`, `inconvenient` |
+| `im-` | `impatient`, `impossible` |
+| `ir-`, `il-` | `irregular`, `illogical` |
+| `dis-` | `dishonest`, `disorganised` |
+
+---
+#### Altri prefissi
+`mis-` = in modo sbagliato: `misunderstand`, `misbehave`.
+
+`under-` = troppo poco: `underestimate`.
+
+`over-` = troppo: `overcrowded`.
+
+---
+#### Quale scegliere
+Non c'è una regola sicura per `un-` e `in-`: impara la parola con il suo contrario.
+
+> Il prefisso non cambia la classe della parola: un aggettivo resta aggettivo.
+
+### Parole
+unbelievable = incredibile [agg] | The price was unbelievable. = Il prezzo era incredibile.
+uncomfortable = scomodo, a disagio [agg] | This chair is very uncomfortable. = Questa sedia è molto scomoda.
+impatient = impaziente [agg] | Don't be so impatient. = Non essere così impaziente.
+inconvenient = scomodo, poco pratico [agg] | It's an inconvenient time for me. = Per me è un orario scomodo.
+incomplete = incompleto [agg] | The form is incomplete. = Il modulo è incompleto.
+irresponsible = irresponsabile [agg] | That was very irresponsible. = È stato molto irresponsabile.
+irrelevant = irrilevante, che non c'entra [agg] | His age is irrelevant. = La sua età non c'entra.
+illogical = illogico [agg] | The argument is illogical. = Il ragionamento è illogico.
+dishonest = disonesto [agg] | I think he was dishonest. = Secondo me è stato disonesto.
+disorganised = disorganizzato [agg] | I'm completely disorganised. = Sono del tutto disorganizzato.
+misbehave = comportarsi male [v; misbehaved] | The children misbehaved all day. = I bambini si sono comportati male tutto il giorno.
+underestimate = sottovalutare [v; underestimated] | Don't underestimate him. = Non sottovalutarlo.
+overcrowded = sovraffollato [agg] | The bus was overcrowded. = L'autobus era sovraffollato.
+
+### Dialogo | The flatmate | Il coinquilino
+Meg: How's your new flatmate? = Com'è il nuovo coinquilino?
+Raj: Disorganised, untidy and impatient. = Disorganizzato, disordinato e impaziente.
+Meg: Is that all? = Tutto qui?
+Raj: He's also unbelievable in the morning. = È anche incredibile al mattino.
+Meg: In what way? = In che senso?
+Raj: He plays music at six. = Mette la musica alle sei.
+Meg: That's irresponsible. = È da irresponsabile.
+Raj: And illogical. He goes to bed at three. = E illogico. Va a letto alle tre.
+Meg: Have you told him? = Gliel'hai detto?
+Raj: I did, but he said my opinion was irrelevant. = Sì, ma ha detto che il mio parere non contava.
+Meg: How dishonest of him. It's your flat. = Che disonesto. La casa è tua.
+Raj: Yes, but I underestimated him. He's changed the locks. = Sì, ma l'ho sottovalutato. Ha cambiato le serrature.
+
+### Domande
+? Com'è il coinquilino secondo Raj? {disorganizzato, disordinato e impaziente | calmo e ordinato | simpatico e tranquillo}
+? Che cosa fa alle sei? {mette la musica | va a correre | cucina}
+? Che cosa ha fatto alla fine? {ha cambiato le serrature | se n'è andato | ha chiesto scusa}
+
+### Frasi
+This sofa is really uncomfortable. = Questo divano è davvero scomodo.
+It's irresponsible to leave the door open. = È da irresponsabili lasciare la porta aperta.
+Your answer is incomplete. = La tua risposta è incompleta.
+I underestimated how long it would take. = Ho sottovalutato quanto ci sarebbe voluto.
+The train was overcrowded and hot. = Il treno era sovraffollato e caldo.
+Some parts of the story are unbelievable. = Alcune parti della storia sono incredibili.
+
+### Esercizi
+? The opposite of patient is ___. {impatient | impossible | impolite} = Il contrario di paziente è impaziente.
+? The opposite of logical is ___. {illogical | illegal | invisible} = Il contrario di logico è illogico.
+? The opposite of honest is ___. {dishonest | disappointed | disliked} = Il contrario di onesto è disonesto.
+? The opposite of regular is ___. {irregular | irrelevant | irresponsible} = Il contrario di regolare è irregolare.
+? The bus was ___: there was no room. {overcrowded | underestimated | unemployed} = L'autobus era sovraffollato: non c'era posto.
+? «Sottovalutare» {underestimate | misunderstand | disappear}
+? «Irrilevante» {irrelevant | irregular | illegal}
+? «Comportarsi male» {misbehave | disbelieve | mislead}
+? «Scomodo, poco pratico» {inconvenient | incomplete | informal}
+> Non essere così impaziente. → Don't be so impatient.
+> Mi sono sentito a disagio. → I felt uncomfortable.
+~ The information they gave us was incomplete. = Le informazioni che ci hanno dato erano incomplete.
+~ It would be a mistake to underestimate the risk. = Sarebbe un errore sottovalutare il rischio.
+@ He's so untidy! → Com'è? {disordinato | disonesto | impaziente} = Che disordinato!
+% I'm not a disorganised person. = Non sono una persona disorganizzata.
+! He's very unpatient. → He's very impatient. = È molto impaziente. // Davanti a `p`: `im-`.
+! That's an inlegal thing to do. → That's an illegal thing to do. = È una cosa illegale. // Davanti a `l`: `il-`.
+! She is a disresponsible person. → She is an irresponsible person. = È una persona irresponsabile. // `irresponsible`.
+! I misunderstanded the question. → I misunderstood the question. = Ho capito male la domanda. // Passato irregolare.
+& lose | loose
+
+### Traduci
+The seat isn't comfortable. = Il sedile non è comodo.
+He didn't tell the truth. = Non ha detto la verità.
+It's not possible. = Non è possibile.
+I didn't understand you. = Non ti ho capito.
+The room was full. = La stanza era piena.
+It doesn't matter at all. = Non importa per niente.
+
+### Parla
+- Descrivi una persona difficile con tre contrari. → My boss is impatient, disorganised and unfair.
+- Racconta un viaggio scomodo. → The train was overcrowded and the seats were uncomfortable.
+
+### Scrivi
+Scrivi un reclamo su una camera d'albergo.
+modello: The room was uncomfortable and the information on the website was incomplete. The staff were impatient and unhelpful. I feel that the price was unbelievable for such an inconvenient location.
+controlla: Almeno tre contrari con un prefisso?
+controlla: Il prefisso giusto davanti a `p`, `l` e `r`?
+
+### Glossario
+loose = allentato, largo
+unhelpful = poco disponibile
+location = posizione
+locks = serrature
+untidy = disordinato
+regular = regolare
+
+## Giorno 317 | Suffissi dei nomi
+obiettivo: Formare i nomi dai verbi e dagli aggettivi.
+breve: `-tion`, `-sion`: `explanation`.
+breve: `-ment`: `improvement`.
+breve: `-ness` dopo un aggettivo: `illness`.
+breve: `-ity`, `-ance`, `-ence`: `ability`, `performance`.
+extra: Scegli un verbo e scrivi il nome che gli corrisponde.
+
+### Lezione
+#### Da un verbo a un nome
+| Suffisso | Verbo | Nome |
+|---|---|---|
+| `-tion` | `explain` | `explanation` |
+| `-ment` | `pay` | `payment` |
+| `-ance` | `perform` | `performance` |
+| `-al` | `refuse` | `refusal` |
+
+---
+#### Da un aggettivo a un nome
+| Aggettivo | Nome |
+|---|---|
+| `popular` | `popularity` |
+| `able` | `ability` |
+| `important` | `importance` |
+| `patient` | `patience` |
+| `ill` | `illness` |
+
+---
+#### Altri
+`-ship`: `membership`, `friendship`.
+
+`-th`: `growth`, `length`, `strength`.
+
+> La grafia può cambiare: `explain` → `explanation`, `long` → `length`.
+
+### Parole
+explanation = spiegazione [n] | I'd like an explanation. = Vorrei una spiegazione.
+organisation = organizzazione [n] | He works for an organisation. = Lavora per un'organizzazione.
+solution = soluzione [n] | There's no easy solution. = Non c'è una soluzione facile.
+payment = pagamento [n] | Payment is due on Friday. = Il pagamento scade venerdì.
+improvement = miglioramento [n] | There's been a big improvement. = C'è stato un grande miglioramento.
+employment = occupazione, impiego [n] | He's looking for employment. = Cerca un impiego.
+ability = capacità [n] | She has the ability to listen. = Ha la capacità di ascoltare.
+popularity = popolarità [n] | The sport has grown in popularity. = Lo sport è diventato più popolare.
+performance = rendimento; esibizione [n] | Her performance was excellent. = La sua esibizione è stata eccellente.
+importance = importanza [n] | We discussed the importance of sleep. = Abbiamo parlato dell'importanza del sonno.
+patience = pazienza [n] | I have no patience today. = Oggi non ho pazienza.
+membership = iscrizione, tessera di socio [n] | Membership costs ten pounds. = L'iscrizione costa dieci sterline.
+refusal = rifiuto [n] | His refusal surprised us. = Il suo rifiuto ci ha sorpreso.
+growth = crescita [n] | The city's growth is fast. = La crescita della città è rapida.
+
+### Dialogo | The gym | La palestra
+Nina: I'd like to cancel my membership. = Vorrei disdire l'iscrizione.
+Ben: May I ask for an explanation? = Posso chiederle una spiegazione?
+Nina: The lack of improvement. = La mancanza di miglioramenti.
+Ben: In the building? = Dell'edificio?
+Nina: In me. = Miei.
+Ben: How often do you come? = Quanto spesso viene?
+Nina: I came once, in January. = Sono venuta una volta, a gennaio.
+Ben: And the performance of the trainer? = E il rendimento dell'istruttore?
+Nina: Excellent. I watched him from the coffee shop. = Ottimo. L'ho guardato dal bar.
+Ben: I see a solution. = Vedo una soluzione.
+Nina: A refund of the payment? = Il rimborso del pagamento?
+Ben: A reminder on your phone. = Un promemoria sul suo telefono.
+
+### Domande
+? Che cosa vuole fare Nina? {disdire l'iscrizione | iscriversi | cambiare istruttore}
+? Quante volte è venuta in palestra? {una sola | dieci | ogni giorno}
+? Che cosa le propone Ben? {un promemoria sul telefono | un rimborso | un altro corso}
+
+### Frasi
+I'd like to hear your explanation. = Vorrei sentire la tua spiegazione.
+The payment must be made by Friday. = Il pagamento va fatto entro venerdì.
+We've seen a real improvement in his work. = Abbiamo visto un vero miglioramento nel suo lavoro.
+Her ability to stay calm is amazing. = La sua capacità di restare calma è sorprendente.
+The growth of the company has been slow. = La crescita dell'azienda è stata lenta.
+It takes a lot of patience. = Ci vuole molta pazienza.
+
+### Esercizi
+? Il nome di `explain` è… {explanation | explosion | expression}
+? Il nome di `popular` è… {popularity | population | politeness}
+? Il nome di `improve` è… {improvement | importance | imagination}
+? Il nome di `refuse` è… {refusal | refund | reflection}
+? Il nome di `ill` è… {illness | island | ill-treatment}
+? Il nome di `long` è… {length | level | loss}
+? «Occupazione, impiego» {employment | enjoyment | employer}
+? «Pagamento» {payment | paying | pavement}
+? «Crescita» {growth | ground | group}
+> Completa con il nome di EXPLAIN: I'm waiting for your ___. → explanation
+> Completa con il nome di ABLE: He has the ___ to learn fast. → ability
+~ The importance of sleep is often forgotten. = L'importanza del sonno viene spesso dimenticata.
+~ I don't have the patience to wait any longer. = Non ho la pazienza di aspettare ancora.
+@ His performance was disappointing. → Com'è andata? {peggio di quanto ci si aspettava | benissimo | non si è fatta} = Il suo rendimento è stato deludente.
+% The solution is simpler than you think. = La soluzione è più semplice di quanto pensi.
+! We need an explaination. → We need an explanation. = Ci serve una spiegazione. // Si scrive `explanation`.
+! She showed great patient. → She showed great patience. = Ha mostrato grande pazienza. // `patient` è l'aggettivo.
+! The developement was quick. → The development was quick. = Lo sviluppo è stato rapido. // Senza la `e` in più.
+! Thank you for your kindliness. → Thank you for your kindness. = Grazie della tua gentilezza. // `kindness`.
+& length | lens
+
+### Traduci
+I need to explain something. = Devo spiegare una cosa.
+The company pays every month. = L'azienda paga ogni mese.
+She's very patient. = È molto paziente.
+This is very important. = Questo è molto importante.
+They refused to help. = Si sono rifiutati di aiutare.
+The city is growing fast. = La città cresce in fretta.
+
+### Parla
+- Di' quali tue capacità vorresti migliorare. → I'd like to improve my ability to speak.
+- Spiega l'importanza di una cosa. → The importance of practice is obvious.
+
+### Scrivi
+Scrivi a una palestra per disdire.
+modello: Dear Sir or Madam, I would like to cancel my membership. There has been no improvement in the facilities and the opening hours are a problem. Please send me confirmation of the last payment.
+controlla: Almeno tre nomi con un suffisso?
+controlla: La grafia dei suffissi è giusta?
+
+### Glossario
+development = sviluppo
+refund = rimborso
+reminder = promemoria
+facilities = strutture, servizi
+confirmation = conferma
+trainer = istruttore
+calm = calmo
+lens = lente
+
+## Giorno 318 | Aggettivi e avverbi
+obiettivo: Formare aggettivi e avverbi e non confondere quelli simili.
+breve: `-ful` = pieno di, `-less` = senza.
+breve: `-ous`, `-able`, `-al`, `-ive` formano aggettivi.
+breve: Gli avverbi spesso finiscono in `-ly`.
+breve: `economic` e `economical` non sono la stessa cosa.
+extra: Descrivi la tua casa con cinque aggettivi con un suffisso.
+
+### Lezione
+#### I suffissi
+| Suffisso | Esempio |
+|---|---|
+| `-ful` | `helpful`, `powerful` |
+| `-less` | `hopeless`, `careless` |
+| `-ous` | `famous`, `dangerous` |
+| `-able` | `reasonable`, `valuable` |
+| `-al`, `-ic` | `natural`, `historic` |
+
+---
+#### Coppie che ingannano
+| Parola | Senso |
+|---|---|
+| `economic` | dell'economia |
+| `economical` | che fa risparmiare |
+| `historic` | memorabile |
+| `historical` | della storia |
+
+---
+#### Avverbi traditori
+`hard` = duramente, `hardly` = a malapena. `late` = tardi, `lately` = ultimamente.
+
+> `friendly` e `lovely` finiscono in `-ly` ma sono aggettivi.
+
+### Parole
+hopeful = fiducioso, pieno di speranza [agg] | I'm hopeful about next year. = Sono fiducioso per l'anno prossimo.
+hopeless = senza speranza; negato [agg] | I'm hopeless at maps. = Con le cartine sono negato.
+harmful = dannoso [agg] | Smoking is harmful. = Il fumo è dannoso.
+painful = doloroso [agg] | It was a painful injury. = È stata una ferita dolorosa.
+powerful = potente [agg] | It's a powerful computer. = È un computer potente.
+valuable = prezioso, di valore [agg] | Your advice is valuable. = I tuoi consigli sono preziosi.
+reasonable = ragionevole [agg] | The price is reasonable. = Il prezzo è ragionevole.
+natural = naturale [agg] | It's natural to feel nervous. = È naturale essere nervosi.
+attractive = attraente, interessante [agg] | It's an attractive offer. = È un'offerta interessante.
+economic = economico (dell'economia) [agg] | The economic crisis hit hard. = La crisi economica ha colpito forte.
+economical = che fa risparmiare [agg] | A small car is very economical. = Una macchina piccola fa risparmiare.
+historic = storico (memorabile) [agg] | It was a historic day. = È stato un giorno storico.
+historical = storico (della storia) [agg] | It's a historical novel. = È un romanzo storico.
+daily = quotidiano; ogni giorno [agg] | I take a daily walk. = Faccio una passeggiata quotidiana.
+
+### Dialogo | The guide | La guida
+Tom: Is this castle historical? = Questo castello è storico?
+Clare: It's historic. Something huge happened here. = È memorabile. Qui è successo qualcosa di enorme.
+Tom: What? = Che cosa?
+Clare: My grandparents met in the car park. = I miei nonni si sono conosciuti nel parcheggio.
+Tom: That's a very personal history. = È una storia molto personale.
+Clare: And valuable. Without it I wouldn't be here. = E preziosa. Senza, non ci sarei.
+Tom: Is there a guided tour? = C'è una visita guidata?
+Clare: Daily, but I'm hopeless at following it. = Ogni giorno, ma a seguirla sono negata.
+Tom: How much is it? = Quanto costa?
+Clare: A reasonable price: five pounds. = Un prezzo ragionevole: cinque sterline.
+Tom: Is it worth it? = Ne vale la pena?
+Clare: The coffee shop is very attractive. = Il bar è molto invitante.
+
+### Domande
+? Perché il castello è «memorabile» per Clare? {i suoi nonni si sono conosciuti lì | ci ha vissuto un re | è stato ricostruito}
+? Quanto costa la visita? {cinque sterline | dieci sterline | niente}
+? Che cosa le piace di più? {il bar | il parcheggio | la biblioteca}
+
+### Frasi
+It was a historic moment for our town. = È stato un momento storico per la nostra città.
+This car is very economical. = Questa macchina fa risparmiare molto.
+The government's economic plan is unclear. = Il piano economico del governo non è chiaro.
+It's harmful to sit for too long. = Fa male stare seduti troppo a lungo.
+I'm hopeless with names. = Con i nomi sono un disastro.
+Your help has been invaluable. = Il tuo aiuto è stato inestimabile.
+
+### Esercizi
+? The sun can be ___ to your skin. {harmful | hopeful | helpful} = Il sole può fare male alla pelle.
+? A small flat is more ___ to heat. {economical | economic | economist} = Un appartamento piccolo costa meno da riscaldare.
+? It was a ___ victory for the team. {historic | historical | history} = È stata una vittoria storica per la squadra.
+? The new engine is very ___. {powerful | power | powerless} = Il nuovo motore è molto potente.
+? He sings ___. {beautifully | beautiful | beauty} = Canta benissimo.
+? «Senza speranza» {hopeless | hopeful | helpless}
+? «Prezioso» {valuable | available | variable}
+? «Ragionevole» {reasonable | reliable | responsible}
+? «A malapena» {hardly | hard | highly}
+> Sono negato con le cartine. → I'm hopeless with maps. / I'm hopeless at maps.
+> È un prezzo ragionevole. → It's a reasonable price. / That's a reasonable price.
+~ He's been very quiet lately. = Ultimamente è stato molto silenzioso.
+~ They arrived at the station just in time. = Sono arrivati alla stazione appena in tempo.
+@ I can hardly hear you. → Che cosa vuol dire? {ti sento a malapena | ti sento benissimo | non voglio sentirti} = Ti sento a malapena.
+% The weather has been terrible lately. = Ultimamente il tempo è stato pessimo.
+! She drives very careful. → She drives very carefully. = Guida con molta prudenza. // Avverbio.
+! He works hardly every day. → He works hard every day. = Lavora sodo ogni giorno. // `hard`, non `hardly`.
+! It was a very economic car. → It was a very economical car. = Era una macchina che faceva risparmiare molto. // `economical`.
+! The man is very friendlily. → The man is very friendly. = Quell'uomo è molto cordiale. // `friendly` è già un aggettivo.
+& hard | heart
+
+### Traduci
+He speaks very quietly. = Parla molto piano.
+It was a famous battle. = È stata una battaglia famosa.
+She works very hard. = Lavora molto sodo.
+We hardly know each other. = Ci conosciamo appena.
+It's a very useful tool. = È uno strumento molto utile.
+They're playing beautifully. = Stanno suonando benissimo.
+
+### Parla
+- Descrivi la tua città con cinque aggettivi. → It's a lovely, peaceful, historic and friendly town.
+- Di' che cosa sai fare male. → I'm hopeless at cooking.
+
+### Scrivi
+Scrivi la presentazione di una città per turisti.
+modello: Welcome to a historic and attractive town. The food is delicious and reasonable. The people are friendly and helpful. There is a wonderful daily market, and the old streets are very peaceful.
+controlla: Almeno quattro aggettivi con un suffisso?
+controlla: Gli avverbi finiscono in `-ly` dove serve?
+
+### Glossario
+heat = riscaldare
+skin = pelle
+crisis = crisi
+unclear = poco chiaro
+invaluable = inestimabile
+moment = momento
+castle = castello
+guided = guidata
+quietly = piano, a bassa voce
+victory = vittoria
+beautifully = benissimo
+tool = strumento
+battle = battaglia
+delicious = delizioso
+
+## Giorno 319 | Verbi in -en e en-
+obiettivo: Formare verbi dai nomi e dagli aggettivi.
+breve: `-en` dopo: `wide` → `widen`.
+breve: `en-` prima: `large` → `enlarge`.
+breve: `long` → `lengthen`, `strong` → `strengthen`.
+breve: `en-` = rendere possibile: `enable`.
+extra: Di' che cosa vorresti rafforzare in te.
+
+### Lezione
+#### Aggettivo + en
+| Aggettivo | Verbo |
+|---|---|
+| `wide` | `widen` |
+| `weak` | `weaken` |
+| `short` | `shorten` |
+| `soft` | `soften` |
+| `dark` | `darken` |
+
+---
+#### Nome + en
+`length` → `lengthen`, `strength` → `strengthen`.
+
+---
+#### en- davanti
+`enable` = permettere · `ensure` = assicurare · `enlarge` = ingrandire · `endanger` = mettere in pericolo · `enrich` = arricchire
+
+> Il verbo in `-en` vuol dire sempre «rendere» o «diventare» così.
+
+### Parole
+widen = allargare [v; widened] | They're widening the road. = Stanno allargando la strada.
+strengthen = rafforzare [v; strengthened] | Exercise strengthens your muscles. = L'esercizio rafforza i muscoli.
+weaken = indebolire [v; weakened] | The illness weakened him. = La malattia lo ha indebolito.
+lengthen = allungare [v; lengthened] | The days are lengthening. = Le giornate si allungano.
+lighten = alleggerire; schiarire [v; lightened] | A joke can lighten the mood. = Una battuta può alleggerire l'atmosfera.
+darken = scurire; oscurarsi [v; darkened] | The sky darkened. = Il cielo si è oscurato.
+sharpen = affilare, appuntire [v; sharpened] | Sharpen your pencil. = Appuntisci la matita.
+soften = ammorbidire [v; softened] | Butter softens in the sun. = Il burro si ammorbidisce al sole.
+loosen = allentare [v; loosened] | Loosen your tie. = Allenta la cravatta.
+deepen = approfondire [v; deepened] | The course deepens your knowledge. = Il corso approfondisce le conoscenze.
+enable = permettere di, consentire [v; enabled] | The app enables you to learn fast. = L'app ti permette di imparare in fretta.
+ensure = assicurare, garantire [v; ensured] | Please ensure the door is locked. = Si assicuri che la porta sia chiusa a chiave.
+enlarge = ingrandire [v; enlarged] | Can you enlarge the photo? = Puoi ingrandire la foto?
+endanger = mettere in pericolo [v; endangered] | Pollution endangers wildlife. = L'inquinamento mette in pericolo la fauna.
+
+### Dialogo | The road works | I lavori sulla strada
+Sam: They're widening our street again. = Stanno allargando di nuovo la nostra strada.
+Rob: To shorten the journey? = Per accorciare il tragitto?
+Sam: They say it will ensure safety. = Dicono che garantirà la sicurezza.
+Rob: Or endanger the trees. = O che metterà in pericolo gli alberi.
+Sam: They've already darkened the pavement with mud. = Hanno già scurito il marciapiede di fango.
+Rob: Can't the council soften the plan? = Il comune non può ammorbidire il piano?
+Sam: A meeting will enable us to complain. = Una riunione ci permetterà di protestare.
+Rob: Will it strengthen our case? = Rafforzerà la nostra causa?
+Sam: If we enlarge the group. = Se ingrandiamo il gruppo.
+Rob: Who's in it? = Chi ne fa parte?
+Sam: You, me and a very loud neighbour. = Tu, io e un vicino molto rumoroso.
+Rob: That should lengthen the meeting. = Questo allungherà la riunione.
+
+### Domande
+? Che cosa stanno facendo alla strada? {la stanno allargando | la stanno chiudendo | la stanno asfaltando di notte}
+? Che cosa teme Rob? {che gli alberi siano in pericolo | che il traffico aumenti | che il pub chiuda}
+? Chi fa parte del gruppo? {Sam, Rob e un vicino rumoroso | tutta la strada | il sindaco}
+
+### Frasi
+The road is being widened this month. = La strada viene allargata questo mese.
+Regular exercise strengthens your heart. = L'esercizio regolare rafforza il cuore.
+The new law enables people to work from home. = La nuova legge permette alle persone di lavorare da casa.
+Please ensure that the lights are off. = Si assicuri che le luci siano spente.
+I need to sharpen my memory. = Devo affinare la memoria.
+The skies darkened before the storm. = Il cielo si è oscurato prima del temporale.
+
+### Esercizi
+? We need to ___ the road: it's too narrow. {widen | weaken | wake} = Bisogna allargare la strada: è troppo stretta.
+? Exercise will ___ your muscles. {strengthen | lengthen | loosen} = L'esercizio rafforzerà i muscoli.
+? A scholarship will ___ her to study. {enable | enlarge | endanger} = Una borsa di studio le permetterà di studiare.
+? Please ___ the door is locked. {ensure | insure | assure to} = Si assicuri che la porta sia chiusa a chiave.
+? The sky began to ___ before the storm. {darken | lighten | sharpen} = Il cielo ha cominciato a scurirsi prima del temporale.
+? «Allentare» {loosen | lessen | lose}
+? «Ammorbidire» {soften | sharpen | shorten}
+? «Ingrandire» {enlarge | enrich | encourage}
+? «Mettere in pericolo» {endanger | enforce | entertain}
+> Puoi ingrandire la foto? → Can you enlarge the photo? / Could you enlarge the picture?
+> Lo stress può indebolirti. → Stress can weaken you.
+~ The course has deepened my understanding of the subject. = Il corso ha approfondito la mia comprensione dell'argomento.
+~ A short walk will lighten your mood. = Una breve passeggiata ti alleggerirà l'umore.
+@ Loosen up! → Che cosa vuol dire? {rilassati | stringi di più | alzati} = Rilassati!
+% The company wants to strengthen its position. = L'azienda vuole rafforzare la sua posizione.
+! We will widing the street. → We will widen the street. = Allargheremo la strada. // Il verbo è `widen`.
+! This will enable to me to study. → This will enable me to study. = Questo mi permetterà di studiare. // `enable someone to`.
+! The sun softs the butter. → The sun softens the butter. = Il sole ammorbidisce il burro. // `soften`.
+! We must ensure to lock the door. → We must ensure that the door is locked. / We must make sure to lock the door. = Dobbiamo assicurarci di chiudere a chiave. // `ensure that` oppure `make sure to`.
+& wide | wade
+
+### Traduci
+The road is too narrow. = La strada è troppo stretta.
+They want to make the room bigger. = Vogliono ingrandire la stanza.
+Smoking harms your health. = Il fumo danneggia la salute.
+Running makes your legs strong. = La corsa rende forti le gambe.
+The tickets allow us to travel. = I biglietti ci permettono di viaggiare.
+It got dark very early. = Si è fatto buio molto presto.
+
+### Parla
+- Di' che cosa vuoi rafforzare. → I want to strengthen my spoken English.
+- Parla di un cambiamento in città. → They're widening the road and enlarging the park.
+
+### Scrivi
+Scrivi a un comune su un progetto.
+modello: Dear Sir or Madam, I understand that the council intends to widen Bridge Street. While this may shorten journeys, it will endanger several old trees. Please ensure that residents are consulted before any work starts.
+controlla: Almeno tre verbi in `-en` o `en-`?
+controlla: Il registro è formale?
+
+### Glossario
+insure = assicurare (contro i danni)
+scholarship = borsa di studio
+mud = fango
+consulted = consultati
+memory = memoria
+narrow = stretto
+spoken = parlato
+wade = guadare
+harms = danneggia
+group = gruppo
+
+## Giorno 320 | Famiglie di parole
+obiettivo: Vedere insieme il verbo, il nome, l'aggettivo e l'avverbio.
+breve: `succeed`, `success`, `successful`.
+breve: `compete`, `competition`, `competitive`.
+breve: Impara la famiglia, non la parola da sola.
+breve: Ogni parte del discorso ha il suo posto.
+extra: Scrivi la famiglia di una parola che usi spesso.
+
+### Lezione
+#### Quattro famiglie
+| Verbo | Nome | Aggettivo |
+|---|---|---|
+| `succeed` | `success` | `successful` |
+| `compete` | `competition` | `competitive` |
+| `create` | `creation` | `creative` |
+| `produce` | `product` | `productive` |
+
+---
+#### L'avverbio
+`successfully`, `competitively`, `creatively`: quasi sempre `-ly`.
+
+---
+#### Dove va
+Dopo `be`: l'aggettivo. Dopo un verbo: l'avverbio. Dopo `the` o `a`: il nome.
+
+> Negli esercizi di «formazione delle parole» guarda la frase: ti serve un nome, un aggettivo o un avverbio?
+
+### Parole
+successfully = con successo [avv] | We successfully completed the course. = Abbiamo completato il corso con successo.
+compete = competere, gareggiare [v; competed] | Ten teams will compete. = Gareggeranno dieci squadre.
+competitive = competitivo [agg] | It's a very competitive market. = È un mercato molto competitivo.
+competitor = concorrente [n] | We have a new competitor. = Abbiamo un nuovo concorrente.
+production = produzione [n] | Production has fallen. = La produzione è calata.
+productive = produttivo [agg] | It was a productive meeting. = È stata una riunione produttiva.
+creation = creazione [n] | The creation of jobs is important. = La creazione di posti di lavoro è importante.
+creativity = creatività [n] | Creativity can be learnt. = La creatività si può imparare.
+analysis = analisi [n; pl. analyses] | We need a careful analysis. = Ci serve un'analisi attenta.
+analyse = analizzare [v; analysed] | Let's analyse the results. = Analizziamo i risultati.
+attraction = attrazione [n] | The castle is a popular attraction. = Il castello è un'attrazione popolare.
+imaginative = fantasioso, che ha fantasia [agg] | She's a very imaginative writer. = È una scrittrice molto fantasiosa.
+
+### Dialogo | The bakery | La panetteria
+Kim: Is your bakery successful? = La tua panetteria va bene?
+Leo: Very competitive, actually. There are three in the street. = C'è molta concorrenza, in realtà. Ce ne sono tre nella via.
+Kim: How do you compete? = E come fate a competere?
+Leo: With creativity. = Con la creatività.
+Kim: Such as? = Per esempio?
+Leo: Our latest creation is a bread with no bread. = La nostra ultima creazione è un pane senza pane.
+Kim: Is that productive? = È produttivo?
+Leo: Production costs are very low. = I costi di produzione sono bassissimi.
+Kim: And your competitors? = E i concorrenti?
+Leo: They're analysing it. = Lo stanno analizzando.
+Kim: Do customers like it? = Ai clienti piace?
+Leo: Those who bought it haven't come back. = Quelli che l'hanno comprato non sono più tornati.
+
+### Domande
+? Quante panetterie ci sono nella via? {tre | una | dieci}
+? Qual è l'ultima creazione? {un pane senza pane | una torta al cioccolato | un panino gigante}
+? Che cosa fanno i concorrenti? {lo stanno analizzando | lo copiano | protestano}
+
+### Frasi
+She successfully passed all her exams. = Ha superato con successo tutti gli esami.
+The job market is very competitive. = Il mercato del lavoro è molto competitivo.
+It's been a productive morning. = È stata una mattinata produttiva.
+We've made a careful analysis of the data. = Abbiamo fatto un'analisi attenta dei dati.
+His success is due to hard work. = Il suo successo è dovuto al duro lavoro.
+Children are wonderfully imaginative. = I bambini hanno una fantasia meravigliosa.
+
+### Esercizi
+? She ___ completed the course. {successfully | successful | success} = Ha completato il corso con successo.
+? The ___ was fierce: two hundred people applied. {competition | competitive | compete} = La concorrenza era spietata: si sono candidate duecento persone.
+? He is very ___ and hates losing. {competitive | competition | competitor} = È molto competitivo e odia perdere.
+? We had a very ___ discussion. {productive | production | product} = Abbiamo avuto una discussione molto produttiva.
+? The museum is the main tourist ___. {attraction | attractive | attracted} = Il museo è la principale attrazione turistica.
+? «Creatività» {creativity | creation | creative}
+? «Analizzare» {analyse | apologise | organise}
+? «Gareggiare» {compete | complete | compare}
+? «Fantasioso» {imaginative | imaginary | imaginable}
+> Completa con la forma giusta di SUCCEED: It was a very ___ trip. → successful
+> Completa con la forma giusta di PRODUCE: ___ rose last year. → Production
+~ We are facing strong competition from abroad. = Affrontiamo una forte concorrenza dall'estero.
+~ The analysis showed that sales had fallen. = L'analisi ha mostrato che le vendite erano calate.
+@ She's a very creative thinker. → Com'è? {ha idee nuove | non ha idee | è molto veloce} = Ha una mente molto creativa.
+% The team is competing for the first time. = La squadra gareggia per la prima volta.
+! It was a very success film. → It was a very successful film. = È stato un film di grande successo. // Serve l'aggettivo.
+! We need to analize the data. → We need to analyse the data. = Dobbiamo analizzare i dati. // Si scrive `analyse`.
+! He works very productive. → He works very productively. = Lavora in modo molto produttivo. // Avverbio.
+! The competence is very strong here. → The competition is very strong here. = Qui c'è molta concorrenza. // Concorrenza: `competition`.
+& compete | complete
+
+### Traduci
+It was a very successful year. = È stato un anno di grande successo.
+We work with several competitors. = Lavoriamo con diversi concorrenti.
+Factory output has fallen. = La produzione della fabbrica è calata.
+He is a very creative person. = È una persona molto creativa.
+The results are being studied. = I risultati vengono studiati.
+It's a famous place to visit. = È un posto famoso da visitare.
+
+### Parla
+- Racconta un successo e come ci sei riuscito. → I successfully learnt to swim, after many lessons.
+- Parla della concorrenza nel tuo lavoro. → The job market is very competitive.
+
+### Scrivi
+Descrivi una piccola impresa con una famiglia di parole.
+modello: The bakery is successful because of its creativity. It competes with three others, but its production is very productive. Its latest creation is very popular with tourists and has become an attraction.
+controlla: Almeno due famiglie di parole diverse?
+controlla: Nome, aggettivo e avverbio al posto giusto?
+
+### Glossario
+market = mercato
+data = dati
+fierce = spietato
+thinker = pensatore
+imaginary = immaginario
+imaginable = immaginabile
+competence = competenza
+output = produzione
+compare = confrontare
+productively = in modo produttivo
+wonderfully = meravigliosamente
+
+## Giorno 321 | Riscrivere una frase
+obiettivo: Dire la stessa cosa in un altro modo, con una parola data.
+breve: Il senso deve restare uguale.
+breve: La parola data non si cambia.
+breve: Si scrivono da due a cinque parole.
+breve: Le contrazioni contano come due parole.
+extra: Riscrivi tre frasi di ieri in un altro modo.
+
+### Lezione
+#### Come si fa
+| Frase di partenza | Riscrittura |
+|---|---|
+| `It's ages since I saw him.` | `I haven't seen him for ages.` |
+| `I can't afford it.` | `It's too expensive for me.` |
+| `It's not necessary to come.` | `You don't have to come.` |
+
+---
+#### Che cosa controllare
+I tempi verbali, il soggetto, le preposizioni.
+
+---
+#### Schemi che tornano spesso
+`too` e `enough` · `such` e `so` · passivo · discorso indiretto · condizionali · `wish`.
+
+> Prima rileggi le due frasi: devono dire la stessa cosa, né di più né di meno.
+
+### Parole
+key word = parola chiave [n] | Use the key word given. = Usa la parola chiave indicata.
+transformation = trasformazione, riscrittura [n] | It's a transformation exercise. = È un esercizio di riscrittura.
+unchanged = invariato [agg] | The meaning must stay unchanged. = Il senso deve restare invariato.
+equivalent = equivalente [agg] | These two phrases are equivalent. = Queste due espressioni sono equivalenti.
+omit = omettere, tralasciare [v; omitted] | You can omit the word "that". = Puoi omettere la parola «that».
+rephrase = riformulare [v; rephrased] | Could you rephrase the question? = Potrebbe riformulare la domanda?
+synonym = sinonimo [n] | "Big" and "large" are synonyms. = «Big» e «large» sono sinonimi.
+contraction = contrazione [n] | "Don't" is a contraction. = «Don't» è una contrazione.
+structure = struttura [n] | Look at the structure of the sentence. = Guarda la struttura della frase.
+noun = nome, sostantivo [n] | "Table" is a noun. = «Table» è un nome.
+adjective = aggettivo [n] | "Big" is an adjective. = «Big» è un aggettivo.
+adverb = avverbio [n] | "Slowly" is an adverb. = «Slowly» è un avverbio.
+gap = spazio vuoto [n] | Fill the gap with one word. = Riempi lo spazio con una parola.
+
+### Dialogo | The test | La prova
+Ann: I can't do question three. = La tre non mi viene.
+Dan: Read it out. = Leggimela.
+Ann: "I last saw him in May." Key word: SINCE. = «L'ho visto l'ultima volta a maggio.» Parola chiave: SINCE.
+Dan: "I haven't seen him since May." = «Non lo vedo da maggio.»
+Ann: That was fast. = Che velocità.
+Dan: Think about the meaning, not the words. = Pensa al senso, non alle parole.
+Ann: Number four: "It's too cold to swim." Key word: ENOUGH. = La quattro: «Fa troppo freddo per nuotare.» Parola chiave: ENOUGH.
+Dan: "It isn't warm enough to swim." = «Non fa abbastanza caldo per nuotare.»
+Ann: And number five: "We argued." Key word: ARGUMENT. = E la cinque: «Abbiamo litigato.» Parola chiave: ARGUMENT.
+Dan: "We had an argument." = «Abbiamo avuto una lite.»
+Ann: Can we have one now? = Possiamo litigare adesso?
+Dan: Only if you use the key word. = Solo se usi la parola chiave.
+
+### Domande
+? Che cosa chiede Ann alla fine? {di litigare | di andare a nuotare | di vedere un amico}
+? Qual è il consiglio di Dan? {pensare al senso, non alle parole | imparare a memoria | scrivere velocemente}
+? Con SINCE, come si riscrive «I last saw him in May»? {I haven't seen him since May | I didn't see him since May | I don't see him since May}
+
+### Frasi
+It's ages since we last met. = È un secolo che non ci vediamo.
+You don't have to come if you're busy. = Non sei obbligato a venire se hai da fare.
+The film was such a success that they made a sequel. = Il film ha avuto un tale successo che hanno fatto un seguito.
+It was so cold that we stayed in. = Faceva così freddo che siamo rimasti a casa.
+I wish I hadn't said that. = Vorrei non averlo detto.
+Could you rephrase that, please? = Potrebbe dirlo in un altro modo, per favore?
+
+### Esercizi
+? It's ages since I saw him. (FOR) I ___ ages. {haven't seen him for | didn't see him since | don't see him for} = Non lo vedo da un secolo.
+? It's too hot to run. (ENOUGH) It isn't ___ to run. {cool enough | enough cool | too cool} = Non fa abbastanza fresco per correre.
+? "I'm tired," she said. (SAID) She ___ tired. {said she was | said she is being | told she was} = Ha detto che era stanca.
+? Someone stole my bike. (WAS) My bike ___. {was stolen | was stealing | has stealing} = Mi hanno rubato la bicicletta.
+? It was such a long film. (SO) The film ___ that I slept. {was so long | so was long | was such long} = Il film era così lungo che ho dormito.
+? «Riformulare» {rephrase | refuse | reply}
+? «Invariato» {unchanged | unfair | unlikely}
+? «Omettere» {omit | admit | offer}
+? «Sinonimo» {synonym | symbol | system}
+> Riscrivi con SINCE: I last visited in March. → I haven't visited since March. / I have not visited since March.
+> Riscrivi con HAVE: It isn't necessary for you to wait. → You don't have to wait.
+> Riscrivi con WISH: I'm sorry I didn't call. → I wish I had called. / I wish I'd called.
+~ The road is so narrow that two cars can't pass. = La strada è così stretta che due auto non passano.
+~ You'd better rephrase your question. = È meglio che riformuli la domanda.
+@ Put it another way. → Che cosa chiede? {di dirlo in modo diverso | di metterlo altrove | di ripeterlo identico} = Dillo in un altro modo.
+% The meaning stays the same. = Il senso resta lo stesso.
+! I haven't seen him since three years. → I haven't seen him for three years. = Non lo vedo da tre anni. // `for` con la durata.
+! It was so a good day. → It was such a good day. = È stata una giornata così bella. // `such a` + nome.
+! She told she was tired. → She said she was tired. = Ha detto che era stanca. // `tell` vuole una persona.
+! My car was stole. → My car was stolen. = Mi hanno rubato la macchina. // Participio.
+& than | then
+
+### Traduci
+I haven't been there since June. = Non ci vado da giugno.
+It isn't warm enough to swim. = Non fa abbastanza caldo per nuotare.
+You needn't wait. = Non c'è bisogno che aspetti.
+It was such a nice day! = Era una giornata così bella!
+I'm sorry I forgot. = Mi dispiace di essermene dimenticato.
+Please say it again. = Per favore, ripetilo.
+
+### Parla
+- Di' la stessa cosa in due modi. → I can't afford it. It's too expensive for me.
+- Riscrivi una frase di ieri. → The bakery is successful. It has a lot of success.
+
+### Scrivi
+Riscrivi queste tre frasi in un altro modo.
+modello: I haven't been to Rome for years. It isn't warm enough to swim. The film was so long that I left.
+controlla: Il senso è uguale alla frase di partenza?
+controlla: Il tempo verbale è giusto?
+
+### Glossario
+phrases = espressioni
+symbol = simbolo
+completed = completato
+
+## Giorno 322 | Ripasso · How English builds words
+obiettivo: Rivedere la formazione delle parole leggendo un testo sul lessico inglese.
+
+### Lettura | How English builds words | Come l'inglese costruisce le parole
+English is a language that likes to borrow and to build. = L'inglese è una lingua che ama prendere in prestito e costruire.
+From one short word it can make a whole family: "care" becomes "careful", "careless", "carefully" and "carelessness". = Da una parola breve può ricavare un'intera famiglia: «care» diventa «careful», «careless», «carefully» e «carelessness».
+The trick is to read the parts. = Il segreto è leggere i pezzi.
+When a word ends in "-ness", you probably have a noun; when it ends in "-ous", an adjective; and a word like "quickly" is very often an adverb. = Se una parola finisce in «-ness», hai probabilmente un nome; se finisce in «-ous», un aggettivo; e una parola come «quickly» è molto spesso un avverbio.
+Prefixes change the meaning instead: "un-", "dis-" and "mis-" can turn a pleasant word into an unpleasant one. = I prefissi invece cambiano il senso: «un-», «dis-» e «mis-» possono trasformare una parola gradevole in una sgradevole.
+There are traps, of course. = Le trappole ci sono, naturalmente.
+"Hardly" does not mean "in a hard way", and "friendly" is not an adverb. = «Hardly» non vuol dire «con durezza» e «friendly» non è un avverbio.
+Spelling can also be impolite: "long" turns into "length", and "explain" loses a letter in "explanation". = Anche la grafia può essere dispettosa: «long» diventa «length» ed «explain» perde una lettera in «explanation».
+If you want to strengthen your vocabulary, do not learn words one at a time. = Se vuoi rafforzare il lessico, non imparare le parole una alla volta.
+Collect families: a single verb can give you five or six friends. = Raccogli famiglie: un solo verbo può darti cinque o sei amici.
+
+### Domande
+? Come si capisce che una parola è probabilmente un nome? {dal suffisso «-ness» | dalla lunghezza | dalla pronuncia}
+? Che cosa fanno i prefissi? {cambiano il significato | cambiano solo la grafia | formano il plurale}
+? Quale trappola cita il testo? {«hardly» non vuol dire «con durezza» | «friendly» è un verbo | «long» è un avverbio}
+? Che cosa consiglia di raccogliere? {famiglie di parole | liste in ordine alfabetico | sinonimi soltanto}
+
+### Scrivi
+Scrivi la famiglia di una parola e una frase per ciascuna.
+modello: Decide, decision, decisive, decisively. I can't decide. It was a hard decision. She was very decisive. He spoke decisively.
+controlla: Almeno tre forme diverse?
+controlla: Ogni forma è usata in una frase giusta?
+
+### Parla
+- Spiega un prefisso con due esempi. → «Mis» means wrongly, as in misunderstand and misbehave.
+- Di' una famiglia di parole che conosci. → Success, successful, successfully.
+
+### Glossario
+borrow = prendere in prestito
+build = costruire
+whole = intero
+pleasant = gradevole
+unpleasant = sgradevole
+collect = raccogliere
+spelling = grafia
+trick = trucco
+letter = lettera
+carelessness = sbadataggine
+carefully = con attenzione
+decisively = con decisione
+wrongly = in modo sbagliato
+length = lunghezza
+vocabulary = lessico
+un = (prefisso) non
+dis = (prefisso) contrario
+mis = (prefisso) in modo sbagliato
+ness = (suffisso) dei nomi
+ous = (suffisso) degli aggettivi

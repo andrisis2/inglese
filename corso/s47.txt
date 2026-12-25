@@ -1,0 +1,737 @@
+# Settimana 47 | Conversare
+
+## Giorno 323 | Essere d'accordo (e no) con garbo
+obiettivo: Dire sì e no senza offendere nessuno.
+breve: `I couldn't agree more.` = sono del tutto d'accordo.
+breve: `Fair enough.` = va bene, ci sta.
+breve: `I take your point, but …` = capisco, però…
+breve: Prima riconosci, poi dissenti.
+extra: Rispondi a tre opinioni senza mai dire solo «no».
+
+### Lezione
+#### Sono d'accordo
+`I couldn't agree more.` · `That's a good point.` · `Absolutely.`
+
+---
+#### Sono d'accordo a metà
+| Frase | Senso |
+|---|---|
+| `Up to a point.` | fino a un certo punto |
+| `To some extent.` | in parte |
+| `I take your point, but …` | capisco, però |
+
+---
+#### Non sono d'accordo
+`I'm not so sure about that.` · `I see it rather differently.` · `With respect, …`
+
+> In inglese un «no» secco suona brusco: apri sempre con un piccolo riconoscimento.
+
+### Parole
+I couldn't agree more = sono pienamente d'accordo [espr] | I couldn't agree more. = Sono pienamente d'accordo.
+that's a good point = è un'osservazione giusta [espr] | That's a good point. = È un'osservazione giusta.
+I'm not so sure = non ne sono così sicuro [espr] | I'm not so sure about that. = Non ne sono così sicuro.
+I take your point = capisco quello che vuoi dire [espr] | I take your point, but it's expensive. = Capisco, però è costoso.
+with respect = con tutto il rispetto [espr] | With respect, you're mistaken. = Con tutto il rispetto, si sbaglia.
+up to a point = fino a un certo punto [espr] | I agree up to a point. = Sono d'accordo fino a un certo punto.
+to some extent = in una certa misura [espr] | To some extent that's true. = In parte è vero.
+fair enough = va bene, ci sta [espr] | Fair enough, let's go. = Va bene, andiamo.
+I beg to differ = mi permetto di dissentire [espr] | I beg to differ. = Mi permetto di dissentire.
+mistaken = in errore [agg] | I think you're mistaken. = Credo che ti sbagli.
+
+### Dialogo | The debate | Il dibattito
+Clare: Cities should ban all cars. = Le città dovrebbero vietare tutte le auto.
+Raj: I couldn't agree more. = Sono pienamente d'accordo.
+Clare: Really? = Davvero?
+Raj: Up to a point. Not mine. = Fino a un certo punto. La mia no.
+Clare: With respect, yours is the worst. = Con tutto il rispetto, la tua è la peggiore.
+Raj: I take your point. But it's very comfortable. = Capisco. Ma è molto comoda.
+Clare: That's a good point. It's also old. = È un'osservazione giusta. È anche vecchia.
+Raj: I'm not so sure about that. = Non ne sono così sicuro.
+Clare: It's from 1998. = È del 1998.
+Raj: Fair enough. But the bus is from 1980. = Va bene. Ma l'autobus è del 1980.
+Clare: I beg to differ. The bus is from last year. = Mi permetto di dissentire. L'autobus è dell'anno scorso.
+Raj: Then I've been waiting for the wrong bus. = Allora ho aspettato l'autobus sbagliato.
+
+### Domande
+? Che cosa propone Clare? {di vietare tutte le auto nelle città | di comprare un autobus | di vendere le auto vecchie}
+? Raj è d'accordo? {solo fino a un certo punto | del tutto | per niente}
+? Di che anno è l'auto di Raj? {del 1998 | del 1980 | dell'anno scorso}
+
+### Frasi
+I see what you mean, but I can't agree. = Capisco che cosa intendi, ma non posso essere d'accordo.
+That's a good point, I hadn't thought of it. = È un'osservazione giusta, non ci avevo pensato.
+I'm afraid I see it differently. = Temo di vederla diversamente.
+You've got a point there. = Su questo hai ragione.
+To some extent, I think you're right. = In parte, penso che tu abbia ragione.
+I'm sorry, but that isn't quite true. = Mi scusi, ma non è del tutto vero.
+
+### Esercizi
+? "This film is brilliant." I couldn't agree ___. {more | most | much} = «Questo film è splendido.» Sono pienamente d'accordo.
+? I take your ___, but it's too risky. {point | pointing | party} = Capisco, però è troppo rischioso.
+? I agree up to a ___. {point | part | place} = Sono d'accordo fino a un certo punto.
+? Fair ___, you're the boss. {enough | plenty | even} = Va bene, il capo sei tu.
+? To some ___, you're right. {extent | amount | size} = In una certa misura hai ragione.
+? «Mi permetto di dissentire» {I beg to differ | I beg your pardon | I'm begging you}
+? «Con tutto il rispetto» {with respect | with regard | with pleasure}
+? «In errore» {mistaken | missing | misled}
+? «Ci sta, va bene» {fair enough | at once | no wonder}
+> Sono pienamente d'accordo con te. → I couldn't agree more with you. / I completely agree with you.
+> Capisco il tuo punto di vista, però non sono d'accordo. → I take your point, but I don't agree. / I see your point, but I don't agree.
+~ I'm not sure that's the whole story. = Non sono sicuro che sia tutta la storia.
+~ You may be right, but I doubt it. = Magari hai ragione, ma ne dubito.
+@ I see it rather differently. → Che cosa vuol dire? {non sono d'accordo | sono d'accordo | non ho capito} = La vedo piuttosto diversamente.
+% With respect, I think there's another side. = Con tutto il rispetto, credo ci sia un altro lato.
+! I am not agree. → I don't agree. / I disagree. = Non sono d'accordo. // `agree` è un verbo.
+! I'm totally agree with you. → I totally agree with you. = Sono totalmente d'accordo con te. // Niente `am`.
+! You've reason. → You're right. / You've got a point. = Hai ragione. // Avere ragione si dice `be right`.
+! According with me, it's wrong. → In my opinion, it's wrong. / I think it's wrong. = Secondo me è sbagliato. // Per se stessi: `in my opinion`.
+& beg | bag
+
+### Traduci
+I agree with you. = Sono d'accordo con te.
+I'm not sure. = Non sono sicuro.
+You're right about that. = Su questo hai ragione.
+I think you're wrong. = Credo che tu abbia torto.
+That's true, but it's expensive. = È vero, però è costoso.
+In my opinion, it isn't a good idea. = Secondo me non è una buona idea.
+
+### Parla
+- Rispondi: «Cats are better than dogs.» → I'm not so sure. Dogs are very friendly.
+- Rispondi: «Phones are ruining society.» → Up to a point, but they also help people.
+
+### Scrivi
+Scrivi la risposta a un'opinione che non condividi.
+modello: I take your point about traffic, but I'm not so sure about banning cars. To some extent you're right: the air would be cleaner. However, many people live far from the centre.
+controlla: Riconosci prima di dissentire?
+controlla: Almeno due espressioni di oggi?
+
+### Glossario
+brilliant = splendido
+risky = rischioso
+amount = quantità
+side = lato, parte
+banning = vietare
+ruining = rovinando
+society = società
+ban = vietare
+boss = capo
+differently = diversamente
+totally = totalmente
+
+## Giorno 324 | Prendere tempo e interrompere
+obiettivo: Guadagnare qualche secondo e entrare in una conversazione.
+breve: `Let me see …` = vediamo…
+breve: `Sorry to interrupt, but …` = scusa se interrompo.
+breve: `Where was I?` = dov'ero rimasto?
+breve: Il silenzio va riempito con parole, non con «ehm».
+extra: Allenati a dire «let me think» prima di rispondere.
+
+### Lezione
+#### Prendere tempo
+`Let me see.` · `That's a good question.` · `Bear with me a moment.`
+
+---
+#### Interrompere
+| Frase | Quando |
+|---|---|
+| `Sorry to interrupt, but …` | subito |
+| `If I could just come in here …` | in riunione |
+| `Can I just say something?` | con amici |
+
+---
+#### Tornare al punto
+`Where was I?` · `As I was saying, …` · `Anyway, …`
+
+> Chi interrompe con garbo sembra più sicuro di chi aspetta per sempre.
+
+### Parole
+let me see = vediamo [espr] | Let me see, when was it? = Vediamo, quando è stato?
+let me think = fammi pensare [espr] | Let me think for a second. = Fammi pensare un secondo.
+that's a good question = bella domanda [espr] | That's a good question. = Bella domanda.
+sorry to interrupt = scusa se interrompo [espr] | Sorry to interrupt, but we're out of time. = Scusate se interrompo, ma il tempo è scaduto.
+if I could just come in = se posso intervenire [espr] | If I could just come in here. = Se posso intervenire un momento.
+where was I = dov'ero rimasto [espr] | Sorry, where was I? = Scusate, dov'ero rimasto?
+bear with me = un attimo di pazienza [espr] | Bear with me while I find the file. = Un attimo di pazienza, cerco il file.
+as I was saying = come stavo dicendo [espr] | As I was saying, it's urgent. = Come stavo dicendo, è urgente.
+
+### Dialogo | The radio interview | L'intervista alla radio
+Jo: Why did you write the book? = Perché ha scritto il libro?
+Tom: That's a good question. Let me think. = Bella domanda. Fammi pensare.
+Jo: Take your time. = Faccia con calma.
+Tom: Well, it all began when I was young. = Dunque, tutto è cominciato quando ero giovane.
+Jo: Sorry to interrupt, but we've only got one minute. = Scusi se interrompo, ma abbiamo solo un minuto.
+Tom: Bear with me. When I was very young... = Un attimo di pazienza. Quando ero molto giovane...
+Jo: If I could just come in here. Forty seconds. = Se posso intervenire: quaranta secondi.
+Tom: Where was I? = Dov'ero rimasto?
+Jo: Young. = Giovane.
+Tom: As I was saying, I was young, and then I got older. = Come stavo dicendo, ero giovane, poi sono cresciuto.
+Jo: Fascinating. We're out of time. = Affascinante. Il tempo è scaduto.
+Tom: But I haven't mentioned the book! = Ma non ho ancora parlato del libro!
+
+### Domande
+? Qual è la domanda di Jo? {perché ha scritto il libro | quando è nato | dove vive}
+? Perché Jo interrompe? {resta solo un minuto | si è rotto il microfono | non le interessa}
+? Di che cosa non riesce a parlare Tom? {del libro | della sua infanzia | di Jo}
+
+### Frasi
+Let me see, I think it was on a Tuesday. = Vediamo, credo fosse un martedì.
+Sorry to interrupt, but the taxi's here. = Scusate se interrompo, ma il taxi è arrivato.
+Bear with me, I'm just looking for your file. = Un attimo di pazienza, sto cercando la sua pratica.
+Where was I? Oh yes, the holiday. = Dov'ero rimasto? Ah sì, la vacanza.
+Can I just say something before we start? = Posso dire una cosa prima di cominciare?
+Sorry, you go first. = Scusa, prima tu.
+
+### Esercizi
+? Bear ___ me a moment. {with | to | for} = Un attimo di pazienza.
+? Sorry to ___, but we're running late. {interrupt | interest | introduce} = Scusate se interrompo, ma siamo in ritardo.
+? As I was ___, we need more time. {saying | telling | speaking} = Come stavo dicendo, ci serve più tempo.
+? ___ was I? {Where | When | What} = Dov'ero rimasto?
+? Let me ___: it was in May. {think | thought | thinking} = Fammi pensare: era a maggio.
+? «Intervenire in una riunione» {come in | come down | come up}
+? «Esitare» {hesitate | estimate | hibernate}
+? «Urgente» {urgent | useful | unfair}
+? «Faccia con calma» {take your time | take your coat | take a seat}
+> Scusa se ti interrompo, ma sei in ritardo. → Sorry to interrupt, but you're late. / Sorry to interrupt, but you are late.
+> Vediamo, quando è successo? → Let me see, when did it happen?
+~ If I could just come in here, I'd like to add something. = Se posso intervenire, vorrei aggiungere una cosa.
+~ Please don't interrupt while I'm speaking. = Non interrompere mentre parlo, per favore.
+@ Bear with me. → Che cosa chiede? {di aspettare un momento | di sopportare un orso | di andare via} = Abbi pazienza.
+% Now, where were we? = Allora, dov'eravamo rimasti?
+! Sorry for interrupting you, but can I say something? → Sorry to interrupt you, but can I say something? = Scusa se ti interrompo, posso dire una cosa? // Prima di dire la frase: `sorry to`.
+! Let me to think. → Let me think. = Fammi pensare. // `let me` + forma base.
+! Wait me a moment. → Wait for me a moment. / Give me a moment. = Aspettami un attimo. // `wait for`.
+! What I was saying? → What was I saying? = Che cosa stavo dicendo? // Domanda: ausiliare prima del soggetto.
+& saying | staying
+
+### Traduci
+Let me think for a moment. = Fammi pensare un attimo.
+Sorry, can I say something? = Scusa, posso dire una cosa?
+Just a second, please. = Un secondo, per favore.
+We were talking about holidays. = Stavamo parlando di vacanze.
+Don't interrupt your sister. = Non interrompere tua sorella.
+I'm sorry, please go on. = Scusa, continua pure.
+
+### Parla
+- Rispondi a «What do you think?» senza rispondere subito. → That's a good question. Let me see.
+- Interrompi con garbo per dire una cosa urgente. → Sorry to interrupt, but there's a phone call for you.
+
+### Scrivi
+Scrivi l'inizio di un intervento in una riunione.
+modello: Sorry to interrupt, but if I could just come in here. As I was saying yesterday, we need more time. Bear with me while I explain why.
+controlla: Un'interruzione cortese?
+controlla: Un ritorno al punto?
+
+### Glossario
+fascinating = affascinante
+running late = in ritardo
+seconds = secondi
+answering = rispondere
+matter = questione
+
+## Giorno 325 | Chiedere chiarimenti
+obiettivo: Far ripetere e precisare senza sembrare distratto.
+breve: `What do you mean by …?` = che cosa intendi con…?
+breve: `Are you saying that …?` = stai dicendo che…?
+breve: `If I understand correctly, …` = se ho capito bene.
+breve: Ripeti con parole tue per controllare.
+extra: Riassumi a voce alta quello che hai capito in un podcast.
+
+### Lezione
+#### Chiedere
+`What do you mean by that?` · `Could you elaborate on that?` · `Sorry, I didn't quite catch that.`
+
+---
+#### Controllare
+| Frase | A che cosa serve |
+|---|---|
+| `So, you're saying …` | riformulare |
+| `If I understand correctly, …` | verificare |
+| `Just to be clear, …` | precisare |
+
+---
+#### Spiegare di nuovo
+`To put it simply, …` · `What I mean is …` · `Do you follow?`
+
+> «I don't understand» va bene, ma «Could you say that again?» è più gentile.
+
+### Parole
+what do you mean by = che cosa intendi con [espr] | What do you mean by "soon"? = Che cosa intendi con «presto»?
+are you saying = stai dicendo che [espr] | Are you saying I'm wrong? = Stai dicendo che ho torto?
+could you elaborate = potrebbe spiegare meglio [espr] | Could you elaborate on that? = Potrebbe spiegarlo meglio?
+just to be clear = per essere chiari [espr] | Just to be clear, is it free? = Per essere chiari, è gratis?
+if I understand correctly = se ho capito bene [espr] | If I understand correctly, we meet at six. = Se ho capito bene, ci vediamo alle sei.
+to put it simply = per dirla in modo semplice [espr] | To put it simply, we're broke. = In parole povere, non abbiamo un soldo.
+do you follow = mi segui [espr] | It's a bit complicated. Do you follow? = È un po' complicato. Mi segui?
+clarify = chiarire [v; clarified] | Can you clarify the point? = Puoi chiarire il punto?
+elaborate = spiegare nel dettaglio [v; elaborated] | He didn't elaborate. = Non ha dato dettagli.
+get the gist = afferrare il senso [v; got, got] | I didn't understand every word, but I got the gist. = Non ho capito tutte le parole, ma ho afferrato il senso.
+
+### Dialogo | The instructions | Le istruzioni
+Dan: Water the plants every day, but not too much. = Annaffia le piante tutti i giorni, ma non troppo.
+Meg: What do you mean by "too much"? = Che cosa intendi con «troppo»?
+Dan: Not as much as you did last time. = Non quanto l'ultima volta.
+Meg: Are you saying I drowned them? = Stai dicendo che le ho affogate?
+Dan: Just one. To put it simply, one cup each. = Solo una. In parole povere, una tazza ciascuna.
+Meg: If I understand correctly, a cup a day per plant. = Se ho capito bene, una tazza al giorno a pianta.
+Dan: Except the cactus. = Tranne il cactus.
+Meg: Could you elaborate? = Puoi spiegare meglio?
+Dan: He drinks once a month. = Lui beve una volta al mese.
+Meg: Just to be clear, he's a "he"? = Per essere chiari, è un «lui»?
+Dan: His name is Leo. Do you follow? = Si chiama Leo. Mi segui?
+Meg: I've got the gist: water everyone, but be careful with Leo. = Ho afferrato: annaffiare tutti, ma attenta a Leo.
+
+### Domande
+? Che cosa deve fare Meg? {annaffiare le piante | dare da mangiare al gatto | pulire la casa}
+? Quanta acqua per pianta? {una tazza al giorno | un secchio | un bicchiere a settimana}
+? Chi è Leo? {il cactus | il gatto | il vicino}
+
+### Frasi
+Sorry, I didn't quite catch that. = Scusi, non ho capito bene.
+What do you mean by that? = Che cosa intende con questo?
+Are you saying the meeting's cancelled? = Stai dicendo che la riunione è annullata?
+So, if I understand correctly, you can't come. = Quindi, se ho capito bene, non puoi venire.
+Could you explain that in simpler words? = Potrebbe spiegarlo con parole più semplici?
+I got the gist of it. = Ho afferrato il senso.
+
+### Esercizi
+? What do you mean ___ "urgent"? {by | with | for} = Che cosa intendi con «urgente»?
+? Could you ___ on that point? {elaborate | evaluate | explain to} = Potrebbe spiegare meglio quel punto?
+? If I ___ correctly, it starts at nine. {understand | understood it | am understanding} = Se ho capito bene, comincia alle nove.
+? To put it ___, we've no money. {simply | simple | simplicity} = In parole povere, non abbiamo soldi.
+? I didn't quite ___ that. {catch | match | watch} = Non ho capito bene.
+? «Chiarire» {clarify | classify | criticise}
+? «Afferrare il senso» {get the gist | get the hang | get the sack}
+? «Per essere chiari» {just to be clear | just in case | just as well}
+? «Mi segui?» {do you follow | do you mind | do you agree}
+> Che cosa intendi con «presto»? → What do you mean by "soon"? / What do you mean by soon?
+> Stai dicendo che ho torto? → Are you saying I'm wrong? / Are you saying that I'm wrong?
+~ So you're saying we should wait until Monday. = Quindi stai dicendo che dovremmo aspettare fino a lunedì.
+~ Let me put it another way. = Mettiamola così.
+@ I didn't quite catch that. → Che cosa vuol dire? {non ho capito bene | non ho preso niente | non sono d'accordo} = Non ho capito bene.
+% Could you say that again, please? = Potrebbe ripetere, per favore?
+! What do you mean with that? → What do you mean by that? = Che cosa intendi con questo? // `mean by`.
+! Can you explain me the rule? → Can you explain the rule to me? = Mi puoi spiegare la regola? // `explain something to someone`.
+! I didn't catch what did you say. → I didn't catch what you said. = Non ho capito che cosa hai detto. // Domanda indiretta.
+! Could you say again it? → Could you say it again? = Puoi ripeterlo? // L'oggetto prima di `again`.
+& catch | cash
+
+### Traduci
+Sorry, I didn't understand. = Scusa, non ho capito.
+Can you repeat that? = Puoi ripetere?
+What does this word mean? = Che cosa vuol dire questa parola?
+So you can't come tonight? = Quindi stasera non puoi venire?
+I'm not sure I understand. = Non sono sicuro di capire.
+That's exactly what I mean. = È proprio quello che intendo.
+
+### Parla
+- Chiedi un chiarimento. → Sorry, what do you mean by «soon»?
+- Spiega un'idea in modo semplice. → To put it simply, we need more time.
+
+### Scrivi
+Scrivi un messaggio per chiarire un appuntamento.
+modello: Hi! Just to be clear, are we meeting on Friday or Saturday? If I understand correctly, you said at six, but I'm not sure. Could you let me know?
+controlla: Una frase per verificare?
+controlla: Il tono è cortese?
+
+### Glossario
+drowned = affogate
+cactus = cactus
+complicated = complicato
+simpler = più semplice
+simplicity = semplicità
+until = fino a
+catch = afferrare, prendere
+
+## Giorno 326 | Negoziare
+obiettivo: Fare proposte, cedere un po' e trovare un accordo.
+breve: `Would you be willing to …?` = sarebbe disposto a…?
+breve: `How about meeting halfway?` = ci veniamo incontro?
+breve: `That works for me.` = per me va bene.
+breve: Proponi con `would` e `could`, non con `must`.
+extra: Negozia una cosa piccola: un orario, un posto, un compito.
+
+### Lezione
+#### Proporre
+`How about …?` · `Would you be willing to …?` · `We could offer …`
+
+---
+#### Trattare
+| Frase | Senso |
+|---|---|
+| `Can you do any better?` | mi fa un prezzo migliore? |
+| `That's beyond our budget.` | è oltre il nostro bilancio |
+| `Let's meet halfway.` | veniamoci incontro |
+| `That's our final offer.` | è l'ultima offerta |
+
+---
+#### Chiudere
+`That works for me.` · `It's a deal.` · `Let's shake hands on it.`
+
+> Un «se» aiuta: `If you lower the price, we'll take two.`
+
+### Parole
+negotiate = negoziare, trattare [v; negotiated] | We need to negotiate the terms. = Dobbiamo trattare le condizioni.
+compromise = compromesso [n] | We reached a compromise. = Abbiamo raggiunto un compromesso.
+meet halfway = venirsi incontro [v; met, met] | Let's meet halfway. = Veniamoci incontro.
+deal = affare, accordo (deal with = occuparsi di) [n] | It's a deal. = Affare fatto.
+that works for me = per me va bene [espr] | Friday? That works for me. = Venerdì? Per me va bene.
+concession = concessione [n] | Neither side would make a concession. = Nessuna delle due parti ha fatto una concessione.
+terms = condizioni, termini [n; plurale] | What are your terms? = Quali sono le sue condizioni?
+lower = abbassare; più basso [v; lowered] | Can you lower the price? = Può abbassare il prezzo?
+final offer = ultima offerta [n] | That's our final offer. = Questa è la nostra ultima offerta.
+beyond our budget = oltre il nostro bilancio [espr] | It's beyond our budget. = È oltre il nostro bilancio.
+willing = disposto [agg] | Are you willing to wait? = È disposto ad aspettare?
+
+### Dialogo | The second-hand sofa | Il divano usato
+Luca: I like the sofa. How much? = Il divano mi piace. Quanto costa?
+Olga: Two hundred pounds. = Duecento sterline.
+Luca: That's beyond my budget. = È oltre il mio bilancio.
+Olga: What's your budget? = Qual è il suo bilancio?
+Luca: Forty pounds and a cake. = Quaranta sterline e una torta.
+Olga: One hundred and fifty. = Centocinquanta.
+Luca: Can we meet halfway? Ninety-five and a cake. = Possiamo venirci incontro? Novantacinque e una torta.
+Olga: What sort of cake? = Che torta?
+Luca: Chocolate. = Al cioccolato.
+Olga: One hundred and twenty, and you carry it. = Centoventi, e lo porta via lei.
+Luca: Would you be willing to deliver it? = Sarebbe disposta a consegnarlo?
+Olga: For two cakes. = Per due torte.
+Luca: It's a deal. = Affare fatto.
+
+### Domande
+? Che cosa vuole comprare Luca? {un divano usato | un tavolo | un letto}
+? Che cosa offre Luca oltre ai soldi? {una torta | una bici | un libro}
+? Che cosa chiede Olga per consegnarlo? {due torte | venti sterline in più | niente}
+
+### Frasi
+Would you be willing to lower the price? = Sarebbe disposto ad abbassare il prezzo?
+I'm afraid that's beyond our budget. = Temo che sia oltre il nostro bilancio.
+How about meeting halfway? = Che ne dici di venirci incontro?
+If you buy two, we'll give you a discount. = Se ne compra due, le faccio uno sconto.
+That sounds reasonable. = Mi sembra ragionevole.
+Let's shake hands on it. = Stringiamoci la mano.
+
+### Esercizi
+? Let's ___ halfway. {meet | make | move} = Veniamoci incontro.
+? That's ___ our budget. {beyond | besides | behind} = È oltre il nostro bilancio.
+? Are you willing ___ lower the price? {to | of | for} = È disposto ad abbassare il prezzo?
+? If you give me a discount, I ___ buy two. {will | would have | am} = Se mi fa uno sconto, ne compro due.
+? It's a ___! {deal | dear | date of} = Affare fatto!
+? «Negoziare» {negotiate | navigate | neglect}
+? «Compromesso» {compromise | competition | complaint}
+? «Condizioni di un accordo» {terms | tables | times}
+? «Concessione» {concession | confession | conclusion}
+> Mi può fare un prezzo migliore? → Can you do any better? / Could you give me a better price?
+> Per me va bene. → That works for me. / That's fine by me.
+~ We're prepared to make a small concession. = Siamo disposti a fare una piccola concessione.
+~ I'm not willing to pay that much. = Non sono disposto a pagare così tanto.
+@ We're poles apart. → Che cosa vuol dire? {siamo molto lontani | siamo d'accordo | siamo vicini di casa} = Siamo agli antipodi.
+% Let's agree on a price. = Mettiamoci d'accordo sul prezzo.
+! If you will pay now, you get a discount. → If you pay now, you'll get a discount. = Se paga subito, ha uno sconto. // Dopo `if`, presente.
+! We are agree on the price. → We agree on the price. = Siamo d'accordo sul prezzo. // `agree` è un verbo.
+! Could you to lower it? → Could you lower it? = Potrebbe abbassarlo? // Dopo `could`, forma base.
+! It's beyond of our budget. → It's beyond our budget. = È oltre il nostro bilancio. // `beyond` senza `of`.
+& deal | dill
+
+### Traduci
+The price is too high. = Il prezzo è troppo alto.
+Can you give me a discount? = Mi può fare uno sconto?
+We can pay half now. = Possiamo pagare metà adesso.
+I'm happy with that. = Mi sta bene.
+If you wait, I'll pay more. = Se aspetta, pago di più.
+We have a deal. = Siamo d'accordo.
+
+### Parla
+- Proponi un orario a metà strada. → How about meeting at seven instead of six or eight?
+- Rifiuta con garbo un'offerta. → I'm afraid that's beyond our budget.
+
+### Scrivi
+Scrivi un messaggio per trattare un prezzo.
+modello: Dear Mr Hall, thank you for your offer. I'm afraid it is beyond our budget. Would you be willing to lower the price if we order two? We are happy to meet halfway.
+controlla: Una proposta con `would` o `could`?
+controlla: Il tono resta cortese?
+
+### Glossario
+second-hand = usato
+deliver = consegnare
+carry = portare
+happy with = contento di
+poles apart = agli antipodi
+shake = stringere, scuotere
+prepared = preparato; disposto, pronto
+
+## Giorno 327 | Raccontare un aneddoto
+obiettivo: Raccontare una storiella che tiene l'attenzione.
+breve: `You'll never guess what happened!` = non indovinerai mai che cosa è successo.
+breve: `So there I was, …` = così eccomi lì…
+breve: `Before I knew it, …` = prima che me ne rendessi conto.
+breve: Il finale va detto piano e breve.
+extra: Racconta a qualcuno un fatto capitato questa settimana.
+
+### Lezione
+#### Aprire
+`You'll never guess what happened.` · `The funniest thing happened.` · `Did I tell you about …?`
+
+---
+#### Andare avanti
+| Frase | Senso |
+|---|---|
+| `So there I was, …` | ed eccomi lì |
+| `The thing is, …` | il punto è che |
+| `Before I knew it, …` | in un attimo |
+| `As luck would have it, …` | neanche a farlo apposta |
+
+---
+#### I tempi
+Lo sfondo al `past continuous`, i fatti al `past simple`, quello che era già successo al `past perfect`.
+
+> Un buon aneddoto ha un solo colpo di scena, alla fine.
+
+### Parole
+you'll never guess = non indovinerai mai [espr] | You'll never guess who I saw. = Non indovinerai mai chi ho visto.
+so there I was = ed eccomi lì [espr] | So there I was, in my pyjamas. = Ed eccomi lì, in pigiama.
+the thing is = il fatto è che [espr] | The thing is, I'd forgotten my keys. = Il fatto è che avevo dimenticato le chiavi.
+before I knew it = in un attimo, senza accorgermene [espr] | Before I knew it, I was lost. = Senza accorgermene mi ero perso.
+as luck would have it = neanche a farlo apposta [espr] | As luck would have it, it rained. = Neanche a farlo apposta, ha piovuto.
+believe it or not = che ci crediate o no [espr] | Believe it or not, he agreed. = Che ci crediate o no, ha accettato.
+funnily enough = guarda caso [avv] | Funnily enough, I know him. = Guarda caso, lo conosco.
+to cut a long story short = per farla breve [espr] | To cut a long story short, we missed the flight. = Per farla breve, abbiamo perso il volo.
+punchline = battuta finale [n] | I forgot the punchline. = Ho dimenticato la battuta finale.
+anecdote = aneddoto [n] | He told a funny anecdote. = Ha raccontato un aneddoto buffo.
+
+### Dialogo | The goat | La capra
+Rob: You'll never guess what happened on Sunday. = Non indovinerai mai che cosa è successo domenica.
+Nina: You won the lottery. = Hai vinto alla lotteria.
+Rob: No. So there I was, having breakfast in the garden. = No. Ed eccomi lì che facevo colazione in giardino.
+Nina: Sounds nice. = Che bello.
+Rob: Before I knew it, a goat was eating my toast. = In un attimo una capra mi stava mangiando il toast.
+Nina: A goat! In town? = Una capra! In città?
+Rob: As luck would have it, I was holding the butter. = Neanche a farlo apposta, avevo il burro in mano.
+Nina: Did you give it to her? = Gliel'hai dato?
+Rob: The thing is, she didn't ask. = Il fatto è che non me l'ha chiesto.
+Nina: So what did you do? = E allora che hai fatto?
+Rob: To cut a long story short, we're now good friends. = Per farla breve, ora siamo ottimi amici.
+Nina: Where is she? = Dov'è?
+Rob: Believe it or not, she's in my kitchen. = Che ci creda o no, è in cucina.
+
+### Domande
+? Che cosa stava facendo Rob? {colazione in giardino | la spesa | una passeggiata}
+? Chi ha mangiato il toast? {una capra | un cane | un uccello}
+? Dov'è adesso la capra? {in cucina | allo zoo | dal vicino}
+
+### Frasi
+You'll never guess who I ran into. = Non indovinerai mai chi ho incontrato.
+There I was, waiting at the wrong station. = Ed eccomi ad aspettare alla stazione sbagliata.
+The funniest thing happened yesterday. = Ieri è successa una cosa buffissima.
+I was just about to leave when the phone rang. = Stavo per uscire quando è squillato il telefono.
+Believe it or not, we had the same shoes. = Che ci creda o no, avevamo le stesse scarpe.
+And that's how I met your father. = Ed è così che ho conosciuto tuo padre.
+
+### Esercizi
+? You'll never ___ what happened. {guess | think of | know} = Non indovinerai mai che cosa è successo.
+? Before I ___ it, it was midnight. {knew | know | have known} = In un attimo era mezzanotte.
+? As luck would ___ it, the shop was shut. {have | make | be} = Neanche a farlo apposta, il negozio era chiuso.
+? I was just about ___ leave. {to | of | for} = Stavo per uscire.
+? While I ___ dinner, the lights went out. {was cooking | cooked it | have cooked} = Mentre cucinavo è andata via la luce.
+? «Battuta finale» {punchline | pipeline | punishment}
+? «Aneddoto» {anecdote | antidote | answer}
+? «Per farla breve» {to cut a long story short | to make matters worse | to put it simply}
+? «Guarda caso» {funnily enough | hardly ever | sooner or later}
+> Che ci crediate o no, ha detto di sì. → Believe it or not, he said yes. / Believe it or not, she said yes.
+> Stavo per andarmene quando è arrivato. → I was about to leave when he arrived. / I was just about to leave when she arrived.
+~ So there I was, standing in the rain. = Ed eccomi lì, sotto la pioggia.
+~ By the time we arrived, the party had finished. = Quando siamo arrivati, la festa era già finita.
+@ I was rooted to the spot. → Come si sentiva? {immobile per la sorpresa | molto contento | stanco} = Sono rimasto inchiodato sul posto.
+% Guess what happened next. = Indovina che cosa è successo dopo.
+! While I was cook, he arrived. → While I was cooking, he arrived. = Mentre cucinavo, è arrivato. // Serve `-ing`.
+! When I came, they already left. → When I arrived, they had already left. = Quando sono arrivato, se n'erano già andati. // `past perfect`.
+! I was about leaving. → I was about to leave. = Stavo per andarmene. // `about to` + forma base.
+! It happened me a strange thing. → A strange thing happened to me. = Mi è successa una cosa strana. // `happen to someone`.
+& guess | gas
+
+### Traduci
+I was having lunch when the phone rang. = Stavo pranzando quando è squillato il telefono.
+Do you know what happened next? = Sai che cosa è successo dopo?
+We laughed all evening. = Abbiamo riso tutta la sera.
+I had never seen anything like that. = Non avevo mai visto niente del genere.
+In the end, we went home. = Alla fine siamo tornati a casa.
+It was the funniest day of my life. = È stato il giorno più buffo della mia vita.
+
+### Parla
+- Racconta una piccola disavventura. → So there I was, at the wrong station. Before I knew it, the train had left.
+- Chiudi la storia con un colpo di scena. → Believe it or not, the driver was my old teacher.
+
+### Scrivi
+Scrivi un aneddoto breve e buffo.
+modello: You'll never guess what happened last week. So there I was, giving a speech, when a bird flew in. Before I knew it, it was on my head. To cut a long story short, everyone applauded the bird.
+controlla: Un inizio che incuriosisce e un finale a sorpresa?
+controlla: I tempi del passato sono giusti?
+
+### Glossario
+goat = capra
+lottery = lotteria
+butter = burro
+toast = toast
+rooted = inchiodato
+spot = posto
+applauded = applaudito
+dear = caro
+
+## Giorno 328 | Fare una presentazione
+obiettivo: Parlare davanti a un pubblico con ordine e chiarezza.
+breve: `Today I'm going to talk about …`
+breve: `Moving on to …`, `As you can see, …`
+breve: Di' prima che cosa dirai, poi dillo, poi riassumilo.
+breve: Frasi brevi: chi ascolta non può rileggere.
+extra: Fai una presentazione di due minuti davanti allo specchio.
+
+### Lezione
+#### Aprire
+`Good morning, everyone.` · `Today I'd like to talk about …` · `I'll start by …`
+
+---
+#### Guidare
+| Frase | Senso |
+|---|---|
+| `Moving on to …` | passiamo a |
+| `Turning to …` | per quanto riguarda |
+| `As you can see, …` | come potete vedere |
+| `To sum up, …` | riassumendo |
+
+---
+#### Chiudere
+`Thank you for listening.` · `Are there any questions?`
+
+> Guarda chi ascolta: non leggere dal foglio.
+
+### Parole
+presentation = presentazione [n] | I'm giving a presentation tomorrow. = Domani faccio una presentazione.
+slide = diapositiva [n] | Look at the next slide. = Guardate la prossima diapositiva.
+chart = grafico [n] | The chart shows our sales. = Il grafico mostra le vendite.
+graph = grafico (a linee) [n] | This graph is very clear. = Questo grafico è molto chiaro.
+handout = foglio distribuito ai presenti [n] | I've prepared a handout. = Ho preparato un foglio per voi.
+overview = panoramica [n] | First, an overview. = Prima una panoramica.
+move on to = passare a [v; moved] | Let's move on to costs. = Passiamo ai costi.
+turn to = passare a (un tema) [v; turned] | Turning to the future, there's good news. = Guardando al futuro, ci sono buone notizie.
+draw attention to = richiamare l'attenzione su [v; drew, drawn] | I'd like to draw attention to page three. = Vorrei richiamare l'attenzione sulla pagina tre.
+key point = punto chiave [n] | The key point is safety. = Il punto chiave è la sicurezza.
+sharply = bruscamente, nettamente [avv] | Sales rose sharply. = Le vendite sono salite nettamente.
+
+### Dialogo | Rehearsal | Le prove
+Sara: Ready to practise? = Pronto a provare?
+Ben: Good morning, everyone. Today I'd like to talk about penguins. = Buongiorno a tutti. Oggi vorrei parlarvi dei pinguini.
+Sara: Weren't you presenting the sales figures? = Non dovevi presentare i dati di vendita?
+Ben: The figures are about penguins. = I dati riguardano i pinguini.
+Sara: Show me the chart. = Mostrami il grafico.
+Ben: As you can see, sales rose sharply in June. = Come vedi, a giugno le vendite sono salite nettamente.
+Sara: Why June? = Perché a giugno?
+Ben: That's when we added the penguin. = È quando abbiamo aggiunto il pinguino.
+Sara: And the key point? = E il punto chiave?
+Ben: Moving on to the key point: more penguins. = Passando al punto chiave: più pinguini.
+Sara: Are there any questions? = Ci sono domande?
+Ben: Only one: who's paying for the fish? = Una sola: chi paga il pesce?
+
+### Domande
+? Di che cosa parla Ben? {di pinguini | di computer | di viaggi}
+? Quando sono salite le vendite? {a giugno | a gennaio | a ottobre}
+? Qual è l'unica domanda? {chi paga il pesce | quanti pinguini ci sono | chi ha fatto il grafico}
+
+### Frasi
+Today I'm going to talk about recycling. = Oggi vi parlerò del riciclo.
+First of all, I'll give you an overview. = Prima di tutto vi darò una panoramica.
+As you can see from this graph, numbers have fallen. = Come vedete dal grafico, i numeri sono calati.
+Moving on to my second point, the costs. = Passando al secondo punto, i costi.
+To sum up, we should act now. = Riassumendo, dobbiamo agire subito.
+Thank you for listening. Are there any questions? = Grazie dell'attenzione. Ci sono domande?
+
+### Esercizi
+? Today I'd like ___ about water. {to talk | talking | talk} = Oggi vorrei parlare dell'acqua.
+? As you can ___, sales have doubled. {see | watch | look} = Come potete vedere, le vendite sono raddoppiate.
+? Let's move ___ to the next point. {on | up | in} = Passiamo al punto successivo.
+? I'd like to draw your ___ to this figure. {attention | intention | interest} = Vorrei richiamare la vostra attenzione su questo dato.
+? Prices have risen ___. {sharply | sharp | sharpen} = I prezzi sono saliti nettamente.
+? «Panoramica» {overview | overtime | oversight}
+? «Diapositiva» {slide | slice | slip}
+? «Punto chiave» {key point | key word | checkpoint}
+? «Riassumendo» {to sum up | to begin with | on the whole}
+> Ci sono domande? → Are there any questions?
+> Passiamo al secondo punto. → Let's move on to the second point. / Let's move on to point two.
+~ I'll start by looking at the main problem. = Comincerò guardando il problema principale.
+~ Please feel free to ask questions at any time. = Sentitevi liberi di fare domande in qualunque momento.
+@ Let me run you through the figures. → Che cosa farà? {spiegherà i dati passo passo | farà una corsa | cancellerà i numeri} = Vi illustro i numeri.
+% The key point is that we need more time. = Il punto chiave è che ci serve più tempo.
+! Today I will to talk about health. → Today I will talk about health. = Oggi parlerò di salute. // `will` + forma base.
+! As you can see in the graphic, it rose. → As you can see from the graph, it rose. / As you can see in the graph, it rose. = Come potete vedere dal grafico, è salito. // Il grafico è `graph`, non `graphic`.
+! Thank you for your listening. → Thank you for listening. = Grazie dell'ascolto. // `for` + `-ing`.
+! The sales raised sharply. → Sales rose sharply. / The sales rose sharply. = Le vendite sono salite nettamente. // `rise`, senza oggetto.
+& chart | cart
+
+### Traduci
+I'm going to talk about food. = Vi parlerò del cibo.
+Look at the next picture. = Guardate la prossima immagine.
+The numbers have gone up. = I numeri sono saliti.
+Let's talk about costs. = Parliamo dei costi.
+In short, we need more staff. = In breve, ci serve più personale.
+Thank you very much. = Grazie mille.
+
+### Parla
+- Apri una presentazione. → Good morning. Today I'd like to talk about my city.
+- Chiudi e chiedi domande. → To sum up, it's a great place. Are there any questions?
+
+### Scrivi
+Scrivi la scaletta parlata di una presentazione di un minuto.
+modello: Good morning, everyone. Today I'd like to talk about recycling. First, I'll give an overview. Then I'll look at costs. As you can see, we waste a lot of paper. To sum up, small changes help.
+controlla: Apertura, passaggi e chiusura?
+controlla: Frasi brevi e chiare?
+
+### Glossario
+figures = dati, numeri
+doubled = raddoppiate
+graphic = grafico (disegno)
+cart = carretto
+penguin = pinguino
+recycling = riciclo
+health = salute
+
+## Giorno 329 | Ripasso · The presentation
+obiettivo: Rivedere la conversazione leggendo il racconto di una presentazione.
+
+### Lettura | The presentation | La presentazione
+Nina had never given a talk in English, and she had the whole night to worry about it. = Nina non aveva mai fatto un discorso in inglese e aveva tutta la notte per preoccuparsene.
+When her turn came, she stood up, looked at the audience and forgot everything. = Quando è toccato a lei, si è alzata, ha guardato il pubblico e ha dimenticato tutto.
+"Bear with me," she said, smiling, and the room relaxed. = «Un attimo di pazienza», ha detto sorridendo, e la sala si è rilassata.
+She began with the overview she had practised so many times. = Ha cominciato con la panoramica che aveva provato tante volte.
+Halfway through, someone interrupted with a question she had not expected. = A metà qualcuno l'ha interrotta con una domanda che non si aspettava.
+"That's a good question," she said. "Let me think." = «Bella domanda», ha detto. «Fammi pensare.»
+It gave her exactly the time she needed. = Le ha dato esattamente il tempo che le serviva.
+If I understand correctly, you want to know about the costs, she replied, and the man nodded. = «Se ho capito bene, vuole sapere dei costi», ha risposto, e l'uomo ha annuito.
+At the end, she summed up in three short sentences and asked whether there were any questions. = Alla fine ha riassunto in tre frasi brevi e ha chiesto se ci fossero domande.
+There was one: where had she learnt to speak so calmly? = Ce n'era una: dove aveva imparato a parlare con tanta calma?
+
+### Domande
+? Che cosa fa Nina quando si dimentica tutto? {chiede un attimo di pazienza | se ne va | legge dal foglio}
+? Che cosa fa quando arriva una domanda inattesa? {prende tempo | si arrabbia | non risponde}
+? Come controlla di aver capito la domanda? {la ripete con parole sue | la scrive | chiede aiuto}
+? Qual è l'ultima domanda del pubblico? {dove ha imparato a parlare con calma | quanto costa | quando finisce}
+
+### Scrivi
+Scrivi a un amico come è andata una presentazione.
+modello: You'll never guess what happened. I forgot my first slide! I said «bear with me», smiled and carried on. To cut a long story short, everyone was very kind.
+controlla: Almeno tre espressioni di questa settimana?
+controlla: I tempi del passato sono giusti?
+
+### Parla
+- Riassumi la lettura in quattro frasi. → Nina gave a talk. She forgot everything but stayed calm. A man asked about costs. The audience was impressed.
+- Di' tre frasi per prendere tempo. → Let me see. That's a good question. Bear with me.
+
+### Glossario
+talk = discorso
+relaxed = rilassato
+halfway through = a metà
+nodded = ha annuito
+sentences = frasi
+calmly = con calma
+impressed = colpito
+practised = provato
+summed up = riassunto
+turn = turno
+whether = se

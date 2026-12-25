@@ -48,7 +48,7 @@ cave = grotta [n] | We visited a famous cave. = Abbiamo visitato una grotta famo
 top = cima [n] | We got to the top at noon. = Siamo arrivati in cima a mezzogiorno.
 bottom = fondo, piede [n] | There's a farm at the bottom of the hill. = Ai piedi della collina c'è una fattoria.
 steep = ripido [agg] | The path is very steep. = Il sentiero è molto ripido.
-flat = pianeggiante, piatto [agg] | The country is very flat here. = Qui la campagna è piatta.
+flat = pianeggiante, piatto; scarico (di batteria), a terra [agg] | The country is very flat here. = Qui la campagna è piatta.
 peaceful = tranquillo, sereno [agg] | It's so peaceful here. = Qui c'è una gran pace.
 breathtaking = mozzafiato [agg] | The view was breathtaking. = La vista era mozzafiato.
 wild = selvaggio [agg] | This part of the coast is very wild. = Questo tratto di costa è molto selvaggio.

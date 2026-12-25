@@ -1,0 +1,694 @@
+# Settimana 24 | Viaggi e imprevisti
+
+## Giorno 162 | Problemi in aeroporto
+obiettivo: Cavarsela quando il volo va storto.
+breve: `My flight's been cancelled.` = Il mio volo è stato cancellato.
+breve: `I've missed my connection.` = Ho perso la coincidenza.
+breve: `My suitcase hasn't arrived.` = La mia valigia non è arrivata.
+breve: «Perdere» un volo si dice `miss`.
+extra: Ripeti ad alta voce le frasi del banco finché non escono da sole.
+
+### Lezione
+#### Gli annunci
+| Annuncio | Significato |
+|---|---|
+| `Your flight is delayed.` | Il volo è in ritardo. |
+| `The gate has changed.` | L'uscita è cambiata. |
+| `We're now boarding.` | Stiamo imbarcando. |
+
+---
+#### Al banco
+`My flight's been cancelled.` · `I've missed my connection.` · `My suitcase hasn't arrived.`
+
+> `has been cancelled` è una forma passiva: la studierai nel modulo 7. Per ora imparala così com'è.
+
+---
+#### Chiedere una soluzione
+`What can you do for me?` · `When is the next flight?` · `Can I have a refund?`
+
+### Parole
+delay = ritardo [n] | There's a two-hour delay. = C'è un ritardo di due ore.
+connecting flight = volo in coincidenza [n] | I've missed my connecting flight. = Ho perso la coincidenza.
+airline = compagnia aerea [n] | Which airline are you flying with? = Con quale compagnia voli?
+missing = che manca, smarrito [agg] | One of my bags is missing. = Manca una delle mie borse.
+damaged = danneggiato [agg] | My suitcase is damaged. = La mia valigia è danneggiata.
+passport control = controllo passaporti [n] | There's a long queue at passport control. = C'è una lunga coda al controllo passaporti.
+aisle = corridoio (tra i posti) [n] | I'd like an aisle seat. = Vorrei un posto corridoio.
+announcement = annuncio [n] | Did you hear the announcement? = Hai sentito l'annuncio?
+claim = richiedere (un rimborso) [v] | You can claim your money back. = Puoi chiedere indietro i soldi.
+compensation = risarcimento [n] | We got compensation for the delay. = Abbiamo avuto un risarcimento per il ritardo.
+upset = turbato, arrabbiato [agg] | She's very upset about it. = È molto contrariata per questo.
+
+### Dialogo | At the airline desk | Al banco della compagnia
+Staff: Good evening. How can I help you? = Buonasera. Come posso aiutarla?
+Sara: My flight to Dublin has been cancelled. = Il mio volo per Dublino è stato cancellato.
+Staff: Yes, I'm very sorry. It's because of the fog. = Sì, mi dispiace molto. È per la nebbia.
+Sara: When is the next one? = Quando parte il prossimo?
+Staff: At seven o'clock tomorrow morning. = Domattina alle sette.
+Sara: Tomorrow? I've got a job interview at nine. = Domani? Ho un colloquio di lavoro alle nove.
+Staff: There's another flight at ten tonight, from the other terminal. = C'è un altro volo stasera alle dieci, dall'altro terminal.
+Sara: Can I get on it? = Posso prenderlo?
+Staff: There's one seat left: an aisle seat. = Resta un solo posto, lato corridoio.
+Sara: I'll take it. Is there any compensation? = Lo prendo. C'è un risarcimento?
+Staff: Here's a voucher for a meal. You can claim the rest online. = Ecco un buono pasto. Il resto può richiederlo online.
+
+### Domande
+? Perché il volo è stato cancellato? {per la nebbia | per uno sciopero | per un guasto}
+? Perché Sara ha fretta? {ha un colloquio di lavoro | ha un matrimonio | ha un esame}
+? Che cosa riceve Sara? {un buono pasto | un rimborso completo | un biglietto gratis}
+
+### Frasi
+My flight has been cancelled. = Il mio volo è stato cancellato.
+My suitcase hasn't arrived. = La mia valigia non è arrivata.
+I've missed my connection. = Ho perso la coincidenza.
+When is the next flight to Manchester? = Quando parte il prossimo volo per Manchester?
+Can you put me on the next one? = Può mettermi sul prossimo?
+Where can I claim compensation? = Dove posso chiedere il risarcimento?
+
+### Esercizi
+? The flight is ___ by two hours. {delayed | delay | delaying} = Il volo ha due ore di ritardo.
+? My suitcase hasn't ___ yet. {arrived | arrive | arriving} = La mia valigia non è ancora arrivata.
+? I've ___ my connecting flight. {missed | lost | left} = Ho perso la coincidenza.
+? «Risarcimento» {compensation | complaint | competition}
+? «Compagnia aerea» {airline | airport | flight}
+? «Annuncio» {announcement | appointment | advert}
+? «Danneggiato» {damaged | delayed | missed}
+? «Manca una valigia» {A suitcase is missing. | A suitcase is missed. | A suitcase misses.}
+> Il mio bagaglio non è arrivato. → My luggage hasn't arrived. / My baggage hasn't arrived. / My luggage has not arrived.
+> A che ora parte il prossimo volo? → What time is the next flight? / When is the next flight? / What time does the next flight leave? / When does the next flight leave?
+~ Is there another flight this evening? = C'è un altro volo stasera?
+~ We've been waiting for three hours. = Aspettiamo da tre ore.
+@ The gate has changed: it's gate twelve now. → Che cosa è cambiato? {l'uscita d'imbarco | l'orario | il volo} = L'uscita è cambiata: ora è la dodici.
+% Your flight has been delayed. = Il suo volo è in ritardo.
+! I've lost the plane. → I've missed my flight. / I've missed the plane. / I missed my flight. / I missed the plane. / I have missed my flight. = Ho perso l'aereo. // «Perdere» un volo è `miss`, non `lose`.
+! My suitcase haven't arrived. → My suitcase hasn't arrived. / My suitcase has not arrived. = La mia valigia non è arrivata. // Terza persona: `hasn't`.
+! I wait since two hours. → I've been waiting for two hours. / I have been waiting for two hours. = Aspetto da due ore. // Present perfect continuous + `for`.
+! When leaves the next flight? → When does the next flight leave? / When is the next flight? = Quando parte il prossimo volo? // Nelle domande serve `does`.
+& gate | get
+
+### Traduci
+My flight is delayed. | My flight has been delayed. = Il mio volo è in ritardo.
+I've been waiting since six o'clock. | I've been waiting since six. = Aspetto dalle sei.
+Where is the lost property office? = Dov'è l'ufficio oggetti smarriti?
+Can I have my money back? | Can I get my money back? | Can I have a refund? = Posso riavere i soldi?
+My bag is damaged. = La mia borsa è danneggiata.
+Which gate is it? | What gate is it? = Che uscita è?
+
+### Parla
+- Di' al banco che il tuo volo è stato cancellato. → Excuse me, my flight has been cancelled. What can I do?
+- Segnala che la tua valigia non è arrivata. → I'm afraid my suitcase hasn't arrived.
+
+### Scrivi
+Scrivi a chi ti aspetta che arriverai tardi.
+modello: Hi Marco! Bad news: my flight has been cancelled and the airline has put me on the next one. I'll arrive at about midnight. Don't wait for me at the airport, I'll get a taxi. Sorry!
+controlla: Il present perfect per le novità?
+controlla: `will` per quello che farai?
+
+### Glossario
+news = notizie
+terminal = terminal
+
+## Giorno 163 | Lamentarsi con garbo
+obiettivo: Lamentarsi senza essere scortesi.
+breve: `I'm sorry to bother you, but…` = Scusi il disturbo, ma…
+breve: `I'm afraid there's a problem with…`
+breve: `Could you look into it, please?` = Potrebbe controllare?
+breve: In inglese si «ammorbidisce»: `a bit`, `not very`, `I'm afraid`.
+extra: Trasforma tre lamentele brusche in frasi gentili.
+
+### Lezione
+#### Tre passi
+1. Scusarsi: `I'm sorry to bother you, but…`
+2. Spiegare: `I'm afraid the heating isn't working.`
+3. Chiedere: `Could you look into it, please?`
+
+---
+#### Ammorbidire
+| Troppo diretto | Gentile |
+|---|---|
+| `The room is cold.` | `I'm afraid the room is a bit cold.` |
+| `The food is bad.` | `I'm not very happy with the food.` |
+| `Change it!` | `Could you change it, please?` |
+
+---
+#### Se non basta
+`I'd like to speak to the manager, please.` · `I'm afraid this isn't good enough.` · `I'd like to make a complaint.`
+
+### Parole
+complaint = reclamo, lamentela [n] | I'd like to make a complaint. = Vorrei fare un reclamo.
+apology = scuse [n] | Please accept our apologies. = La preghiamo di accettare le nostre scuse.
+look into = controllare, verificare [v] | We'll look into it straight away. = Controlliamo subito.
+put right = sistemare, rimediare [v; put, put] | Don't worry, we'll put it right. = Non si preoccupi, rimediamo.
+inconvenience = disagio [n] | We're sorry for the inconvenience. = Ci scusiamo per il disagio.
+unacceptable = inaccettabile [agg] | I'm afraid this is unacceptable. = Mi dispiace, ma è inaccettabile.
+not quite = non proprio [espr] | This is not quite what I ordered. = Non è proprio quello che ho ordinato.
+overcharge = far pagare troppo [v] | I think you've overcharged me. = Credo che mi abbiate fatto pagare troppo.
+replace = sostituire [v] | Can you replace it, please? = Può sostituirlo, per favore?
+immediately = immediatamente [avv] | I'll deal with it immediately. = Me ne occupo immediatamente.
+sheet = lenzuolo; foglio [n] | The sheets aren't clean. = Le lenzuola non sono pulite.
+error = errore [n] | There's an error on the bill. = C'è un errore nel conto.
+accept = accettare [v] | Do you accept cards? = Accettate le carte?
+service = servizio [n] | The service was very slow. = Il servizio era molto lento.
+
+### Dialogo | A problem with the room | Un problema con la camera
+Guest: I'm sorry to bother you, but there's a problem with my room. = Scusi il disturbo, ma c'è un problema con la mia camera.
+Receptionist: Oh dear. What's the matter? = Oh, mi dispiace. Che cosa c'è?
+Guest: I'm afraid the heating isn't working. = Il riscaldamento purtroppo non funziona.
+Receptionist: I'm very sorry about that. = Mi dispiace molto.
+Guest: And the shower is cold. = E l'acqua della doccia è fredda.
+Receptionist: I'll send someone up immediately. = Mando su subito qualcuno.
+Guest: That's kind, but I've been waiting since this morning. = Gentile, ma aspetto da stamattina.
+Receptionist: Please accept our apologies. We can move you to another room. = La preghiamo di scusarci. Possiamo spostarla in un'altra camera.
+Guest: Thank you. And could you look into the bill? There's an error. = Grazie. E potrebbe controllare il conto? C'è un errore.
+Receptionist: Of course. We'll put everything right. = Certo. Sistemeremo tutto.
+
+### Domande
+? Che cosa non funziona nella camera? {il riscaldamento | la luce | la televisione}
+? Che cosa propone la receptionist? {di cambiare camera | di rimborsare la notte | di chiamare il direttore}
+? Che altro problema c'è? {un errore nel conto | un letto rotto | il rumore di notte}
+
+### Frasi
+I'm sorry to bother you, but I've got a problem. = Scusi il disturbo, ma ho un problema.
+I'm afraid there's something wrong with the shower. = Credo che la doccia abbia qualcosa che non va.
+I'm not very happy with the service. = Non sono molto soddisfatto del servizio.
+Could you look into it, please? = Potrebbe controllare, per favore?
+I'd like to speak to the manager. = Vorrei parlare con il responsabile.
+This isn't what I ordered. = Non è quello che ho ordinato.
+
+### Esercizi
+? «Reclamo» {complaint | question | answer}
+? I'm sorry to ___ you. {bother | boring | borrow} = Scusi se la disturbo.
+? We're sorry for the ___. {inconvenience | information | instruction} = Ci scusiamo per il disagio.
+? Don't worry, we'll ___ it right. {put | make | do} = Non si preoccupi, sistemiamo.
+? I think you've ___ me. {overcharged | changed | checked} = Credo che mi abbiate fatto pagare troppo.
+? «Sostituire» {replace | repeat | reply}
+? «Inaccettabile» {unacceptable | unlikely | unusual}
+? «Lenzuola» {sheets | seats | shelves}
+> Mi scusi, c'è un problema con il conto. → Excuse me, there's a problem with the bill. / Excuse me, there is a problem with the bill. / Excuse me, there's a problem with my bill. / Excuse me, there is a problem with my bill.
+> Può sostituirlo, per favore? → Can you replace it, please? / Could you replace it, please? / Can you change it, please? / Could you change it, please?
+~ I'm afraid the room isn't very clean. = Mi dispiace, ma la camera non è molto pulita.
+~ Could I speak to the manager, please? = Potrei parlare con il responsabile, per favore?
+@ We'll look into it and call you back. → Che cosa faranno? {controlleranno e richiameranno | rimborseranno subito | non faranno niente} = Controlliamo e la richiamiamo.
+% I'd like to make a complaint. = Vorrei fare un reclamo.
+! I want speak with the manager. → I want to speak to the manager. / I'd like to speak to the manager. / I want to speak with the manager. / I'd like to speak with the manager. = Voglio parlare con il responsabile. // `want to` + verbo.
+! The shower doesn't work since yesterday. → The shower hasn't worked since yesterday. / The shower hasn't been working since yesterday. / The shower has not been working since yesterday. = La doccia non funziona da ieri. // Con `since` ci vuole il present perfect.
+! Could you to help me? → Could you help me? = Potrebbe aiutarmi? // Dopo `could` niente `to`.
+! There are an error on the bill. → There is an error on the bill. / There's an error on the bill. = C'è un errore nel conto. // Singolare: `there is`.
+& fill | feel
+
+### Traduci
+I'm afraid there's a mistake. | I'm afraid there's an error. | I think there's a mistake. = Credo che ci sia un errore.
+The food is cold. = Il cibo è freddo.
+Can I have the bill, please? | Could I have the bill, please? | May I have the bill, please? = Posso avere il conto, per favore?
+We've been waiting for half an hour. | We've been waiting half an hour. = Aspettiamo da mezz'ora.
+I'd like my money back. | I want my money back. | I'd like a refund. = Rivorrei i miei soldi.
+Could you send someone, please? | Can you send someone, please? = Potrebbe mandare qualcuno, per favore?
+
+### Parla
+- Lamentati con garbo perché la camera è fredda. → I'm sorry to bother you, but I'm afraid my room is very cold.
+- Chiedi di parlare con il responsabile. → Excuse me, could I speak to the manager, please?
+
+### Scrivi
+Scrivi a un albergo dopo un soggiorno andato male.
+modello: Dear Sir or Madam, I stayed at your hotel last week and I'm afraid I was quite disappointed. The room was noisy and the shower didn't work. I've been coming to your hotel for years, so I was surprised. I'd like a refund for one night. I look forward to hearing from you.
+controlla: Il past simple per quello che è successo?
+controlla: Tono deciso ma gentile, senza parole forti?
+
+### Glossario
+dear = caro, gentile
+sir = signore
+madam = signora
+
+## Giorno 164 | Richieste molto gentili
+obiettivo: Chiedere le cose nel modo più cortese.
+breve: `Would you mind` + `-ing`? = Le dispiacerebbe…?
+breve: Risposta di consenso: `Not at all.`
+breve: `I was wondering if you could…` = Mi chiedevo se potesse…
+breve: `Do you mind if I…?` = Le dispiace se io…?
+extra: Chiedi un favore a qualcuno in tre modi diversi.
+
+### Lezione
+#### La scala della cortesia
+| Quanto è gentile | Esempio |
+|---|---|
+| diretto | `Open the window.` |
+| normale | `Can you open the window?` |
+| gentile | `Could you open the window, please?` |
+| molto gentile | `Would you mind opening the window?` |
+| delicatissimo | `I was wondering if you could open the window.` |
+
+---
+#### Rispondere a Would you mind
+`Would you mind waiting?` – `Not at all.`
+
+> `Not at all` vuol dire «non mi dispiace affatto»: è un sì.
+
+---
+#### Chiedere il permesso
+`Do you mind if I sit here?` – `Not at all.` / `Go ahead.`
+
+### Parole
+I was wondering = mi chiedevo [espr] | I was wondering if you could help me. = Mi chiedevo se potesse aiutarmi.
+possibly = per caso, magari [avv] | Could you possibly lend me a pen? = Potrebbe per caso prestarmi una penna?
+mind = dispiacere, dare fastidio [v] | I don't mind waiting. = Non mi dispiace aspettare.
+by all means = ma certo [espr] | Can I borrow this? By all means. = Posso prenderlo in prestito? Ma certo.
+go ahead = fai pure, prego [espr] | Do you mind if I start? Go ahead. = Ti dispiace se comincio? Fai pure.
+appreciate = apprezzare, essere grato di [v] | I'd really appreciate your help. = Le sarei davvero grato per l'aiuto.
+grateful = grato [agg] | I'm very grateful to you. = Le sono molto grato.
+keep an eye on = tenere d'occhio [v; kept, kept] | Could you keep an eye on my bag? = Potrebbe tenere d'occhio la mia borsa?
+trouble = disturbo, fastidio [n] | I don't want to give you any trouble. = Non voglio darle disturbo.
+do someone a favour = fare un favore a qualcuno [v; did, done] | Could you do me a favour? = Mi faresti un favore?
+
+### Dialogo | On the train | In treno
+Woman: Excuse me, I was wondering if you could help me with my suitcase. = Scusi, mi chiedevo se potesse aiutarmi con la valigia.
+Man: By all means. Where shall I put it? = Ma certo. Dove la metto?
+Woman: Up there, if that's all right. = Lassù, se va bene.
+Man: There we are. = Ecco fatto.
+Woman: Thank you so much. Would you mind keeping an eye on it? = Grazie mille. Le dispiace tenerla d'occhio?
+Man: Not at all. = Certo, volentieri.
+Woman: I'm going to get a coffee. Can I get you anything? = Vado a prendere un caffè. Le porto qualcosa?
+Man: That's very kind. A black tea, if it's no trouble. = Molto gentile. Un tè senza latte, se non è un disturbo.
+Woman: No trouble at all. = Nessun disturbo.
+Man: Do you mind if I open the window? = Le dispiace se apro il finestrino?
+Woman: Go ahead. = Prego.
+
+### Domande
+? Che cosa chiede la donna all'inizio? {aiuto con la valigia | il posto vicino al finestrino | un caffè}
+? Che cosa accetta di fare l'uomo? {tenere d'occhio la valigia | pagare il caffè | cambiare posto}
+? Che cosa vuole l'uomo? {un tè senza latte | un caffè | niente}
+
+### Frasi
+Would you mind waiting a moment? = Le dispiace aspettare un momento?
+Could you possibly lend me your charger? = Potrebbe per caso prestarmi il caricabatterie?
+I was wondering if you could give me a lift. = Mi chiedevo se potessi darmi un passaggio.
+Do you mind if I sit here? = Le dispiace se mi siedo qui?
+That's very kind of you. = È molto gentile da parte sua.
+I'd really appreciate it. = Le sarei davvero grato.
+
+### Esercizi
+? Would you mind ___ the door? {closing | to close | close} = Le dispiace chiudere la porta?
+? I was wondering ___ you could help me. {if | what | that} = Mi chiedevo se potesse aiutarmi.
+? "Would you mind moving your car?" "___ at all." {Not | No | Never} = «Le dispiace spostare la macchina?» «Certo, subito.»
+? Could you ___ me a favour? {do | make | give} = Mi faresti un favore?
+? «Tenere d'occhio» {keep an eye on | close your eyes to | look forward to}
+? «Disturbo» {trouble | traffic | travel}
+? «Grato» {grateful | great | glad}
+? Do you mind if I ___ your phone? {use | to use | using} = Ti dispiace se uso il tuo telefono?
+> Le dispiace aspettare? → Would you mind waiting? / Do you mind waiting?
+> Ti dispiace se mi siedo qui? → Do you mind if I sit here? / Do you mind if I sit down here?
+~ Could you possibly tell me the way to the station? = Potrebbe per caso indicarmi la strada per la stazione?
+~ I'd be very grateful for your help. = Le sarei molto grato per il suo aiuto.
+@ Not at all, go ahead. → Si può fare? {sì, fai pure | no, è vietato | più tardi} = Ma figurati, fai pure.
+% I was wondering if you were free on Friday. = Mi chiedevo se fossi libero venerdì.
+! Would you mind to help me? → Would you mind helping me? = Le dispiacerebbe aiutarmi? // Dopo `mind` ci va `-ing`.
+! Could you possibly to send it? → Could you possibly send it? = Potrebbe per caso mandarlo? // Dopo `could` il verbo senza `to`.
+! I'm grateful you for your help. → I'm grateful to you for your help. / I'm grateful for your help. = Ti sono grato per l'aiuto. // `grateful to` una persona, `for` una cosa.
+! Do you mind if I will open the window? → Do you mind if I open the window? = Le dispiace se apro il finestrino? // Dopo `if` il presente.
+& mind | mine
+
+### Traduci
+Could you help me, please? | Can you help me, please? | Could you possibly help me? = Mi può aiutare, per favore?
+Would you mind speaking more slowly? | Would you mind talking more slowly? = Le dispiacerebbe parlare più lentamente?
+Do you mind if I take this chair? = Le dispiace se prendo questa sedia?
+I was wondering if you had a minute. | I was wondering if you have a minute. = Mi chiedevo se avesse un minuto.
+Sorry to bother you. | I'm sorry to bother you. = Scusi il disturbo.
+That would be great. = Sarebbe fantastico.
+
+### Parla
+- Chiedi a uno sconosciuto di farvi una foto, con molta cortesia. → Excuse me, would you mind taking a photo of us?
+- Rispondi di sì a «Would you mind closing the window?» → Not at all.
+
+### Scrivi
+Scrivi a una vicina per chiederle un favore.
+modello: Hi Mrs Green, I hope you're well. I was wondering if you could do me a favour. We're going away for a week. Would you mind watering our plants and keeping an eye on the house? I'd be really grateful. Thank you so much!
+controlla: Almeno due richieste gentili diverse?
+controlla: `Would you mind` + `-ing`?
+
+## Giorno 165 | I phrasal verbs del viaggio
+obiettivo: Capire e usare i verbi composti di chi viaggia.
+breve: `set off` = partire · `get in` = arrivare
+breve: `see someone off` = salutare chi parte
+breve: `stop over` = fare scalo · `look round` = visitare
+breve: Il pronome va in mezzo: `drop me off`.
+extra: Racconta il tuo ultimo viaggio usando almeno cinque di questi verbi.
+
+### Lezione
+#### Partire e arrivare
+| Verbo | Significato |
+|---|---|
+| `set off` / `set out` | partire, mettersi in cammino |
+| `get in` | arrivare (treno, aereo) |
+| `get away` | andare via per una vacanza |
+
+---
+#### Salire e scendere
+| In auto | Su bus, treno, aereo |
+|---|---|
+| `get in` / `get out` | `get on` / `get off` |
+
+---
+#### Per strada
+| Verbo | Significato |
+|---|---|
+| `pick up` / `drop off` | andare a prendere / lasciare |
+| `check in` / `check out` | registrarsi / lasciare la camera |
+| `look round` | fare un giro, visitare |
+| `turn back` | tornare indietro |
+
+> Con un pronome: `pick me up`, `drop us off`, `see them off`.
+
+### Parole
+set out = mettersi in cammino, partire [v; set, set] | We set out before dawn. = Ci siamo messi in cammino prima dell'alba.
+get in = arrivare (treno, aereo); salire (in auto) [v; got, got] | What time does your train get in? = A che ora arriva il tuo treno?
+get out = scendere (dall'auto); uscire [v; got, got] | Get out of the car, please. = Scenda dall'auto, per favore.
+get away = andare via (in vacanza) [v; got, got] | We need to get away for a few days. = Abbiamo bisogno di andare via qualche giorno.
+see off = salutare chi parte [v; saw, seen] | They came to see us off. = Sono venuti a salutarci alla partenza.
+stop over = fare scalo, sostare [v] | We stopped over in Dubai for a night. = Abbiamo fatto scalo a Dubai per una notte.
+look round = visitare, fare un giro [v] | Let's look round the old town. = Facciamo un giro nel centro storico.
+hold up = far ritardare, bloccare [v; held, held] | An accident held us up. = Un incidente ci ha fatto ritardare.
+turn back = tornare indietro [v] | The snow was so bad that we turned back. = La neve era così fitta che siamo tornati indietro.
+head back = avviarsi al ritorno [v] | It's late: let's head back. = È tardi, torniamo.
+on board = a bordo [espr] | There were two hundred people on board. = A bordo c'erano duecento persone.
+
+### Dialogo | A weekend away | Un fine settimana fuori
+Tom: We really need to get away for a few days. = Abbiamo proprio bisogno di staccare qualche giorno.
+Lucy: How about the coast? = Che ne dici della costa?
+Tom: Good idea. When shall we set off? = Buona idea. Quando partiamo?
+Lucy: Early on Friday, before the traffic starts. = Venerdì presto, prima che cominci il traffico.
+Tom: Last time a traffic jam held us up for two hours. = L'ultima volta un ingorgo ci ha bloccati per due ore.
+Lucy: We can stop over at my aunt's on the way. = Possiamo fermarci da mia zia lungo la strada.
+Tom: Does she still make those enormous cakes? = Fa ancora quelle torte enormi?
+Lucy: Of course. = Certo.
+Tom: Then we're definitely stopping. = Allora ci fermiamo di sicuro.
+Lucy: On Saturday we can look round the old town. = Sabato possiamo visitare il centro storico.
+Tom: And let's head back early on Sunday. = E domenica torniamo presto.
+
+### Domande
+? Perché vogliono partire venerdì presto? {per evitare il traffico | per vedere l'alba | perché il treno parte presto}
+? Dove vogliono fermarsi? {dalla zia di Lucy | in un ostello | in un bar lungo la strada}
+? Che cosa faranno sabato? {visiteranno il centro storico | andranno in montagna | torneranno a casa}
+
+### Frasi
+We set off at six in the morning. = Siamo partiti alle sei del mattino.
+What time did you get in? = A che ora sei arrivato?
+I'll see you off at the station. = Vengo a salutarti alla stazione.
+We looked round the castle. = Abbiamo visitato il castello.
+The snow held us up. = La neve ci ha fatto ritardare.
+Can you drop me off at the airport? = Puoi lasciarmi all'aeroporto?
+
+### Esercizi
+? What time does the flight get ___? {in | up | on} = A che ora arriva il volo?
+? We need to ___ away for a few days. {get | set | look} = Abbiamo bisogno di andare via qualche giorno.
+? My parents came to ___ me off. {see | look | watch} = I miei sono venuti a salutarmi alla partenza.
+? We'll ___ over in Rome for one night. {stop | turn | take} = Faremo scalo a Roma per una notte.
+? Get ___ of the car, please. {out | off | down} = Scenda dall'auto, per favore.
+? «Lasciare la camera» {check out | check in | look out}
+? «Tornare indietro» {turn back | turn down | turn up}
+? «Fare ritardare» {hold up | hold on | put up}
+> Ci siamo messi in viaggio presto. → We set off early. / We set out early.
+> Ti vengo a prendere alle otto. → I'll pick you up at eight. / I will pick you up at eight. / I'll pick you up at eight o'clock.
+~ The storm made us turn back. = La tempesta ci ha costretti a tornare indietro.
+~ Let's look round the market this morning. = Stamattina facciamo un giro al mercato.
+@ Our train got in two hours late. → Che cosa è successo? {il treno è arrivato in ritardo | il treno è partito in anticipo | il treno è stato cancellato} = Il nostro treno è arrivato con due ore di ritardo.
+% We got on the wrong bus. = Siamo saliti sull'autobus sbagliato.
+! I'll pick up you at seven. → I'll pick you up at seven. / I will pick you up at seven. = Ti passo a prendere alle sette. // Il pronome va in mezzo.
+! We got off the car. → We got out of the car. = Siamo scesi dalla macchina. // Dall'auto si «esce»: `get out of`.
+! What time did you set in? → What time did you set off? / What time did you set out? = A che ora sei partito? // «Partire» è `set off`.
+! They saw off us at the gate. → They saw us off at the gate. = Ci hanno salutati all'uscita d'imbarco. // Con il pronome: `saw us off`.
+& off | of
+
+### Traduci
+What time did you get in last night? | What time did you arrive last night? = A che ora sei arrivato ieri sera?
+We're setting off tomorrow morning. | We're leaving tomorrow morning. | We set off tomorrow morning. | We're setting out tomorrow morning. = Partiamo domattina.
+Get on the bus. = Sali sull'autobus.
+We looked round the old town. | We visited the old town. | We looked around the old town. = Abbiamo visitato il centro storico.
+I must head back now. | I have to head back now. | I've got to head back now. | I need to head back now. = Ora devo tornare.
+I'm going to check out at nine. | I'm checking out at nine. = Lascio la camera alle nove.
+
+### Parla
+- Racconta a che ora sei partito l'ultima volta e quando sei arrivato. → We set off at seven and we got in at one o'clock.
+- Chiedi un passaggio per l'aeroporto. → Could you possibly drop me off at the airport?
+
+### Scrivi
+Racconta un viaggio usando almeno quattro phrasal verbs.
+modello: Last month we got away for a weekend. We set off early on Saturday and dropped the dog off at my sister's. A traffic jam held us up, so we got in late. We checked in, had a quick shower and looked round the town until midnight.
+controlla: Almeno quattro phrasal verbs?
+controlla: Il past simple giusto (`set off`, `got in`, `held up`)?
+
+### Glossario
+Dubai = Dubai
+dawn = alba
+enormous = enorme
+
+## Giorno 166 | Il past perfect
+obiettivo: Dire che cosa era già successo prima di un altro fatto.
+breve: `had` + participio passato.
+breve: `When I arrived, the train had left.`
+breve: `I'd never flown before.` = Non avevo mai volato prima.
+breve: È il «passato del passato».
+extra: Scrivi tre cose che avevi già fatto ieri prima di pranzo.
+
+### Lezione
+#### Il passato del passato
+`When we got to the station, the train had left.` = Quando siamo arrivati, il treno era già partito.
+
+Prima è partito il treno, poi siamo arrivati noi.
+
+---
+#### La forma
+`I had seen` (`I'd seen`) · `she hadn't eaten` · `Had you been there before?`
+
+---
+#### Con already, just, never, yet
+`The film had already started.` · `I'd never flown before.` · `He hadn't finished yet.`
+
+---
+#### Due 'd diverse
+`I'd been` = `I had been` · `I'd like` = `I would like`
+
+> Se dopo `'d` c'è un participio, è `had`.
+
+### Parole
+turn out = rivelarsi, venire fuori che [v] | It turned out he had my ticket. = È venuto fuori che aveva lui il mio biglietto.
+leave behind = dimenticare, lasciare indietro [v; left, left] | I'd left my keys behind. = Avevo dimenticato le chiavi.
+lock out = chiudere fuori [v] | She'd locked herself out. = Si era chiusa fuori.
+expire = scadere [v] | My passport had expired. = Il mio passaporto era scaduto.
+ruin = rovinare [v] | The rain had ruined our plans. = La pioggia aveva rovinato i nostri piani.
+previously = in precedenza [avv] | Had you worked there previously? = Avevi già lavorato lì in precedenza?
+earlier = prima, più presto [avv] | I'd phoned him earlier. = Lo avevo chiamato prima.
+beforehand = in anticipo, prima [avv] | We'd booked beforehand. = Avevamo prenotato in anticipo.
+until then = fino ad allora [espr] | Until then, I'd never seen snow. = Fino ad allora non avevo mai visto la neve.
+go off = suonare (di sveglia); andare a male [v; went, gone] | My alarm hadn't gone off. = La sveglia non era suonata.
+
+### Dialogo | Why were you late? | Perché sei arrivata tardi?
+Sam: Why were you so late last night? = Perché ieri sera hai fatto così tardi?
+Nina: Everything went wrong. = È andato tutto storto.
+Sam: What happened? = Che cosa è successo?
+Nina: When I got to the car, I found that I'd left the lights on. = Quando sono arrivata alla macchina, ho scoperto che avevo lasciato le luci accese.
+Sam: So the battery was flat. = Quindi la batteria era scarica.
+Nina: Completely. So I ran to the bus stop. = Del tutto. Allora sono corsa alla fermata.
+Sam: And? = E poi?
+Nina: The last bus had just left. = L'ultimo autobus era appena passato.
+Sam: Why didn't you phone me? = Perché non mi hai chiamato?
+Nina: I'd left my phone in the car. = Avevo lasciato il telefono in macchina.
+Sam: So how did you get here? = E allora come sei arrivata?
+Nina: My neighbour gave me a lift. He'd been to the cinema and was on his way home. = Il vicino mi ha dato un passaggio. Era stato al cinema e stava tornando a casa.
+
+### Domande
+? Perché la macchina non partiva? {Nina aveva lasciato le luci accese | non c'era benzina | si era rotto il motore}
+? Che cosa era successo all'ultimo autobus? {era appena partito | era in ritardo | non era mai passato}
+? Come è arrivata Nina? {con un passaggio del vicino | in taxi | a piedi}
+
+### Frasi
+When I arrived, they had already eaten. = Quando sono arrivato, avevano già mangiato.
+I'd never seen the sea before. = Non avevo mai visto il mare prima.
+The film had started when we got there. = Quando siamo arrivati, il film era già cominciato.
+She realised she'd forgotten her passport. = Si è resa conto di aver dimenticato il passaporto.
+Had you met him before? = Lo avevi già conosciuto?
+It turned out that he'd given me the wrong address. = È venuto fuori che mi aveva dato l'indirizzo sbagliato.
+
+### Esercizi
+? When we got home, somebody ___ broken a window. {had | has | was} = Quando siamo tornati a casa, qualcuno aveva rotto una finestra.
+? I wasn't hungry because I had already ___. {eaten | ate | eat} = Non avevo fame perché avevo già mangiato.
+? She ___ never been abroad before that trip. {had | has | did} = Prima di quel viaggio non era mai stata all'estero.
+? By the time I arrived, he ___ left. {had | has | was} = Quando sono arrivato, se n'era già andato.
+? «Scadere» {expire | explain | explore}
+? «Rovinare» {ruin | run | rain}
+? «In precedenza» {previously | possibly | lately}
+? «La batteria è scarica» {The battery is flat. | The battery is fat. | The battery is full.}
+> Quando sono arrivato, l'autobus era già partito. → When I arrived, the bus had already left. / When I got there, the bus had already left. / The bus had already left when I arrived. / When I arrived the bus had already gone. / The bus had already gone when I arrived.
+> Non avevo mai volato prima. → I'd never flown before. / I had never flown before.
+~ We had forgotten to lock the door. = Ci eravamo dimenticati di chiudere la porta a chiave.
+~ Had they finished when you got there? = Avevano finito quando sei arrivato?
+@ By the time the police arrived, the thief had gone. → Il ladro è stato preso? {no, era già scappato | sì, subito | non si sa} = Quando è arrivata la polizia, il ladro se n'era già andato.
+% I'd never heard of it before. = Non ne avevo mai sentito parlare prima.
+! When I arrived, the meeting has started. → When I arrived, the meeting had started. / When I arrived, the meeting had already started. = Quando sono arrivato, la riunione era cominciata. // Del passato più lontano si parla con `had`.
+! She had went home. → She had gone home. / She'd gone home. = Era andata a casa. // Dopo `had` il participio: `gone`.
+! I didn't had seen him. → I hadn't seen him. / I had not seen him. = Non l'avevo visto. // La negativa è `hadn't`.
+! Did you had eaten before? → Had you eaten before? = Avevi mangiato prima? // Nelle domande `had` va davanti al soggetto.
+& had | head
+
+### Traduci
+I'd lost my keys. = Avevo perso le chiavi.
+The shop had closed. = Il negozio aveva chiuso.
+We hadn't seen each other for years. = Non ci vedevamo da anni.
+Had you ever been to London before? | Had you been to London before? = Eri mai stato a Londra prima?
+He said sorry because he had forgotten. | He apologised because he had forgotten. = Ha chiesto scusa perché se n'era dimenticato.
+They had already gone to bed. = Erano già andati a letto.
+
+### Parla
+- Di' che cosa avevi già fatto ieri prima di cena. → Before dinner yesterday, I'd answered my emails and I'd been to the shops.
+- Racconta una cosa che non avevi mai fatto prima di quest'anno. → Until this year, I'd never tried skiing.
+
+### Scrivi
+Racconta una giornata in cui era già andato tutto storto.
+modello: Yesterday was terrible. When I woke up, the clock showed nine. By the time I got to the station, my train had left. At work I realised that I'd left my laptop behind, so I went home again. Then I found that I'd locked myself out!
+controlla: Il past perfect per quello che era successo prima?
+controlla: Il past simple per la storia principale?
+
+### Glossario
+herself = se stessa
+alarm = sveglia, allarme
+
+## Giorno 167 | Raccontare una storia
+obiettivo: Raccontare con i tempi giusti e le parole che legano il racconto.
+breve: Fatti: past simple. Scena: past continuous. Prima: past perfect.
+breve: `At first` · `Just then` · `In the end`
+breve: `You'll never believe what happened.`
+breve: Chi ascolta: `No way!` · `What happened next?`
+extra: Racconta a voce alta, in un minuto, una cosa che ti è successa davvero.
+
+### Lezione
+#### I tre tempi del racconto
+| Tempo | A che cosa serve | Esempio |
+|---|---|---|
+| past simple | i fatti, in ordine | `I opened the door.` |
+| past continuous | la scena | `It was raining.` |
+| past perfect | ciò che era già successo | `He had left.` |
+
+---
+#### Le parole che legano
+`One day` · `At first` · `Then` · `After that` · `Suddenly` · `Luckily` · `In the end`
+
+---
+#### Chi ascolta
+`Really?` · `No way!` · `What happened next?` · `You're joking!`
+
+### Parole
+luckily = per fortuna [avv] | Luckily, nobody was hurt. = Per fortuna non si è fatto male nessuno.
+fortunately = fortunatamente [avv] | Fortunately, I had some cash. = Fortunatamente avevo dei contanti.
+to my surprise = con mia sorpresa [espr] | To my surprise, he said yes. = Con mia sorpresa, ha detto di sì.
+just then = proprio in quel momento [espr] | Just then, the phone rang. = Proprio in quel momento è squillato il telefono.
+all of a sudden = tutt'a un tratto [espr] | All of a sudden, the lights went out. = Tutt'a un tratto si sono spente le luci.
+strange = strano [agg] | Something strange happened. = È successa una cosa strana.
+relieved = sollevato [agg] | I was so relieved. = Ho tirato un sospiro di sollievo.
+panic = farsi prendere dal panico [v; panicked, panicked] | Don't panic! = Niente panico!
+rush = precipitarsi [v] | He rushed to the door. = Si è precipitato alla porta.
+anyway = comunque, in ogni caso [avv] | Anyway, what did you do? = Comunque, tu che cosa hai fatto?
+no way! = ma dai!, non ci credo! [inter] | He's eighty? No way! = Ha ottant'anni? Ma dai!
+nearly = quasi [avv] | We're nearly there. = Siamo quasi arrivati.
+
+### Dialogo | You'll never believe it | Non ci crederai
+Alice: You'll never believe what happened to me. = Non crederai a quello che mi è successo.
+Ben: Try me. = Mettimi alla prova.
+Alice: I was reading on the train when a man sat down opposite me. = Stavo leggendo in treno quando un uomo si è seduto di fronte a me.
+Ben: And? = E allora?
+Alice: He was wearing exactly the same coat as me. = Aveva un cappotto identico al mio.
+Ben: That's not so strange. = Non è poi così strano.
+Alice: Wait. All of a sudden he picked up my bag and got off. = Aspetta. Tutt'a un tratto ha preso la mia borsa ed è sceso.
+Ben: No way! What did you do? = Ma dai! E tu che hai fatto?
+Alice: I rushed after him, shouting. He looked really surprised. = Gli sono corsa dietro urlando. Sembrava molto sorpreso.
+Ben: Surprised? = Sorpreso?
+Alice: Yes. It turned out it was his bag. Mine was still under my seat. = Sì. È venuto fuori che la borsa era sua. La mia era ancora sotto il sedile.
+Ben: Oh dear. What did you say? = Oh no. E tu che cosa hai detto?
+Alice: I said I liked his coat. = Ho detto che mi piaceva il suo cappotto.
+
+### Domande
+? Che cosa stava facendo Alice in treno? {leggeva | dormiva | telefonava}
+? Che cosa aveva l'uomo uguale a lei? {il cappotto | la valigia | le scarpe}
+? Di chi era la borsa? {dell'uomo | di Alice | di Ben}
+
+### Frasi
+You'll never believe what happened. = Non crederai a quello che è successo.
+At first I thought it was a joke. = All'inizio pensavo fosse uno scherzo.
+Just then, someone knocked at the door. = Proprio in quel momento qualcuno ha bussato alla porta.
+Luckily, I had my phone with me. = Per fortuna avevo il telefono con me.
+In the end, everything was all right. = Alla fine è andato tutto bene.
+What happened next? = E poi che cosa è successo?
+
+### Esercizi
+? «Per fortuna» {luckily | lonely | lately}
+? While I was ___ home, I saw an accident. {walking | walked | walk} = Mentre tornavo a casa ho visto un incidente.
+? When I got there, the party ___ already finished. {had | has | was} = Quando sono arrivato la festa era già finita.
+? ___ then, the phone rang. {Just | Only | Yet} = Proprio allora è squillato il telefono.
+? All of a ___, the lights went out. {sudden | surprise | moment} = Tutt'a un tratto si sono spente le luci.
+? «Sollevato» {relieved | relaxed | realised}
+? «Farsi prendere dal panico» {panic | picnic | pack}
+? «Comunque» {anyway | anywhere | anyone}
+> Per fortuna nessuno si è fatto male. → Luckily, nobody was hurt. / Luckily nobody was hurt. / Fortunately, nobody was hurt. / Fortunately nobody was hurt. / Luckily, no one was hurt.
+> All'inizio non ci credevo. → At first I didn't believe it. / I didn't believe it at first.
+~ Suddenly the door opened and a cat walked in. = All'improvviso la porta si è aperta ed è entrato un gatto.
+~ In the end we decided to take a taxi. = Alla fine abbiamo deciso di prendere un taxi.
+@ I was so relieved when I found my wallet. → Come si è sentito? {sollevato | deluso | arrabbiato} = Ho tirato un sospiro di sollievo quando ho trovato il portafoglio.
+% To my surprise, she remembered my name. = Con mia sorpresa, si ricordava il mio nome.
+! In the end of the film, they get married. → At the end of the film, they get married. = Alla fine del film si sposano. // `at the end of` + cosa; `in the end` da solo.
+! I was very relieve. → I was very relieved. = Ero molto sollevato. // Serve l'aggettivo in `-ed`.
+! After that I go home and I went to bed. → After that I went home and went to bed. / After that I went home and I went to bed. = Dopo sono andato a casa e a letto. // Il racconto resta al passato.
+! The birds were sing. → The birds were singing. = Gli uccelli cantavano. // `were` + `-ing`.
+& ran | rain
+
+### Traduci
+At first everything was fine. | At first everything was all right. | At first everything was OK. = All'inizio andava tutto bene.
+Then something strange happened. | Then a strange thing happened. = Poi è successa una cosa strana.
+We were waiting when the lights went out. = Stavamo aspettando quando si sono spente le luci.
+I had never been so happy. = Non ero mai stato così felice.
+In the end he said sorry. | In the end he apologised. | Finally he said sorry. = Alla fine ha chiesto scusa.
+What did you do next? | What did you do then? = E poi che cosa hai fatto?
+
+### Parla
+- Comincia a raccontare una cosa strana che ti è successa. → You'll never believe what happened to me last week.
+- Reagisci a una storia sorprendente. → No way! What happened next?
+
+### Scrivi
+Scrivi una breve storia che finisce con «In the end, it was only the cat».
+modello: Last night I was reading in bed when I heard a strange noise downstairs. At first I thought someone had broken a window. I picked up a shoe and went down very quietly. All of a sudden something moved behind the sofa. In the end, it was only the cat.
+controlla: Past simple, past continuous e past perfect?
+controlla: Almeno tre parole che legano il racconto?
+
+### Glossario
+shoe = scarpa
+
+## Giorno 168 | Ripasso · The wrong train
+obiettivo: Rivedere il modulo 6 leggendo un racconto.
+
+### Lettura | The wrong train | Il treno sbagliato
+I used to travel by train every week when I was a student. = Da studente viaggiavo in treno tutte le settimane.
+One Friday I had finished work late and I was very tired. = Un venerdì avevo finito di lavorare tardi ed ero stanchissimo.
+By the time I got to the station, the announcements had already started. = Quando sono arrivato in stazione, gli annunci erano già cominciati.
+I saw a train at platform two and jumped on. = Ho visto un treno al binario due e ci sono saltato sopra.
+I sat down, closed my eyes and fell asleep. = Mi sono seduto, ho chiuso gli occhi e mi sono addormentato.
+When I woke up, it was dark and I didn't recognise anything outside. = Quando mi sono svegliato era buio e fuori non riconoscevo niente.
+"Excuse me," I said to the woman opposite, "are we nearly in Bristol?" = «Scusi», ho chiesto alla signora di fronte, «siamo quasi a Bristol?».
+She smiled. "I'm afraid you're going to Scotland." = Lei ha sorriso. «Temo che lei stia andando in Scozia».
+It turned out that I had got on the wrong train. = È venuto fuori che ero salito sul treno sbagliato.
+There was no train back until the morning. = Non c'erano treni per tornare fino al mattino.
+Luckily, the woman had a son who was about my age, and she offered me his old room. = Per fortuna la signora aveva un figlio più o meno della mia età e mi ha offerto la sua vecchia camera.
+Since then I've been checking the departures board very carefully. = Da allora controllo il tabellone delle partenze con molta attenzione.
+And I still send that woman a card every Christmas. = E a quella signora mando ancora un biglietto ogni Natale.
+
+### Domande
+? Perché il narratore era stanco? {aveva finito di lavorare tardi | non aveva dormito la notte prima | aveva corso una maratona}
+? Che cosa ha fatto appena salito sul treno? {si è addormentato | ha letto un libro | ha telefonato}
+? Dove stava andando il treno? {in Scozia | a Bristol | a Londra}
+? Chi lo ha aiutato? {la signora seduta di fronte | il controllore | un amico}
+? Che cosa fa ancora oggi? {manda un biglietto di auguri alla signora | prende lo stesso treno | dorme sempre in viaggio}
+
+### Scrivi
+Racconta una volta in cui hai sbagliato strada, treno o autobus.
+modello: Last year I got on the wrong bus. I had been to a concert and it was very late. I was listening to music, so I didn't notice at first. When I finally looked up, we were in the middle of the countryside. Luckily, the driver took me back.
+controlla: Almeno due verbi al past perfect?
+controlla: Le parole che legano il racconto?
+
+### Parla
+- Riassumi la storia in tre frasi. → He got on the wrong train, he fell asleep and he woke up on the way to Scotland.
+- Di' come si è sentito, secondo te, il narratore. → I think he was very embarrassed at first and then relieved.

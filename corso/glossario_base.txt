@@ -201,3 +201,23 @@ classical = classico (classical music = musica classica)
 depend = dipendere (depend on = dipendere da)
 waste = spreco (a waste of = uno spreco di)
 worth = che vale (be worth = valere la pena)
+applied = fatto domanda (apply for = fare domanda per)
+breath = fiato, respiro (out of breath = col fiatone)
+fizzy = gassato
+junk = robaccia (junk food = cibo spazzatura)
+weight = peso (lose weight = dimagrire)
+primary = primario (primary school = scuola elementare)
+area = area, zona (pedestrian area = zona pedonale)
+block = blocco, isolato (block of flats = condominio)
+fairy = fata (fairy tale = fiaba)
+tale = racconto (fairy tale = fiaba)
+pedestrian = pedone
+teddy = orsacchiotto (teddy bear)
+according = secondo
+per = per, a
+cent = centesimo
+settle = sistemarsi; risolvere
+rush = fretta
+ahead = avanti
+sudden = improvviso
+two-hour = di due ore

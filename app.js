@@ -128,11 +128,21 @@ function ordWords(n) {
   if (n < 100) return n % 10 ? TENS_W[Math.floor(n / 10)] + ' ' + ORD_W[n % 10] : ORD_TENS[n / 10];
   return String(n);
 }
+// Dopo ’s e ’d un participio dice se sono «has» e «had» oppure «is» e «would».
+// «would gone» e «is been» non esistono: lì la lettura è una sola. «she’s finished» ne ha due.
+const PART = 'been|got|gone|had|done|seen|made|taken|eaten|given|left|found|lost|met|heard|told|written|bought|paid|said|sent|spent|slept|kept|felt|brought|caught|thought|taught|sold|understood|stood|sat|known|grown|flown|driven|spoken|chosen|broken|forgotten|begun|drunk|sung|swum|worn|ridden|won|built|held|woken|fallen|hidden|stolen|thrown|torn|(?![a-z]*eed\\b)[a-z]{2,}ed';
+const PRIMA = '(?:(?:never|already|just|ever|not|also|only|really|even|still) )?';
+const AGG_ED = '(?:tired|bored|interested|excited|worried|scared|surprised|married|relaxed|annoyed|pleased|embarrassed|disappointed|confused|shocked|amazed|frightened|relieved|retired|crowded|closed)\\b';
+const D_HAD = new RegExp(`'d (?=${PRIMA}(?:better|${PART})\\b)`, 'g');
+const S_HAS = new RegExp(`'s (?=${PRIMA}(?:been|got|had)\\b)`, 'g');
+const S_HAS_FORSE = new RegExp(`'s (?=${PRIMA}(?!${AGG_ED})(?:${PART}|come|become|run|put|set|shut|read)\\b)`, 'g');
 function norm(s, expand = true) {
   let t = String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘`´]/g, "'").replace(/\b([ap])\.m\./g, '$1m');
   if (expand) {
-    t = t.replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not')
-      .replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will')
+    t = t.replace(/\bcan't\b|\bcannot\b/g, 'can not').replace(/\bwon't\b/g, 'will not').replace(/n't\b/g, ' not');
+    t = t.replace(D_HAD, ' had ').replace(S_HAS, ' has ');
+    if (expand === 'passato') t = t.replace(S_HAS_FORSE, ' has ');
+    t = t.replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/'ve\b/g, ' have').replace(/'ll\b/g, ' will')
       .replace(/'d\b/g, ' would').replace(/\b(he|she|it|that|what|where|who|there|here|how|when)'s\b/g, '$1 is')
       .replace(/\blet's\b/g, 'let us');
   }
@@ -145,9 +155,12 @@ function isCorrect(input, answers, opt = {}) {
   const strictIn = norm(input, false);
   if (answers.some(a => norm(a, false) === strictIn)) return true;
   if (opt.strict) return false;
-  const x = norm(input);
-  if (opt.wrong && norm(opt.wrong) === x) return false;
-  return answers.some(a => norm(a) === x);
+  // le due letture di ’s e ’d: «is/would» oppure «has/had»
+  return [true, 'passato'].some(e => {
+    const x = norm(input, e);
+    if (opt.wrong && norm(opt.wrong, e) === x) return false;
+    return answers.some(a => norm(a, e) === x);
+  });
 }
 function lev(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
@@ -687,7 +700,7 @@ function typed(c, done, o) {
     const val = inp.value.trim();
     if (!val) return;
     const right = isCorrect(val, o.answers, { strict: o.strict, wrong: o.wrong });
-    const typo = !right && o.answers.some(a => { const x = norm(a); return x.length > 4 && lev(x, norm(val)) === 1; });
+    const typo = !right && o.answers.some(a => [true, 'passato'].some(e => { const x = norm(a, e); return x.length > 4 && lev(x, norm(val, e)) === 1; }));
     const ok = right && !used;
     row.remove();
     inp.readOnly = true;

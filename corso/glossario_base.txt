@@ -54,3 +54,4 @@ their = loro
 very = molto
 here = qui
 there = lì
+sick = malato; (feel sick) avere la nausea

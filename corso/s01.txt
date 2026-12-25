@@ -706,7 +706,7 @@ not = non [avv] | I'm not tired. = Non sono stanco.
 now = adesso [avv] | I'm busy now. = Adesso sono occupato.
 today = oggi [avv] | Are you free today? = Sei libero oggi?
 busy = occupato, impegnato [agg] | She isn't busy. = Non è impegnata.
-free = libero [agg] | I'm free today. = Oggi sono libero.
+free = libero; gratis [agg] | I'm free today. = Oggi sono libero.
 married = sposato [agg] | Is he married? = È sposato?
 single = single, non sposato [agg] | No, he's single. = No, è single.
 sure = sicuro [agg] | Are you sure? = Sei sicuro?

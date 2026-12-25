@@ -1,0 +1,810 @@
+# Settimana 50 | Scrivere a livello B2
+
+## Giorno 344 | L'email formale avanzata
+obiettivo: Scrivere un'email formale completa, chiara e cortese.
+breve: `Further to …` = in riferimento a.
+breve: `Please find attached …` = in allegato trova.
+breve: Un'idea per paragrafo, niente contrazioni.
+breve: Si chiude dicendo che cosa si chiede.
+extra: Scrivi l'email di richiesta che vorresti davvero mandare.
+
+### Lezione
+#### La struttura
+| Parte | Esempio |
+|---|---|
+| oggetto | `Booking reference 4421` |
+| apertura | `Further to our phone call, …` |
+| corpo | `I am writing to …` |
+| richiesta | `I would be grateful if you could …` |
+| chiusura | `I look forward to hearing from you.` |
+
+---
+#### Saluto e firma
+`Dear Mr Hall,` → `Yours sincerely`
+
+`Dear Sir or Madam,` → `Yours faithfully`
+
+---
+#### Frasi utili
+`Please find attached …` · `For your information, …` · `Should you have any questions, …`
+
+> Prima di spedire, chiediti: chi legge capisce subito che cosa deve fare?
+
+### Parole
+subject line = oggetto (di un'email) [n] | Write a clear subject line. = Scrivi un oggetto chiaro.
+recipient = destinatario [n] | Check the recipient's name. = Controlla il nome del destinatario.
+sender = mittente [n] | The sender is unknown. = Il mittente è sconosciuto.
+salutation = formula di saluto [n] | "Dear Sir" is a formal salutation. = «Dear Sir» è un saluto formale.
+sign off = chiudere (un messaggio) [v; signed] | How do you sign off? = Come si chiude il messaggio?
+further to = in riferimento a [prep] | Further to our call, I enclose the form. = In riferimento alla telefonata, allego il modulo.
+kindly = cortesemente [avv] | Kindly reply by Friday. = La prego di rispondere entro venerdì.
+acknowledge = confermare di aver ricevuto [v; acknowledged] | Please acknowledge receipt. = La preghiamo di confermare la ricezione.
+forthcoming = prossimo, imminente [agg] | See our forthcoming events. = Guardate i prossimi eventi.
+prompt = tempestivo [agg] | Thank you for your prompt reply. = Grazie per la sollecita risposta.
+enclosed = allegato (nella busta) [agg] | Please find the enclosed cheque. = In allegato trova l'assegno.
+
+### Dialogo | The draft | La bozza
+Chris: Can you check my email before I send it? = Puoi controllare la mia email prima che la spedisca?
+Rita: What's the subject line? = Qual è l'oggetto?
+Chris: "Hello". = «Ciao».
+Rita: That tells the recipient nothing. = Al destinatario non dice niente.
+Chris: "Broken radiator, flat four". = «Termosifone rotto, appartamento quattro».
+Rita: Much better. Now the salutation. = Molto meglio. Adesso il saluto.
+Chris: "Dear Mr Hall". = «Gentile signor Hall».
+Rita: Good. And how do you sign off? = Bene. E come chiudi?
+Chris: "Love, Chris". = «Con affetto, Chris».
+Rita: He's your landlord. = È il padrone di casa.
+Chris: "Kind regards", then. = Allora «Cordiali saluti».
+Rita: And ask him to acknowledge it. = E chiedigli di confermare che l'ha ricevuta.
+
+### Domande
+? Che cosa c'è di sbagliato nel primo oggetto? {non dice niente al destinatario | è troppo lungo | è in italiano}
+? Che cosa è rotto? {il termosifone | il tetto | la porta}
+? Che cosa suggerisce alla fine Rita? {di chiedere una conferma di ricezione | di chiamare invece di scrivere | di aggiungere una foto}
+
+### Frasi
+Further to my previous email, I would like to add one point. = In riferimento alla mia precedente email, vorrei aggiungere un punto.
+Please find attached a copy of the invoice. = In allegato trova una copia della fattura.
+Should you require further information, do not hesitate to contact me. = Per ulteriori informazioni non esiti a contattarmi.
+We would be grateful for a prompt reply. = Le saremmo grati per una risposta sollecita.
+I look forward to your forthcoming visit. = Attendo con piacere la sua prossima visita.
+Thank you for your attention. = La ringrazio per l'attenzione.
+
+### Esercizi
+? ___ to our conversation, I enclose the documents. {Further | Farther | Former} = In riferimento alla nostra conversazione, allego i documenti.
+? Please find ___ a copy of my CV. {attached | attaching | attach} = In allegato trova una copia del mio curriculum.
+? I would be grateful if you ___ reply by Friday. {could | would have | can have} = Le sarei grato se potesse rispondere entro venerdì.
+? Should you ___ any questions, please write. {have | had | having} = Se ha domande, ci scriva pure.
+? Yours ___ (dopo «Dear Sir or Madam»). {faithfully | sincerely | truly} = Distinti saluti.
+? «Destinatario» {recipient | recipe | resident}
+? «Mittente» {sender | seller | singer}
+? «Oggetto (di un'email)» {subject line | object | title page}
+? «Ricevuta» {receipt | recipe | reception}
+> In riferimento alla vostra lettera, scrivo per chiedere informazioni. → Further to your letter, I am writing to ask for information. / Further to your letter, I am writing to enquire.
+> La prego di confermare la ricezione. → Please acknowledge receipt. / Kindly acknowledge receipt.
+~ I have enclosed a cheque for the full amount. = Allego un assegno per l'intero importo.
+~ Please do not reply to this message. = Si prega di non rispondere a questo messaggio.
+@ Please find attached the report. → Che cosa c'è nell'email? {il rapporto in allegato | un invito | una fattura} = In allegato trova il rapporto.
+% We look forward to hearing from you. = Restiamo in attesa di un suo riscontro.
+! I am writing you to ask a refund. → I am writing to ask for a refund. = Scrivo per chiedere un rimborso. // `ask for`.
+! Looking forward to hear from you. → I look forward to hearing from you. / Looking forward to hearing from you. = Attendo sue notizie. // `look forward to` + `-ing`.
+! I hope to receive an answer very soon from you. → I hope to receive an answer from you very soon. = Spero di ricevere presto una sua risposta. // L'ordine delle parole.
+! Please find in attachment the form. → Please find attached the form. = In allegato trova il modulo. // Si dice `attached`.
+& sender | seller
+
+### Traduci
+Thank you for your reply. = Grazie per la risposta.
+I'm writing about my booking. = Scrivo riguardo alla mia prenotazione.
+Could you send me the invoice? = Potrebbe mandarmi la fattura?
+I look forward to meeting you. = Non vedo l'ora di conoscerla.
+Please answer soon. = La prego di rispondere presto.
+Yours sincerely. = Cordiali saluti.
+
+### Parla
+- Detta l'oggetto e l'apertura di un'email di reclamo. → Subject: broken radiator. Further to my call, I am writing to complain.
+- Chiedi cortesemente una risposta. → I would be grateful for a prompt reply.
+
+### Scrivi
+Scrivi un'email formale per chiedere un rimborso.
+modello: Subject line: Refund for order 221. Dear Sir or Madam, further to my phone call, I am writing to request a refund. Please find attached a copy of the receipt. I would be grateful for a prompt reply. Yours faithfully,
+controlla: Oggetto, motivo, allegato, richiesta, chiusura?
+controlla: Niente contrazioni?
+
+### Glossario
+radiator = termosifone
+landlord = padrone di casa
+object = oggetto, cosa
+title page = frontespizio
+reception = ricevimento, reception
+recipe = ricetta
+previous = precedente
+farther = più lontano
+reference = riferimento
+documents = documenti
+truly = davvero
+unknown = sconosciuto
+cheque = assegno
+receipt = ricevuta, ricezione
+
+## Giorno 345 | Il saggio di opinione
+obiettivo: Scrivere un saggio che difende una tesi.
+breve: Introduzione: il tema e la tua tesi.
+breve: Ogni paragrafo: un'idea, un motivo, un esempio.
+breve: Conclusione: la tesi con parole nuove.
+breve: `To begin with, …`, `Furthermore, …`
+extra: Scegli un tema e scrivi solo la scaletta.
+
+### Lezione
+#### La struttura
+1. Introduzione: presenta il tema e dì la tua.
+2. Primo paragrafo: il motivo più forte.
+3. Secondo paragrafo: un altro motivo, o un'obiezione a cui rispondi.
+4. Conclusione: riassumi senza idee nuove.
+
+---
+#### Connettivi
+| A che cosa servono | Parole |
+|---|---|
+| cominciare | `To begin with` |
+| aggiungere | `Furthermore`, `Moreover` |
+| contrastare | `However`, `Nevertheless` |
+| concludere | `In conclusion` |
+
+---
+#### Tono
+`I firmly believe …` · `There is no doubt that …` · `It could be argued that …`
+
+> La tesi va nella prima pagina e nell'ultima frase: il lettore non deve indovinarla.
+
+### Parole
+to begin with = per cominciare [espr] | To begin with, it saves money. = Per cominciare, fa risparmiare.
+undeniable = innegabile [agg] | The benefits are undeniable. = I vantaggi sono innegabili.
+arguably = si potrebbe sostenere [avv] | It's arguably the best option. = È forse l'opzione migliore.
+outweigh = pesare più di, superare [v; outweighed] | The benefits outweigh the risks. = I vantaggi superano i rischi.
+compelling = convincente, avvincente [agg] | She made a compelling case. = Ha presentato un caso convincente.
+viewpoint = punto di vista [n] | Look at it from my viewpoint. = Guardalo dal mio punto di vista.
+flawed = difettoso, con delle pecche [agg] | The argument is flawed. = Il ragionamento fa acqua.
+controversial = controverso [agg] | It's a controversial topic. = È un tema controverso.
+merit = pregio, merito [n] | The idea has some merit. = L'idea ha qualche merito.
+firmly = fermamente [avv] | I firmly believe it. = Ne sono fermamente convinto.
+
+### Dialogo | The essay | Il saggio
+Pietro: I've written my essay on school uniforms. = Ho scritto il saggio sulle divise scolastiche.
+Olga: What's your view? = Qual è la tua opinione?
+Pietro: They're good. And bad. = Sono un bene. E un male.
+Olga: That's not a thesis. = Non è una tesi.
+Pietro: It's arguably a compelling viewpoint. = È un punto di vista, si potrebbe dire, convincente.
+Olga: Choose one side. = Scegli una parte.
+Pietro: Fine: the benefits outweigh the problems. = Va bene: i vantaggi superano i problemi.
+Olga: What's your first reason? = Qual è il primo motivo?
+Pietro: To begin with, I don't have to think in the morning. = Per cominciare, la mattina non devo pensare.
+Olga: And the second? = E il secondo?
+Pietro: There's no second. = Il secondo non c'è.
+Olga: Then your argument is flawed. = Allora il tuo ragionamento fa acqua.
+
+### Domande
+? Di che cosa parla il saggio? {di divise scolastiche | di telefoni a scuola | di compiti}
+? Che cosa rimprovera Olga a Pietro all'inizio? {che non ha una tesi | che è troppo lungo | che ha errori}
+? Qual è il motivo di Pietro? {la mattina non deve pensare | la divisa è bella | tutti la portano}
+
+### Frasi
+There is no doubt that exercise is good for you. = Non c'è dubbio che l'attività fisica faccia bene.
+Furthermore, it is much cheaper. = Inoltre costa molto meno.
+Nevertheless, there are some risks. = Ciò nonostante ci sono dei rischi.
+In my view, the benefits outweigh the costs. = Secondo me i vantaggi superano i costi.
+It could be argued that this is unfair. = Si potrebbe sostenere che sia ingiusto.
+In conclusion, the idea is worth trying. = In conclusione, vale la pena provarci.
+
+### Esercizi
+? To ___ with, it saves time. {begin | start off to | beginning} = Per cominciare, fa risparmiare tempo.
+? The advantages ___ the disadvantages. {outweigh | overweight | outnumber to} = I vantaggi superano gli svantaggi.
+? ___, the cost is high. {However | Although | Despite} = Però il costo è alto.
+? It's a very ___ subject: people disagree. {controversial | convenient | consistent} = È un tema molto controverso: la gente non è d'accordo.
+? In ___, I believe it is a good idea. {conclusion | concluding | conclude} = In conclusione, credo sia una buona idea.
+? «Innegabile» {undeniable | unbelievable | unable}
+? «Punto di vista» {viewpoint | view from | weak point}
+? «Pregio» {merit | mercy | merry}
+? «Convincente» {compelling | competing | complaining}
+> Sono fermamente convinto che sia giusto. → I firmly believe it is right. / I firmly believe that it's right.
+> Inoltre, è più economico. → Furthermore, it's cheaper. / Moreover, it is cheaper. / Besides, it's cheaper.
+~ The main argument in favour is the low cost. = L'argomento principale a favore è il basso costo.
+~ Some people would disagree with this view. = Alcuni non sarebbero d'accordo con questa opinione.
+@ There's a lot to be said for it. → Che cosa vuol dire? {ha molti vantaggi | se ne parla troppo | è una cosa da non dire} = Ha molti lati positivi.
+% On the whole, I think it is a positive change. = Nel complesso credo sia un cambiamento positivo.
+! In the conclusion, I think it is good. → In conclusion, I think it is good. = In conclusione penso sia un bene. // `In conclusion`, senza articolo.
+! The advantages are more than disadvantages. → The advantages outweigh the disadvantages. = I vantaggi superano gli svantaggi. // Usa `outweigh`.
+! I am totally disagree. → I totally disagree. = Sono del tutto in disaccordo. // Niente `am`.
+! According to me, it's wrong. → In my view, it's wrong. / In my opinion, it's wrong. = Secondo me è sbagliato. // Per sé stessi: `in my view`.
+& begin | began
+
+### Traduci
+I think it's a good idea. = Penso che sia una buona idea.
+It has some advantages. = Ha alcuni vantaggi.
+However, it's expensive. = Però costa.
+Some people don't agree. = Alcuni non sono d'accordo.
+To sum up, it's worth it. = Riassumendo, ne vale la pena.
+It depends on the situation. = Dipende dalla situazione.
+
+### Parla
+- Difendi una tesi in quattro frasi. → I believe cities need more parks. To begin with, they make people happier.
+- Rispondi a un'obiezione. → Some say parks are expensive; nevertheless, they're worth it.
+
+### Scrivi
+Scrivi un saggio di opinione di circa cento parole.
+modello: There is no doubt that public transport matters. To begin with, it reduces pollution. Furthermore, it helps people who cannot drive. Some argue that it is expensive; nevertheless, the benefits outweigh the costs. In conclusion, cities should invest in it.
+controlla: Tesi chiara, due motivi, conclusione?
+controlla: Un'obiezione a cui rispondi?
+
+### Glossario
+uniforms = divise
+invest = investire
+public transport = trasporto pubblico
+positive = positivo
+overweight = sovrappeso
+consistent = coerente
+mercy = pietà
+merry = allegro
+situation = situazione
+besides = inoltre
+
+## Giorno 346 | Il saggio pro e contro
+obiettivo: Pesare due lati di una questione prima di concludere.
+breve: Un paragrafo per i pro, uno per i contro.
+breve: La conclusione dà il tuo parere.
+breve: Toni equilibrati, niente frasi assolute.
+breve: `On the one hand`, `On the other hand`.
+extra: Elenca tre pro e tre contro di una scelta che devi fare.
+
+### Lezione
+#### La struttura
+1. Introduzione: il tema, senza schierarti.
+2. Vantaggi, con esempio.
+3. Svantaggi, con esempio.
+4. Conclusione: il tuo giudizio.
+
+---
+#### Frasi utili
+| Per i pro | Per i contro |
+|---|---|
+| `One advantage is …` | `On the downside, …` |
+| `Another benefit is …` | `A major drawback is …` |
+| `It also allows …` | `It can lead to …` |
+
+---
+#### Bilanciare
+`All things considered, …` · `On balance, …` · `Weighing up both sides, …`
+
+> Scrivi `may`, `can`, `often`: le frasi assolute convincono meno.
+
+### Parole
+disadvantage = svantaggio [n] | The main disadvantage is the price. = Lo svantaggio principale è il prezzo.
+one-sided = di parte [agg] | The report is one-sided. = Il resoconto è di parte.
+downside = lato negativo [n] | The downside is the noise. = Il lato negativo è il rumore.
+upside = lato positivo [n] | The upside is the view. = Il lato positivo è la vista.
+tip the balance = far pendere la bilancia [v; tipped] | Cost tipped the balance. = Il costo ha fatto pendere la bilancia.
+impartial = imparziale [agg] | A judge must be impartial. = Un giudice deve essere imparziale.
+firstly = in primo luogo [avv] | Firstly, it's cheap. = In primo luogo, costa poco.
+secondly = in secondo luogo [avv] | Secondly, it's quick. = In secondo luogo, è veloce.
+lastly = infine [avv] | Lastly, it's easy to use. = Infine, è facile da usare.
+absolute = assoluto, senza eccezioni [agg] | Avoid absolute statements. = Evita le affermazioni assolute.
+
+### Dialogo | The dog | Il cane
+Sam: Let's get a dog. = Prendiamo un cane.
+Nina: Let's weigh up the pros and cons. = Soppesiamo i pro e i contro.
+Sam: Pro: he's loyal. = Pro: è fedele.
+Nina: Con: he eats shoes. = Contro: mangia le scarpe.
+Sam: Upside: we'd walk more. = Lato positivo: cammineremmo di più.
+Nina: Downside: at six in the morning. = Lato negativo: alle sei del mattino.
+Sam: A dog makes you happy. = Un cane rende felici.
+Nina: That's a very one-sided view. = È un'opinione molto di parte.
+Sam: I'm not impartial. I've met him. = Non sono imparziale. L'ho conosciuto.
+Nina: You've met the dog? = Hai conosciuto il cane?
+Sam: He's in the car. = È in macchina.
+Nina: Well, that tips the balance. = Ecco, questo fa pendere la bilancia.
+
+### Domande
+? Che cosa vuole fare Sam? {prendere un cane | comprare una macchina | fare una passeggiata}
+? Che cosa teme Nina? {che il cane mangi le scarpe | che il cane abbai | che costi troppo}
+? Che cosa c'è in macchina? {il cane | le scarpe | un regalo}
+
+### Frasi
+On the one hand, it saves time; on the other, it costs more. = Da un lato fa risparmiare tempo, dall'altro costa di più.
+One major advantage is the price. = Un grande vantaggio è il prezzo.
+The main disadvantage is that it takes a long time. = Lo svantaggio principale è che ci vuole molto tempo.
+On balance, I would recommend it. = Tutto considerato, lo consiglierei.
+Weighing up both sides, I think we should wait. = Soppesando i due lati, credo che dovremmo aspettare.
+There are arguments on both sides. = Ci sono argomenti da entrambe le parti.
+
+### Esercizi
+? The ___ of working from home is loneliness. {downside | upside | inside out} = Il lato negativo di lavorare da casa è la solitudine.
+? All things ___, it's a good choice. {considered | considering of | consideration} = Tutto considerato, è una buona scelta.
+? The article is very ___: it only gives one view. {one-sided | one-way | one-off} = L'articolo è molto di parte: dà un solo punto di vista.
+? ___, it's free; secondly, it's quick. {Firstly | At first | Once} = In primo luogo è gratis; in secondo luogo è veloce.
+? The high price ___ the balance. {tipped | tripped | typed} = Il prezzo alto ha fatto pendere la bilancia.
+? «Svantaggio» {disadvantage | discovery | disappointment}
+? «Imparziale» {impartial | impatient | important}
+? «Infine» {lastly | lately | least}
+? «Lato positivo» {upside | upset | upright}
+> Lo svantaggio è che costa molto. → The disadvantage is that it costs a lot. / The downside is that it's expensive. / The drawback is that it's expensive.
+> Tutto sommato, ne vale la pena. → All things considered, it's worth it. / On balance, it's worth it.
+~ There are good points and bad points. = Ci sono lati buoni e lati cattivi.
+~ We should consider both sides carefully. = Dovremmo considerare entrambi i lati con attenzione.
+@ It cuts both ways. → Che cosa vuol dire? {ha un lato buono e uno cattivo | taglia bene | è chiaro a tutti} = Vale in un senso e nell'altro.
+% The advantages clearly outweigh the disadvantages. = I vantaggi superano chiaramente gli svantaggi.
+! On other hand, it's expensive. → On the other hand, it's expensive. = D'altra parte costa. // `On the other hand`.
+! It has many disadvantage. → It has many disadvantages. = Ha molti svantaggi. // Plurale dopo `many`.
+! All things considerated, it's fine. → All things considered, it's fine. = Tutto sommato va bene. // `consider` → `considered`.
+! By a hand it saves time, by the other it costs. → On the one hand it saves time, on the other it costs. = Da un lato fa risparmiare tempo, dall'altro costa. // `On the one hand`.
+& lastly | lately
+
+### Traduci
+It has pros and cons. = Ha pro e contro.
+The best thing is the price. = La cosa migliore è il prezzo.
+The problem is the noise. = Il problema è il rumore.
+On the whole, I like it. = Nel complesso mi piace.
+We have to decide. = Dobbiamo decidere.
+There's no perfect answer. = Non c'è una risposta perfetta.
+
+### Parla
+- Presenta i due lati di una scelta. → On the one hand, a dog is fun; on the other, it needs time.
+- Concludi con il tuo parere. → On balance, I think we should get one.
+
+### Scrivi
+Scrivi i pro e i contro di lavorare da casa, con la tua conclusione.
+modello: Working from home has advantages and disadvantages. Firstly, it saves time. Secondly, it is flexible. On the downside, it can be lonely. All things considered, I would choose a mix of both.
+controlla: Entrambi i lati hanno un esempio?
+controlla: La conclusione dà il tuo parere?
+
+### Glossario
+loyal = fedele
+loneliness = solitudine
+inside out = al rovescio
+one-way = a senso unico
+one-off = irripetibile
+major = grande, importante
+consideration = considerazione
+typed = scritto al computer
+upright = dritto
+cuts both ways = vale nei due sensi
+at first = all'inizio
+lonely = solo
+pro = pro, punto a favore
+con = contro, punto contrario
+
+## Giorno 347 | L'articolo
+obiettivo: Scrivere un articolo che si fa leggere.
+breve: Un titolo che incuriosisce.
+breve: `Have you ever …?` = una domanda al lettore.
+breve: Tono vivace ma corretto.
+breve: Un finale che invita a fare qualcosa.
+extra: Riscrivi il titolo di una notizia in modo più vivace.
+
+### Lezione
+#### Articolo o saggio?
+| Articolo | Saggio |
+|---|---|
+| parla al lettore | resta distante |
+| `you`, domande | `one`, `it could be argued` |
+| titolo accattivante | titolo che descrive |
+
+---
+#### Come attirare
+`Have you ever wondered …?` · `Imagine …` · `Here's the thing: …`
+
+---
+#### Chiudere
+`So why not give it a try?`
+
+> Un buon articolo si legge anche ad alta voce: controlla il ritmo delle frasi.
+
+### Parole
+reader = lettore [n] | Think about your reader. = Pensa a chi legge.
+catchy = accattivante, che resta in testa [agg] | Use a catchy title. = Usa un titolo accattivante.
+engaging = coinvolgente [agg] | It's an engaging article. = È un articolo coinvolgente.
+subheading = sottotitolo [n] | Add a subheading. = Aggiungi un sottotitolo.
+punchy = incisivo [agg] | Write short, punchy sentences. = Scrivi frasi brevi e incisive.
+rhetorical question = domanda retorica [n] | Start with a rhetorical question. = Comincia con una domanda retorica.
+blog post = articolo di un blog [n] | She writes a weekly blog post. = Scrive un post ogni settimana.
+snappy = breve e vivace [agg] | Keep your title snappy. = Fai un titolo breve e vivace.
+draw in = coinvolgere, attirare [v; drew, drawn] | The first line draws you in. = La prima riga ti cattura.
+
+### Dialogo | The headline | Il titolo
+Luca: My article's about allotments. = Il mio articolo parla degli orti urbani.
+Rita: What's your title? = Che titolo hai messo?
+Luca: "Some information about allotments". = «Alcune informazioni sugli orti».
+Rita: I'm asleep already. = Mi sono già addormentata.
+Luca: What would you write? = Tu che cosa scriveresti?
+Rita: "Can a carrot change your life?" = «Una carota può cambiare la vita?»
+Luca: Can it? = Può?
+Rita: Who cares? They'll read on. = Che importa? Continueranno a leggere.
+Luca: That's a rhetorical question. = È una domanda retorica.
+Rita: It's also catchy. = È anche accattivante.
+Luca: My carrots are very small. = Le mie carote sono piccolissime.
+Rita: Then call it "Small carrots, big dreams". = Allora intitolalo «Piccole carote, grandi sogni».
+
+### Domande
+? Di che cosa parla l'articolo? {degli orti urbani | delle carote al supermercato | di un sogno}
+? Che cosa dice Rita del primo titolo? {che fa addormentare | che è bello | che è troppo corto}
+? Qual è il secondo titolo proposto da Rita? {Piccole carote, grandi sogni | Orti e sogni | La vita in campagna}
+
+### Frasi
+Have you ever wondered where your food comes from? = Vi siete mai chiesti da dove viene il vostro cibo?
+Imagine waking up to the sound of birds. = Immaginate di svegliarvi col canto degli uccelli.
+Here's the thing: it's much easier than you think. = Il punto è questo: è molto più facile di quanto pensiate.
+So why not give it a try? = Allora perché non provarci?
+I used to think gardening was boring. = Pensavo che il giardinaggio fosse noioso.
+You don't need a big garden to start. = Non serve un grande giardino per cominciare.
+
+### Esercizi
+? ___ you ever tried gardening? {Have | Did | Are} = Hai mai provato a fare giardinaggio?
+? Imagine ___ in a quiet village. {living | to live | live} = Immagina di vivere in un paese tranquillo.
+? The first line should ___ the reader in. {draw | drag to | drive} = La prima riga deve coinvolgere il lettore.
+? So why ___ give it a try? {not | don't | no} = Allora perché non provarci?
+? It's much easier than you ___. {think | are thinking about to | thought of} = È molto più facile di quanto pensi.
+? «Accattivante» {catchy | catch | catching up}
+? «Sottotitolo» {subheading | subject | subway}
+? «Incisivo» {punchy | pushy | puzzled}
+? «Lettore» {reader | leader | raider}
+> Vi siete mai chiesti perché? → Have you ever wondered why?
+> Il titolo deve essere breve. → The title should be short. / The title has to be short.
+~ Write as if you were talking to a friend. = Scrivi come se parlassi a un amico.
+~ Keep your sentences short and lively. = Tieni le frasi brevi e vivaci.
+@ It's a real page-turner. → Com'è? {si legge tutto d'un fiato | fa venire sonno | ha molte pagine} = Non si riesce a smettere di leggerlo.
+% You'll be surprised how easy it is. = Vi stupirete di quanto sia facile.
+! Did you ever wondered why? → Have you ever wondered why? = Ti sei mai chiesto perché? // `Have you ever …?`.
+! Imagine to have a garden. → Imagine having a garden. = Immagina di avere un giardino. // `imagine` + `-ing`.
+! You don't need no experience. → You don't need any experience. / You need no experience. = Non serve esperienza. // Niente doppia negazione.
+! Why not you try? → Why don't you try? / Why not try? = Perché non provi? // `why not` + verbo, senza `you`.
+& leader | reader
+
+### Traduci
+Have you ever tried? = Hai mai provato?
+It's a lot of fun. = È molto divertente.
+Come and join us! = Vieni con noi!
+Anyone can do it. = Lo può fare chiunque.
+You will love it. = Ti piacerà tantissimo.
+Don't wait any longer. = Non aspettare oltre.
+
+### Parla
+- Di' un titolo accattivante sulla tua passione. → Can running save your weekend?
+- Invita il lettore a provare. → So why not give it a try?
+
+### Scrivi
+Scrivi l'apertura di un articolo su un passatempo.
+modello: Have you ever wondered what a tomato really tastes like? I did, so I rented a small allotment. Here's the thing: it's easier than you think. So why not give it a try?
+controlla: Una domanda al lettore e un invito finale?
+controlla: Il tono è vivace ma corretto?
+
+### Glossario
+allotments = orti urbani
+allotment = orto urbano
+carrots = carote
+carrot = carota
+sound = suono
+gardening = giardinaggio
+lively = vivace
+page-turner = libro che si divora
+tomato = pomodoro
+asleep = addormentato
+drag = trascinare
+subway = metropolitana
+leader = capo, guida
+raider = predone
+puzzled = perplesso
+
+## Giorno 348 | Il report e la proposta
+obiettivo: Scrivere un rapporto chiaro e proporre azioni.
+breve: Titolo, scopo, risultati, raccomandazioni.
+breve: `The purpose of this report is to …`
+breve: Titoletti e paragrafi corti.
+breve: Il tono è neutro e formale.
+extra: Scrivi un mini-report sul tuo quartiere.
+
+### Lezione
+#### La struttura di un report
+| Titoletto | Contenuto |
+|---|---|
+| `Introduction` | a che cosa serve |
+| `Findings` | che cosa hai trovato |
+| `Recommendations` | che cosa fare |
+| `Conclusion` | in due righe |
+
+---
+#### Frasi utili
+`The aim of this report is to …`
+
+`It was found that …`
+
+`We recommend that …`
+
+`It would be advisable to …`
+
+---
+#### Proposta
+Una proposta guarda avanti: `We propose building …`, con costi e benefici.
+
+> Niente `I think` sparsi: nei report parlano i dati.
+
+### Parole
+proposal = proposta [n] | We're preparing a proposal. = Stiamo preparando una proposta.
+propose = proporre [v; proposed] | I propose a short trial. = Propongo una breve prova.
+implement = attuare [v; implemented] | The plan was implemented last year. = Il piano è stato attuato l'anno scorso.
+allocate = stanziare, assegnare [v; allocated] | They allocated money to the park. = Hanno stanziato soldi per il parco.
+feasible = fattibile [agg] | Is the plan feasible? = Il piano è fattibile?
+cost-effective = conveniente, che rende quanto costa [agg] | It's a cost-effective solution. = È una soluzione conveniente.
+objective = obiettivo [n] | The main objective is safety. = L'obiettivo principale è la sicurezza.
+initiative = iniziativa [n] | It's a good initiative. = È una buona iniziativa.
+priority = priorità [n] | Safety is our priority. = La sicurezza è la nostra priorità.
+shortcoming = carenza, difetto [n] | The report lists several shortcomings. = Il rapporto elenca diverse carenze.
+consultation = consultazione [n] | After consultation, we changed the plan. = Dopo una consultazione abbiamo cambiato il piano.
+advisable = consigliabile [agg] | It is advisable to book early. = È consigliabile prenotare presto.
+
+### Dialogo | The bike shed | Il deposito bici
+Ann: Our proposal is for a bike shed. = La nostra proposta è un deposito per le bici.
+Dan: Is it feasible? = È fattibile?
+Ann: We've allocated twelve square metres. = Abbiamo assegnato dodici metri quadrati.
+Dan: And the money? = E i soldi?
+Ann: There is a small shortcoming there. = Lì c'è una piccola carenza.
+Dan: How small? = Quanto piccola?
+Ann: All of it. = Tutta.
+Dan: Then the first objective is funding. = Allora il primo obiettivo è il finanziamento.
+Ann: We propose a cake sale. = Proponiamo di vendere dolci.
+Dan: Will that be cost-effective? = Sarà conveniente?
+Ann: Only if you don't eat the stock. = Solo se non mangi la merce.
+Dan: That's a priority I can't promise. = È una priorità che non posso garantire.
+
+### Domande
+? Che cosa propone Ann? {un deposito per le bici | un parcheggio | un nuovo ufficio}
+? Qual è il problema? {mancano i soldi | manca lo spazio | manca il tempo}
+? Come vogliono raccogliere fondi? {vendendo dolci | chiedendo un prestito | con una lotteria}
+
+### Frasi
+The purpose of this report is to assess the new scheme. = Lo scopo di questo rapporto è valutare il nuovo progetto.
+It was found that most staff prefer flexible hours. = È emerso che la maggior parte del personale preferisce l'orario flessibile.
+We recommend that the service be extended. = Raccomandiamo che il servizio venga ampliato.
+It would be advisable to start with a small trial. = Sarebbe consigliabile cominciare con una piccola prova.
+The plan is feasible but costly. = Il piano è fattibile ma costoso.
+Further consultation is needed. = Serve un'ulteriore consultazione.
+
+### Esercizi
+? The ___ of this report is to describe the situation. {purpose | porpoise | proposal to} = Lo scopo di questo rapporto è descrivere la situazione.
+? We ___ that the company buy new equipment. {propose | suppose | supply} = Proponiamo che l'azienda compri nuove attrezzature.
+? The budget has been ___ to repairs. {allocated | located | allowed} = Il bilancio è stato destinato alle riparazioni.
+? Is it ___ to do all this in one month? {feasible | visible | flexible} = È fattibile fare tutto questo in un mese?
+? Safety is our top ___. {priority | privacy | property} = La sicurezza è la nostra massima priorità.
+? «Carenza» {shortcoming | shortcut | shortage of time}
+? «Iniziativa» {initiative | initial | invitation}
+? «Attuare» {implement | impress | import}
+? «Obiettivo» {objective | objection | obstacle}
+> Lo scopo del rapporto è valutare il piano. → The purpose of the report is to assess the plan. / The aim of this report is to evaluate the plan.
+> Raccomandiamo di aprire prima. → We recommend opening earlier. / We recommend that we open earlier.
+~ Most people interviewed were satisfied with the service. = La maggior parte degli intervistati era soddisfatta del servizio.
+~ The findings show a clear need for change. = I risultati mostrano una chiara necessità di cambiamento.
+@ It's still up in the air. → Che cosa vuol dire? {non è ancora deciso | è su in alto | è stato cancellato} = È ancora tutto in aria.
+% We propose building a new cycle path. = Proponiamo di costruire una nuova pista ciclabile.
+! The report purpose is assessing. → The purpose of the report is to assess the situation. = Lo scopo del rapporto è valutare la situazione. // `the purpose … is to`.
+! We suggest to build a shed. → We suggest building a shed. = Suggeriamo di costruire un deposito. // `suggest` + `-ing`.
+! It was founded that staff are happy. → It was found that staff are happy. = È emerso che il personale è contento. // `found`, non `founded`.
+! The majority of people is happy. → The majority of people are happy. / Most people are happy. = La maggior parte della gente è contenta. // Plurale.
+& found | fund
+
+### Traduci
+We need more money. = Ci servono più soldi.
+The plan is too expensive. = Il piano è troppo caro.
+We should start small. = Dovremmo cominciare in piccolo.
+The staff agreed. = Il personale ha accettato.
+This is the best solution. = Questa è la soluzione migliore.
+We'll report back next month. = Riferiremo il mese prossimo.
+
+### Parla
+- Presenta una proposta per il tuo lavoro o la tua scuola. → We propose a quiet room for staff.
+- Spiega un vantaggio. → It's cost-effective and easy to implement.
+
+### Scrivi
+Scrivi un report breve su un problema del tuo quartiere.
+modello: Introduction: the aim of this report is to assess the parking problem. Findings: most residents said that there were not enough spaces. Recommendations: it would be advisable to consider a new car park. Conclusion: action is needed soon.
+controlla: Scopo, risultati, raccomandazioni?
+controlla: Il tono è neutro?
+
+### Glossario
+shed = deposito, casotto
+square metres = metri quadrati
+funding = finanziamento
+sale = vendita
+stock = merce
+assess = valutare
+evaluate = valutare
+scheme = progetto
+costly = costoso
+trial = prova, sperimentazione
+equipment = attrezzature
+majority = maggioranza
+cycle path = pista ciclabile
+porpoise = focena
+shortcut = scorciatoia
+shortage of time = mancanza di tempo
+initial = iniziale
+objection = obiezione
+obstacle = ostacolo
+fund = finanziare
+action = azione
+extended = ampliato
+satisfied = soddisfatto
+
+## Giorno 349 | La recensione perfetta
+obiettivo: Giudicare con precisione usando aggettivi ricchi.
+breve: Un giudizio netto e due motivi.
+breve: `flawless`, `mediocre`, `decent`, `bland`.
+breve: Cita un dettaglio concreto.
+breve: Il consiglio va detto chiaro.
+extra: Recensisci l'ultima cosa mangiata con tre aggettivi nuovi.
+
+### Lezione
+#### La scala
+| Voto | Aggettivi |
+|---|---|
+| ottimo | `flawless`, `outstanding` |
+| buono | `decent`, `enjoyable` |
+| così così | `mediocre`, `dull` |
+| male | `bland`, `disappointing` |
+
+---
+#### Sfumare
+`a bit`, `rather`, `quite`, `absolutely`
+
+`It's rather good.` · `It's absolutely flawless.`
+
+---
+#### Consigliare
+`I'd give it a miss.` = lo salterei.
+
+`Don't miss it.` = non perdetelo.
+
+> Un dettaglio concreto vale più di dieci aggettivi.
+
+### Parole
+flawless = impeccabile [agg] | The acting is flawless. = La recitazione è impeccabile.
+mediocre = mediocre [agg] | The food was mediocre. = Il cibo era mediocre.
+decent = discreto, decente [agg] | It's a decent hotel. = È un albergo discreto.
+dull = noioso, spento [agg] | The second half was dull. = La seconda parte è stata noiosa.
+soundtrack = colonna sonora [n] | The soundtrack is superb. = La colonna sonora è magnifica.
+cast = interpreti, cast [n] | The cast is excellent. = Il cast è eccellente.
+portion = porzione [n] | The portions are generous. = Le porzioni sono generose.
+ambience = atmosfera (di un locale) [n] | We loved the ambience. = Abbiamo adorato l'atmosfera.
+setting = ambientazione; setting the table: apparecchiare [n] | The setting is beautiful. = L'ambientazione è bellissima.
+subtle = delicato, sottile [agg] | The flavour is subtle. = Il sapore è delicato.
+bland = insipido [agg] | The sauce was bland. = La salsa era insipida.
+superb = magnifico [agg] | It was a superb evening. = È stata una serata magnifica.
+give it a miss = lasciar perdere [v; gave, given] | I'd give it a miss. = Io lascerei perdere.
+
+### Dialogo | The restaurant | Il ristorante
+Kim: How was the new restaurant? = Com'era il nuovo ristorante?
+Raj: The ambience was superb. = L'atmosfera era magnifica.
+Kim: And the food? = E il cibo?
+Raj: Mediocre. The sauce was bland. = Mediocre. La salsa era insipida.
+Kim: And the portions? = E le porzioni?
+Raj: Very subtle. = Molto delicate.
+Kim: You mean tiny. = Vuoi dire minuscole.
+Raj: I mean I had a sandwich on the way home. = Voglio dire che ho preso un panino tornando a casa.
+Kim: So, would you go again? = Ci torneresti?
+Raj: The soundtrack was flawless. = La colonna sonora era impeccabile.
+Kim: That's not a reason. = Non è un motivo.
+Raj: Then I'd give it a miss, unless you're full. = Allora lasciate perdere, a meno che non siate sazi.
+
+### Domande
+? Che cosa è stato magnifico? {l'atmosfera | il cibo | il prezzo}
+? Com'era la salsa? {insipida | piccante | ottima}
+? Che cosa fa Raj tornando a casa? {mangia un panino | chiama un amico | prende un taxi}
+
+### Frasi
+The film was flawless from start to finish. = Il film è stato impeccabile dall'inizio alla fine.
+The service was decent, but nothing special. = Il servizio era discreto, niente di speciale.
+It's a bit too long, and the middle part drags. = È un po' troppo lungo e la parte centrale si trascina.
+The setting is stunning. = L'ambientazione è mozzafiato.
+I'd definitely go again. = Ci tornerei di sicuro.
+It's not my cup of tea. = Non fa per me.
+
+### Esercizi
+? The hotel was ___: nothing special, nothing bad. {decent | superb | outstanding} = L'albergo era discreto: niente di speciale, niente di male.
+? The soup was ___: it had no taste. {bland | blunt | blank} = La zuppa era insipida: non sapeva di niente.
+? The ___ of the film is Venice. {setting | sitting | setback} = L'ambientazione del film è Venezia.
+? Honestly, I'd give it a ___. {miss | lost | mess} = Onestamente, lascerei perdere.
+? It's ___ worth seeing. {well | good | very much of} = Vale proprio la pena vederlo.
+? «Impeccabile» {flawless | flawed | flat}
+? «Colonna sonora» {soundtrack | soundbite | sound barrier}
+? «Porzione» {portion | potion | position}
+? «Magnifico» {superb | superior to | super bad}
+> Il cibo era mediocre. → The food was mediocre. / The food wasn't very good.
+> Vale la pena vederlo. → It's worth seeing. / It is worth seeing. / It's well worth seeing.
+~ The ending left me completely cold. = Il finale mi ha lasciato del tutto freddo.
+~ The cast gave a superb performance. = Il cast ha dato una prova magnifica.
+@ It's not my cup of tea. → Che cosa vuol dire? {non fa per me | non bevo il tè | è molto caro} = Non fa per me.
+% The acting is outstanding and the music is beautiful. = La recitazione è eccezionale e la musica bellissima.
+! The soup was very delicious. → The soup was absolutely delicious. / The soup was delicious. = La zuppa era buonissima. // `delicious` non vuole `very`.
+! It's the most good film I've seen. → It's the best film I've seen. = È il film più bello che ho visto. // Superlativo irregolare.
+! The restaurant has a very nice atmosphere for to relax. → The restaurant has a very nice atmosphere for relaxing. / The restaurant has a very nice atmosphere to relax in. = Il ristorante ha una bella atmosfera per rilassarsi. // Niente `for to`.
+! I recommend to go there. → I recommend going there. = Consiglio di andarci. // `recommend` + `-ing`.
+& bland | blank
+
+### Traduci
+The food was very good. = Il cibo era molto buono.
+It wasn't what I expected. = Non era quello che mi aspettavo.
+I enjoyed it a lot. = Mi è piaciuto molto.
+The price is reasonable. = Il prezzo è ragionevole.
+I'd go back. = Ci tornerei.
+Don't miss it. = Non perdetelo.
+
+### Parla
+- Recensisci un piatto in tre frasi. → The pizza was superb. The portion was generous. Don't miss it.
+- Di' un difetto con garbo. → The film is decent, but the middle part drags.
+
+### Scrivi
+Scrivi la recensione di un posto o un film con quattro aggettivi.
+modello: "Blue Lagoon" is a decent restaurant with a superb setting. The portions are generous, but the sauces are a bit bland. The service is flawless. All in all, it's well worth a visit.
+controlla: Un dettaglio concreto?
+controlla: Il consiglio finale è chiaro?
+
+### Glossario
+sauce = salsa
+sauces = salse
+generous = generoso
+flavour = sapore
+drags = si trascina
+start to finish = dall'inizio alla fine
+full = sazio
+blunt = brusco
+blank = vuoto
+setback = intoppo
+mess = disordine
+soundbite = frase a effetto
+sound barrier = muro del suono
+potion = pozione
+position = posizione
+superior = superiore
+all in all = tutto sommato
+middle = centrale
+special = speciale
+atmosphere = atmosfera
+lagoon = laguna
+
+## Giorno 350 | Ripasso · A letter to my future self
+obiettivo: Rivedere la scrittura leggendo una lettera scritta a sé stessi.
+
+### Lettura | A letter to my future self | Una lettera al me stesso di domani
+Dear me, when you read this you will have finished a whole year of English. = Caro me, quando leggerai questa lettera avrai finito un anno intero di inglese.
+I hope you have not forgotten how nervous you were at the start. = Spero che tu non abbia dimenticato quanto eri nervoso all'inizio.
+You could not order a coffee without pointing at the picture. = Non sapevi ordinare un caffè senza indicare la figura.
+Now you can complain about the coffee, which is probably progress. = Ora sai lamentarti del caffè, che probabilmente è un progresso.
+To begin with, I wanted to quit every Monday. = All'inizio volevo mollare ogni lunedì.
+Nevertheless, you kept going, a few minutes on bad days and much longer on good ones. = Eppure hai tirato avanti, pochi minuti nei giorni storti e molto di più in quelli buoni.
+Had you stopped in the spring, you would not be reading this now. = Se avessi mollato in primavera, ora non staresti leggendo questo.
+Do not be too hard on yourself about mistakes; they were the price of progress. = Non essere troppo severo con te per gli errori: sono stati il prezzo del progresso.
+I hope you have used your English to make a friend, or at least to watch a film without panicking. = Spero che tu abbia usato l'inglese per farti un amico, o almeno per guardare un film senza panico.
+Whatever happens next, please do not throw away the notebook. = Qualunque cosa succeda dopo, ti prego di non buttare il quaderno.
+Yours sincerely, the person who started. = Cordiali saluti, la persona che ha cominciato.
+
+### Domande
+? Che cosa non riusciva a fare all'inizio? {ordinare un caffè senza indicare la figura | leggere | dormire}
+? Che cosa sa fare adesso? {lamentarsi del caffè | cucinare | guidare}
+? Quando voleva mollare, all'inizio? {ogni lunedì | ogni domenica | mai}
+? Che cosa chiede di non buttare? {il quaderno | il caffè | la lettera}
+
+### Scrivi
+Scrivi tu una lettera al te stesso che comincerà domani un nuovo obiettivo.
+modello: Dear me, I hope that by next year you will have read a whole book in English. If you feel like quitting, remember why you started. Do not be too hard on yourself. Yours sincerely,
+controlla: Un futuro, un consiglio e un finale caldo?
+controlla: Almeno un condizionale o un `will have`?
+
+### Parla
+- Di' in tre frasi che cosa sapevi fare all'inizio e che cosa sai fare adesso. → A year ago I couldn't say much. Now I can tell stories. I can even complain politely.
+- Di' un obiettivo per l'anno prossimo. → By next summer, I want to have visited London.
+
+### Glossario
+panicking = andare nel panico
+quitting = mollare
+notebook = quaderno
+throw away = buttare
+spring = primavera
+progress = progresso
+pointing = indicando
+kept going = hai continuato

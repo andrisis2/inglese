@@ -24,8 +24,10 @@
 | 37-40 (modulo 10) | 253-280 | B2 |
 | 41-44 (modulo 11) | 281-308 | B2 |
 | 45-48 (modulo 12) | 309-336 | B2 |
+| 49-52 (modulo 13) | 337-365 | B2 |
 
-**Prossimo passo:** settimana 49 (`corso/s49.txt`, modulo 13), seguendo il programma, poi in ordine fino alla 52.
+**Il corso è completo (25/12/2026):** tutti i 365 giorni sono scritti, con il test del modulo 13 (giorno 364) e l’esame finale (giorno 365).
+Da qui in poi le modifiche sono correzioni e miglioramenti: si cambia il sorgente in `corso/sNN.txt` e si ricostruisce.
 Un verbo irregolare nuovo va aggiunto sia a `corso/verbi.txt` (la tabella dell’app) sia a `IRREGOLARI` in `scripts/build.py`.
 L'obiettivo di ogni settimana è `python3 scripts/build.py --parole` con **0 avvisi** e nessuna parola «non ancora insegnata».
 Il build controlla anche l'ordine della grammatica: `going to`, comparativi, `should`, `have to`, present perfect (dal giorno 85),

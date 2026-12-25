@@ -1,0 +1,802 @@
+# Settimana 49 | Grandi temi
+
+## Giorno 337 | Istruzione
+obiettivo: Discutere di scuola, università e apprendimento.
+breve: `take`, `sit` un esame = sostenerlo; `pass` = superarlo.
+breve: `apprenticeship` = apprendistato.
+breve: Per discutere: `On the one hand …, on the other …`.
+breve: Sostieni l'opinione con un motivo.
+extra: Racconta in un minuto come studieresti se potessi ricominciare.
+
+### Lezione
+#### Parole della scuola
+| Verbo | Senso |
+|---|---|
+| `take`, `sit` | sostenere un esame |
+| `pass`, `fail` | superare, non superare |
+| `revise` | ripassare |
+| `drop out` | abbandonare gli studi |
+
+---
+#### Discutere un tema
+`On the one hand, …` · `On the other hand, …` · `The main argument for … is …` · `It could be argued that …`
+
+---
+#### Opinioni con prudenza
+`Many people believe …` · `There is some evidence that …` · `It depends on the student.`
+
+> A livello B2 conta più il ragionamento della parola difficile: un motivo e un esempio per ogni opinione.
+
+### Parole
+tuition = insegnamento; lezioni private [n] | University tuition is expensive. = L'insegnamento universitario costa.
+fees = tasse (scolastiche), rette [n; plurale] | The fees are too high. = Le rette sono troppo alte.
+curriculum = programma di studi [n] | Music is part of the curriculum. = La musica fa parte del programma.
+lecturer = docente universitario [n] | Our lecturer is very clear. = Il nostro docente è molto chiaro.
+undergraduate = studente universitario di primo livello [n] | She's an undergraduate. = È una studentessa universitaria.
+apprenticeship = apprendistato [n] | He did an apprenticeship as a baker. = Ha fatto l'apprendistato da panettiere.
+vocational = professionale [agg] | Vocational courses are popular. = I corsi professionali sono popolari.
+assessment = valutazione [n] | Continuous assessment reduces stress. = La valutazione continua riduce lo stress.
+drop out = abbandonare gli studi [v; dropped] | He dropped out of school at sixteen. = Ha abbandonato la scuola a sedici anni.
+literacy = alfabetizzazione [n] | Literacy rates are rising. = Il tasso di alfabetizzazione è in aumento.
+lifelong learning = apprendimento permanente [n] | Lifelong learning keeps the mind active. = L'apprendimento permanente tiene la mente attiva.
+cram = studiare tutto all'ultimo [v; crammed] | I crammed all night for the test. = Ho studiato tutto in una notte.
+
+### Dialogo | The dinner debate | La discussione a cena
+Ben: Should university be free? = L'università dovrebbe essere gratuita?
+Jo: On the one hand, fees stop some people going. = Da un lato le rette impediscono ad alcuni di andarci.
+Ben: And on the other? = E dall'altro?
+Jo: Somebody has to pay for it. = Qualcuno deve pagarla.
+Ben: What about apprenticeships? = E l'apprendistato?
+Jo: Great. You earn while you learn. = Ottimo. Guadagni mentre impari.
+Ben: My brother dropped out. = Mio fratello ha mollato.
+Jo: Did he regret it? = Se n'è pentito?
+Ben: He became a chef. Now he teaches others. = È diventato cuoco. Ora insegna ad altri.
+Jo: So you can learn outside a classroom. = Allora si può imparare anche fuori da un'aula.
+Ben: He says he crammed once, and never again. = Dice che ha studiato tutto in una notte una volta, e mai più.
+Jo: Very sensible. = Molto saggio.
+
+### Domande
+? Che cosa dice Jo contro l'università gratuita? {che qualcuno deve pagarla | che è troppo facile | che è inutile}
+? Che cosa fa il fratello di Ben adesso? {insegna ad altri cuochi | studia legge | fa il panettiere}
+? Che cosa dice dell'apprendistato? {si guadagna mentre si impara | è noioso | dura troppo poco}
+
+### Frasi
+The cost of higher education keeps rising. = Il costo dell'istruzione superiore continua a salire.
+Practical courses should be valued more. = I corsi pratici dovrebbero essere valorizzati di più.
+I'd rather learn by doing than by reading. = Preferisco imparare facendo che leggendo.
+He left school without any qualifications. = Ha lasciato la scuola senza titoli di studio.
+Homework takes up too much free time. = I compiti occupano troppo tempo libero.
+You're never too old to learn. = Non si è mai troppo vecchi per imparare.
+
+### Esercizi
+? She ___ an exam yesterday. {sat | made | put} = Ieri ha sostenuto un esame.
+? He ___ out of university after one year. {dropped | fell | left} = Ha abbandonato l'università dopo un anno.
+? Many students have to pay tuition ___. {fees | fines | feet} = Molti studenti devono pagare le tasse universitarie.
+? On the one hand it's cheap; on the ___ hand it's slow. {other | second | next} = Da un lato costa poco, dall'altro è lento.
+? «Apprendistato» {apprenticeship | appointment | approval}
+? «Valutazione» {assessment | assistant | assignment}
+? «Programma di studi» {curriculum | curtain | currency}
+? «Professionale (di corso)» {vocational | vocal | voluntary}
+> Dovrebbe essere gratuita l'università? → Should university be free?
+> Imparare è più facile se ti diverti. → Learning is easier if you enjoy it. / It's easier to learn if you're having fun.
+~ There is some evidence that small classes help. = C'è qualche prova che le classi piccole aiutino.
+~ It could be argued that exams are unfair. = Si potrebbe sostenere che gli esami siano ingiusti.
+@ She's top of the class. → Com'è? {la migliore della classe | in cima a una scala | la più alta} = È la prima della classe.
+% Education should be free for everyone. = L'istruzione dovrebbe essere gratuita per tutti.
+! I'm studying at university since two years. → I've been studying at university for two years. = Studio all'università da due anni. // `for` + durata, `present perfect continuous`.
+! I gave an exam yesterday. → I took an exam yesterday. / I sat an exam yesterday. = Ieri ho dato un esame. // Si dice `take` o `sit` un esame.
+! The informations are useful. → The information is useful. = Le informazioni sono utili. // Non ha plurale.
+! I want to sign up to an university. → I want to sign up to a university. = Voglio iscrivermi a un'università. // `a` davanti al suono «iu».
+& fee | fair
+
+### Traduci
+I left school at eighteen. = Ho finito la scuola a diciotto anni.
+The course is very practical. = Il corso è molto pratico.
+I've passed my driving test. = Ho superato l'esame di guida.
+School is compulsory. = La scuola è obbligatoria.
+I'm learning a new skill. = Sto imparando una nuova abilità.
+She wants to become a teacher. = Vuole diventare insegnante.
+
+### Parla
+- Di' la tua sul costo dell'università. → In my view, fees stop some good students.
+- Racconta la tua formazione. → I dropped out once, but I went back later.
+
+### Scrivi
+Scrivi un breve commento: l'università dovrebbe essere gratuita?
+modello: On the one hand, free university would help many young people. On the other hand, it is expensive for the state. In my view, fees should be low, not zero, because education benefits everyone.
+controlla: Due punti di vista e una conclusione?
+controlla: Un motivo per ogni opinione?
+
+### Glossario
+regret = pentirsi
+chef = cuoco
+classroom = aula
+practical = pratico
+valued = valorizzati
+homework = compiti
+continuous = continuo (past continuous = passato progressivo)
+takes up = occupa
+state = stato
+rates = tassi
+views = opinioni
+
+## Giorno 338 | Il lavoro del futuro
+obiettivo: Parlare di come cambia il lavoro.
+breve: `redundant` = in esubero; `be made redundant` = essere licenziato per taglio del posto.
+breve: `retrain`, `upskill` = rimettersi a studiare.
+breve: `work from home`, `flexible hours`.
+breve: `In ten years' time, we'll be …`.
+extra: Scrivi come sarà il tuo lavoro fra dieci anni.
+
+### Lezione
+#### Parole del lavoro
+| Inglese | Italiano |
+|---|---|
+| `remote working` | lavoro a distanza |
+| `flexible hours` | orario flessibile |
+| `be made redundant` | essere licenziato |
+| `retrain` | riqualificarsi |
+| `start-up` | impresa nascente |
+
+---
+#### Il futuro
+`We'll be working from home.` = staremo lavorando da casa.
+
+`By 2040, many jobs will have changed.` = saranno cambiati.
+
+---
+#### Cautela
+`is likely to` · `may well` · `could`
+
+> Per le previsioni evita `will` se non sei sicuro: usa `may` o `is likely to`.
+
+### Parole
+remote working = lavoro a distanza [n] | Remote working saves time. = Il lavoro a distanza fa risparmiare tempo.
+freelance = libero professionista [agg] | He's a freelance designer. = È un grafico libero professionista.
+flexible hours = orario flessibile [n; plurale] | We offer flexible hours. = Offriamo un orario flessibile.
+workforce = forza lavoro [n] | The workforce is getting older. = La forza lavoro sta invecchiando.
+redundant = in esubero, superfluo [agg] | He was made redundant. = È stato licenziato per esubero.
+redundancy = licenziamento per esubero [n] | There will be redundancies. = Ci saranno licenziamenti.
+retrain = riqualificarsi [v; retrained] | She retrained as a nurse. = Si è riqualificata come infermiera.
+upskill = aggiornare le proprie competenze [v; upskilled] | Companies need to upskill staff. = Le aziende devono aggiornare il personale.
+gig economy = lavoro a chiamata [n] | Delivery drivers often work in the gig economy. = I fattorini spesso lavorano a chiamata.
+entrepreneur = imprenditore [n] | She's a young entrepreneur. = È una giovane imprenditrice.
+start-up = impresa nascente [n] | He joined a start-up. = È entrato in una start-up.
+outsource = esternalizzare [v; outsourced] | The firm outsourced its help desk. = L'azienda ha esternalizzato l'assistenza.
+
+### Dialogo | The job | Il posto
+Raj: I've been made redundant. = Mi hanno licenziato.
+Kim: Oh no. What happened? = Oh no. Che cosa è successo?
+Raj: The job's been outsourced to a robot. = Il mio posto è stato affidato a un robot.
+Kim: A robot? = A un robot?
+Raj: To be fair, he's never late. = A dire il vero non arriva mai in ritardo.
+Kim: Will you retrain? = Ti riqualificherai?
+Raj: I might start a start-up. = Forse apro una start-up.
+Kim: Doing what? = Di che cosa?
+Raj: Repairing robots. = Riparare robot.
+Kim: You'd work flexible hours. = Avresti orari flessibili.
+Raj: I'd work all the hours. That's flexible. = Lavorerei a tutte le ore. È flessibile.
+Kim: Entrepreneurs often say that. = Gli imprenditori lo dicono spesso.
+
+### Domande
+? Perché Raj ha perso il posto? {è stato affidato a un robot | la ditta ha chiuso | ha litigato con il capo}
+? Che cosa pensa di fare? {aprire una start-up per riparare robot | diventare insegnante | andare all'estero}
+? Perché Raj dice che il robot è migliore? {non arriva mai in ritardo | costa di più | parla molto}
+
+### Frasi
+Many of today's jobs didn't exist ten years ago. = Molti dei lavori di oggi dieci anni fa non esistevano.
+Automation is likely to change the workforce. = È probabile che l'automazione cambi la forza lavoro.
+I'd love to be my own boss. = Mi piacerebbe essere il capo di me stesso.
+By 2040 we may be working four days a week. = Entro il 2040 potremmo lavorare quattro giorni a settimana.
+Staff need the chance to upskill. = Il personale deve avere l'occasione di aggiornarsi.
+It's harder to separate work from home life. = È più difficile separare il lavoro dalla vita privata.
+
+### Esercizi
+? After ten years, he was made ___. {redundant | relevant | reluctant} = Dopo dieci anni è stato licenziato per esubero.
+? She ___ as a software developer. {retrained | restrained | refreshed} = Si è riqualificata come programmatrice.
+? Many drivers work in the ___ economy. {gig | big | pig} = Molti autisti lavorano a chiamata.
+? It's ___ that many jobs will change. {likely | alike | unlike} = È probabile che molti lavori cambino.
+? By 2050, many jobs ___ disappeared. {will have | will be | are going to being} = Entro il 2050 molti lavori saranno scomparsi.
+? «Libero professionista» {freelance | free time | free kick}
+? «Esternalizzare» {outsource | outline | outdo}
+? «Orario flessibile» {flexible hours | free hours | fixed hours}
+? «Forza lavoro» {workforce | workshop | workplace}
+> Lavorerò da casa. → I'll be working from home. / I will be working from home. / I'm going to work from home.
+> Sono stato licenziato. → I've been made redundant. / I was made redundant.
+~ Companies are offering more flexible working hours. = Le aziende offrono orari di lavoro più flessibili.
+~ Many young people want to become entrepreneurs. = Molti giovani vogliono diventare imprenditori.
+@ He's between jobs. → Che cosa vuol dire? {è senza lavoro per ora | lavora in due posti | cambia ufficio} = È senza lavoro, per ora.
+% Remote working has changed the way we live. = Il lavoro a distanza ha cambiato il nostro modo di vivere.
+! I work freelancer. → I work as a freelancer. / I work freelance. = Lavoro come libero professionista. // `freelance` è già il modo.
+! In ten years we will working from home. → In ten years we will be working from home. = Fra dieci anni lavoreremo da casa. // `will be` + `-ing`.
+! He made redundant last year. → He was made redundant last year. = L'anno scorso è stato licenziato. // Passivo.
+! The new technology make jobs easy. → New technology makes jobs easier. / The new technology makes jobs easier. = La nuova tecnologia rende i lavori più facili. // Terza persona e comparativo.
+& gig | big
+
+### Traduci
+I'd like to work from home. = Vorrei lavorare da casa.
+He lost his job. = Ha perso il lavoro.
+She set up a small company. = Ha fondato una piccola azienda.
+We need new skills. = Servono nuove competenze.
+The hours are flexible. = L'orario è flessibile.
+Many jobs will change. = Molti lavori cambieranno.
+
+### Parla
+- Di' come sarà il lavoro fra dieci anni. → In ten years' time, we'll be working fewer hours.
+- Racconta il tuo lavoro ideale. → I'd love to be a freelance writer.
+
+### Scrivi
+Scrivi la tua previsione sul lavoro nei prossimi vent'anni.
+modello: In twenty years, many jobs will have changed. Robots are likely to do repetitive tasks, but people will still be needed for care and creativity. We may need to retrain more than once.
+controlla: `will have` e `is likely to`?
+controlla: Una previsione prudente?
+
+### Glossario
+designer = grafico, progettista
+repairing = riparare
+software = software
+developer = programmatore
+exist = esistere
+separate = separare
+repetitive = ripetitivo
+boss = capo
+own = proprio
+delivery = consegna
+
+## Giorno 339 | Globalizzazione
+obiettivo: Parlare di commercio, migrazioni e culture.
+breve: `trade` = commercio; `tariff` = dazio.
+breve: `immigrant` / `emigrate`.
+breve: `The more …, the more …`.
+breve: Vantaggi e svantaggi, con un esempio.
+extra: Controlla da dove vengono cinque oggetti che hai in casa.
+
+### Lezione
+#### Parole
+| Inglese | Italiano |
+|---|---|
+| `trade` | commercio |
+| `supply chain` | catena di fornitura |
+| `tariff` | dazio |
+| `multinational` | multinazionale |
+| `wealth` | ricchezza |
+
+---
+#### Più, più
+`The more we trade, the more we depend on each other.`
+
+`The sooner, the better.`
+
+---
+#### Pro e contro
+`The main benefit is …` · `The main drawback is …`
+
+> Dopo `the more` ci va prima il resto e poi il soggetto: `the harder it is`.
+
+### Parole
+globalisation = globalizzazione [n] | Globalisation has lowered prices. = La globalizzazione ha abbassato i prezzi.
+trade = commercio [n] | Free trade helps both countries. = Il libero commercio aiuta entrambi i paesi.
+tariff = dazio [n] | They've raised tariffs on steel. = Hanno alzato i dazi sull'acciaio.
+supply chain = catena di fornitura [n] | The supply chain broke down. = La catena di fornitura si è interrotta.
+multinational = multinazionale [n] | He works for a multinational. = Lavora per una multinazionale.
+migration = migrazione [n] | Migration is as old as people. = Le migrazioni sono antiche quanto l'uomo.
+immigrant = immigrato [n] | Her parents were immigrants. = I suoi genitori erano immigrati.
+emigrate = emigrare [v; emigrated] | They emigrated to Canada. = Sono emigrati in Canada.
+culture = cultura [n] | Food is part of culture. = Il cibo fa parte della cultura.
+diversity = diversità [n] | The city is proud of its diversity. = La città è fiera della sua diversità.
+developing = in via di sviluppo [agg] | It's a developing economy. = È un'economia in via di sviluppo.
+wealth = ricchezza [n] | The wealth is not shared equally. = La ricchezza non è distribuita in modo equo.
+
+### Dialogo | The banana | La banana
+Meg: This banana came from Ecuador. = Questa banana viene dall'Ecuador.
+Tom: And you're eating it in February. = E tu la mangi a febbraio.
+Meg: Thanks to globalisation. = Grazie alla globalizzazione.
+Tom: And a long supply chain. = E a una lunga catena di fornitura.
+Meg: How long? = Quanto lunga?
+Tom: Farm, ship, lorry, shop, your mouth. = Piantagione, nave, camion, negozio, la tua bocca.
+Meg: That's eight thousand kilometres for one banana. = Ottomila chilometri per una banana.
+Tom: The more we want, the longer the chain. = Più vogliamo, più lunga è la catena.
+Meg: Do the growers make much money? = I coltivatori guadagnano molto?
+Tom: Not much. The wealth stops somewhere else. = Non molto. La ricchezza si ferma altrove.
+Meg: Now I feel guilty. = Ora mi sento in colpa.
+Tom: Eat it slowly. = Mangiala piano.
+
+### Domande
+? Da dove viene la banana? {dall'Ecuador | dal Canada | dall'Italia}
+? Chi guadagna poco secondo Tom? {i coltivatori | i negozianti | i camionisti}
+? Che cosa consiglia alla fine? {di mangiarla piano | di non comprarla più | di coltivarla in casa}
+
+### Frasi
+The world is more connected than ever. = Il mondo è più connesso che mai.
+Some people fear they may lose their jobs. = Alcuni temono di perdere il lavoro.
+The more I travel, the more I learn. = Più viaggio, più imparo.
+Local shops can't compete with big chains. = I negozi di quartiere non riescono a competere con le grandi catene.
+Many families emigrate in search of work. = Molte famiglie emigrano in cerca di lavoro.
+Trade can bring countries closer together. = Il commercio può avvicinare i paesi.
+
+### Esercizi
+? The ___ we trade, the richer we get. {more | most | much} = Più commerciamo, più ci arricchiamo.
+? They ___ to Australia in the fifties. {emigrated | immigrant | emigrate} = Negli anni cinquanta sono emigrati in Australia.
+? The government has put a ___ on imported cars. {tariff | terrace | target} = Il governo ha messo un dazio sulle auto importate.
+? He works for a huge ___. {multinational | multiple | national anthem} = Lavora per una grande multinazionale.
+? The city is proud of its cultural ___. {diversity | diversion | division} = La città è fiera della sua diversità culturale.
+? «Catena di fornitura» {supply chain | food chain | chain reaction}
+? «Ricchezza» {wealth | health | stealth}
+? «In via di sviluppo» {developing | delivering | deciding}
+? «Commercio» {trade | trait | tread}
+> Più presto è, meglio è. → The sooner, the better.
+> I miei genitori erano immigrati. → My parents were immigrants.
+~ Globalisation has made many things cheaper. = La globalizzazione ha reso molte cose più economiche.
+~ Some countries raise tariffs to protect their farmers. = Alcuni paesi alzano i dazi per proteggere i loro agricoltori.
+@ It's a small world. → Quando si dice? {quando si incontra qualcuno per caso lontano da casa | quando qualcosa è minuscolo | quando il mondo è in crisi} = Com'è piccolo il mondo.
+% Migration has always been part of human history. = Le migrazioni fanno da sempre parte della storia umana.
+! The more you eat, more you want. → The more you eat, the more you want. = Più mangi, più vuoi. // `the more … the more`.
+! The globalisation has changed our lives. → Globalisation has changed our lives. = La globalizzazione ha cambiato le nostre vite. // Senza `the` quando si parla in generale.
+! Globalisation has made rich some countries. → Globalisation has made some countries rich. = La globalizzazione ha arricchito alcuni paesi. // Ordine: `make` + oggetto + aggettivo.
+! They depend of each other. → They depend on each other. = Dipendono l'uno dall'altro. // `depend on`.
+& chain | change
+
+### Traduci
+My brother works abroad. = Mio fratello lavora all'estero.
+We buy food from all over the world. = Compriamo cibo da tutto il mondo.
+The cost of living is rising. = Il costo della vita sta salendo.
+She comes from a different culture. = Viene da un'altra cultura.
+The factory moved to Asia. = La fabbrica si è trasferita in Asia.
+We depend on each other. = Dipendiamo gli uni dagli altri.
+
+### Parla
+- Di' un vantaggio e uno svantaggio della globalizzazione. → The main benefit is cheaper goods; the main drawback is pollution.
+- Usa «the more …, the more …». → The more I read, the more I want to travel.
+
+### Scrivi
+Scrivi un paragrafo sui vantaggi e gli svantaggi del commercio mondiale.
+modello: World trade has many benefits: cheaper goods and more choice. On the other hand, the supply chain can break, and workers in poorer countries earn little. In my view, trade should be fair.
+controlla: Un vantaggio, uno svantaggio e un'opinione?
+controlla: Almeno tre parole di oggi?
+
+### Glossario
+steel = acciaio
+kilometres = chilometri
+lorry = camion
+growers = coltivatori
+chains = catene (di negozi)
+connected = connesso
+goods = merci
+imported = importate
+human = umano
+protect = proteggere
+fear = temere
+chain reaction = reazione a catena
+trait = tratto
+health = salute
+stealth = furtività
+tread = calpestare
+cultural = culturale
+equally = in modo equo
+ship = nave
+
+## Giorno 340 | Scienza e scoperte
+obiettivo: Spiegare una ricerca e parlare di prove.
+breve: `hypothesis` = ipotesi; `prove` = dimostrare.
+breve: `Research shows that …` (senza `the`).
+breve: `peer review` = controllo di altri scienziati.
+breve: Il passivo è frequente: `It was discovered that …`.
+extra: Leggi un titolo di scienza e riscrivilo a parole semplici.
+
+### Lezione
+#### Parlare di ricerca
+`Research shows that …` · `Scientists have discovered that …` · `It is thought that …`
+
+---
+#### Il metodo
+`hypothesis` → `experiment` → `results` → `peer review`
+
+---
+#### Cautela
+`suggests` è più prudente di `proves`.
+
+`Coffee may protect the heart.` non è `Coffee protects the heart.`
+
+> Chi dice `it has been proved` deve poter mostrare le prove.
+
+### Parole
+hypothesis = ipotesi [n; pl. hypotheses] | The results support the hypothesis. = I risultati confermano l'ipotesi.
+prove = dimostrare [v; proved] | Can you prove it? = Lo puoi dimostrare?
+genetics = genetica [n] | She studies genetics. = Studia genetica.
+gene = gene [n] | This gene affects eye colour. = Questo gene influisce sul colore degli occhi.
+cell = cellula [n] | Every cell has DNA. = Ogni cellula ha il DNA.
+telescope = telescopio [n] | We looked through a telescope. = Abbiamo guardato nel telescopio.
+fossil = fossile [n] | They found a fossil. = Hanno trovato un fossile.
+peer review = revisione tra pari [n] | The study passed peer review. = Lo studio ha superato la revisione tra pari.
+observe = osservare [v; observed] | We observed the birds for a week. = Abbiamo osservato gli uccelli per una settimana.
+researcher = ricercatore [n] | The researcher checked the data. = Il ricercatore ha controllato i dati.
+microscope = microscopio [n] | Look at it under the microscope. = Guardalo al microscopio.
+orbit = orbita [n] | The satellite is in orbit. = Il satellite è in orbita.
+
+### Dialogo | The discovery | La scoperta
+Nina: Dad, I've made a discovery. = Papà, ho fatto una scoperta.
+Leo: Is it a fossil? = È un fossile?
+Nina: It's better. My hypothesis is that bread grows fur. = Di più. La mia ipotesi è che al pane cresca il pelo.
+Leo: Where's the evidence? = Dove sono le prove?
+Nina: Under your bed. = Sotto il tuo letto.
+Leo: Can you prove it? = Lo puoi dimostrare?
+Nina: I've observed it for a week. = L'ho osservato per una settimana.
+Leo: Did you use a microscope? = Hai usato un microscopio?
+Nina: No, I used my nose. = No, il naso.
+Leo: Does your study need peer review? = Il tuo studio ha bisogno di una revisione?
+Nina: Mum reviewed it. She screamed. = L'ha rivisto la mamma. Ha urlato.
+Leo: Publish it at once. = Pubblicalo subito.
+
+### Domande
+? Che cosa ha «scoperto» Nina? {che al pane cresce il pelo | un fossile | un nuovo pianeta}
+? Per quanto tempo lo ha osservato? {una settimana | un giorno | un anno}
+? Che cosa ha fatto la mamma quando l'ha «rivisto»? {ha urlato | ha riso | ha preso appunti}
+
+### Frasi
+Research suggests that sleep improves memory. = Le ricerche suggeriscono che il sonno migliori la memoria.
+It has been proved that smoking harms the lungs. = È stato dimostrato che il fumo danneggia i polmoni.
+The team made a remarkable breakthrough. = La squadra ha fatto una svolta notevole.
+We know less about the sea than about space. = Sappiamo meno del mare che dello spazio.
+The results need to be checked by other scientists. = I risultati vanno controllati da altri scienziati.
+Nobody knows for sure how it works. = Nessuno sa con certezza come funzioni.
+
+### Esercizi
+? Scientists have ___ a new vaccine. {developed | developing | develop} = Gli scienziati hanno messo a punto un nuovo vaccino.
+? ___ shows that exercise helps. {Research | The research of | Researcher} = Le ricerche mostrano che l'attività fisica aiuta.
+? The results ___ our hypothesis. {support | suppose | supply} = I risultati confermano la nostra ipotesi.
+? They ___ the birds through binoculars. {observed | obtained | occurred} = Hanno osservato gli uccelli con il binocolo.
+? Can you ___ it? Show me the evidence. {prove | proof | approve} = Lo puoi dimostrare? Mostrami le prove.
+? «Telescopio» {telescope | telephone | telegram}
+? «Cellula» {cell | call | cellar}
+? «Ricercatore» {researcher | reviewer | retailer}
+? «Revisione tra pari» {peer review | pair work | press release}
+> La scienziata ha scoperto un nuovo gene. → The scientist has discovered a new gene. / The scientist discovered a new gene.
+> Si pensa che il gene sia importante. → It is thought that the gene is important. / The gene is thought to be important.
+~ They observed the cells under a microscope. = Hanno osservato le cellule al microscopio.
+~ The satellite has been in orbit for ten years. = Il satellite è in orbita da dieci anni.
+@ The jury is still out on that. → Che cosa vuol dire? {non si è ancora deciso | c'è un processo in corso | è stato dimostrato} = Non c'è ancora un verdetto.
+% More research is needed. = Servono altre ricerche.
+! The research show that it's true. → Research shows that it's true. / The research shows that it's true. = Le ricerche mostrano che è vero. // Terza persona.
+! They have found a new specie. → They have found a new species. = Hanno trovato una nuova specie. // Al singolare e al plurale: `species`.
+! We made an experiment. → We did an experiment. / We carried out an experiment. = Abbiamo fatto un esperimento. // `do` o `carry out` an experiment.
+! It was discovered by a researcher a new gene. → A new gene was discovered by a researcher. = Un nuovo gene è stato scoperto da un ricercatore. // Soggetto prima del verbo.
+& prove | proof
+
+### Traduci
+Scientists are studying the data. = Gli scienziati stanno studiando i dati.
+We don't have enough evidence. = Non abbiamo abbastanza prove.
+The experiment was repeated. = L'esperimento è stato ripetuto.
+He discovered a new planet. = Ha scoperto un nuovo pianeta.
+It's only a theory. = È solo una teoria.
+That doesn't prove anything. = Questo non dimostra niente.
+
+### Parla
+- Racconta una scoperta che ti ha sorpreso. → Research shows that trees communicate. I find it amazing.
+- Di' che cosa vorresti scoprire. → I'd like to know more about the deep sea.
+
+### Scrivi
+Riassumi una ricerca inventata in un paragrafo prudente.
+modello: Researchers have observed that people who walk daily sleep better. Their results support this hypothesis, but more research is needed. The study has not yet passed peer review, so we should be careful.
+controlla: `suggests` o `may` invece di `proves`?
+controlla: C'è un limite dello studio?
+
+### Glossario
+fur = pelo (di animale)
+screamed = ha urlato
+remarkable = notevole
+lungs = polmoni
+binoculars = binocolo
+satellite = satellite
+communicate = comunicare
+cellar = cantina
+retailer = commerciante
+deep = profondo
+suppose = supporre
+telegram = telegramma
+DNA = DNA
+jury = giuria
+
+## Giorno 341 | Arte e creatività
+obiettivo: Descrivere un'opera e dire che cosa provi.
+breve: `gallery` = galleria d'arte; `masterpiece` = capolavoro.
+breve: `make someone do`, `let someone do`.
+breve: `It makes me feel …`.
+breve: Descrivi prima di giudicare.
+extra: Guarda un quadro per cinque minuti e descrivilo a voce.
+
+### Lezione
+#### Make e let
+| Schema | Senso |
+|---|---|
+| `make` + persona + verbo | far fare, costringere |
+| `let` + persona + verbo | lasciare fare |
+| `make` + persona + aggettivo | rendere |
+
+---
+#### Descrivere un'opera
+`In the foreground …` = in primo piano.
+
+`In the background …` = sullo sfondo.
+
+`It reminds me of …`
+
+---
+#### Dare un parere
+`I find it moving.` · `It leaves me cold.` · `It grows on you.`
+
+> Dopo `make` e `let` non va `to`: `It made me cry`.
+
+### Parole
+gallery = galleria d'arte [n] | We visited an art gallery. = Abbiamo visitato una galleria d'arte.
+masterpiece = capolavoro [n] | The painting is a masterpiece. = Il quadro è un capolavoro.
+inspire = ispirare [v; inspired] | The sea inspired the artist. = Il mare ha ispirato l'artista.
+inspiration = ispirazione [n] | Where do you find inspiration? = Dove trovi l'ispirazione?
+composer = compositore [n] | Verdi was a great composer. = Verdi era un grande compositore.
+orchestra = orchestra [n] | The orchestra played beautifully. = L'orchestra ha suonato benissimo.
+abstract = astratto [agg] | I don't understand abstract art. = Non capisco l'arte astratta.
+canvas = tela [n] | He painted on a large canvas. = Ha dipinto su una grande tela.
+craft = artigianato, mestiere [n] | Pottery is an old craft. = La ceramica è un mestiere antico.
+poetry = poesia (il genere) [n] | She writes poetry. = Scrive poesie.
+novelist = romanziere [n] | He is a well-known novelist. = È un romanziere noto.
+
+### Dialogo | The abstract painting | Il quadro astratto
+Kim: What do you think of it? = Che ne pensi?
+Sam: It's very blue. = È molto blu.
+Kim: It's called "Freedom". = Si intitola «Libertà».
+Sam: Ah. So the blue is freedom. = Ah. Allora il blu è la libertà.
+Kim: Or the sea. = O il mare.
+Sam: What's the red dot? = Che cos'è il punto rosso?
+Kim: That's the artist's mistake. = È un errore dell'artista.
+Sam: It's the best part. = È la parte migliore.
+Kim: It grows on you. = Ti ci affezioni.
+Sam: It's been growing for one minute. = Mi ci sto affezionando da un minuto.
+Kim: The gallery is asking ten thousand pounds. = La galleria ne chiede diecimila.
+Sam: For the blue or the dot? = Per il blu o per il punto?
+
+### Domande
+? Come si intitola il quadro? {Libertà | Il mare | Il punto rosso}
+? Che cosa dice Kim del punto rosso? {che è un errore dell'artista | che è il sole | che è una firma}
+? Quanto chiede la galleria? {diecimila sterline | cento sterline | niente}
+
+### Frasi
+The music made me cry. = La musica mi ha fatto piangere.
+My parents let me study art. = I miei genitori mi hanno lasciato studiare arte.
+In the background you can see some hills. = Sullo sfondo si vedono delle colline.
+The more I look at it, the more I like it. = Più lo guardo, più mi piace.
+It reminds me of my childhood. = Mi ricorda la mia infanzia.
+Art is a matter of taste. = L'arte è una questione di gusti.
+
+### Esercizi
+? The film made me ___. {cry | to cry | crying} = Il film mi ha fatto piangere.
+? Will you let me ___ your painting? {see | to see | seeing} = Mi lasci vedere il tuo quadro?
+? Their music ___ young people. {inspires | inspire to | inspiration} = La loro musica ispira i giovani.
+? In the ___ of the picture there are two boats. {foreground | playground | homeland} = In primo piano ci sono due barche.
+? He is a famous ___ of symphonies. {composer | composition | compass} = È un famoso compositore di sinfonie.
+? «Capolavoro» {masterpiece | masterclass | master key}
+? «Astratto» {abstract | absent | abrupt}
+? «Tela» {canvas | canteen | candle}
+? «Artigianato» {craft | crash | crane}
+> Mi fa sentire calmo. → It makes me feel calm.
+> Mio padre non mi lasciava guidare. → My father didn't let me drive.
+~ The painting has been in the gallery since 1950. = Il quadro è nella galleria dal 1950.
+~ The orchestra rehearsed for two weeks. = L'orchestra ha fatto le prove per due settimane.
+@ It leaves me cold. → Che cosa vuol dire? {non mi emoziona | mi fa venire freddo | mi piace molto} = Mi lascia indifferente.
+% Where do you get your inspiration from? = Da dove prendi l'ispirazione?
+! The song made me to dance. → The song made me dance. = La canzone mi ha fatto ballare. // `make` + forma base.
+! Let me to show you. → Let me show you. = Lascia che ti mostri. // `let me` + forma base.
+! It's a very good art. → It's very good art. = È arte di ottima qualità. // Senza articolo.
+! I'm agree that it's abstract. → I agree that it's abstract. = Sono d'accordo che è astratto. // `agree` è un verbo.
+& art | at
+
+### Traduci
+I love this painting. = Adoro questo quadro.
+He writes wonderful poems. = Scrive poesie meravigliose.
+The concert was unforgettable. = Il concerto è stato indimenticabile.
+My daughter paints very well. = Mia figlia dipinge molto bene.
+I'm not very creative. = Non sono molto creativo.
+It's a beautiful landscape. = È un bel paesaggio.
+
+### Parla
+- Descrivi un quadro che ti piace. → In the foreground there are flowers, and in the background a village.
+- Di' che cosa ti fa provare la musica. → Classical music makes me feel calm.
+
+### Scrivi
+Descrivi un'opera d'arte o una fotografia.
+modello: In the foreground there is a woman reading. In the background, hills and a blue sky. I find it very peaceful, and it reminds me of my grandmother's garden. It isn't a masterpiece, but it grows on you.
+controlla: Primo piano e sfondo?
+controlla: Il tuo parere con una frase di oggi?
+
+### Glossario
+pottery = ceramica
+dot = punto
+symphonies = sinfonie
+composition = composizione
+rehearsed = ha fatto le prove
+masterclass = lezione di un maestro
+master key = chiave universale
+playground = parco giochi
+homeland = patria
+compass = bussola
+canteen = mensa
+candle = candela
+crane = gru
+background = sfondo
+grows on you = ci si affeziona
+
+## Giorno 342 | Crimine e giustizia
+obiettivo: Parlare di reati, processi e punizioni.
+breve: `offender` = chi commette il reato.
+breve: `trial` = processo, `jury` = giuria.
+breve: `verdict` = verdetto, `sentence` = pena.
+breve: Passivo: `He was sentenced to two years.`
+extra: Riassumi a voce una notizia di cronaca.
+
+### Lezione
+#### Il percorso
+`arrest` → `charge` → `trial` → `verdict` → `sentence`
+
+---
+#### Verbi tipici
+| Inglese | Italiano |
+|---|---|
+| `be charged with` | essere incriminato per |
+| `be found guilty` | essere giudicato colpevole |
+| `be sentenced to` | essere condannato a |
+| `be fined` | essere multato |
+
+---
+#### Discutere la pena
+`Prison should be a last resort.` · `Community service teaches responsibility.`
+
+> Nelle notizie il passivo lascia il reato in primo piano: `A man has been arrested.`
+
+### Parole
+criminal = criminale [n] | The police caught the criminal. = La polizia ha preso il criminale.
+offence = reato, infrazione [n] | It's a minor offence. = È un reato minore.
+offender = chi commette un reato [n] | Young offenders need help. = I giovani autori di reato hanno bisogno di aiuto.
+trial = processo [n] | The trial lasted two weeks. = Il processo è durato due settimane.
+judge = giudice [n] | The judge was very fair. = Il giudice è stato molto equo.
+jury = giuria [n] | The jury found him guilty. = La giuria l'ha giudicato colpevole.
+verdict = verdetto [n] | We're still waiting for the verdict. = Aspettiamo ancora il verdetto.
+punishment = punizione [n] | The punishment was too severe. = La punizione è stata troppo severa.
+justice = giustizia [n] | The family wants justice. = La famiglia chiede giustizia.
+theft = furto [n] | Theft is on the rise. = I furti sono in aumento.
+fraud = frode, truffa [n] | He was arrested for fraud. = È stato arrestato per truffa.
+community service = lavori socialmente utili [n] | She got community service. = Le hanno dato i lavori socialmente utili.
+
+### Dialogo | The trial | Il processo
+Judge: You are charged with stealing biscuits. = È accusato di aver rubato dei biscotti.
+Dan: I didn't, Your Honour. = Non è vero, Vostro Onore.
+Judge: A witness saw you. = Un testimone l'ha vista.
+Dan: The witness was my dog. = Il testimone era il mio cane.
+Judge: And the evidence? = E le prove?
+Dan: Crumbs, I'm afraid. = Briciole, temo.
+Judge: Then the jury will decide. = Allora deciderà la giuria.
+Jury: We find him guilty. = Lo giudichiamo colpevole.
+Judge: Your punishment is community service. = La sua pena sono i lavori socialmente utili.
+Dan: What kind? = Di che tipo?
+Judge: Buying more biscuits. = Comprare altri biscotti.
+Dan: Justice has been done. = Giustizia è fatta.
+
+### Domande
+? Di che cosa è accusato Dan? {di aver rubato dei biscotti | di frode | di furto in banca}
+? Chi era il testimone? {il suo cane | il vicino | la giuria}
+? Qual è la pena? {comprare altri biscotti | pagare una multa | andare in prigione}
+
+### Frasi
+He was charged with theft. = È stato incriminato per furto.
+She was found guilty of fraud. = È stata giudicata colpevole di truffa.
+The judge sentenced him to six months. = Il giudice lo ha condannato a sei mesi.
+Young offenders deserve a second chance. = I giovani autori di reato meritano una seconda possibilità.
+The punishment should fit the crime. = La pena dovrebbe essere proporzionata al reato.
+The police have arrested a suspect. = La polizia ha arrestato un sospettato.
+
+### Esercizi
+? He was found ___ of theft. {guilty | guilt | guiltily} = È stato giudicato colpevole di furto.
+? She was ___ with fraud. {charged | accused | blamed} = È stata incriminata per frode.
+? The ___ lasted three days. {trial | trail | trio} = Il processo è durato tre giorni.
+? The judge ___ him to community service. {sentenced | judged | punished} = Il giudice lo ha condannato ai lavori socialmente utili.
+? The ___ gave its verdict. {jury | jewel | journey} = La giuria ha dato il verdetto.
+? «Chi commette un reato» {offender | officer | offer}
+? «Truffa» {fraud | fruit | frost}
+? «Giustizia» {justice | juice | justify}
+? «Pena, punizione» {punishment | punctuality | pudding}
+> È stato multato. → He was fined. / He has been fined. / She was fined.
+> La polizia ha arrestato il ladro. → The police arrested the thief. / The police have arrested the thief.
+~ The witness saw a man running away. = Il testimone ha visto un uomo che scappava.
+~ Should prison be a last resort? = La prigione dovrebbe essere l'ultima risorsa?
+@ He got away with it. → Che cosa vuol dire? {l'ha fatta franca | è scappato dalla prigione | ha perso il processo} = L'ha fatta franca.
+% The suspect was later released. = Il sospettato è stato poi rilasciato.
+! He was accused for stealing. → He was accused of stealing. = È stato accusato di furto. // `accused of`.
+! The police has arrested two men. → The police have arrested two men. = La polizia ha arrestato due uomini. // `police` è plurale.
+! She was sentenced for two years. → She was sentenced to two years. = È stata condannata a due anni. // `sentenced to`.
+! They found the man guilt. → They found the man guilty. = Hanno giudicato l'uomo colpevole. // L'aggettivo.
+& jury | fury
+
+### Traduci
+Someone broke into the house. = Qualcuno è entrato in casa.
+He didn't do it. = Non è stato lui.
+She will be in court on Monday. = Lunedì sarà in tribunale.
+Is it against the law? = È illegale?
+He paid a fine. = Ha pagato una multa.
+The witness told the truth. = Il testimone ha detto la verità.
+
+### Parla
+- Racconta una notizia di cronaca. → A man has been arrested for theft. He was caught on camera.
+- Di' come punire i reati piccoli. → Community service is better than prison for small offences.
+
+### Scrivi
+Scrivi la tua opinione: la prigione è la pena giusta per i reati piccoli?
+modello: In my view, prison should be a last resort for minor offences. Community service teaches responsibility and costs less. Serious crimes, however, need a serious punishment.
+controlla: Una tesi e una concessione?
+controlla: Almeno tre parole di oggi?
+
+### Glossario
+minor = minore
+severe = severo
+honour = onore
+crumbs = briciole
+rise = aumento
+deserve = meritare
+chance = occasione
+resort = risorsa, ricorso
+released = rilasciato
+trail = sentiero
+trio = trio
+jewel = gioiello
+journey = viaggio
+fury = furia
+thief = ladro
+responsibility = responsabilità
+last resort = ultima risorsa
+court = tribunale
+break into = entrare (con la forza)
+punctuality = puntualità
+pudding = dolce
+justify = giustificare
+frost = gelo
+
+## Giorno 343 | Ripasso · Two ways of seeing
+obiettivo: Rivedere i grandi temi leggendo due punti di vista sulla stessa cosa.
+
+### Lettura | Two ways of seeing | Due modi di vedere
+Tom and his sister Ann live in the same town and see it in two different ways. = Tom e sua sorella Ann vivono nella stessa città e la vedono in due modi diversi.
+When the council announced a new technology park on the old farmland, Tom was delighted. = Quando il comune ha annunciato un nuovo parco tecnologico sui vecchi terreni agricoli, Tom era felicissimo.
+"More jobs, more wealth, better schools," he said, "and no more young people leaving for the big cities." = «Più posti, più ricchezza, scuole migliori», ha detto, «e niente più giovani che partono per le grandi città.»
+Ann agreed that jobs were needed, but she asked who would get them. = Ann era d'accordo che servissero posti, ma ha chiesto a chi sarebbero andati.
+"A multinational will arrive," she argued, "bring its own staff and leave when the tax breaks end." = «Arriverà una multinazionale», ha sostenuto, «porterà i suoi dipendenti e se ne andrà quando finiranno gli sgravi.»
+Tom replied that local apprenticeships could be written into the agreement. = Tom ha risposto che nell'accordo si potevano scrivere apprendistati per la gente del posto.
+Ann said that was a good idea, but that agreements are easier to sign than to enforce. = Ann ha detto che era una buona idea, ma che gli accordi è più facile firmarli che farli rispettare.
+The farmer, who had not been asked, wanted to know where his cows were going. = L'agricoltore, che nessuno aveva interpellato, voleva sapere dove sarebbero andate le sue mucche.
+In the end the park was approved, with a promise of training places and a field left for the cows. = Alla fine il parco è stato approvato, con la promessa di posti di formazione e un campo lasciato alle mucche.
+Tom says he was right; Ann says it is far too soon to tell. = Tom dice che aveva ragione; Ann dice che è troppo presto per dirlo.
+
+### Domande
+? Che cosa voleva costruire il comune? {un parco tecnologico | un nuovo ospedale | un centro commerciale}
+? Qual è il dubbio di Ann? {a chi sarebbero andati i posti | che la città fosse troppo piccola | che mancassero i soldi}
+? Che cosa proponeva Tom in risposta? {apprendistati locali nell'accordo | tasse più alte | un referendum}
+? Com'è finita? {il parco è stato approvato con una promessa di formazione | il parco è stato bocciato | la multinazionale se n'è andata subito}
+
+### Scrivi
+Scrivi due pareri opposti su un progetto della tua città.
+modello: Supporters say the new road will bring jobs and save time. Critics argue that it will destroy the park and increase traffic. In my view, the city should think again, because the park is used by everyone.
+controlla: Due punti di vista e il tuo?
+controlla: Verbi come `argue`, `reply`, `agree`?
+
+### Parla
+- Riassumi le due opinioni. → Tom thinks the park will bring jobs. Ann thinks the jobs won't go to local people.
+- Di' chi ha ragione secondo te. → I think Ann is right: promises are easier to make than to keep.
+
+### Glossario
+farmland = terreni agricoli
+tax breaks = sgravi fiscali
+enforce = far rispettare
+cows = mucche
+supporters = sostenitori
+critics = critici
+destroy = distruggere
+approved = approvato
+training places = posti di formazione
+promise = promessa
+promises = promesse
+keep = mantenere

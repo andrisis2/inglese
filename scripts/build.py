@@ -37,7 +37,7 @@ paola roberto stefano francesca sofia giovanni alessandro valentina federico sil
 brown smith jones taylor wilson evans green white black
 rossi bianchi conti verdi hans carlos yuki kat cate tim ted joan jon schmidt smyth
 london rome milan york manchester oxford cambridge brighton bristol liverpool edinburgh glasgow dublin
-naples turin venice florence bologna palermo verona bari cardiff kent florida olga lisbon portugal dubai morgan
+naples turin venice florence bologna palermo verona bari cardiff kent florida olga lisbon portugal dubai morgan ecuador
 england scotland wales ireland italy france spain germany europe america australia canada japan china india brazil
 paris madrid berlin tokyo sydney boston
 """.split())

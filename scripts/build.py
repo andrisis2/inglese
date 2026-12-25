@@ -28,7 +28,8 @@ OUT = os.path.join(ROOT, 'data')
 TIPI = {'n', 'v', 'agg', 'avv', 'prep', 'pron', 'det', 'num', 'cong', 'inter', 'espr', 'phr', 'nome'}
 
 # Nomi di persona, di luogo e simili: si possono usare sempre.
-NOMI = set("""
+NOMI = set(""" ann
+
 anna marco sara sarah tom emma paolo giulia luca john mary peter james sophie lucy david kate ben alice jack olivia harry
 chloe sam laura paul mark julia andrea elena francesco chiara davide martina simone giorgio lisa mike nick amy dan
 rose george william charlotte daniel lily max oliver ruby leo mia noah ella oscar grace ahmed priya carlos yuki
@@ -736,6 +737,21 @@ def extra(ipa):
     return {'suoni': suoni, 'verbi': verbi, 'falsi': falsi}
 
 
+_UNITA = dict(zip('one two three four five six seven eight nine'.split(),
+                  'uno due tre quattro cinque sei sette otto nove'.split()))
+_DECINE = dict(zip('twenty thirty forty fifty sixty seventy eighty ninety'.split(),
+                   'venti trenta quaranta cinquanta sessanta settanta ottanta novanta'.split()))
+
+
+def numero_composto(t):
+    """«twenty-one» → «ventuno»"""
+    d, _, u = t.partition('-')
+    if d in _DECINE and u in _UNITA:
+        it = _DECINE[d][:-1] if _UNITA[u] in ('uno', 'otto') else _DECINE[d]
+        return it + ('tré' if _UNITA[u] == 'tre' else _UNITA[u])
+    return None
+
+
 def glossario_base():
     out = {}
     path = os.path.join(SRC, 'glossario_base.txt')
@@ -744,8 +760,8 @@ def glossario_base():
             for riga in f:
                 riga = riga.strip()
                 if riga and not riga.startswith('#'):
-                    en, it = separa_it(riga)
-                    out[en.lower()] = it
+                    en, _, it = riga.partition(' = ')       # nella traduzione può esserci un altro «=»
+                    out[en.strip().lower()] = it.strip()
     return out
 
 
@@ -885,7 +901,9 @@ def main():
         if r:
             return r
         if t in base:
-            return (base[t], '', t)
+            return (base[t], ipa.parola(t), t)
+        if numero := numero_composto(t):
+            return (numero, ipa.parola(t), t)
         if t in americane:
             return americane[t]
         if re.sub(r"['’]s$", '', t) in NOMI:      # «James's» non è «jam»
@@ -895,7 +913,7 @@ def main():
             if r:
                 return r
             if c in base:
-                return (base[c], '', c)
+                return (base[c], ipa.parola(c), c)
         if "'" in t:
             parti = espandi(t)
             if parti and parti[0] != t:
@@ -917,7 +935,11 @@ def main():
                 for testo in testi:
                     for tok in tokens(testo):
                         k = tok.lower()
-                        if k in gl or (k in NOMI and k not in lessico and k not in sensi and k not in base):
+                        if k in gl or len(k) < 2:
+                            continue
+                        nome = re.sub(r"['’]s$", '', k)
+                        if nome in NOMI and nome not in lessico and nome not in sensi and nome not in base:
+                            gl[k] = ['nome proprio', '', '', 'nome']
                             continue
                         r = cerca(k)
                         if r:

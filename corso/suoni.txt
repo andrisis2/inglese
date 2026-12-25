@@ -1,0 +1,110 @@
+# I suoni difficili per chi parla italiano (inglese britannico).
+# Blocchi «## suono | nome»; campi su una riga ciascuno (anche ripetuti):
+#   come:   come si pronuncia      errore: l'errore tipico degli italiani
+#   esempi: parola = traduzione; …
+#   coppie: ship/sheep, …          (parole che cambiano solo per quel suono)
+
+## /θ/ | la «th» di think
+come: Appoggia la **punta della lingua tra i denti** e soffia piano, senza usare la voce. È il suono di `think`, `three`, `thank you`.
+errore: Dire `t` (`tree`), `f` (`free`) o `s` (`sink`): cambia il significato della parola.
+esempi: think = pensare; three = tre; thank you = grazie; month = mese; bath = bagno; birthday = compleanno
+coppie: think/sink, three/tree, thin/tin, mouth/mouse, thank/tank, thumb/sum
+
+## /ð/ | la «th» di this
+come: Stessa posizione della lingua tra i denti, ma **con la voce**: senti vibrare la gola. È il suono di `this`, `that`, `mother`, `the`.
+errore: Dire `d` (`dis` invece di `this`).
+esempi: this = questo; that = quello; mother = madre; father = padre; with = con; they = loro
+coppie: then/den, they/day, there/dare, those/doze, breathe/breed
+
+## /ɪ/–/iː/ | ship o sheep?
+come: `/ɪ/` è una **i breve e rilassata**, quasi una e (`ship`, `sit`). `/iː/` è una **i lunga e tesa**, con le labbra come in un sorriso (`sheep`, `seat`).
+errore: Usare la «i» italiana per tutte e due: `ship` (nave) e `sheep` (pecora) diventano uguali.
+esempi: ship = nave; sheep = pecora; live = vivere; leave = partire; fill = riempire; feel = sentire
+coppie: ship/sheep, sit/seat, it/eat, live/leave, fill/feel, hit/heat, chip/cheap
+
+## /æ/–/ʌ/ | cat o cut?
+come: `/æ/` è una **a aperta verso la e**, con la bocca larga (`cat`, `man`). `/ʌ/` è una **a breve e centrale**, con la bocca quasi ferma (`cup`, `bus`, `love`).
+errore: Pronunciare `cup` come si legge in italiano («cup») o `cat` come «ket».
+esempi: cat = gatto; cup = tazza; man = uomo; bus = autobus; love = amare; bad = cattivo
+coppie: cat/cut, cap/cup, hat/hut, bad/bud, ran/run, match/much
+
+## /æ/–/e/ | bad o bed?
+come: Per `/e/` la bocca è poco aperta, come la «e» di «bene» (`bed`, `pen`). Per `/æ/` **apri di più** la bocca, quasi a dire una a (`bad`, `pan`).
+errore: Dire `bed` e `bad` nello stesso modo.
+esempi: bed = letto; bad = cattivo; men = uomini; man = uomo; pen = penna; pan = padella
+coppie: bad/bed, man/men, pan/pen, sat/set, sand/send
+
+## /ɑː/–/ʌ/ | heart o hut?
+come: `/ɑː/` è una **a lunga** e profonda, come dal dottore («aaa»): `car`, `heart`, `father`. `/ʌ/` è breve: `cut`, `much`.
+errore: Allungare o accorciare a caso: la durata cambia la parola.
+esempi: car = macchina; heart = cuore; park = parco; cut = tagliare; much = molto; half = metà
+coppie: heart/hut, cart/cut, barn/bun, march/much
+
+## /ʊ/–/uː/ | full o fool?
+come: `/ʊ/` è una **u breve e rilassata** (`book`, `good`, `full`). `/uː/` è una **u lunga** con le labbra ben arrotondate (`food`, `blue`, `fool`).
+errore: Usare la stessa «u» italiana per tutte e due.
+esempi: book = libro; good = buono; full = pieno; food = cibo; blue = blu; school = scuola
+coppie: full/fool, pull/pool, look/Luke
+
+## /ɒ/–/əʊ/ | not o note?
+come: `/ɒ/` è una **o breve e aperta** (`not`, `hot`, `job`). `/əʊ/` è un dittongo: parte da una vocale centrale e scivola verso la u (`note`, `home`, `go`).
+errore: Dire `go` e `home` con una «o» secca all'italiana.
+esempi: not = non; hot = caldo; job = lavoro; home = casa; go = andare; road = strada
+coppie: not/note, hop/hope, rod/road, got/goat, cost/coast, want/won't
+
+## /ɜː/–/ɔː/ | work o walk?
+come: `/ɜː/` è una vocale **centrale e lunga**, a labbra rilassate, simile alla «eu» francese (`work`, `bird`, `girl`). `/ɔː/` è una **o lunga** e tonda (`walk`, `door`, `four`).
+errore: Leggere `work` come «uork»: diventa quasi `walk`.
+esempi: work = lavorare; walk = camminare; bird = uccello; girl = ragazza; first = primo; door = porta
+coppie: work/walk, bird/board, word/ward, turn/torn, firm/form
+
+## /ə/ | la vocale «nascosta»
+come: È il suono più comune dell'inglese: una vocale **debole e brevissima**, senza muovere la bocca. Si trova nelle sillabe non accentate: `about`, `teacher`, `banana`.
+come: Parole come `a`, `the`, `to`, `of` nel parlato si dicono quasi sempre con questo suono.
+errore: Pronunciare ogni vocale scritta, ben scandita: in inglese le sillabe deboli quasi spariscono.
+esempi: about = di, circa; teacher = insegnante; banana = banana; today = oggi; problem = problema; doctor = dottore
+
+## /h/ | l'acca che si sente
+come: È un **soffio** leggero, come per appannare un vetro: `house`, `hello`, `happy`.
+errore: Toglierla (`ouse`) oppure aggiungerla dove non c'è (`hi am` invece di `I am`).
+esempi: house = casa; happy = felice; hand = mano; hungry = affamato; hotel = albergo; behind = dietro
+coppie: hat/at, hear/ear, hand/and, heat/eat, hill/ill, hair/air
+
+## /ŋ/ | la «ng» di sing
+come: La parte **posteriore della lingua** tocca il palato molle e il suono esce dal naso. La `g` finale **non** si sente: `sing`, `morning`, `long`.
+errore: Dire «singhe» o «morning-g», con la g ben pronunciata.
+esempi: sing = cantare; morning = mattina; long = lungo; evening = sera; thing = cosa; English = inglese
+coppie: sin/sing, thin/thing, ban/bang, win/wing, ran/rang
+
+## /v/–/w/ | vine o wine?
+come: Per `/v/` i denti di sopra toccano il labbro, come in italiano. Per `/w/` **arrotonda le labbra** come per una u e aprile di colpo: `water`, `we`, `what`.
+errore: Dire `water` con la v («vater») o `very` con la u.
+esempi: water = acqua; we = noi; week = settimana; very = molto; visit = visitare; win = vincere
+coppie: vet/wet, vine/wine, vest/west, verse/worse
+
+## /r/ | la r inglese
+come: La lingua si **curva all'indietro senza toccare il palato**, senza vibrare: `red`, `right`, `sorry`.
+come: In inglese britannico la `r` in fine parola o davanti a consonante **non si pronuncia**: `car` /kɑː/, `park` /pɑːk/.
+errore: Arrotare la r come in italiano.
+esempi: red = rosso; right = giusto; very = molto; sorry = scusa; car = macchina; park = parco
+
+## finali | consonanti finali senza vocale
+come: In inglese molte parole finiscono in consonante: fermati lì, **senza aggiungere una vocale**. E distingui le finali sonore (`bag`, `bed`) da quelle sorde (`back`, `bet`): prima di una sonora la vocale dura di più.
+errore: Dire `anda`, `gooda`, `whatte`; oppure pronunciare `bed` come `bet`.
+esempi: and = e; good = buono; big = grande; dog = cane; stop = fermarsi; what = che cosa
+coppie: bag/back, bed/bet, cab/cap, send/sent, ride/write
+
+## -ed | il passato in -ed
+come: Si legge in tre modi: `/t/` dopo suoni sordi (`worked`, `stopped`), `/d/` dopo suoni sonori (`played`, `opened`), `/ɪd/` solo dopo `t` e `d` (`wanted`, `needed`).
+errore: Leggere sempre «ed» come una sillaba in più: `worked` ha **una sola** sillaba.
+esempi: worked = ho lavorato; stopped = fermato; played = giocato; opened = aperto; wanted = volevo; needed = avevo bisogno
+
+## -s | la -s finale
+come: `/s/` dopo suoni sordi (`cats`, `works`), `/z/` dopo suoni sonori e vocali (`dogs`, `lives`), `/ɪz/` dopo `s`, `z`, `sh`, `ch` (`buses`, `watches`).
+errore: Non pronunciarla (`he work` invece di `he works`) o dirla sempre come «s».
+esempi: cats = gatti; dogs = cani; buses = autobus; works = lavora; lives = vive; watches = guarda
+
+## mute | lettere che non si sentono
+come: Molte lettere scritte **non si pronunciano**: la `k` in `know`, la `w` in `write`, la `l` in `walk`, la `t` in `listen`, la `s` in `island`, la `h` in `hour`.
+errore: Leggere la parola come è scritta.
+esempi: know = sapere; write = scrivere; walk = camminare; listen = ascoltare; island = isola; hour = ora

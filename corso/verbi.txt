@@ -1,0 +1,141 @@
+# Verbi irregolari: base | past simple | participio passato | italiano | livello
+# Le forme alternative si separano con /
+be | was/were | been | essere | A1
+have | had | had | avere | A1
+do | did | done | fare | A1
+go | went | gone | andare | A1
+get | got | got | ottenere, diventare, arrivare | A1
+make | made | made | fare, creare | A1
+come | came | come | venire | A1
+see | saw | seen | vedere | A1
+eat | ate | eaten | mangiare | A1
+drink | drank | drunk | bere | A1
+sleep | slept | slept | dormire | A1
+read | read | read | leggere | A1
+write | wrote | written | scrivere | A1
+speak | spoke | spoken | parlare | A1
+say | said | said | dire | A1
+know | knew | known | sapere, conoscere | A1
+think | thought | thought | pensare | A1
+take | took | taken | prendere | A1
+give | gave | given | dare | A1
+buy | bought | bought | comprare | A1
+meet | met | met | incontrare, conoscere | A1
+leave | left | left | partire, lasciare | A1
+run | ran | run | correre | A1
+swim | swam | swum | nuotare | A1
+sit | sat | sat | sedersi | A1
+stand | stood | stood | stare in piedi | A1
+find | found | found | trovare | A1
+tell | told | told | dire, raccontare | A1
+put | put | put | mettere | A1
+wake | woke | woken | svegliare, svegliarsi | A1
+begin | began | begun | cominciare | A2
+bring | brought | brought | portare (qui) | A2
+build | built | built | costruire | A2
+catch | caught | caught | prendere, afferrare | A2
+choose | chose | chosen | scegliere | A2
+cost | cost | cost | costare | A2
+cut | cut | cut | tagliare | A2
+draw | drew | drawn | disegnare | A2
+drive | drove | driven | guidare | A2
+fall | fell | fallen | cadere | A2
+feel | felt | felt | sentire, sentirsi | A2
+fight | fought | fought | combattere, litigare | A2
+fly | flew | flown | volare | A2
+forget | forgot | forgotten | dimenticare | A2
+hear | heard | heard | sentire (udire) | A2
+hide | hid | hidden | nascondere | A2
+hit | hit | hit | colpire | A2
+hold | held | held | tenere | A2
+hurt | hurt | hurt | fare male, ferire | A2
+keep | kept | kept | tenere, continuare | A2
+learn | learnt/learned | learnt/learned | imparare | A2
+lend | lent | lent | prestare | A2
+let | let | let | lasciare, permettere | A2
+lose | lost | lost | perdere | A2
+mean | meant | meant | significare, intendere | A2
+pay | paid | paid | pagare | A2
+ride | rode | ridden | andare (in bici, a cavallo) | A2
+ring | rang | rung | suonare, telefonare | A2
+sell | sold | sold | vendere | A2
+send | sent | sent | mandare | A2
+shut | shut | shut | chiudere | A2
+sing | sang | sung | cantare | A2
+spend | spent | spent | spendere, passare (tempo) | A2
+teach | taught | taught | insegnare | A2
+understand | understood | understood | capire | A2
+wear | wore | worn | indossare | A2
+win | won | won | vincere | A2
+break | broke | broken | rompere | A2
+become | became | become | diventare | A2
+grow | grew | grown | crescere, coltivare | A2
+throw | threw | thrown | lanciare, buttare | A2
+bear | bore | borne | sopportare | B1
+beat | beat | beaten | battere | B1
+bend | bent | bent | piegare | B1
+bite | bit | bitten | mordere | B1
+blow | blew | blown | soffiare | B1
+burn | burnt/burned | burnt/burned | bruciare | B1
+deal | dealt | dealt | trattare, occuparsi | B1
+dig | dug | dug | scavare | B1
+dream | dreamt/dreamed | dreamt/dreamed | sognare | B1
+feed | fed | fed | dare da mangiare | B1
+forgive | forgave | forgiven | perdonare | B1
+freeze | froze | frozen | congelare | B1
+hang | hung | hung | appendere | B1
+lay | laid | laid | posare, apparecchiare | B1
+lead | led | led | condurre, guidare | B1
+lie | lay | lain | giacere, sdraiarsi | B1
+light | lit | lit | accendere | B1
+rise | rose | risen | salire, sorgere | B1
+seek | sought | sought | cercare | B1
+set | set | set | impostare, fissare | B1
+shake | shook | shaken | scuotere, tremare | B1
+shine | shone | shone | brillare | B1
+shoot | shot | shot | sparare, girare (un film) | B1
+show | showed | shown | mostrare | B1
+smell | smelt/smelled | smelt/smelled | odorare, sentire odore | B1
+spell | spelt/spelled | spelt/spelled | scrivere lettera per lettera | B1
+spill | spilt/spilled | spilt/spilled | versare (per sbaglio) | B1
+spread | spread | spread | diffondere, spalmare | B1
+steal | stole | stolen | rubare | B1
+stick | stuck | stuck | attaccare, incastrarsi | B1
+strike | struck | struck | colpire, scioperare | B1
+swear | swore | sworn | giurare, imprecare | B1
+sweep | swept | swept | spazzare | B1
+swing | swung | swung | oscillare, dondolare | B1
+tear | tore | torn | strappare | B1
+wind | wound | wound | avvolgere, caricare | B1
+bet | bet | bet | scommettere | B2
+bind | bound | bound | legare | B2
+bleed | bled | bled | sanguinare | B2
+breed | bred | bred | allevare | B2
+broadcast | broadcast | broadcast | trasmettere | B2
+burst | burst | burst | scoppiare | B2
+cast | cast | cast | gettare, scegliere gli attori | B2
+cling | clung | clung | aggrapparsi | B2
+creep | crept | crept | strisciare, muoversi di soppiatto | B2
+flee | fled | fled | fuggire | B2
+fling | flung | flung | scagliare | B2
+forbid | forbade | forbidden | proibire | B2
+foresee | foresaw | foreseen | prevedere | B2
+kneel | knelt | knelt | inginocchiarsi | B2
+knit | knit/knitted | knit/knitted | lavorare a maglia | B2
+leap | leapt/leaped | leapt/leaped | balzare | B2
+lean | leant/leaned | leant/leaned | appoggiarsi, sporgersi | B2
+mislead | misled | misled | ingannare | B2
+mistake | mistook | mistaken | scambiare (per) | B2
+overcome | overcame | overcome | superare | B2
+sew | sewed | sewn | cucire | B2
+slide | slid | slid | scivolare | B2
+sow | sowed | sown | seminare | B2
+spring | sprang | sprung | balzare, scattare | B2
+sting | stung | stung | pungere | B2
+stink | stank | stunk | puzzare | B2
+upset | upset | upset | turbare, sconvolgere | B2
+weep | wept | wept | piangere | B2
+wring | wrung | wrung | strizzare | B2
+withdraw | withdrew | withdrawn | ritirare, prelevare | B2
+arise | arose | arisen | sorgere, presentarsi | B2
+undertake | undertook | undertaken | intraprendere | B2

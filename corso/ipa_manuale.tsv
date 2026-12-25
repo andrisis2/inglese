@@ -1,0 +1,54 @@
+# Correzioni alla pronuncia (vincono su dizionario ed espeak). parola<TAB>IPA
+# Parole grammaticali: la forma debole, quella che si sente nel parlato, poi la forte.
+a	ə
+an	ən
+the	ðə
+to	tə, tuː
+of	əv, ɒv
+and	ən, ænd
+for	fə, fɔː
+at	ət, æt
+from	frəm, frɒm
+can	kən, kæn
+do	duː
+does	dʌz
+have	hæv
+has	hæz
+am	æm
+are	ɑː
+is	ɪz
+was	wɒz
+were	wɜː
+some	səm, sʌm
+than	ðən, ðæn
+them	ðəm, ðem
+us	əs, ʌs
+you	juː
+your	jɔː
+I	aɪ
+I'm	aɪm
+OK	ˌəʊˈkeɪ
+TV	ˌtiːˈviː
+p.m.	ˌpiːˈem
+a.m.	ˌeɪˈem
+Mr	ˈmɪstə
+Mrs	ˈmɪsɪz
+Ms	mɪz
+o'clock	əˈklɒk
+read	riːd
+live	lɪv
+lead	liːd
+close	kləʊz
+use	juːz
+house	haʊs
+record	ˈrekɔːd
+present	ˈpreznt
+object	ˈɒbdʒɪkt
+# britannico standard dove dizionario o espeak danno varianti regionali
+one	wʌn
+once	wʌns
+France	frɑːns
+afternoon	ˌɑːftəˈnuːn
+path	pɑːθ
+can't	kɑːnt
+lives	lɪvz

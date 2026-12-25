@@ -1,0 +1,18 @@
+{
+  "name": "English — da zero al B2",
+  "short_name": "English",
+  "description": "Corso di inglese per italiani: 365 giorni da zero al livello B2.",
+  "lang": "it",
+  "id": "/inglese/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f2ee",
+  "theme_color": "#1b2a6b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

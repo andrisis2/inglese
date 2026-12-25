@@ -139,3 +139,6 @@ wring | wrung | wrung | strizzare | B2
 withdraw | withdrew | withdrawn | ritirare, prelevare | B2
 arise | arose | arisen | sorgere, presentarsi | B2
 undertake | undertook | undertaken | intraprendere | B2
+misunderstand | misunderstood | misunderstood | capire male | B1
+rewrite | rewrote | rewritten | riscrivere | B1
+redo | redid | redone | rifare | B1

@@ -1,0 +1,740 @@
+# Settimana 28 | Che, il quale, di cui
+
+## Giorno 190 | Le frasi relative
+obiettivo: Unire due frasi con who, which, that, where, whose.
+breve: Persone: `who` o `that`.
+breve: Cose: `which` o `that`.
+breve: Luoghi: `where` · possesso: `whose`.
+breve: Il relativo non si ripete: niente `him` o `it` dopo.
+extra: Descrivi cinque persone o cose della tua stanza con una relativa ciascuna.
+
+### Lezione
+#### Unire due frasi
+`I've got a friend. She lives in Japan.`
+
+`I've got a friend who lives in Japan.`
+
+| Per | Pronome |
+|---|---|
+| persone | `who` / `that` |
+| cose e animali | `which` / `that` |
+| luoghi | `where` |
+| possesso | `whose` |
+
+---
+#### Esempi
+`The man who lives next door is a chef.`
+
+`The bus that goes to the centre is number ten.`
+
+`This is the house where I was born.`
+
+`I know a girl whose father is a pilot.`
+
+---
+#### La trappola italiana
+> Il relativo prende il posto del pronome: `the book that I bought`, mai `the book that I bought it`.
+
+`The woman who she works here` è sbagliato. Si dice `The woman who works here`.
+
+### Parole
+gadget = aggeggio, gadget [n] | He loves buying new gadgets. = Adora comprare aggeggi nuovi.
+object = oggetto [n] | What's that strange object on the table? = Che cos'è quello strano oggetto sul tavolo?
+material = materiale [n] | Wood is a material which is easy to use. = Il legno è un materiale facile da usare.
+hammer = martello [n] | Pass me the hammer, please. = Passami il martello, per favore.
+screwdriver = cacciavite [n] | Have you got a screwdriver? = Hai un cacciavite?
+kettle = bollitore [n] | The kettle is the first thing that I switch on. = Il bollitore è la prima cosa che accendo.
+toaster = tostapane [n] | We need a toaster which works. = Ci serve un tostapane che funzioni.
+oven = forno [n] | Turn the oven on. = Accendi il forno.
+freezer = congelatore [n] | The ice cream is in the freezer. = Il gelato è nel congelatore.
+hairdryer = asciugacapelli [n] | Is there a hairdryer in the room? = C'è un asciugacapelli in camera?
+sponge = spugna [n] | Clean it with a wet sponge. = Puliscilo con una spugna bagnata.
+bucket = secchio [n] | The bucket is full of water. = Il secchio è pieno d'acqua.
+next door = accanto, alla porta accanto [avv] | Who lives next door? = Chi abita qui accanto?
+
+### Dialogo | Where's the thing? | Dov'è quel coso?
+Dad: Have you seen the thing that I use for the car? = Hai visto quella cosa che uso per la macchina?
+Tess: Which thing? = Quale cosa?
+Dad: The one that's yellow and very long. = Quella gialla, lunghissima.
+Tess: Oh, the tool that you keep in the bucket? = Ah, l'attrezzo che tieni nel secchio?
+Dad: Yes! Where is it? = Sì! Dov'è?
+Tess: I gave it to the man who lives next door. = L'ho dato al signore che abita qui accanto.
+Dad: The man whose dog ate my shoe? = Quello il cui cane mi ha mangiato una scarpa?
+Tess: That's him. He said that you'd lent it to him before. = Proprio lui. Ha detto che gliel'avevi già prestato.
+Dad: I never lent it to him! He took it. = Non gliel'ho mai prestato! Se l'è preso.
+Tess: Well, he's coming back with it now. = Beh, adesso lo sta riportando.
+Dad: Is he bringing my shoe? = Porta anche la scarpa?
+
+### Domande
+? Che cosa cerca il papà? {un attrezzo per la macchina | un secchio nuovo | il cane del vicino}
+? Chi ha l'attrezzo? {il signore della porta accanto | Tess | il nonno}
+? Che cosa ha combinato il cane del vicino? {ha mangiato una scarpa | ha rotto il secchio | ha rubato l'attrezzo}
+
+### Frasi
+I've got a cousin who works at night. = Ho un cugino che lavora di notte.
+This is the school where my mum works. = Questa è la scuola in cui lavora mia mamma.
+I know a man whose daughter is a doctor. = Conosco un uomo la cui figlia fa il medico.
+That's the bus which goes to the airport. = Quello è l'autobus che va all'aeroporto.
+The people who work here are very friendly. = Le persone che lavorano qui sono molto cordiali.
+Is there a shop where I can buy a charger? = C'è un negozio dove posso comprare un caricabatterie?
+
+### Esercizi
+? The woman ___ lives next door is a chef. {who | which | where} = La donna che abita accanto fa la cuoca.
+? This is the machine ___ makes the coffee. {which | who | whose} = Questa è la macchina che fa il caffè.
+? That's the restaurant ___ we had dinner. {where | which | who} = Quello è il ristorante dove abbiamo cenato.
+? I've got a friend ___ brother is an actor. {whose | who's | who} = Ho un amico il cui fratello fa l'attore.
+? A kettle is a thing ___ you use to boil water. {that | who | where} = Il bollitore è una cosa che si usa per far bollire l'acqua.
+? «Cacciavite» {screwdriver | hammer | sponge}
+? «Bollitore» {kettle | oven | bucket}
+? «Congelatore» {freezer | toaster | oven}
+> Il libro che ho comprato è bellissimo. → The book that I bought is great. / The book I bought is great. / The book which I bought is great. / The book that I bought is beautiful. / The book I bought is wonderful.
+> Conosco una donna che parla cinque lingue. → I know a woman who speaks five languages. / I know a woman that speaks five languages.
+~ The man who gave me the key has gone. = L'uomo che mi ha dato la chiave se n'è andato.
+~ That's the town where I was born. = Quella è la città in cui sono nato.
+@ The neighbour whose dog is always barking has moved house. → Chi ha traslocato? {il vicino con il cane che abbaia sempre | solo il cane | un vicino silenzioso} = Il vicino il cui cane abbaia sempre ha traslocato.
+% The girl who I met yesterday is here. = La ragazza che ho conosciuto ieri è qui.
+! The man who he lives here is a doctor. → The man who lives here is a doctor. / The man that lives here is a doctor. = L'uomo che abita qui è medico. // Dopo `who` niente secondo soggetto.
+! This is the book that I told you about it. → This is the book that I told you about. / This is the book I told you about. = Questo è il libro di cui ti ho parlato. // Niente `it` in fondo.
+! I have a friend which lives in Rome. → I have a friend who lives in Rome. / I have a friend that lives in Rome. / I've got a friend who lives in Rome. = Ho un amico che vive a Roma. // Per le persone `who`.
+! That's the girl who's father is a dentist. → That's the girl whose father is a dentist. = Quella è la ragazza il cui padre fa il dentista. // «Il cui» è `whose`; `who's` vuol dire `who is`.
+& shoes | choose
+
+### Traduci
+The man who called you is my boss. | The man that called you is my boss. | The man who phoned you is my boss. = L'uomo che ti ha chiamato è il mio capo.
+This is the cafe where we met. = Questo è il bar dove ci siamo conosciuti.
+I want a job that I like. | I want a job I like. = Voglio un lavoro che mi piaccia.
+She's the girl whose bike was stolen. = È la ragazza a cui hanno rubato la bici.
+We need someone who can speak German. | We need somebody who can speak German. = Ci serve qualcuno che parli tedesco.
+Is there anything that I can do? | Is there anything I can do? = C'è qualcosa che posso fare?
+
+### Parla
+- Descrivi un amico con una frase relativa. → I've got a friend who can speak four languages.
+- Di' com'è il posto dove sei nato. → I was born in a town where everyone knows everyone.
+
+### Scrivi
+Descrivi tre persone della tua vita usando `who` e `whose`.
+modello: My aunt is a person who always makes me laugh. My best friend is someone whose advice I trust. The teacher who helped me most was very patient.
+controlla: `who` per le persone, `which` o `that` per le cose?
+controlla: Nessun pronome ripetuto?
+
+### Glossario
+rely = contare
+verb = verbo
+dad = papà
+shoe = scarpa
+
+## Giorno 191 | Relative con e senza virgole
+obiettivo: Distinguere le relative che dicono «quale» da quelle che aggiungono un'informazione.
+breve: Senza virgole: dice di chi o di che cosa parliamo.
+breve: Con le virgole: aggiunge qualcosa in più.
+breve: Dopo la virgola niente `that`.
+breve: `, which…` = il che, cosa che.
+extra: Scrivi due frasi sulla tua città con un inciso tra virgole.
+
+### Lezione
+#### Dire quale
+`The man who lives upstairs is a doctor.`
+
+= quell'uomo, quello del piano di sopra.
+
+---
+#### Aggiungere
+`My brother, who lives upstairs, is a doctor.`
+
+= ho un fratello; per inciso, abita di sopra.
+
+| Tipo | Virgole | `that` |
+|---|---|---|
+| dice quale | no | sì |
+| aggiunge | sì | no |
+
+---
+#### Which per tutta la frase
+`He arrived on time, which surprised everybody.` = È arrivato puntuale, cosa che ha sorpreso tutti.
+
+> «Il che», «cosa che»: in inglese si mette una virgola e poi `which`, mai `that` né `what`.
+
+### Parole
+mayor = sindaco [n] | The mayor, who is eighty, still rides a bike. = Il sindaco, che ha ottant'anni, va ancora in bicicletta.
+cathedral = cattedrale [n] | The cathedral, which is very old, is closed. = La cattedrale, che è molto antica, è chiusa.
+statue = statua [n] | There's a statue of a dog in the square. = In piazza c'è la statua di un cane.
+monument = monumento [n] | It's the oldest monument in the city. = È il monumento più antico della città.
+guide = guida (persona o libro) [n] | Our guide, whose name was Rosa, knew everything. = La nostra guida, che si chiamava Rosa, sapeva tutto.
+harbour = porto [n; in America: harbor] | The boats are in the harbour. = Le barche sono in porto.
+ruins = rovine [n; plurale] | We visited the ruins of a castle. = Abbiamo visitato le rovine di un castello.
+sculpture = scultura [n] | This sculpture is made of glass. = Questa scultura è di vetro.
+famous for = famoso per [espr] | The town is famous for its cheese. = La città è famosa per il formaggio.
+known as = conosciuto come [espr] | He's known as the best chef in town. = È conosciuto come il miglior cuoco della città.
+surprisingly = sorprendentemente [avv] | Surprisingly, nobody was late. = Sorprendentemente, nessuno era in ritardo.
+inhabitant = abitante [n] | The village has fifty inhabitants. = Il paese ha cinquanta abitanti.
+original = originale, di un tempo [agg] | Is that the original door? = Quella è la porta originale?
+
+### Dialogo | A guided tour | Una visita guidata
+Guide: This is the cathedral, which was built in the twelfth century. = Questa è la cattedrale, che fu costruita nel dodicesimo secolo.
+Rob: Is that the original roof? = Quello è il tetto originale?
+Guide: No. The first one, which was made of wood, burnt down. = No. Il primo, che era di legno, è andato a fuoco.
+Rob: And who's the man whose statue is outside? = E di chi è la statua qui fuori?
+Guide: That's our first mayor, who was known as the Baker. = È il nostro primo sindaco, che tutti chiamavano il Fornaio.
+Rob: Was he a baker? = Faceva il fornaio?
+Guide: No, he was a man who ate a lot of bread. = No, era un uomo che mangiava molto pane.
+Rob: What's the town famous for, apart from him? = A parte lui, per che cosa è famosa la città?
+Guide: Cheese, which you can buy in our shop. = Per il formaggio, che potete comprare nel nostro negozio.
+Rob: Is the shop yours? = Il negozio è suo?
+Guide: It's my brother's, which is why I mentioned it. = È di mio fratello: per questo ve l'ho detto.
+
+### Domande
+? Di che materiale era il primo tetto? {di legno | di pietra | di vetro}
+? Di chi è la statua? {del primo sindaco | di un fornaio famoso | di un re}
+? Perché la guida parla del negozio? {perché è di suo fratello | perché il formaggio è gratis | perché è accanto alla cattedrale}
+
+### Frasi
+My sister, who lives in Milan, is coming tomorrow. = Mia sorella, che vive a Milano, arriva domani.
+The film that we saw was very sad. = Il film che abbiamo visto era molto triste.
+He arrived on time, which surprised everybody. = È arrivato puntuale, cosa che ha sorpreso tutti.
+Rome, where I was born, is a beautiful city. = Roma, dove sono nato, è una città bellissima.
+Our guide, whose English was perfect, knew everything. = La nostra guida, che parlava un inglese perfetto, sapeva tutto.
+The town is famous for its food. = La città è famosa per la sua cucina.
+
+### Esercizi
+? My father, ___ is sixty, still plays football. {who | that | which} = Mio padre, che ha sessant'anni, gioca ancora a calcio.
+? The cathedral, ___ was built in 1200, is closed. {which | that | who} = La cattedrale, costruita nel 1200, è chiusa.
+? She passed the exam, ___ made her parents very happy. {which | what | that} = Ha superato l'esame, cosa che ha reso felici i genitori.
+? Quale frase vuol dire che ho un solo fratello? {My brother, who lives in Rome, is a chef. | My brother who lives in Rome is a chef. | The brother that lives in Rome is a chef.}
+? Quale frase è scritta bene? {Paris, which is in France, is very big. | Paris, that is in France, is very big. | Paris which, is in France, is very big.}
+? «Sindaco» {mayor | manager | guide}
+? «Abitante» {inhabitant | neighbourhood | visitor}
+? «Rovine» {ruins | rules | rooms}
+> Mia madre, che cucina benissimo, ha aperto un ristorante. → My mother, who cooks very well, has opened a restaurant. / My mum, who is a great cook, has opened a restaurant. / My mother, who is a very good cook, has opened a restaurant. / My mother, who cooks really well, has opened a restaurant.
+> È arrivato in ritardo, il che mi ha fatto arrabbiare. → He arrived late, which made me angry. / He was late, which made me angry.
+~ The tower, which you can see from here, is very old. = La torre, che si vede da qui, è molto antica.
+~ Anna, whose car was stolen, took the bus. = Anna, a cui hanno rubato la macchina, ha preso l'autobus.
+@ The students who passed the exam went out to celebrate. → Chi è uscito a festeggiare? {solo gli studenti promossi | tutti gli studenti | gli insegnanti} = Gli studenti che hanno superato l'esame sono usciti a festeggiare.
+% Surprisingly, nobody was late. = Sorprendentemente, nessuno era in ritardo.
+! My house, that is very small, has a big garden. → My house, which is very small, has a big garden. = La mia casa, che è molto piccola, ha un grande giardino. // Dopo la virgola niente `that`.
+! He didn't call, what was strange. → He didn't call, which was strange. = Non ha chiamato, il che è strano. // «Il che» è `, which`.
+! London, where I love it, is expensive. → London, which I love, is expensive. = Londra, che adoro, è cara. // `where` vuol dire solo «dove».
+! The man who's car is red is my uncle. → The man whose car is red is my uncle. = L'uomo con la macchina rossa è mio zio. // Possesso: `whose`.
+& sad | said
+
+### Traduci
+The man who lives upstairs is a doctor. = L'uomo che abita di sopra è medico.
+My brother, who lives upstairs, is a doctor. = Mio fratello, che abita di sopra, è medico.
+The museum, which is free, opens at nine. = Il museo, che è gratis, apre alle nove.
+He didn't come, which was strange. = Non è venuto, il che è strano.
+The city is famous for its cathedral. = La città è famosa per la sua cattedrale.
+This is Marta, whose sister you met yesterday. = Questa è Marta, di cui ieri hai conosciuto la sorella.
+
+### Parla
+- Presenta la tua città con un inciso tra virgole. → Turin, where I live, is famous for its chocolate.
+- Commenta un fatto con «which». → It rained all weekend, which was very boring.
+
+### Scrivi
+Scrivi quattro frasi su un luogo che conosci, con almeno due relative tra virgole.
+modello: Lucca, where I grew up, is a small city in Tuscany. Its walls, which are very old, are now a park. The main square, which used to be a theatre, is round. My parents, who still live there, never get bored of it.
+controlla: Virgole prima e dopo l'inciso?
+controlla: Nessun `that` dopo una virgola?
+
+### Glossario
+twelfth = dodicesimo
+apart = a parte
+mention = nominare
+get bored = annoiarsi
+
+## Giorno 192 | Togliere il relativo, preposizione in fondo
+obiettivo: Parlare in modo naturale: senza pronome e con la preposizione alla fine.
+breve: `The film we saw` = il film che abbiamo visto.
+breve: Se il relativo è il soggetto non si toglie: `the man who called`.
+breve: `the girl I work with` = la ragazza con cui lavoro.
+breve: Formale: `the girl with whom I work`.
+extra: Scrivi cinque frasi che finiscono con una preposizione.
+
+### Lezione
+#### Quando si può togliere
+`The film that we saw was sad.` oppure `The film we saw was sad.`
+
+Dopo il relativo c'è un altro soggetto (`we`)? Allora si può togliere.
+
+`The man who called is my uncle.` Qui `who` è il soggetto: resta.
+
+---
+#### La preposizione in fondo
+| Italiano | Inglese |
+|---|---|
+| l'amico con cui vivo | `the friend I live with` |
+| la canzone di cui parlavo | `the song I was talking about` |
+| il posto di cui ho sentito parlare | `the place I've heard of` |
+
+---
+#### Il registro formale
+`The person to whom I spoke was very kind.`
+
+> `whom` si usa dopo una preposizione, nei testi formali. Parlando si dice `The person I spoke to`.
+
+### Parole
+whom = il quale, cui (formale, dopo preposizione) [pron] | The person to whom you wrote has left. = La persona a cui ha scritto se n'è andata.
+rely on = contare su [v] | She's a friend I can rely on. = È un'amica su cui posso contare.
+care about = tenere a [v] | These are the things I care about. = Queste sono le cose a cui tengo.
+laugh at = ridere di [v] | That's the story everyone laughed at. = È la storia di cui hanno riso tutti.
+get on with = andare d'accordo con [v; got, got] | He's easy to get on with. = È facile andarci d'accordo.
+talk about = parlare di [v] | Is this the film you were talking about? = È questo il film di cui parlavi?
+belong to = appartenere a [v] | Who's the man this car belongs to? = Chi è il padrone di questa macchina?
+think about = pensare a [v; thought, thought] | That's all I think about. = Non penso ad altro.
+worried about = preoccupato per [espr] | Money is the thing I'm most worried about. = I soldi sono la cosa che mi preoccupa di più.
+reason = motivo, ragione [n] | That's the reason I called. = È il motivo per cui ho chiamato.
+marry = sposare [v] | She married the boy next door. = Ha sposato il ragazzo della porta accanto.
+whoever = chiunque [pron] | Bring whoever you like. = Porta chi vuoi.
+whatever = qualunque cosa [pron] | Do whatever you like. = Fai quello che vuoi.
+
+### Dialogo | Old photos | Vecchie foto
+Nina: Who's the boy you're sitting next to? = Chi è il ragazzo che hai accanto?
+Dan: That's Tim, the friend I told you about. = È Tim, l'amico di cui ti ho parlato.
+Nina: The one you used to share a room with? = Quello con cui dividevi la stanza?
+Dan: That's him. He's the funniest person I've ever met. = Proprio lui. È la persona più divertente che abbia mai conosciuto.
+Nina: And the girl he's looking at? = E la ragazza che sta guardando?
+Dan: She's the reason we stopped sharing the room. = È il motivo per cui abbiamo smesso di dividerla.
+Nina: Did you fall out? = Avete litigato?
+Dan: No, he married her. = No, l'ha sposata.
+Nina: Is there anyone from those days you still rely on? = C'è qualcuno di quei tempi su cui conti ancora?
+Dan: Them. Theirs is the sofa I sleep on when I miss the last train. = Loro. È loro il divano su cui dormo quando perdo l'ultimo treno.
+
+### Domande
+? Chi è Tim? {l'amico con cui Dan divideva la stanza | il fratello di Dan | il marito di Nina}
+? Perché hanno smesso di dividere la stanza? {Tim si è sposato | hanno litigato | Dan ha cambiato città}
+? Dove dorme Dan quando perde l'ultimo treno? {sul loro divano | in albergo | in stazione}
+
+### Frasi
+The film we saw last night was very sad. = Il film che abbiamo visto ieri sera era molto triste.
+She's the woman I work with. = È la donna con cui lavoro.
+This is the song I was telling you about. = Questa è la canzone di cui ti parlavo.
+He's the only person I can rely on. = È l'unica persona su cui posso contare.
+What's the name of the hotel you stayed at? = Come si chiama l'albergo in cui hai alloggiato?
+That's the reason I'm here. = È il motivo per cui sono qui.
+
+### Esercizi
+? In quale frase si può togliere il relativo? {The book that I'm reading is great. | The man who lives there is a chef. | The dog that bit me ran away.}
+? She's the girl I told you ___. {about | of it | her} = È la ragazza di cui ti ho parlato.
+? He's someone you can rely ___. {on | in | to} = È uno su cui si può contare.
+? That's the man ___ wife is a dentist. {whose | who | whom} = Quello è l'uomo la cui moglie fa la dentista.
+? The person to ___ I spoke was very kind. {whom | who | which} = La persona con cui ho parlato è stata molto gentile.
+? «Motivo» {reason | result | season}
+? «Tenere a» {care about | take care | look after}
+? «Andare d'accordo con» {get on with | get off | go on with}
+> È il ragazzo con cui esco. → He's the boy I go out with. / He's the boy I'm going out with. / He is the boy that I go out with. / He's the boy who I go out with.
+> La casa in cui vivo è piccola. → The house I live in is small. / The house that I live in is small. / The house where I live is small. / The house in which I live is small.
+~ Is this the key you were looking for? = È questa la chiave che cercavi?
+~ The people I work with are very nice. = Le persone con cui lavoro sono molto simpatiche.
+@ The girl I was talking to has just left. → Chi se n'è andato? {la ragazza con cui parlavo | la persona che parla | nessuno} = La ragazza con cui stavo parlando se n'è appena andata.
+% That's the best meal I've ever had. = È il miglior pasto che abbia mai fatto.
+! She's the girl with who I work. → She's the girl I work with. / She's the girl who I work with. / She's the girl with whom I work. / She's the girl that I work with. = È la ragazza con cui lavoro. // Dopo la preposizione `whom`, oppure preposizione in fondo.
+! The man lives next door is a chef. → The man who lives next door is a chef. / The man that lives next door is a chef. = L'uomo che abita accanto fa il cuoco. // Il soggetto `who` non si toglie.
+! This is the house that I was born. → This is the house where I was born. / This is the house I was born in. / This is the house that I was born in. = Questa è la casa in cui sono nato. // Ci vuole `where` oppure `in`.
+! The film what we saw was long. → The film that we saw was long. / The film we saw was long. / The film which we saw was long. = Il film che abbiamo visto era lungo. // Niente `what` dopo un nome.
+& ship | sheep
+
+### Traduci
+The man you met is my uncle. | The man who you met is my uncle. | The man that you met is my uncle. = L'uomo che hai conosciuto è mio zio.
+The hotel we stayed at was very cheap. | The hotel where we stayed was very cheap. | The hotel we stayed in was very cheap. = L'albergo in cui siamo stati costava pochissimo.
+She's the friend I can always rely on. = È l'amica su cui posso sempre contare.
+What's the song you're listening to? | What is the song you're listening to? = Qual è la canzone che stai ascoltando?
+The job I applied for has been taken. = Il posto per cui ho fatto domanda è stato preso.
+That's all I want. = È tutto quello che voglio.
+
+### Parla
+- Descrivi la persona su cui conti di più. → She's a person I can rely on and I get on with her really well.
+- Di' qual è il film più bello che hai visto. → The best film I've ever seen is about a family in Japan.
+
+### Scrivi
+Descrivi le persone di una vecchia foto, togliendo il relativo dove si può.
+modello: The woman I'm sitting next to is my aunt. She's the person I used to spend every summer with. The house you can see behind us is the one I was born in.
+controlla: Il relativo tolto solo quando non è soggetto?
+controlla: Almeno due preposizioni in fondo?
+
+## Giorno 193 | Spiegare una parola che non sai
+obiettivo: Farsi capire anche quando manca la parola.
+breve: `It's a thing you use to…`
+breve: `It's a kind of…` · `It's used for` + `-ing`.
+breve: `It's made of…` · `It looks like…`
+breve: `What do you call the thing that…?`
+extra: Scegli cinque oggetti di casa e descrivili senza nominarli.
+
+### Lezione
+#### La ricetta in tre passi
+1. la categoria: `It's a kind of tool.` `It's a place where…`
+2. a che serve: `You use it to…` · `It's used for…`
+3. com'è: `It's long.` `It's round.` `It's made of…`
+
+---
+#### Frasi salvagente
+| Quando | Frase |
+|---|---|
+| non sai la parola | `What do you call the thing that…?` |
+| usi un jolly | `the thingy for…` |
+| cerchi conferma | `Do you know what I mean?` |
+
+---
+#### Used for e used to
+`It's used for cutting.` = serve per tagliare.
+
+`You use it to cut.` = lo usi per tagliare.
+
+> Da non confondere con `I used to cut my own hair.` = mi tagliavo i capelli da solo.
+
+### Parole
+shape = forma [n] | What shape is it? = Che forma ha?
+round = rotondo; intorno [agg] | It's round and flat. = È rotondo e piatto.
+sharp = affilato, appuntito [agg] | Be careful: it's very sharp. = Attento: è molto affilato.
+handle = manico, maniglia [n] | Hold it by the handle. = Tienilo per il manico.
+lid = coperchio [n] | Put the lid on. = Metti il coperchio.
+plug = spina (plug in = attaccare alla presa) [n] | The plug doesn't fit the socket. = La spina non entra nella presa.
+tin opener = apriscatole [n] | Where's the tin opener? = Dov'è l'apriscatole?
+rope = corda [n] | We need a long rope. = Ci serve una corda lunga.
+glue = colla [n] | Have you got any glue? = Hai della colla?
+stuff = roba [n] | What's this stuff? = Che cos'è questa roba?
+thingy = coso, aggeggio [n] | Pass me the thingy. = Passami quel coso.
+sort of = una specie di [espr] | It's a sort of soup. = È una specie di zuppa.
+used for = usato per, che serve a [espr] | It's used for opening bottles. = Serve ad aprire le bottiglie.
+meaning = significato [n] | What's the meaning of this word? = Qual è il significato di questa parola?
+mend = riparare, rammendare [v] | Can you mend this for me? = Me lo ripari?
+
+### Dialogo | In the shop | In negozio
+Assistant: Can I help you? = Posso aiutarla?
+Pietro: I hope so. I'm looking for a thing, but I don't know the word. = Spero di sì. Cerco una cosa, ma non so come si dice.
+Assistant: What's it used for? = A che cosa serve?
+Pietro: It's used for opening tins. = Serve ad aprire le scatolette.
+Assistant: A tin opener? = Un apriscatole?
+Pietro: No, that's too easy. It's the other thingy, for bottles of wine. = No, sarebbe troppo facile. È l'altro coso, quello per le bottiglie di vino.
+Assistant: Is it made of metal and sort of twisted at the end? = È di metallo e un po' attorcigliato in fondo?
+Pietro: Yes! And it's got a handle. = Sì! E ha un manico.
+Assistant: That's a corkscrew. = È un cavatappi.
+Pietro: Corkscrew! Have you got one? = Cavatappi! Ne avete uno?
+Assistant: No, we only sell paint. = No, vendiamo solo vernici.
+
+### Domande
+? Perché Pietro descrive l'oggetto? {non conosce la parola | non lo vuole comprare | non ci vede bene}
+? Che cosa cerca? {un cavatappi | un apriscatole | un martello}
+? Il negozio ce l'ha? {no, vende solo vernici | sì, ne ha uno | sì, ma è rotto}
+
+### Frasi
+What do you call the thing you use to open tins? = Come si chiama il coso con cui si aprono le scatolette?
+It's a kind of bag that you wear on your back. = È una specie di borsa che si porta sulle spalle.
+It's made of glass and it's got a lid. = È di vetro e ha un coperchio.
+It's the person who mends shoes. = È la persona che ripara le scarpe.
+It looks like a small chair without a back. = Sembra una sedia piccola senza schienale.
+Do you know what I mean? = Capisci che cosa intendo?
+
+### Esercizi
+? It's a thing ___ you use to cut paper. {that | who | where} = È una cosa che si usa per tagliare la carta.
+? It's used ___ opening bottles. {for | to | by} = Serve ad aprire le bottiglie.
+? It's a kind ___ fruit. {of | for | from} = È un tipo di frutta.
+? It's the place ___ you buy bread. {where | which | that} = È il posto dove si compra il pane.
+? «Coperchio» {lid | leg | lock}
+? «Manico» {handle | hand | hammer}
+? «Affilato» {sharp | short | shape}
+? «Rotondo» {round | long | sharp}
+> È una specie di zuppa fredda. → It's a sort of cold soup. / It's a kind of cold soup. / It is a type of cold soup.
+> A che cosa serve? → What's it used for? / What is it used for? / What's it for?
+~ It's made of wood and it's got four legs. = È di legno e ha quattro gambe.
+~ Pass me the thingy for opening wine. = Passami il coso per aprire il vino.
+@ It's an animal that lives in water and can't breathe air. → Che cos'è? {un pesce | un gatto | un uccello} = È un animale che vive in acqua e non respira aria.
+% What do you call a person who looks after teeth? = Come si chiama chi cura i denti?
+! It's a thing for to open bottles. → It's a thing for opening bottles. / It's a thing to open bottles with. / It's a thing you use to open bottles. = È un coso per aprire le bottiglie. // `for` + `-ing`, mai `for to`.
+! It's a kind of an animal. → It's a kind of animal. = È un tipo di animale. // Dopo `a kind of` niente articolo.
+! How do you call this thing? → What do you call this thing? = Come si chiama questo coso? // Con `call` si chiede `what`.
+! It's made by glass. → It's made of glass. = È di vetro. // Il materiale: `made of`.
+& sharp | shape
+
+### Traduci
+It's a sort of chair. | It's a kind of chair. = È una specie di sedia.
+You use it to cut bread. | It's used to cut bread. | It's used for cutting bread. = Si usa per tagliare il pane.
+What's the meaning of this word? | What does this word mean? = Qual è il significato di questa parola?
+It's made of metal. = È di metallo.
+It looks like a ball. = Sembra una palla.
+I don't know what it's called. | I don't know what it is called. = Non so come si chiama.
+
+### Parla
+- Descrivi un oggetto della cucina senza nominarlo. → It's a thing you use to boil water. It's made of metal or plastic.
+- Chiedi come si chiama una cosa. → Excuse me, what do you call the thing you use to open tins?
+
+### Scrivi
+Descrivi tre oggetti senza nominarli.
+modello: The first one is a sort of box where you keep food cold. It's usually white and it's in the kitchen. The second one is a thing with four legs that you sit on. The third one is used for telling the time and you wear it on your wrist.
+controlla: Categoria, uso e aspetto?
+controlla: Il nome dell'oggetto non compare mai?
+
+### Glossario
+twisted = attorcigliato
+sticky = appiccicoso
+
+## Giorno 194 | Prefissi
+obiettivo: Capire le parole nuove partendo dal prefisso.
+breve: `un-`, `in-`, `im-`, `il-`, `ir-`, `dis-` danno il contrario.
+breve: `mis-` = male, in modo sbagliato.
+breve: `re-` = di nuovo.
+breve: `over-` = troppo · `under-` = troppo poco.
+extra: In un testo inglese cerca cinque parole con un prefisso e indovina il significato.
+
+### Lezione
+#### Il contrario
+| Prefisso | Esempi |
+|---|---|
+| `un-` | `unhappy`, `unfair`, `unlucky` |
+| `in-` | `invisible` |
+| `im-` (davanti a p) | `impossible`, `impolite` |
+| `il-`, `ir-` | `illegal`, `irregular` |
+| `dis-` | `disagree`, `dislike` |
+
+---
+#### Altri significati
+| Prefisso | Significa | Esempio |
+|---|---|---|
+| `mis-` | in modo sbagliato | `misunderstand` |
+| `re-` | di nuovo | `rewrite` |
+| `over-` | troppo | `overcook` |
+| `under-` | troppo poco | `undercooked` |
+
+---
+> Non c'è una regola sicura per scegliere fra `un-`, `in-` e `dis-`: ogni parola va imparata.
+
+### Parole
+impossible = impossibile [agg] | Nothing is impossible. = Niente è impossibile.
+unhappy = infelice, scontento [agg] | He's unhappy at work. = Al lavoro è scontento.
+illegal = illegale, vietato [agg] | It's illegal to park here. = Qui è vietato parcheggiare.
+irregular = irregolare [agg] | English has got a lot of irregular verbs. = L'inglese ha molti verbi irregolari.
+dislike = non piacere, detestare [v] | I dislike getting up early. = Non mi piace alzarmi presto.
+impolite = maleducato [agg] | It's impolite to stare. = È maleducato fissare la gente.
+misunderstand = capire male [v; misunderstood, misunderstood] | I think you've misunderstood me. = Credo che tu mi abbia capito male.
+rewrite = riscrivere [v; rewrote, rewritten] | I had to rewrite the email. = Ho dovuto riscrivere l'e-mail.
+redo = rifare [v; redid, redone] | You'll have to redo it. = Dovrai rifarlo.
+overcook = cuocere troppo [v] | Don't overcook the pasta. = Non far scuocere la pasta.
+undercooked = poco cotto [agg] | The chicken was undercooked. = Il pollo era poco cotto.
+unkind = scortese, cattivo [agg] | That was an unkind thing to say. = È stata una cattiveria.
+unlucky = sfortunato [agg] | It was an unlucky day. = È stata una giornata sfortunata.
+prefix = prefisso [n] | "Unhappy" has got a prefix. = «Unhappy» ha un prefisso.
+
+### Dialogo | An unlucky day | Una giornata sfortunata
+Chris: How was your day? = Com'è andata la giornata?
+Meg: Impossible. First I misread the time and arrived late. = Un disastro. Prima ho letto male l'ora e sono arrivata in ritardo.
+Chris: Unlucky. = Che sfortuna.
+Meg: Then the boss disliked my report and I had to rewrite it. = Poi il mio rapporto non è piaciuto al capo e ho dovuto riscriverlo.
+Chris: Unfair! = Che ingiustizia!
+Meg: At lunch the chicken was undercooked. = A pranzo il pollo era mezzo crudo.
+Chris: That's unhealthy. = Fa male.
+Meg: And I parked in an illegal place. = E ho parcheggiato in divieto.
+Chris: Is there anything that went right? = C'è almeno una cosa andata bene?
+Meg: I'm going to bed early. = Vado a letto presto.
+
+### Domande
+? Perché Meg è arrivata in ritardo? {ha letto male l'ora | l'autobus era in ritardo | ha dormito troppo}
+? Che cosa ha dovuto riscrivere? {il rapporto | un'e-mail | il curriculum}
+? Com'era il pollo? {poco cotto | troppo cotto | freddo}
+
+### Frasi
+It's impossible to park here. = Qui è impossibile parcheggiare.
+I'm afraid you've misunderstood. = Temo che abbia capito male.
+You'll have to redo this. = Questo dovrai rifarlo.
+The vegetables were overcooked. = Le verdure erano stracotte.
+It's illegal to drive without insurance. = È illegale guidare senza assicurazione.
+I completely disagree with you. = Non sono affatto d'accordo con te.
+
+### Esercizi
+? It's ___ to park here: it isn't allowed. {illegal | irregular | impolite} = Qui è vietato parcheggiare.
+? I think I've ___: is the meeting at ten? {misunderstood | rewritten | redone} = Credo di aver capito male: la riunione è alle dieci?
+? This email is full of mistakes. Please ___ it. {rewrite | misread | dislike} = Questa e-mail è piena di errori: riscrivila, per favore.
+? The meat is still red inside: it's ___. {undercooked | overcooked | unkind} = La carne dentro è ancora rossa: è poco cotta.
+? «Rifare» {redo | misread | dislike}
+? «Scortese» {unkind | unlucky | unhappy}
+? «Irregolare» {irregular | illegal | impossible}
+? «Impossibile» {impossible | impolite | invisible}
+> Credo che tu mi abbia capito male. → I think you've misunderstood me. / I think you have misunderstood me. / I think you misunderstood me.
+> È impossibile. → It's impossible. / It is impossible. / That's impossible.
+~ I had to redo all the work. = Ho dovuto rifare tutto il lavoro.
+~ She looks very unhappy today. = Oggi ha un'aria molto scontenta.
+@ The soup was overcooked and the fish was undercooked. → Com'era il pesce? {poco cotto | stracotto | perfetto} = La zuppa era stracotta e il pesce poco cotto.
+% I disagree: it isn't impossible. = Non sono d'accordo: non è impossibile.
+! It's unpossible. → It's impossible. = È impossibile. // Davanti a `p` si usa `im-`.
+! This is unlegal. → This is illegal. = Questo è illegale. // Si dice `illegal`.
+! I am disagree. → I disagree. = Non sono d'accordo. // `disagree` è già un verbo.
+! Please write again this email. → Please rewrite this email. / Please write this email again. = Riscrivi questa e-mail, per favore. // `again` va in fondo, oppure si usa `rewrite`.
+& fill | feel
+
+### Traduci
+It's impossible to sleep with this noise. = Con questo rumore è impossibile dormire.
+I didn't mean to be unkind. = Non volevo essere scortese.
+Don't overcook the rice. = Non far scuocere il riso.
+I disagree with that. = Su questo non sono d'accordo.
+He's unhappy with his salary. = È scontento del suo stipendio.
+It's illegal to smoke here. = Qui è vietato fumare.
+
+### Parla
+- Di' due cose che non ti piacciono usando «dislike». → I dislike unfair people and I dislike overcooked pasta.
+- Chiedi scusa per un malinteso. → I'm sorry, I think I misunderstood you.
+
+### Scrivi
+Racconta una giornata storta usando almeno cinque parole con un prefisso.
+modello: It was an unlucky day. I misread the timetable and missed the bus. My boss disliked my report, so I had to rewrite it. The meal in the canteen was overcooked and unhealthy.
+controlla: Almeno cinque parole con un prefisso?
+controlla: Il prefisso giusto?
+
+### Glossario
+impossibly = in modo impossibile
+misread = leggere male
+unhealthy = che fa male alla salute
+stare = fissare
+canteen = mensa
+
+## Giorno 195 | Suffissi
+obiettivo: Riconoscere e formare nomi, aggettivi e avverbi.
+breve: `-ful` = pieno di · `-less` = senza.
+breve: `-ness`, `-tion`, `-ment` formano nomi.
+breve: `-able` = che si può.
+breve: `-er`, `-or`, `-ist` = chi fa qualcosa.
+extra: Parti da un verbo o da un aggettivo e scrivi tutte le parole della famiglia.
+
+### Lezione
+#### Aggettivi
+| Suffisso | Esempi |
+|---|---|
+| `-ful` | `useful`, `helpful`, `careful` |
+| `-less` | `useless`, `careless` |
+| `-able` | `washable`, `drinkable` |
+| `-ive` | `creative`, `active` |
+
+---
+#### Nomi
+| Suffisso | Esempi |
+|---|---|
+| `-ness` | `kindness`, `darkness` |
+| `-tion` | `information`, `invention` |
+| `-ment` | `movement`, `agreement` |
+| `-er`, `-ist` | `teacher`, `artist` |
+
+---
+#### Avverbi
+`slow` diventa `slowly`; `happy` diventa `happily`.
+
+> `hard` e `fast` restano uguali: `She works hard.` Invece `hardly` vuol dire «quasi per niente».
+
+### Parole
+helpful = d'aiuto, disponibile [agg] | The staff were very helpful. = Il personale è stato molto disponibile.
+useless = inutile [agg] | This map is useless. = Questa cartina non serve a niente.
+kindness = gentilezza [n] | Thank you for your kindness. = Grazie per la gentilezza.
+darkness = oscurità, buio [n] | We sat in the darkness. = Eravamo seduti al buio.
+sadness = tristezza [n] | There was sadness in her voice. = Nella sua voce c'era tristezza.
+movement = movimento [n] | I saw a movement in the garden. = Ho visto muoversi qualcosa in giardino.
+agreement = accordo [n] | We've reached an agreement. = Abbiamo raggiunto un accordo.
+creative = creativo [agg] | Children are very creative. = I bambini sono molto creativi.
+active = attivo [agg] | My grandfather is still very active. = Mio nonno è ancora molto attivo.
+washable = lavabile [agg] | Is this jacket washable? = Questa giacca si può lavare?
+drinkable = potabile [agg] | The water isn't drinkable. = L'acqua non è potabile.
+reach = raggiungere [v] | We reached the village at six. = Siamo arrivati al paese alle sei.
+suffix = suffisso [n] | "Kindness" has got a suffix. = «Kindness» ha un suffisso.
+
+### Dialogo | The perfect present | Il regalo perfetto
+Jo: What did your aunt give you? = Che cosa ti ha regalato tua zia?
+Raj: A very creative present. It's washable, unbreakable and completely useless. = Un regalo molto creativo. È lavabile, indistruttibile e del tutto inutile.
+Jo: What's it for? = A che serve?
+Raj: Nobody knows. There were no instructions. = Nessuno lo sa. Non c'erano istruzioni.
+Jo: Did you thank her? = L'hai ringraziata?
+Raj: Of course. I thanked her for her kindness. = Certo. L'ho ringraziata per la gentilezza.
+Jo: Was she happy? = Era contenta?
+Raj: Very. She said she'd bought one for you too. = Contentissima. Ha detto che ne ha comprato uno anche per te.
+Jo: Oh. How thoughtful. = Oh. Che pensiero carino.
+
+### Domande
+? Che cosa ha ricevuto Raj? {un oggetto che non si sa a che cosa serva | una giacca | una cartina}
+? Di che cosa ha ringraziato la zia? {della gentilezza | delle istruzioni | dei soldi}
+? Che cosa aspetta Jo? {lo stesso regalo | una visita della zia | dei soldi}
+
+### Frasi
+The people at the hotel were very helpful. = Il personale dell'albergo è stato molto disponibile.
+This old phone is completely useless. = Questo vecchio telefono è del tutto inutile.
+Thank you for your kindness. = Grazie per la gentilezza.
+We've reached an agreement. = Abbiamo raggiunto un accordo.
+She sang beautifully. = Ha cantato benissimo.
+It's a comfortable and washable jacket. = È una giacca comoda e lavabile.
+
+### Esercizi
+? Thank you, you've been very ___. {helpful | hopeless | useless} = Grazie, ci è stato di grande aiuto.
+? This map is ___: it's fifty years old. {useless | useful | helpful} = Questa cartina è inutile: ha cinquant'anni.
+? He's a very ___ driver: he never looks. {careless | careful | useful} = È un guidatore molto distratto: non guarda mai.
+? She spoke very ___. {slowly | slow | slowness} = Ha parlato molto lentamente.
+? «Oscurità» {darkness | sadness | kindness}
+? «Potabile» {drinkable | washable | comfortable}
+? «Accordo» {agreement | movement | argument}
+? «Movimento» {movement | moment | monument}
+> Questa penna è inutile. → This pen is useless.
+> L'acqua è potabile? → Is the water drinkable? / Is the water safe to drink? / Can you drink the water?
+~ The children are very creative. = I bambini sono molto creativi.
+~ Please drive carefully. = Guidi con prudenza, per favore.
+@ The instructions were useless and the shop assistant wasn't very helpful. → Chi o che cosa è stato d'aiuto? {nessuno dei due | il commesso | le istruzioni} = Le istruzioni non servivano a niente e il commesso non è stato di grande aiuto.
+% I need some useful information. = Mi servono informazioni utili.
+! She plays very good. → She plays very well. = Suona benissimo. // L'avverbio di `good` è `well`.
+! He works very hardly. → He works very hard. = Lavora molto sodo. // `hardly` significa «quasi per niente».
+! Thank you for your kindly. → Thank you for your kindness. = Grazie per la gentilezza. // Il nome è `kindness`.
+! I need some informations. → I need some information. = Mi servono delle informazioni. // `information` non ha plurale.
+& useful | useless
+
+### Traduci
+You've been very helpful. = È stato di grande aiuto.
+This water isn't drinkable. = Quest'acqua non è potabile.
+We couldn't reach an agreement. = Non siamo riusciti a trovare un accordo.
+He speaks very quickly. = Parla molto in fretta.
+What a beautiful painting! = Che bel quadro!
+The new jacket is very comfortable. = La giacca nuova è molto comoda.
+
+### Parla
+- Ringrazia qualcuno che ti ha aiutato. → Thank you for your help, you've been very helpful.
+- Descrivi un oggetto con due aggettivi in «-able» o «-less». → It's a washable bag, but it's useless when it rains.
+
+### Scrivi
+Scrivi una breve recensione di un albergo usando sei parole con un suffisso.
+modello: The hotel was very comfortable and the staff were helpful. Our room was quiet at night, but the water wasn't drinkable. The information at reception was useless because the map was very old. Thank you to Rita for her kindness.
+controlla: Almeno sei parole con un suffisso?
+controlla: Aggettivi e avverbi al posto giusto?
+
+### Glossario
+unbreakable = indistruttibile
+beautifully = benissimo, in modo bellissimo
+thoughtful = premuroso, pensiero carino
+completely = completamente
+slowness = lentezza
+hopeless = senza speranza, negato
+
+## Giorno 196 | Ripasso · The man who fixed clocks
+obiettivo: Rivedere le frasi relative leggendo un racconto, prima del test del modulo.
+
+### Lettura | The man who fixed clocks | L'uomo che aggiustava gli orologi
+In the village where I grew up there was an old man who fixed clocks. = Nel paese in cui sono cresciuto c'era un vecchio che aggiustava orologi.
+His name was Tommaso, but everybody called him the Doctor. = Si chiamava Tommaso, ma tutti lo chiamavano il Dottore.
+His workshop, which was behind the church, was full of ticking. = La sua bottega, che stava dietro la chiesa, era piena di ticchettii.
+People brought him clocks which nobody else could mend. = La gente gli portava orologi che nessun altro sapeva riparare.
+He never asked for money before the clock was working. = Non chiedeva mai soldi prima che l'orologio funzionasse.
+One winter the great clock of the church, which was three hundred years old, stopped. = Un inverno si fermò il grande orologio della chiesa, che aveva trecento anni.
+The mayor called an expert from the city, whose bill was enormous and whose work was useless. = Il sindaco chiamò un esperto dalla città, che presentò un conto enorme e non risolse niente.
+Then Tommaso, who was almost blind, climbed the tower. = Allora Tommaso, che era quasi cieco, salì sulla torre.
+He listened for an hour, touched one small wheel and came down. = Ascoltò per un'ora, toccò una rotellina e scese.
+The clock has been working ever since. = Da allora l'orologio funziona.
+When the mayor asked what he owed him, Tommaso said, "Nothing. She's an old friend." = Quando il sindaco gli chiese quanto gli doveva, Tommaso disse: «Niente. È una vecchia amica».
+
+### Domande
+? Dov'era la bottega di Tommaso? {dietro la chiesa | in piazza | sulla torre}
+? Quando chiedeva di essere pagato? {solo quando l'orologio funzionava | subito | mai, in nessun caso}
+? Chi non è riuscito a riparare il grande orologio? {l'esperto venuto dalla città | Tommaso | il sindaco}
+? Perché Tommaso non vuole soldi? {per lui quell'orologio è un'amica | l'orologio non funziona ancora | il sindaco non ne ha}
+
+### Scrivi
+Descrivi una persona che sa fare bene un mestiere, con almeno tre frasi relative.
+modello: My neighbour Rita is a woman who can mend anything. Her garage, which is very small, is full of tools. The bike I ride to work is one that she fixed last year.
+controlla: Almeno due relativi diversi?
+controlla: Le virgole dove aggiungi un'informazione?
+
+### Parla
+- Riassumi il racconto in tre frasi. → Tommaso was a man who fixed clocks. When the church clock stopped, an expert couldn't mend it. Tommaso touched one wheel and it started working again.
+- Di' quale oggetto rotto vorresti far riparare. → I've got a watch that belonged to my grandfather and it doesn't work.
+
+### Glossario
+workshop = bottega, officina
+ticking = ticchettio
+expert = esperto
+enormous = enorme
+blind = cieco

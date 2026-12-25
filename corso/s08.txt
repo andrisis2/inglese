@@ -166,7 +166,7 @@ wind = vento [n] | The wind is cold. = Il vento è freddo.
 cloud = nuvola [n] | There are no clouds. = Non ci sono nuvole.
 sky = cielo [n] | The sky is blue. = Il cielo è azzurro.
 temperature = temperatura [n] | What's the temperature? = Che temperatura c'è?
-degree = grado [n] | It's twenty degrees. = Ci sono venti gradi.
+degree = grado; laurea [n] | It's twenty degrees. = Ci sono venti gradi.
 season = stagione [n] | My favourite season is spring. = La mia stagione preferita è la primavera.
 spring = primavera [n] | We often go walking in spring. = In primavera andiamo spesso a passeggiare.
 summer = estate [n] | It's very hot in summer. = D'estate fa molto caldo.
@@ -526,7 +526,7 @@ decide = decidere [v] | We decided to stay at home. = Abbiamo deciso di restare 
 try = provare, assaggiare [v] | I tried the cake. It was great. = Ho assaggiato la torta. Era ottima.
 cry = piangere [v] | The baby cried all night. = Il bambino ha pianto tutta la notte.
 rent = affittare [v] | We rented a car in Spain. = In Spagna abbiamo noleggiato un'auto.
-return = tornare [v] | I returned home at midnight. = Sono tornato a casa a mezzanotte.
+return = tornare; restituire [v] | I returned home at midnight. = Sono tornato a casa a mezzanotte.
 end = finire [v] | The film ended at eleven. = Il film è finito alle undici.
 first of all = prima di tutto [espr] | First of all, I cleaned the kitchen. = Prima di tutto ho pulito la cucina.
 after that = dopo, poi [espr] | After that, we watched TV. = Dopo abbiamo guardato la tv.

@@ -449,7 +449,7 @@ function closePop() {
   document.querySelectorAll('.w.on,.en.on').forEach(x => x.classList.remove('on'));
 }
 // Nomi di persona che sono anche parole comuni: con la maiuscola valgono come nomi
-const NOMI_PROPRI = { Mark: 'Mark (nome di persona)' };
+const NOMI_PROPRI = { Mark: 'Mark (nome di persona)', Rob: 'Rob (nome di persona)' };
 function lookup(word) {
   if (NOMI_PROPRI[word]) return [NOMI_PROPRI[word], '', '', 'nome'];
   const k = word.toLowerCase().replace(/’/g, "'");

@@ -1,0 +1,713 @@
+# Settimana 27 | Se...
+
+## Giorno 183 | Condizionale zero e primo
+obiettivo: Ripassare i periodi ipotetici che parlano di cose reali o possibili.
+breve: `If you heat ice, it melts.` = sempre vero.
+breve: `If it rains, I'll stay at home.` = possibile.
+breve: Niente `will` dopo `if`.
+breve: `when` = di sicuro · `if` = forse.
+extra: Scrivi tre cose che farai se domani c'è il sole e tre se piove.
+
+### Lezione
+#### Condizionale zero: sempre vero
+`if` + presente, presente.
+
+`If you heat ice, it melts.` · `If I drink coffee at night, I don't sleep.`
+
+---
+#### Primo condizionale: possibile
+`if` + presente, `will` + verbo base.
+
+| Se | Allora |
+|---|---|
+| `If it rains,` | `we'll stay at home.` |
+| `If you don't hurry,` | `you'll miss the train.` |
+
+---
+#### Tre cose da ricordare
+> Niente `will` dopo `if`: `If I see him`, mai `If I will see him`.
+
+Al posto di `will` puoi usare `might`, `can` o un imperativo: `If you see Anna, tell her to call me.`
+
+`When` si usa per ciò che succederà di sicuro: `When I get home, I'll call you.`
+
+### Parole
+melt = sciogliersi, fondere [v] | Ice melts in the sun. = Il ghiaccio si scioglie al sole.
+ice = ghiaccio (ice cream = gelato) [n] | Do you want some ice in your drink? = Vuoi del ghiaccio nella bibita?
+press = premere [v] | If you press this button, the machine starts. = Se premi questo pulsante, la macchina parte.
+lock = chiudere a chiave [v] | Don't forget to lock the door. = Non dimenticare di chiudere a chiave la porta.
+spare key = chiave di scorta [n] | My neighbour has a spare key. = Il mio vicino ha una chiave di scorta.
+sun cream = crema solare [n] | Don't forget your sun cream. = Non dimenticare la crema solare.
+insurance = assicurazione [n] | Have you got travel insurance? = Hai l'assicurazione di viaggio?
+deposit = caparra, acconto [n] | If you cancel, you'll lose your deposit. = Se annulli, perdi la caparra.
+in advance = in anticipo [avv] | If you book in advance, it's cheaper. = Se prenoti in anticipo, costa meno.
+sold out = esaurito (biglietti) [agg] | If we wait, the tickets will be sold out. = Se aspettiamo, i biglietti saranno esauriti.
+urgent = urgente [agg] | If it's urgent, ring me. = Se è urgente, chiamami.
+first aid = primo soccorso [n] | Do you know first aid? = Sai fare il primo soccorso?
+condition = condizione [n] | The car is in good condition. = La macchina è in buone condizioni.
+hurry = sbrigarsi [v] | If you don't hurry, you'll be late. = Se non ti sbrighi, farai tardi.
+
+### Dialogo | Before the trip | Prima del viaggio
+Mum: Have you got everything? = Hai preso tutto?
+Leo: I think so. = Credo di sì.
+Mum: If you lose your passport, what will you do? = Se perdi il passaporto, che cosa farai?
+Leo: I'll go to the police. = Andrò dalla polizia.
+Mum: And take a raincoat. If you get wet, you'll catch a cold. = E porta un impermeabile. Se ti bagni, ti prendi il raffreddore.
+Leo: If I take a raincoat, my bag will be too heavy. = Se porto l'impermeabile, la borsa sarà troppo pesante.
+Mum: Have you got travel insurance? = Hai l'assicurazione di viaggio?
+Leo: Yes. And sun cream. And a spare key. = Sì. E la crema solare. E una chiave di scorta.
+Mum: Good. Ring me when you arrive. = Bene. Chiamami quando arrivi.
+Leo: If my phone works, I will. = Se il telefono funziona, lo farò.
+Mum: If your phone doesn't work, borrow one! = Se il telefono non funziona, fattene prestare uno!
+
+### Domande
+? Che cosa farà Leo se perde il passaporto? {andrà dalla polizia | tornerà a casa | chiamerà la mamma}
+? Perché non vuole portare l'impermeabile? {la borsa diventa troppo pesante | non gli piace il colore | pensa che non pioverà mai}
+? Quando deve chiamare la mamma? {quando arriva | ogni ora | solo se piove}
+
+### Frasi
+If you heat ice, it melts. = Se scaldi il ghiaccio, si scioglie.
+If it rains, we'll stay at home. = Se piove, restiamo a casa.
+If you don't hurry, you'll miss the train. = Se non ti sbrighi, perderai il treno.
+If you see Anna, tell her to call me. = Se vedi Anna, dille di chiamarmi.
+I'll send you a message when I get there. = Ti mando un messaggio quando arrivo.
+If you press this button, the light goes on. = Se premi questo pulsante, si accende la luce.
+
+### Esercizi
+? If it ___ tomorrow, we'll stay at home. {rains | will rain | rain} = Se domani piove, restiamo a casa.
+? If you heat water to 100 degrees, it ___. {boils | boil | boiling} = Se scaldi l'acqua a 100 gradi, bolle.
+? If you don't lock the door, somebody ___ in. {will get | get | got} = Se non chiudi a chiave, qualcuno entrerà.
+? I'm flying to Rome tonight. ___ I arrive, I'll send you a message. {When | Unless | Will} = Stasera vado a Roma in aereo. Quando arrivo ti mando un messaggio.
+? If you see him, ___ him to phone me. {tell | will tell | telling} = Se lo vedi, digli di telefonarmi.
+? If you ___ your passport, you can't fly. {lose | will lose | lost} = Se perdi il passaporto, non puoi prendere l'aereo.
+? «Chiave di scorta» {spare key | space key | second door}
+? «Caparra» {deposit | debt | budget}
+? «Esaurito» (biglietti) {sold out | given back | switched off}
+> Se piove, prendo l'ombrello. → If it rains, I'll take an umbrella. / If it rains, I'll take the umbrella. / I'll take an umbrella if it rains. / I'll take the umbrella if it rains. / If it rains, I'll take my umbrella.
+> Se hai freddo, chiudi la finestra. → If you're cold, close the window. / If you are cold, close the window. / If you feel cold, close the window. / If you're cold, shut the window. / Close the window if you're cold.
+~ If you book in advance, you'll pay less. = Se prenoti in anticipo, pagherai meno.
+~ What will you do if it's sold out? = Che cosa farai se è esaurito?
+@ If it's urgent, ring me on my mobile. → Quando bisogna chiamare? {se è urgente | sempre | mai} = Se è urgente, chiamami sul cellulare.
+% If you don't use sun cream, you'll burn. = Se non usi la crema solare, ti scotterai.
+! If I will see her, I'll tell her. → If I see her, I'll tell her. / If I see her, I will tell her. = Se la vedo, glielo dico. // Niente `will` dopo `if`.
+! If it will be sunny, we go to the beach. → If it's sunny, we'll go to the beach. / If it is sunny, we will go to the beach. = Se c'è il sole andiamo in spiaggia. // Presente dopo `if`, `will` nella principale.
+! When you press the button, it will stops. → When you press the button, it will stop. / When you press the button, it stops. = Quando premi il pulsante, si ferma. // Dopo `will` il verbo base.
+& ice | eyes
+
+### Traduci
+If you study, you'll pass the exam. = Se studi, supererai l'esame.
+If it's sunny, we'll go to the beach. = Se c'è il sole andiamo in spiaggia.
+If you're tired, go to bed. = Se sei stanco, vai a letto.
+I'll call you when I arrive. | I'll phone you when I arrive. | I'll ring you when I arrive. = Ti chiamo quando arrivo.
+If we don't hurry, we'll be late. | If we don't hurry up, we'll be late. = Se non ci sbrighiamo, faremo tardi.
+What will you do if you miss the train? = Che cosa farai se perdi il treno?
+
+### Parla
+- Di' che cosa farai se domani piove. → If it rains tomorrow, I'll stay at home and watch a film.
+- Di' una cosa sempre vera su di te. → If I drink coffee at night, I don't sleep.
+
+### Scrivi
+Scrivi cinque consigli a un amico che parte per un viaggio, usando `if`.
+modello: If you book in advance, you'll save money. If you lose your key, ask the owner for the spare one. If it's very hot, use sun cream. If something is urgent, ring me. When you get there, send me a photo!
+controlla: Presente dopo `if` e `when`?
+controlla: Almeno un imperativo nella principale?
+
+### Glossario
+mum = mamma
+asleep = addormentato
+
+## Giorno 184 | Il secondo condizionale
+obiettivo: Parlare di situazioni immaginarie o improbabili.
+breve: `If I had more time, I would learn to drive.`
+breve: `if` + past simple, `would` + verbo base.
+breve: Qui il past simple non parla del passato.
+breve: `I'd` = `I would`.
+extra: Finisci cinque volte la frase `If I had a free year, I'd…`.
+
+### Lezione
+#### Immaginare
+`If I had a lot of money, I'd travel around the world.`
+
+Non ho molti soldi: sto solo immaginando.
+
+| Se | Allora |
+|---|---|
+| `if` + past simple | `would` + verbo base |
+| `If I lived by the sea,` | `I'd swim every day.` |
+
+---
+#### Primo o secondo?
+`If I have time, I'll help you.` = è possibile.
+
+`If I had time, I'd help you.` = purtroppo non ne ho.
+
+---
+#### Were
+Con `if` si dice spesso `If I were`, `If he were`: `If I were rich, I'd stop working.`
+
+> `would` non va dopo `if`: `If I had`, mai `If I would have`.
+
+### Parole
+lottery = lotteria [n] | Have you ever won anything in the lottery? = Hai mai vinto qualcosa alla lotteria?
+win the lottery = vincere alla lotteria [v; won, won] | If I won the lottery, I'd buy a house. = Se vincessi alla lotteria, comprerei una casa.
+millionaire = milionario [n] | She married a millionaire. = Ha sposato un milionario.
+fortune = patrimonio; un sacco di soldi [n] | It would cost a fortune. = Costerebbe una fortuna.
+jackpot = montepremi [n] | The jackpot is ten million pounds. = Il montepremi è di dieci milioni di sterline.
+charity = beneficenza; ente benefico [n] | I'd give some money to charity. = Darei un po' di soldi in beneficenza.
+donate = donare [v] | They donated a lot of money to the hospital. = Hanno donato molti soldi all'ospedale.
+give away = regalare, dare via [v; gave, given] | I'd give away half of it. = Ne regalerei metà.
+invest = investire [v] | I would invest the rest. = Investirei il resto.
+unlimited = illimitato [agg] | If I had unlimited money, I'd travel all year. = Se avessi soldi illimitati, viaggerei tutto l'anno.
+for free = gratis [avv] | I'd do this job for free. = Farei questo lavoro gratis.
+even = perfino, addirittura, neanche [avv] | Even children can do it. = Lo sanno fare perfino i bambini.
+even if = anche se (ipotesi) [cong] | Even if I were rich, I'd still work. = Anche se fossi ricco, lavorerei lo stesso.
+
+### Dialogo | If you won | Se vincessi
+Sara: What would you do if you won the jackpot? = Che cosa faresti se vincessi il montepremi?
+Ben: First, I'd stop setting my alarm. = Per prima cosa smetterei di mettere la sveglia.
+Sara: And then? = E poi?
+Ben: I'd buy a small house by the sea. = Comprerei una casetta al mare.
+Sara: Only a small one? = Solo piccola?
+Ben: If it were big, I'd have to clean it. = Se fosse grande, mi toccherebbe pulirla.
+Sara: Would you give any money away? = Daresti via un po' di soldi?
+Ben: Of course. I'd give some to charity and some to my parents. = Certo. Ne darei un po' in beneficenza e un po' ai miei genitori.
+Sara: Would you share it with me? = Li divideresti con me?
+Ben: If you were nice to me. = Se fossi gentile con me.
+Sara: Do you ever buy a lottery ticket? = Compri mai un biglietto della lotteria?
+Ben: No. Never. = No. Mai.
+
+### Domande
+? Che cosa farebbe Ben per prima cosa? {smetterebbe di mettere la sveglia | comprerebbe una macchina | farebbe un viaggio}
+? Perché vorrebbe una casa piccola? {per non dover pulire una casa grande | perché costa di meno | perché vive da solo}
+? Ben compra mai i biglietti della lotteria? {no, mai | sì, ogni settimana | solo a Natale}
+
+### Frasi
+If I had more time, I'd learn to play the piano. = Se avessi più tempo, imparerei a suonare il piano.
+What would you do if you lost your job? = Che cosa faresti se perdessi il lavoro?
+If I lived near the sea, I'd swim every day. = Se vivessi vicino al mare, nuoterei ogni giorno.
+I wouldn't buy it, even if I had the money. = Non lo comprerei nemmeno se avessi i soldi.
+If she were here, she'd know what to do. = Se lei fosse qui, saprebbe che cosa fare.
+It would cost a fortune. = Costerebbe una fortuna.
+
+### Esercizi
+? If I ___ rich, I'd travel all the time. {were | am | would be} = Se fossi ricco, viaggerei sempre.
+? If she had a car, she ___ to work. {would drive | will drive | drives} = Se avesse la macchina, andrebbe al lavoro in auto.
+? I'd call him if I ___ his number. {had | have | would have} = Lo chiamerei se avessi il suo numero.
+? What would you do if you ___ a wallet in the street? {found | find | would find} = Che cosa faresti se trovassi un portafoglio per strada?
+? If we ___ a garden, we'd get a dog. {had | have | would have} = Se avessimo un giardino, prenderemmo un cane.
+? «Beneficenza» {charity | chance | choice}
+? «Un sacco di soldi» {a fortune | a future | a factory}
+? «Gratis» {for free | for sale | for fun}
+> Se avessi tempo, verrei. → If I had time, I'd come. / If I had time, I would come. / I'd come if I had time. / I would come if I had time.
+> Non lo farei. → I wouldn't do it. / I would not do it.
+~ What would you buy if you had unlimited money? = Che cosa compreresti se avessi soldi illimitati?
+~ I'd give away half of the money. = Darei via metà dei soldi.
+@ If I were a millionaire, I wouldn't work. → Chi parla è ricco? {no, sta solo immaginando | sì, e non lavora | sì, ma lavora lo stesso} = Se fossi milionario, non lavorerei.
+% If I had more money, I'd move house. = Se avessi più soldi, traslocherei.
+! If I would have a dog, I'd walk more. → If I had a dog, I'd walk more. / If I had a dog, I would walk more. = Se avessi un cane camminerei di più. // Dopo `if` niente `would`.
+! If I had money, I will buy it. → If I had money, I would buy it. / If I had money, I'd buy it. = Se avessi i soldi lo comprerei. // Con il past dopo `if`, ci vuole `would`.
+! She would to help you if she could. → She would help you if she could. / She'd help you if she could. = Ti aiuterebbe se potesse. // `would` + verbo base, senza `to`.
+& work | walk
+
+### Traduci
+If I had more money, I'd buy a house. = Se avessi più soldi, comprerei una casa.
+If I knew the answer, I'd tell you. = Se sapessi la risposta, te la direi.
+What would you do if you were me? | What would you do in my place? = Che cosa faresti al mio posto?
+I'd live in London if it weren't so expensive. | I'd live in London if it wasn't so expensive. = Vivrei a Londra se non fosse così cara.
+If we left now, we'd arrive at six. = Se partissimo adesso, arriveremmo alle sei.
+She'd be happier if she didn't work so much. = Sarebbe più felice se non lavorasse così tanto.
+
+### Parla
+- Di' che cosa faresti se vincessi alla lotteria. → If I won the lottery, I'd travel around the world.
+- Chiedi a un amico che cosa farebbe con un anno libero. → What would you do if you had a free year?
+
+### Scrivi
+Scrivi che cosa faresti se avessi un anno libero.
+modello: If I had a free year, I'd travel. I'd start in Japan because I've never been there. If I had enough money, I'd also visit Australia. I wouldn't take my laptop, and I'd only check my messages once a week.
+controlla: Past simple dopo `if`, `would` nell'altra parte?
+controlla: Almeno una frase negativa?
+
+## Giorno 185 | If I were you
+obiettivo: Dare consigli con «se fossi in te».
+breve: `If I were you, I'd talk to her.`
+breve: `If I were you, I wouldn't…`
+breve: Anche: `You should…` · `Why don't you…?` · `Have you thought of…?`
+breve: `advice` (nome) · `advise` (verbo).
+extra: Dai un consiglio allo stesso problema in tre modi diversi.
+
+### Lezione
+#### La formula del consiglio
+`If I were you, I'd apologise.` = Se fossi in te, chiederei scusa.
+
+`If I were you, I wouldn't say anything.`
+
+---
+#### Quanto è forte il consiglio
+| Inglese | Forza |
+|---|---|
+| `You'd better…` | forte, quasi un avvertimento |
+| `You should…` | normale |
+| `If I were you, I'd…` | gentile |
+| `Have you thought of…?` | leggero |
+
+`Why don't you` + verbo? · `How about` + `-ing`?
+
+---
+#### Advice e advise
+`advice` è un nome senza plurale: `some advice`, `a piece of advice`.
+
+`advise` è il verbo, e la s si legge come in «rosa»: `I'd advise you to wait.`
+
+### Parole
+if I were you = se fossi in te [espr] | If I were you, I'd wait. = Se fossi in te, aspetterei.
+advise = consigliare [v] | I'd advise you to see a doctor. = Ti consiglierei di vedere un medico.
+recommend = raccomandare, consigliare [v] | Can you recommend a good restaurant? = Mi consigli un buon ristorante?
+sleep on it = dormirci sopra [v; slept, slept] | Don't answer now: sleep on it. = Non rispondere adesso: dormici sopra.
+talk it over = parlarne, discuterne [v] | Let's talk it over. = Parliamone.
+give it a try = provarci [v; gave, given] | Why not give it a try? = Perché non provi?
+calm down = calmarsi [v] | Calm down and tell me everything. = Calmati e raccontami tutto.
+cheer up = tirarsi su (di morale) [v] | Cheer up! It's not so bad. = Su col morale! Non va così male.
+forgive = perdonare [v; forgave, forgiven] | She'll forgive you. = Ti perdonerà.
+take a risk = rischiare, correre un rischio [v; took, taken] | Sometimes you have to take a risk. = A volte bisogna rischiare.
+honestly = sinceramente [avv] | Honestly, I wouldn't do it. = Sinceramente, non lo farei.
+feelings = sentimenti [n; plurale] | I don't want to hurt their feelings. = Non voglio ferire i loro sentimenti.
+situation = situazione [n] | It's a difficult situation. = È una situazione difficile.
+earplugs = tappi per le orecchie [n; plurale] | I always sleep with earplugs. = Dormo sempre con i tappi per le orecchie.
+
+### Dialogo | A noisy neighbour | Un vicino rumoroso
+Clare: My neighbour plays the drums at midnight. = Il mio vicino suona la batteria a mezzanotte.
+Rob: Have you talked to him about it? = Gliene hai parlato?
+Clare: Not yet. I'm too angry. = Non ancora. Sono troppo arrabbiata.
+Rob: Calm down first. If I were you, I'd sleep on it. = Prima calmati. Se fossi in te, ci dormirei sopra.
+Clare: I can't sleep. That's the problem. = Non riesco a dormire. È proprio quello il problema.
+Rob: True. Why don't you take him a cake and have a chat? = Vero. Perché non gli porti una torta e fate due chiacchiere?
+Clare: A cake? I'd like to throw his drums out of the window. = Una torta? Vorrei buttargli la batteria dalla finestra.
+Rob: I wouldn't do that. = Io non lo farei.
+Clare: What would you do, then? = E allora tu che faresti?
+Rob: If I were you, I'd buy some earplugs and learn the guitar. = Se fossi in te, comprerei dei tappi per le orecchie e imparerei la chitarra.
+Clare: The guitar? = La chitarra?
+Rob: You could form a band. = Potreste mettere su un gruppo.
+
+### Domande
+? Che problema ha Clare? {il vicino suona la batteria di notte | il vicino ha un cane che abbaia | il vicino le chiede soldi}
+? Che cosa le consiglia Rob per prima cosa? {di calmarsi e dormirci sopra | di chiamare la polizia | di cambiare casa}
+? Che cosa vorrebbe fare Clare? {buttare la batteria dalla finestra | regalare una torta | imparare la chitarra}
+
+### Frasi
+If I were you, I'd apologise. = Se fossi in te, chiederei scusa.
+If I were you, I wouldn't worry. = Se fossi in te, non mi preoccuperei.
+Can you recommend a good hotel? = Mi consigli un buon albergo?
+Why don't you talk it over with your boss? = Perché non ne parli con il tuo capo?
+Can I give you some advice? = Posso darti un consiglio?
+Honestly, I wouldn't lend him any money. = Sinceramente, non gli presterei soldi.
+
+### Esercizi
+? If I ___ you, I'd see a doctor. {were | am | would be} = Se fossi in te, andrei dal medico.
+? If I were you, I ___ buy that car. {wouldn't | won't | don't} = Se fossi in te, non comprerei quella macchina.
+? Can I give you ___ advice? {some | an | a} = Posso darti un consiglio?
+? I'd ___ you to wait. {advise | advice | advert} = Ti consiglierei di aspettare.
+? Can you ___ a good film? {recommend | remember | return} = Mi consigli un bel film?
+? «Calmati» {Calm down | Cheer up | Come on}
+? «Su col morale» {Cheer up | Calm down | Get up}
+? «Dormirci sopra» {sleep on it | sleep in it | sleep at it}
+> Se fossi in te, aspetterei. → If I were you, I'd wait. / If I were you, I would wait. / I'd wait if I were you. / I would wait if I were you.
+> Dovresti parlarne con lei. → You should talk to her about it. / You should talk it over with her. / You should speak to her about it.
+~ If I were you, I'd give it a try. = Se fossi in te, ci proverei.
+~ She'll forgive you if you apologise. = Ti perdonerà se chiedi scusa.
+@ If I were you, I wouldn't say anything to the boss. → Che cosa consiglia? {di non dire niente al capo | di parlare con il capo | di cambiare lavoro} = Se fossi in te, non direi niente al capo.
+% Why don't you sleep on it? = Perché non ci dormi sopra?
+! If I was to you, I'd go. → If I were you, I'd go. / If I were you, I would go. = Se fossi in te, andrei. // La formula è `If I were you`.
+! Can you give me an advice? → Can you give me some advice? / Can you give me a piece of advice? = Mi dai un consiglio? // `advice` non vuole `an`.
+! I advise you waiting. → I advise you to wait. / I'd advise you to wait. = Ti consiglio di aspettare. // `advise` + persona + `to`.
+! If I were you, I will say sorry. → If I were you, I'd say sorry. / If I were you, I would say sorry. = Se fossi in te, chiederei scusa. // Con `If I were you` ci vuole `would`.
+& advice | advise
+
+### Traduci
+If I were you, I'd take a taxi. = Se fossi in te, prenderei un taxi.
+You'd better leave now. | You had better leave now. | You'd better go now. = Faresti meglio ad andare adesso.
+Can you recommend a restaurant? = Mi consigli un ristorante?
+I wouldn't do that if I were you. = Io non lo farei, se fossi in te.
+Calm down and tell me what happened. = Calmati e raccontami che cosa è successo.
+Why don't you ask him? = Perché non glielo chiedi?
+
+### Parla
+- Un amico non riesce a dormire: dagli un consiglio. → If I were you, I'd stop drinking coffee after lunch.
+- Un amico vuole comprare una macchina carissima: sconsigliagliela. → If I were you, I wouldn't buy it. You can't afford it.
+
+### Scrivi
+Un amico ha litigato con il suo capo. Scrivigli tre consigli.
+modello: Don't worry, it happens to everyone. If I were you, I'd wait until tomorrow. Then I'd ask to talk to your boss alone. Why don't you say that you're sorry for shouting? I wouldn't send an angry email.
+controlla: `If I were you, I'd` + verbo base?
+controlla: Tre modi diversi di consigliare?
+
+### Glossario
+drum = tamburo
+band = gruppo musicale
+
+## Giorno 186 | Unless, as long as, in case
+obiettivo: Mettere condizioni e prendere precauzioni.
+breve: `unless` = a meno che non, se non.
+breve: `as long as` = purché, a patto che.
+breve: `in case` = nel caso (per precauzione).
+breve: Dopo queste parole niente `will`.
+extra: Scrivi tre regole di casa tua con `as long as` e `unless`.
+
+### Lezione
+#### Unless
+`Unless you hurry, you'll miss the bus.` = `If you don't hurry, …`
+
+> `unless` contiene già il «non»: niente doppia negazione.
+
+---
+#### As long as, provided that
+`You can borrow it as long as you give it back.`
+
+`You can stay provided that you keep quiet.`
+
+Vogliono dire: solo a questa condizione.
+
+---
+#### In case e otherwise
+`Take an umbrella in case it rains.` = prendilo adesso, perché forse pioverà.
+
+`Take an umbrella if it rains.` = prendilo solo se piove.
+
+`Hurry up, otherwise we'll be late.` = altrimenti
+
+### Parole
+as long as = purché, a patto che [cong] | You can go as long as you're back by ten. = Puoi andare purché torni entro le dieci.
+provided that = a condizione che [cong] | You can stay provided that you keep quiet. = Puoi restare a condizione che stia zitto.
+even though = anche se, sebbene [cong] | He went out even though it was raining. = È uscito anche se pioveva.
+permission = permesso [n] | You need permission to take photos here. = Per fare foto qui serve il permesso.
+washing-up = piatti da lavare [n] | It's your turn to do the washing-up. = Tocca a te lavare i piatti.
+keep a secret = mantenere un segreto [v; kept, kept] | Can you keep a secret? = Sai mantenere un segreto?
+loud = forte, rumoroso [agg] | The music is too loud. = La musica è troppo alta.
+fire alarm = allarme antincendio [n] | Don't touch the fire alarm unless there's a fire. = Non toccare l'allarme antincendio se non c'è un incendio.
+extra = in più [agg] | Take some extra money in case you need it. = Porta dei soldi in più nel caso ti servano.
+
+### Dialogo | House rules | Le regole di casa
+Owner: You can have the room as long as you follow the rules. = La stanza è sua, purché rispetti le regole.
+Student: What rules? = Quali regole?
+Owner: No loud music unless I'm out. = Niente musica alta, a meno che io non sia fuori.
+Student: Are you often out? = Lei è spesso fuori?
+Owner: Never. = Mai.
+Student: I see. Can friends come? = Capisco. Possono venire gli amici?
+Owner: Yes, provided that they leave before eleven. = Sì, a condizione che vadano via prima delle undici.
+Student: And the washing-up? = E i piatti?
+Owner: You wash your own plates, otherwise they go in your bed. = Ognuno lava i suoi piatti, altrimenti finiscono nel suo letto.
+Student: Anything else? = Altro?
+Owner: Take your key with you, in case I'm asleep. = Porti con sé la chiave, nel caso io stia dormendo.
+Student: Is there another room I can see? = C'è un'altra stanza che posso vedere?
+
+### Domande
+? Quando si può ascoltare la musica alta? {solo quando il padrone è fuori | sempre | prima delle undici}
+? A che condizione possono venire gli amici? {che vadano via prima delle undici | che lavino i piatti | che non facciano rumore}
+? Perché lo studente deve portare la chiave? {il padrone potrebbe dormire | la porta è rotta | il padrone è sempre fuori}
+
+### Frasi
+I'll be there at eight unless the train is late. = Sarò lì alle otto, a meno che il treno non sia in ritardo.
+You can use my car as long as you're careful. = Puoi usare la mia macchina purché tu stia attento.
+Take a coat in case it gets cold. = Porta un cappotto, nel caso faccia freddo.
+Hurry up, otherwise we'll miss the film. = Sbrigati, altrimenti perdiamo il film.
+He went to work even though he was ill. = È andato al lavoro anche se stava male.
+I'll tell you as long as you can keep a secret. = Te lo dico purché tu sappia mantenere il segreto.
+
+### Esercizi
+? You won't pass ___ you study. {unless | if | in case} = Non passerai se non studi.
+? You can borrow it ___ you give it back tomorrow. {as long as | unless | even though} = Puoi prenderlo purché tu lo restituisca domani.
+? Take some sandwiches ___ you get hungry. {in case | unless | as long as} = Porta dei panini, nel caso ti venga fame.
+? She came ___ she was tired. {even though | in case | unless} = È venuta anche se era stanca.
+? We'll be late unless we ___ now. {leave | don't leave | will leave} = Faremo tardi se non partiamo adesso.
+? I'll write it down in case I ___. {forget | will forget | forgot} = Me lo scrivo, nel caso me lo dimentichi.
+? «Permesso» {permission | promise | promotion}
+? «Rumoroso, forte» {loud | low | late}
+> Sbrigati, altrimenti faremo tardi. → Hurry up, otherwise we'll be late. / Hurry up or we'll be late. / Hurry up, or else we'll be late.
+> Puoi restare quanto vuoi. → You can stay as long as you like. / You can stay as long as you want.
+~ I won't go unless you come with me. = Non vado se non vieni con me.
+~ Keep this key in case you lose yours. = Tieni questa chiave nel caso tu perda la tua.
+@ You can use the kitchen as long as you clean it. → A che condizione? {che la si pulisca | che si cucini poco | che si paghi un extra} = Puoi usare la cucina purché la pulisca.
+% Unless it rains, we'll eat outside. = Se non piove, mangiamo fuori.
+! Unless you don't hurry, you'll be late. → Unless you hurry, you'll be late. / If you don't hurry, you'll be late. = Se non ti sbrighi farai tardi. // `unless` è già negativo.
+! Take an umbrella in case it will rain. → Take an umbrella in case it rains. = Prendi l'ombrello, nel caso piova. // Dopo `in case` il presente.
+! You can use it as long you're careful. → You can use it as long as you're careful. / You can use it as long as you are careful. = Puoi usarlo purché tu stia attento. // Due volte `as`: `as long as`.
+! Even he was tired, he went out. → Even though he was tired, he went out. / Although he was tired, he went out. = Anche se era stanco, è uscito. // «Anche se» = `even though`.
+& cold | coat
+
+### Traduci
+Take your phone in case I need you. = Porta il telefono, nel caso abbia bisogno di te.
+I can't help you unless you tell me the truth. = Non posso aiutarti se non mi dici la verità.
+You can have a dog as long as you look after it. = Puoi avere un cane purché tu te ne occupi.
+Let's go now, otherwise we'll be late. = Andiamo adesso, altrimenti facciamo tardi.
+I went out even though it was raining. | I went out although it was raining. = Sono uscito anche se pioveva.
+We'll eat outside unless it's cold. = Mangiamo fuori se non fa freddo.
+
+### Parla
+- Presta la tua bici a un amico, con una condizione. → You can borrow my bike as long as you bring it back tonight.
+- Di' che cosa porti con te, nel caso. → I always take a charger in case my battery dies.
+
+### Scrivi
+Scrivi le regole per chi usa casa tua mentre sei in vacanza.
+modello: You can use the kitchen as long as you clean it. Don't open the windows unless it's very hot. Give the plants some water, otherwise they'll die. I've left some money in case there's a problem.
+controlla: Almeno due fra `unless`, `as long as` e `in case`?
+controlla: Presente dopo queste parole?
+
+## Giorno 187 | Sogni impossibili
+obiettivo: Immaginare l'impossibile e raccontarlo.
+breve: `If I could fly, I'd never take the bus.`
+breve: `could` = potessi oppure potrei.
+breve: `What if…?` = E se…?
+breve: `What would you do if…?`
+extra: Scegli un superpotere e scrivi tre vantaggi e tre guai.
+
+### Lezione
+#### Could nelle ipotesi
+`If I could fly, …` = Se potessi volare…
+
+`I could visit you every day.` = Potrei venire a trovarti ogni giorno.
+
+---
+#### Fare domande
+| Domanda | Risposta |
+|---|---|
+| `What would you do if…?` | `I'd…` |
+| `Where would you go?` | `I'd go to…` |
+| `Would you do it?` | `Yes, I would.` / `No, I wouldn't.` |
+
+---
+#### What if
+`What if we could live on Mars?` = E se potessimo vivere su Marte?
+
+`What if it's true?` = E se è vero? (possibile) · `What if it were true?` = E se fosse vero? (immaginato)
+
+### Parole
+superpower = superpotere [n] | Which superpower would you like? = Quale superpotere vorresti?
+superhero = supereroe [n] | He dresses like a superhero. = Si veste come un supereroe.
+hero = eroe [n] | My grandmother is my hero. = Mia nonna è il mio eroe.
+invisible = invisibile [agg] | If I were invisible, I'd go everywhere. = Se fossi invisibile, andrei dappertutto.
+magic = magia; magico [n] | It works like magic. = Funziona come per magia.
+genie = genio (della lampada) [n] | A genie came out of the lamp. = Un genio è uscito dalla lampada.
+wing = ala [n] | If we had wings, we wouldn't need cars. = Se avessimo le ali, non ci servirebbero le macchine.
+time travel = viaggiare nel tempo [v] | If we could time travel, where would you go? = Se potessimo viaggiare nel tempo, dove andresti?
+read minds = leggere nel pensiero [v; read, read] | I wouldn't like to read minds. = Non mi piacerebbe leggere nel pensiero.
+universe = universo [n] | Is there life anywhere else in the universe? = C'è vita altrove nell'universo?
+space = spazio [n] | I'd love to travel into space. = Mi piacerebbe molto andare nello spazio.
+disappear = sparire, scomparire [v] | The genie disappeared. = Il genio è sparito.
+ask for = chiedere (qualcosa) [v] | What would you ask for? = Che cosa chiederesti?
+waste = spreco (a waste of = uno spreco di) [n] | That's a waste of time. = È una perdita di tempo.
+what if = e se [espr] | What if it were true? = E se fosse vero?
+
+### Dialogo | Three wishes | Tre desideri
+Tom: Imagine you found a magic lamp. = Immagina di trovare una lampada magica.
+Ann: Is there a genie in it? = Dentro c'è un genio?
+Tom: Yes, and you've got three wishes. What would you ask for? = Sì, e hai tre desideri. Che cosa chiederesti?
+Ann: First, I'd ask for wings. = Per prima cosa chiederei le ali.
+Tom: You'd be cold up there. = Lassù avresti freddo.
+Ann: Then my second wish would be a warm coat. = Allora il secondo desiderio sarebbe un cappotto caldo.
+Tom: That's a waste of a wish! = È un desiderio sprecato!
+Ann: And the third one would be to read minds. = E il terzo sarebbe leggere nel pensiero.
+Tom: I wouldn't like that. = A me quello non piacerebbe.
+Ann: Why? What are you thinking? = Perché? A che cosa stai pensando?
+Tom: That you should buy your own coat. = Che il cappotto dovresti comprartelo tu.
+
+### Domande
+? Che cosa chiederebbe Ann per prima cosa? {le ali | un cappotto | molti soldi}
+? Perché il secondo desiderio sarebbe un cappotto? {perché lassù farebbe freddo | perché è elegante | perché costa poco}
+? A Tom piacerebbe che Ann gli leggesse nel pensiero? {no | sì | solo per un giorno}
+
+### Frasi
+If I could fly, I'd never take the bus. = Se potessi volare, non prenderei mai l'autobus.
+Which superpower would you choose? = Quale superpotere sceglieresti?
+If I were invisible, nobody would see me. = Se fossi invisibile, nessuno mi vedrebbe.
+What if we could travel in time? = E se potessimo viaggiare nel tempo?
+Where would you go if you could go anywhere? = Dove andresti se potessi andare ovunque?
+I'd love to travel into space. = Mi piacerebbe molto andare nello spazio.
+
+### Esercizi
+? If I ___ fly, I'd visit you every day. {could | can | would} = Se potessi volare, verrei a trovarti ogni giorno.
+? What ___ you do if you were invisible? {would | will | did} = Che cosa faresti se fossi invisibile?
+? If animals ___ talk, what would they say? {could | can | will} = Se gli animali potessero parlare, che cosa direbbero?
+? Would you go to Mars? No, I ___. {wouldn't | won't | don't} = Andresti su Marte? No.
+? What ___ we could live for two hundred years? {if | about | is} = E se potessimo vivere duecento anni?
+? «Ali» {wings | winds | wins}
+? «Sparire» {disappear | disagree | discover}
+? «Chiedere (una cosa)» {ask for | ask to | look for}
+> Se potessi, lo farei. → If I could, I would. / If I could, I'd do it. / I'd do it if I could. / I would do it if I could.
+> Che cosa chiederesti? → What would you ask for? / What would you wish for?
+~ If I had wings, I'd fly south in winter. = Se avessi le ali, d'inverno volerei a sud.
+~ He disappeared like magic. = È sparito come per magia.
+@ If I could read minds, I'd never ask any questions. → Chi parla sa leggere nel pensiero? {no, lo immagina soltanto | sì, e non fa domande | sì, ma non gli piace} = Se sapessi leggere nel pensiero, non farei mai domande.
+% If you could have one superpower, what would it be? = Se potessi avere un superpotere, quale sarebbe?
+! If I can be invisible, I would listen to my boss. → If I could be invisible, I would listen to my boss. / If I could be invisible, I'd listen to my boss. = Se potessi essere invisibile, ascolterei il mio capo. // Con `would` ci vuole `could`.
+! What would you do if you would be rich? → What would you do if you were rich? = Che cosa faresti se fossi ricco? // Niente `would` dopo `if`.
+! If I had wings, I will fly. → If I had wings, I'd fly. / If I had wings, I would fly. = Se avessi le ali, volerei. // Ipotesi irreale: `would`.
+! I'd like read minds. → I'd like to read minds. = Mi piacerebbe leggere nel pensiero. // `would like to` + verbo.
+& wing | win
+
+### Traduci
+If I could choose, I'd live by the sea. = Se potessi scegliere, vivrei al mare.
+What would you do if you could fly? = Che cosa faresti se potessi volare?
+If I were invisible, I'd travel for free. = Se fossi invisibile, viaggerei gratis.
+I wouldn't like to know the future. | I wouldn't want to know the future. = Non mi piacerebbe conoscere il futuro.
+Where would you like to go? = Dove ti piacerebbe andare?
+It would be like a dream. = Sarebbe come un sogno.
+
+### Parla
+- Di' quale superpotere vorresti e perché. → I'd like to fly, because I'd never be stuck in traffic.
+- Fai a un amico una domanda impossibile. → Where would you go if you could travel in time?
+
+### Scrivi
+Scrivi che cosa faresti se potessi viaggiare nel tempo.
+modello: If I could travel in time, I'd go back to the day when my parents met. I'd sit in the same cafe and watch them. I wouldn't say anything, in case I changed the future. Then I'd come home for dinner.
+controlla: `could` o past simple dopo `if`?
+controlla: Almeno tre frasi con `would`?
+
+### Glossario
+mars = Marte
+
+## Giorno 188 | Decisioni difficili
+obiettivo: Discutere un dilemma: pro, contro e che cosa faresti.
+breve: `It depends.` = Dipende.
+breve: `On the one hand… on the other hand…`
+breve: `I'd probably…` · `I'd never…`
+breve: `It's up to you.` = Decidi tu.
+extra: Inventa un dilemma e chiedi a due persone che cosa farebbero.
+
+### Lezione
+#### Ragionare ad alta voce
+| Per | Frase |
+|---|---|
+| prendere tempo | `That's a difficult one.` |
+| un lato | `On the one hand…` |
+| l'altro lato | `On the other hand…` |
+| dire da che cosa dipende | `It depends on…` |
+| concludere | `In the end, I'd…` |
+
+---
+#### Quanto sei sicuro
+`I'd definitely…` · `I'd probably…` · `I might…` · `I'd never…`
+
+L'avverbio va dopo `would`: `I would probably tell her.` Nelle negazioni va prima: `I probably wouldn't.`
+
+---
+#### Espressioni
+`make a choice` · `make a decision` · `make up your mind`
+
+### Parole
+dilemma = dilemma [n] | It's a real dilemma. = È un bel dilemma.
+choice = scelta [n] | You have to make a choice. = Devi fare una scelta.
+option = possibilità, opzione [n] | We've got two options. = Abbiamo due possibilità.
+pros and cons = pro e contro [espr] | Let's look at the pros and cons. = Guardiamo i pro e i contro.
+consequence = conseguenza [n] | Think about the consequences. = Pensa alle conseguenze.
+fair = giusto, equo [agg] | That isn't fair. = Non è giusto.
+unfair = ingiusto [agg] | It would be unfair to the others. = Sarebbe ingiusto verso gli altri.
+cheat = imbrogliare; copiare (a un esame) [v] | He cheated in the exam. = Ha copiato all'esame.
+conscience = coscienza [n] | I've got a clear conscience. = Ho la coscienza pulita.
+honesty = onestà [n] | Honesty is important to me. = Per me l'onestà è importante.
+temptation = tentazione [n] | It's a big temptation. = È una grande tentazione.
+make up your mind = decidersi [v; made, made] | Make up your mind! = Deciditi!
+up to you = sta a te, decidi tu [espr] | It's up to you. = Decidi tu.
+depend = dipendere (depend on = dipendere da) [v] | It depends. = Dipende.
+till = cassa (di un negozio) [n] | There's a long queue at the till. = C'è una lunga coda alla cassa.
+
+### Dialogo | Too much change | Il resto sbagliato
+Sam: Something strange happened in a shop today. = Oggi in un negozio è successa una cosa strana.
+Eva: What? = Che cosa?
+Sam: I paid with ten pounds and got change for fifty. = Ho pagato con dieci sterline e mi hanno dato il resto di cinquanta.
+Eva: Did you tell the shop assistant? = L'hai detto alla commessa?
+Sam: Not yet. It's a big shop. They wouldn't even notice. = Non ancora. È un negozio grande. Non se ne accorgerebbero nemmeno.
+Eva: The girl at the till might have to pay it back. = La cassiera potrebbe doverli rimettere di tasca sua.
+Sam: I hadn't thought of that. = A questo non avevo pensato.
+Eva: What would you do if you were in her place? = Tu al suo posto che cosa faresti?
+Sam: I'd want the money back. = Vorrei riavere i soldi.
+Eva: So? = E allora?
+Sam: So I'll go back tomorrow. = Allora domani torno là.
+Eva: Today. By tomorrow it will be gone. = Oggi. Entro domani quei soldi saranno spariti.
+Sam: All right. Today. = Va bene. Oggi.
+
+### Domande
+? Che cosa è successo a Sam? {gli hanno dato troppo resto | gli hanno dato poco resto | ha perso i soldi}
+? Chi potrebbe rimetterci? {la cassiera | il direttore | Sam}
+? Che cosa decide di fare? {tornare nel negozio | tenere i soldi | darli in beneficenza}
+
+### Frasi
+It depends on the situation. = Dipende dalla situazione.
+On the one hand it's cheap, on the other hand it's far. = Da un lato costa poco, dall'altro è lontano.
+I'd probably tell the truth. = Probabilmente direi la verità.
+It's up to you. = Sta a te decidere.
+I can't make up my mind. = Non riesco a decidermi.
+That wouldn't be fair. = Non sarebbe giusto.
+
+### Esercizi
+? It depends ___ the price. {on | of | from} = Dipende dal prezzo.
+? It's up ___ you. {to | at | for} = Decidi tu.
+? I can't make ___ my mind. {up | on | out} = Non riesco a decidermi.
+? We have to ___ a choice. {make | do | take} = Dobbiamo fare una scelta.
+? «Conseguenza» {consequence | conscience | condition}
+? «Coscienza» {conscience | consequence | confidence}
+? «Ingiusto» {unfair | unlucky | unlimited}
+? «Copiare a un esame» {cheat | chat | check}
+> Dipende. → It depends. / That depends.
+> Non è giusto. → It isn't fair. / It's not fair. / That isn't fair. / That's not fair.
+~ Let's look at the pros and cons. = Guardiamo i pro e i contro.
+~ I'd never cheat in an exam. = Non copierei mai a un esame.
+@ If a friend asked me to lie for him, I'd probably say no. → Mentirebbe per un amico? {probabilmente no | sicuramente sì | dipende dall'amico} = Se un amico mi chiedesse di mentire per lui, probabilmente direi di no.
+% What would you do in my place? = Che cosa faresti al mio posto?
+! It depends from you. → It depends on you. = Dipende da te. // `depend on`.
+! I would never to lie to her. → I would never lie to her. / I'd never lie to her. = Non le mentirei mai. // Niente `to` dopo `would`.
+! It's up at you. → It's up to you. = Decidi tu. // L'espressione è `up to`.
+! If I would find a wallet, I'd hand it in. → If I found a wallet, I'd hand it in. / If I found a wallet, I would hand it in. = Se trovassi un portafoglio, lo consegnerei. // `if` + past simple.
+& fair | far
+
+### Traduci
+It's a difficult choice. = È una scelta difficile.
+It depends on the day. = Dipende dal giorno.
+I'd tell her the truth. | I would tell her the truth. = Le direi la verità.
+What would you do if you found a hundred pounds? | What would you do if you found one hundred pounds? = Che cosa faresti se trovassi cento sterline?
+You have to make up your mind. | You must make up your mind. | You need to make up your mind. = Devi deciderti.
+It isn't fair to the others. | It's not fair on the others. | It's not fair to the others. = Non è giusto verso gli altri.
+
+### Parla
+- Un amico ti chiede di mentire per lui: che cosa rispondi? → I'm sorry, but I wouldn't lie, even for you. It wouldn't be fair.
+- Di' che non riesci a decidere tra due cose. → I can't make up my mind: the sea or the mountains?
+
+### Scrivi
+Trovi per strada un portafoglio pieno di soldi: scrivi che cosa faresti.
+modello: That's a difficult one. On the one hand, I'd love to keep the money. On the other hand, it belongs to somebody, and they might need it. If I found it, I'd probably take it to the police station. I'd sleep better with a clear conscience.
+controlla: Un pro e un contro?
+controlla: Hai detto che cosa faresti e quanto ne sei sicuro?
+
+## Giorno 189 | Ripasso · The lottery ticket
+obiettivo: Rivedere i periodi ipotetici leggendo un racconto.
+
+### Lettura | The lottery ticket | Il biglietto della lotteria
+Every Friday, Pietro buys one lottery ticket. = Ogni venerdì Pietro compra un biglietto della lotteria.
+He always chooses the same numbers: his children's birthdays. = Sceglie sempre gli stessi numeri: i compleanni dei figli.
+"If I win," he says, "I'll buy a boat." = «Se vinco», dice, «mi compro una barca».
+His wife Rita has been hearing this for twenty years. = Sua moglie Rita lo sente ripetere da vent'anni.
+"If you saved the money instead," she says, "you'd already have a boat." = «Se invece quei soldi li mettessi da parte», dice lei, «la barca ce l'avresti già».
+One Friday Pietro is ill, so Rita buys the ticket for him. = Un venerdì Pietro è malato, così Rita compra il biglietto al posto suo.
+She can't remember the numbers, so she chooses different ones. = Non ricorda i numeri e ne sceglie altri.
+On Saturday evening Pietro looks for the ticket everywhere. = Il sabato sera Pietro cerca il biglietto dappertutto.
+His old numbers haven't won anything. = I suoi vecchi numeri non hanno vinto niente.
+"And yours?" he asks. = «E i tuoi?», chiede.
+Rita looks at the ticket for a long time. = Rita guarda il biglietto a lungo.
+"If I told you we were rich," she says slowly, "would you still want a boat?" = «Se ti dicessi che siamo ricchi», dice piano, «vorresti ancora una barca?»
+
+### Domande
+? Quando compra il biglietto Pietro? {ogni venerdì | ogni sabato | una volta all'anno}
+? Come sceglie i numeri? {sono i compleanni dei figli | li sceglie a caso | li sceglie Rita}
+? Che cosa gli consiglia Rita? {di mettere da parte quei soldi | di comprare due biglietti | di comprare una macchina}
+? Chi compra il biglietto quel venerdì? {Rita | Pietro | uno dei figli}
+
+### Scrivi
+Come finisce la storia? Scrivilo in quattro o cinque frasi.
+modello: Rita has won a lot of money. "If you do the washing-up for a year," she says, "I'll buy you a boat." Pietro agrees immediately. In the end they buy a boat, but Rita chooses its name.
+controlla: Almeno una frase con `if`?
+controlla: I tempi del racconto sono coerenti?
+
+### Parla
+- Di' che cosa faresti al posto di Rita. → If I were Rita, I'd book a long holiday and tell him later.
+- Riassumi la storia in due frasi. → Pietro always plays the same numbers. One day his wife chooses different ones and something happens.
+
+### Glossario
+immediately = subito

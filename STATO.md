@@ -12,9 +12,9 @@
 ## Lezioni scritte
 | Settimane | Giorni | Livello |
 |---|---|---|
-| 1 | 1-7 | A1 |
+| 1-4 (modulo 1) | 1-28 | A1 |
 
-**Prossimo passo:** settimana 2 (`corso/s02.txt`), seguendo il programma, poi in ordine fino alla 52.
+**Prossimo passo:** settimana 5 (`corso/s05.txt`), seguendo il programma, poi in ordine fino alla 52.
 L'obiettivo di ogni settimana è `python3 scripts/build.py` con **0 avvisi**.
 
 ## Dove sta cosa nell'app

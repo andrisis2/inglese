@@ -32,6 +32,7 @@ NOMI = set("""
 anna marco sara tom emma paolo giulia luca john mary peter james sophie lucy david kate ben alice jack olivia harry
 chloe sam laura paul mark julia andrea elena francesco chiara davide martina simone giorgio lisa mike nick amy dan
 rose george william charlotte daniel lily max oliver ruby leo mia noah ella oscar grace ahmed priya carlos yuki
+paola roberto stefano francesca sofia giovanni alessandro valentina federico silvia matteo nina eva
 brown smith jones taylor wilson evans green white black
 rossi bianchi conti verdi hans carlos yuki kat cate tim ted joan jon schmidt smyth
 london rome milan york manchester oxford cambridge brighton bristol liverpool edinburgh glasgow dublin
@@ -50,7 +51,7 @@ def _irr(base, *forme):
 
 
 _irr('be', 'am', 'is', 'are', 'was', 'were', 'been', 'being')
-for _riga in """
+_VERBI_IRR = """
 have has had having; do does did done doing; go goes went gone going; get gets got gotten getting; say says said;
 make made; take took taken; come came; see saw seen; know knew known; think thought; give gave given; find found;
 tell told; become became; leave left; feel felt; put; bring brought; begin began begun; keep kept; hold held;
@@ -68,7 +69,8 @@ forbid forbade forbidden; forgive forgave forgiven; mistake mistook mistaken; ov
 spring sprang sprung; stink stank stunk; wind wound; shine shone; show showed shown; sew sewn; sow sown; mow mown;
 saw sawn; prove proven; lay laid; bet; burst; cast; knit; thrust; upset; kneel knelt; leap leapt; lean leant;
 creep crept; weep wept; sweep swept; kneel; grind ground; wring wrung; cling clung; fling flung; sling slung
-""".split(';'):
+"""
+for _riga in _VERBI_IRR.split(';'):
     _p = _riga.split()
     if _p:
         _irr(_p[0], *_p[1:])
@@ -83,10 +85,14 @@ for _base, _forme in [('good', ['better', 'best']), ('well', ['better', 'best'])
     _irr(_base, *_forme)
 
 # Forme che presuppongono una grammatica non ancora spiegata: (giorno minimo)
-CANCELLI = {'was': 50, 'were': 50, "wasn't": 50, "weren't": 50, 'did': 55, "didn't": 55, 'will': 66, "won't": 66,
+CANCELLI = {"does": 25, "don't": 25, "doesn't": 25, 'can': 31, "can't": 31, 'cannot': 31, 'would': 34,
+            'was': 50, 'were': 50, "wasn't": 50, "weren't": 50, 'did': 55, "didn't": 55, 'will': 66, "won't": 66,
             'should': 80, "shouldn't": 80, 'must': 82, "mustn't": 82}
-PASSATI_IRREGOLARI = {f for f, b in IRREGOLARI.items() if any(x not in ('be', 'good', 'well', 'bad', 'far', 'much', 'many', 'little', 'old') for x in b)
-                      and not f.endswith('ing') and f not in ('has', 'does', 'goes', 'gets', 'says', 'read', 'put', 'let', 'set', 'cut', 'hit', 'hurt', 'cost', 'shut', 'fit', 'got', 'sheep', 'fish', 'people', 'men', 'women', 'children', 'teeth', 'feet', 'left')}
+# Le forme passate vere e proprie (non i plurali come «lives» e «leaves»): quelle che
+# sono anche presenti o parole comuni non contano.
+PASSATI_IRREGOLARI = {f for _r in _VERBI_IRR.split(';') for f in _r.split()[1:]
+                      if not f.endswith('ing')
+                      and f not in ('has', 'does', 'goes', 'gets', 'says', 'read', 'got', 'left', 'put', 'let', 'set', 'cut')}
 
 avvisi = []
 
@@ -143,10 +149,17 @@ def espandi(tok):
     return [t]
 
 
+# Parole che non sono plurali o forme flesse di altre («his» non viene da «hi»).
+NON_FLETTERE = set("""his its this yes is as us has was does goes gets says hers ours yours theirs news always
+sometimes perhaps across whose those these thus bus gas plus less unless lens""".split())
+
+
 def candidati(t):
     """Forme base possibili di una parola flessa."""
     c = [t]
     c += IRREGOLARI.get(t, [])
+    if t in NON_FLETTERE:
+        return c
 
     def agg(x):
         if len(x) > 1 and x not in c:
@@ -527,7 +540,8 @@ def testi_inglesi(d):
             out += [(n, a) for a in e['ok']]
         elif e['t'] == 's' and e.get('it'):
             intera = e['q'].replace('___', e['ok']) if '___' in e['q'] else e['q']
-            out.append((n, intera))
+            # tra parentesi nella domanda ci sono gli aiuti in italiano
+            out.append((n, re.sub(r'\([^)]*\)', ' ', intera)))
         elif e['t'] == 'p':
             continue
     if d.get('scrivi'):
@@ -744,6 +758,9 @@ def main():
             if p.get('nota'):
                 for extra_forma in re.findall(r'(?:past|passato|pl\.?|plurale)\s*:?\s*([A-Za-z\-]+)', p['nota']):
                     voc.aggiungi(extra_forma)
+                for americana in re.findall(r'in America:\s*([A-Za-z\-]+)', p['nota']):
+                    voc.aggiungi(americana)
+                    lessico.setdefault(americana.lower(), (p['it'], ipa.parola(americana), p['en']))
             if ' ' not in p['en']:
                 lessico.setdefault(p['en'].lower(), (p['it'], p['ipa'], p['en']))
         for k_, it_ in d['_gloss'].items():

@@ -1,0 +1,758 @@
+# Settimana 3 | Famiglia e casa
+
+## Giorno 15 | La famiglia
+obiettivo: Presentare la tua famiglia.
+breve: `mother, father, brother, sister, son, daughter, husband, wife`.
+breve: `parents` = i genitori, **non** «parenti» (quelli sono `relatives`).
+breve: `mum` e `dad` = mamma e papà (in America `mom`).
+extra: Disegna il tuo albero genealogico e scrivi accanto a ogni persona la parola inglese.
+
+### Lezione
+#### La famiglia
+
+| Lui | Lei |
+|---|---|
+| `father` / `dad` = padre, papà | `mother` / `mum` = madre, mamma |
+| `brother` = fratello | `sister` = sorella |
+| `son` = figlio | `daughter` = figlia |
+| `husband` = marito | `wife` = moglie |
+| `grandfather` = nonno | `grandmother` = nonna |
+| `uncle` = zio | `aunt` = zia |
+
+`cousin` vale per cugino e cugina; `grandparents` sono i nonni insieme.
+
+---
+#### Due trappole
+- `parents` = **genitori**. I «parenti» sono `relatives`.
+- `child` / `children` = bambino/i **e** figlio/i: `I've got two children` (lo vedrai presto).
+
+> `son` (figlio) si pronuncia esattamente come `sun` (sole): `/sʌn/`.
+
+---
+#### Pronuncia
+`mother`, `brother`: la vocale è una «a» breve `/ʌ/` e il `th` ha la voce `/ð/`: «mà-dhe», «brà-dhe».
+`daughter` «dòo-te», `cousin` «kàsn», `aunt` «aant».
+
+### Parole
+family = famiglia [n] | This is my family. = Questa è la mia famiglia.
+mother = madre [n] | My mother is a teacher. = Mia madre fa l'insegnante.
+mum = mamma [n; in America: mom] | Mum, where are you? = Mamma, dove sei?
+father = padre [n] | His father is a doctor. = Suo padre è medico.
+dad = papà [n] | My dad is at home. = Mio papà è a casa.
+parents = genitori [n; plurale] | My parents are from Naples. = I miei genitori sono di Napoli.
+son = figlio (maschio) [n] | Their son is ten. = Loro figlio ha dieci anni.
+daughter = figlia [n] | Her daughter is a student. = Sua figlia è studentessa.
+brother = fratello [n] | My brother is very young. = Mio fratello è molto giovane.
+sister = sorella [n] | Is she your sister? = È tua sorella?
+husband = marito [n] | Her husband is American. = Suo marito è americano.
+wife = moglie [n; pl. wives] | His wife is a nurse. = Sua moglie è infermiera.
+grandfather = nonno [n] | Our grandfather is in hospital. = Nostro nonno è in ospedale.
+grandmother = nonna [n] | My grandmother is ninety. = Mia nonna ha novant'anni.
+grandparents = nonni [n; plurale] | My grandparents are from Bari. = I miei nonni sono di Bari.
+uncle = zio [n] | Tom is my uncle. = Tom è mio zio.
+aunt = zia [n] | Her aunt is from London. = Sua zia è di Londra.
+cousin = cugino, cugina [n] | Marco is my cousin. = Marco è mio cugino.
+relative = parente [n] | These people are my relatives. = Queste persone sono mie parenti.
+
+### Dialogo | Family photos | Foto di famiglia
+Olivia: Is this your family? = È la tua famiglia?
+Marco: Yes, it is. These are my parents. = Sì. Questi sono i miei genitori.
+Olivia: Your mum is very young! = Tua mamma è giovanissima!
+Marco: She's fifty. And this is my dad. = Ha cinquant'anni. E questo è mio papà.
+Olivia: And who's this? Is she your sister? = E questa chi è? È tua sorella?
+Marco: No, she's my cousin Elena. She's from Turin. = No, è mia cugina Elena. È di Torino.
+Olivia: And the old man? = E il signore anziano?
+Marco: That's my grandfather. He's eighty-five. = È mio nonno. Ha ottantacinque anni.
+Olivia: Where is your brother? = Dov'è tuo fratello?
+Marco: He isn't in this photo. He's the photographer! = Non è in questa foto. È il fotografo!
+
+### Domande
+? Quanti anni ha la mamma di Marco? {50 | 85 | 15}
+? Chi è Elena? {la cugina di Marco | sua sorella | sua moglie}
+? Perché il fratello non è nella foto? {l'ha fatta lui | è a scuola | è a Torino}
+
+### Frasi
+These are my parents. = Questi sono i miei genitori.
+My sister is married. = Mia sorella è sposata.
+Is he your husband? = È tuo marito?
+Their daughter is two. = La loro figlia ha due anni.
+My grandparents are very nice. = I miei nonni sono molto simpatici.
+Who's that man? He's my uncle. = Chi è quell'uomo? È mio zio.
+
+### Esercizi
+? La madre di tua madre è tua… {grandmother | grandfather | aunt}
+? Il fratello di tua madre è tuo… {uncle | cousin | son}
+? Tuo padre e tua madre sono i tuoi… {parents | relatives | cousins}
+? Come si dice «figlia»? {daughter | sister | wife}
+? ___ is my brother. {He | She | They} = Lui è mio fratello.
+> nonna → grandmother
+> marito → husband
+> moglie → wife
+~ My parents are at home today. = Oggi i miei genitori sono a casa.
+~ Is your sister a student? = Tua sorella è una studentessa?
+@ My uncle is a chef. → Chi fa il cuoco? {lo zio | il padre | il cugino} = Mio zio fa il cuoco.
+% This is my daughter. = Questa è mia figlia.
+! My parents is at home. → My parents are at home. = I miei genitori sono a casa. // `parents` è plurale: `are`.
+! She is my son. → She is my daughter. / She's my daughter. = Lei è mia figlia. // `son` è il figlio maschio.
+! My relatives are fifty and fifty-two. → My parents are fifty and fifty-two. = I miei genitori hanno cinquanta e cinquantadue anni. // «Genitori» è `parents`; `relatives` sono i parenti.
+& aunt | ant
+
+### Traduci
+This is my mother. | This is my mum. = Questa è mia madre.
+My father is a driver. | My dad is a driver. = Mio padre fa l'autista.
+Are they your parents? = Sono i tuoi genitori?
+Her son is thirteen. = Suo figlio (di lei) ha tredici anni.
+His sister isn't married. = Sua sorella (di lui) non è sposata.
+My grandparents are very old. = I miei nonni sono molto vecchi.
+Is your uncle a doctor? = Tuo zio è medico?
+
+### Parla
+- Presenta tua madre o tuo padre. → This is my mother. Her name is Anna.
+- Di' quanti anni ha un tuo parente. → My grandfather is eighty.
+- Chiedi a un amico se quella è sua sorella. → Is she your sister?
+
+### Scrivi
+Presenta la tua famiglia (vera o inventata): nomi, età, lavori.
+modello: My mother is a teacher. Her name is Paola and she's fifty-two. My father is an engineer. My brother Luca is a student. He's nineteen.
+controlla: `his` per i maschi, `her` per le femmine?
+controlla: Con `parents` hai usato `are`?
+
+### Glossario
+photographer = fotografo
+ant = formica
+who's = chi è
+
+## Giorno 16 | Anna's brother: il possesso con 's
+obiettivo: Dire di chi è una cosa usando il nome del proprietario.
+breve: Il proprietario va **prima**, con `'s`: `Anna's bag` = la borsa di Anna.
+breve: Plurali in `-s`: solo l'apostrofo (`my parents' house`); plurali irregolari: `the children's room`.
+breve: `Whose is this?` → `It's Tom's.` / `It's mine.`
+extra: Guarda le cose in casa e di' di chi sono: `This is my sister's jacket.`
+
+### Lezione
+#### La `'s` del possesso
+In italiano: «la borsa **di Anna**». In inglese si gira la frase: **proprietario + `'s` + cosa**.
+- `Anna's bag` = la borsa di Anna
+- `my father's car` = la macchina di mio padre
+- `the doctor's office` = lo studio del medico
+
+> Con le persone non si dice `the bag of Anna`.
+
+---
+#### Plurali
+| Proprietario | Si scrive |
+|---|---|
+| uno (`my parent`) | `my parent's car` |
+| tanti in `-s` (`my parents`) | `my parents' car` |
+| plurale irregolare (`the children`) | `the children's toys` |
+
+---
+#### Tre `'s` diverse
+- `Tom's a student.` → Tom **is** a student.
+- `Tom's bike is new.` → la bici **di** Tom.
+- (domani) `Tom's got a bike.` → Tom **has** got.
+
+Si capisce dalle parole che vengono dopo. Con le cose invece si usa spesso `of` o si affiancano i nomi: `the car door` = la portiera.
+
+---
+#### Il mio, il tuo
+`It's mine.` = È mio. `Is this yours?` = È tuo?
+La `'s` si pronuncia `/s/` (`Kate's`), `/z/` (`Anna's`) o `/ɪz/` (`James's`).
+
+### Parole
+for = per [prep] | This present is for my mum. = Questo regalo è per mia mamma.
+mine = il mio, la mia (di me) [pron] | That jacket is mine. = Quella giacca è mia.
+yours = il tuo, la tua (di te) [pron] | Is this pen yours? = È tua questa penna?
+bike = bici [n] | This is my sister's bike. = Questa è la bici di mia sorella.
+laptop = computer portatile [n] | Whose laptop is this? = Di chi è questo portatile?
+jacket = giacca, giubbotto [n] | Marco's jacket is black. = La giacca di Marco è nera.
+coat = cappotto [n] | Mum's coat is red. = Il cappotto di mamma è rosso.
+shoes = scarpe [n; plurale] | Are these your brother's shoes? = Sono le scarpe di tuo fratello?
+hat = cappello [n] | My grandfather's hat is very old. = Il cappello di mio nonno è vecchissimo.
+T-shirt = maglietta [n] | Is this Tom's T-shirt? = È la maglietta di Tom?
+ball = palla, pallone [n] | The children's ball is yellow. = Il pallone dei bambini è giallo.
+toy = giocattolo [n] | These are the baby's toys. = Questi sono i giocattoli del bebè.
+present = regalo [n] | This is Dad's present. = Questo è il regalo per papà.
+birthday = compleanno [n] | Today is my father's birthday. = Oggi è il compleanno di mio padre.
+party = festa [n] | Is Julia's party today? = La festa di Julia è oggi?
+neighbour = vicino di casa [n; in America: neighbor] | Our neighbour's dog is big. = Il cane del nostro vicino è grande.
+best friend = migliore amico, migliore amica [n] | Sara is my best friend. = Sara è la mia migliore amica.
+
+### Dialogo | Whose jacket is this? | Di chi è questa giacca?
+Ben: Whose jacket is this? = Di chi è questa giacca?
+Sophie: What colour is it? = Di che colore è?
+Ben: It's black. Is it yours? = Nera. È tua?
+Sophie: No, it isn't mine. It's Lily's jacket. = No, non è mia. È la giacca di Lily.
+Ben: And these shoes? = E queste scarpe?
+Sophie: They're my brother's shoes. = Sono le scarpe di mio fratello.
+Ben: And whose is that big box? = E di chi è quello scatolone?
+Sophie: It's for Dad. Today is his birthday! = È per papà. Oggi è il suo compleanno!
+Ben: Really? Is the party here? = Davvero? La festa è qui?
+Sophie: No, it's at my grandparents' house. = No, è a casa dei miei nonni.
+
+### Domande
+? Di chi è la giacca nera? {di Lily | di Sophie | di Ben}
+? Di chi sono le scarpe? {del fratello di Sophie | di suo padre | di Ben}
+? Dov'è la festa? {a casa dei nonni | a casa di Lily | al ristorante}
+
+### Frasi
+It's Anna's bag. = È la borsa di Anna.
+Whose is this? = Di chi è questo?
+It's my mum's car. = È la macchina di mia mamma.
+That's not mine. = Quello non è mio.
+Is this phone yours? = È tuo questo telefono?
+My parents' house is small. = La casa dei miei genitori è piccola.
+
+### Esercizi
+? La bici di Paolo {Paolo's bike | the bike of Paolo | Paolo bike's}
+? La casa dei miei genitori {my parents' house | my parent's house | my parents's house}
+? La stanza dei bambini {the children's room | the childrens' room | the childs' room}
+? Is this your pen? No, it isn't ___. {mine | my | me} = È tua questa penna? No, non è mia.
+? This is ___ car. {my father's | my father | of my father} = Questa è la macchina di mio padre.
+> La borsa di mia sorella è rossa. → My sister's bag is red.
+> Di chi è questo cappello? → Whose hat is this? / Whose is this hat?
+~ Our neighbour's dog is very big. = Il cane del nostro vicino è molto grande.
+~ My grandfather's glasses are on the table. = Gli occhiali di mio nonno sono sul tavolo.
+@ It's Tom's T-shirt. → Di chi è la maglietta? {di Tom | di Tim | di Sam} = È la maglietta di Tom.
+@ The present is for Mum. → Per chi è il regalo? {per la mamma | per il papà | per il bambino} = Il regalo è per la mamma.
+% Whose shoes are these? = Di chi sono queste scarpe?
+! The car of Marco is new. → Marco's car is new. = La macchina di Marco è nuova. // Con le persone si usa `'s`.
+! This is the bag of my mum. → This is my mum's bag. = Questa è la borsa di mia mamma. // Proprietario + `'s` + cosa.
+! It's the my sister's bike. → It's my sister's bike. / It is my sister's bike. = È la bici di mia sorella. // Niente articolo davanti a `my`.
+& hat | hut
+
+### Traduci
+It's Julia's laptop. = È il portatile di Julia.
+This is my brother's jacket. = Questa è la giacca di mio fratello.
+Are these your parents' keys? = Sono le chiavi dei tuoi genitori?
+That ball isn't mine. = Quella palla non è mia.
+Today is my mother's birthday. | It's my mother's birthday today. = Oggi è il compleanno di mia madre.
+The children's toys are in the box. = I giocattoli dei bambini sono nella scatola.
+
+### Parla
+- Di' di chi è una cosa in casa tua. → This is my mum's coat.
+- Chiedi di chi è una giacca. → Whose jacket is this?
+- Di' che una cosa non è tua. → It isn't mine.
+
+### Scrivi
+Descrivi cinque cose della tua famiglia: di chi sono e come sono.
+modello: My dad's car is old. My mum's bag is red. My sister's bike is new. My parents' house is small. The baby's toys are beautiful.
+controlla: L'apostrofo è prima della `s` con una persona, dopo con più persone (`parents'`)?
+controlla: Il proprietario viene prima della cosa?
+
+### Glossario
+hut = capanna
+house = casa
+room = stanza
+
+## Giorno 17 | Have got: avere
+obiettivo: Dire che cosa hai e descrivere una persona.
+breve: `I've got` = ho, `he's got` / `she's got` = lui/lei ha.
+breve: Domande: `Have you got…?` – `Yes, I have. / No, I haven't.`
+breve: Età, fame, freddo e caldo restano con **be**: `I'm twenty, I'm hungry`.
+extra: Descrivi ad alta voce un familiare: capelli, occhi, statura, che cosa ha.
+
+### Lezione
+#### Avere: `have got`
+
+| Soggetto | Forma lunga | Forma corta |
+|---|---|---|
+| I / you / we / they | `have got` | `I've got` |
+| he / she / it | `has got` | `he's got` |
+
+`I've got two sisters.` = Ho due sorelle.
+`Anna's got a new bike.` = Anna ha una bici nuova.
+
+---
+#### Domande e negazioni
+- `Have you got a car?` – `Yes, I have.` / `No, I haven't.`
+- `Has he got a dog?` – `Yes, he has.` / `No, he hasn't.`
+- `I haven't got a pet.` = Non ho animali.
+
+> In America si dice spesso `I have a car` e `Do you have…?`: lo sentirai nei film.
+
+---
+#### Descrivere le persone
+`She's got long hair and green eyes.` = Ha i capelli lunghi e gli occhi verdi.
+`hair` (i capelli) è **singolare** e senza articolo.
+`tall` = alto, `short` = basso (e corto).
+
+Per chiedere com'è una persona: `What's your boss like?` = Com'è il tuo capo? (qui `like` non vuol dire «piacere»).
+
+---
+#### Attenzione a «avere»
+In italiano «ho fame», «ho vent'anni», «ho freddo»; in inglese si usa **be**: `I'm hungry`, `I'm twenty`, `I'm cold`.
+
+### Parole
+have got = avere (io, tu, noi, loro) [v] | I've got two sisters. = Ho due sorelle.
+has got = ha (lui, lei) [v] | He's got a new laptop. = Ha un portatile nuovo.
+what's he like? = com'è (lui)? [espr] | Your new boss: what's he like? = Il tuo nuovo capo: com'è?
+hair = capelli [n; singolare] | Her hair is very beautiful. = I suoi capelli sono bellissimi.
+long = lungo [agg] | My sister's got long hair. = Mia sorella ha i capelli lunghi.
+short = corto; basso (di statura) [agg] | He's got short hair. = Ha i capelli corti.
+tall = alto (di statura) [agg] | My dad is very tall. = Mio papà è molto alto.
+curly = riccio [agg] | Anna's got curly hair. = Anna ha i capelli ricci.
+blond = biondo [agg] | Their son is blond. = Il loro figlio è biondo.
+dark = scuro [agg] | I've got dark eyes. = Ho gli occhi scuri.
+eye = occhio [n] | He's got blue eyes. = Ha gli occhi azzurri.
+beard = barba [n] | Has your uncle got a beard? = Tuo zio ha la barba?
+problem = problema [n] | I've got a problem. = Ho un problema.
+idea = idea [n] | Have you got an idea? = Hai un'idea?
+question = domanda [n] | We've got a question. = Abbiamo una domanda.
+time = tempo (a disposizione) [n] | Have you got time today? = Hai tempo oggi?
+ticket = biglietto [n] | I've got two tickets for the party. = Ho due biglietti per la festa.
+
+### Dialogo | My new boss | Il mio nuovo capo
+Mia: Have you got a new boss? = Hai un nuovo capo?
+Leo: Yes, I have. Her name is Grace. = Sì. Si chiama Grace.
+Mia: What's she like? = Com'è?
+Leo: She's tall and she's got short dark hair. = È alta e ha i capelli corti e scuri.
+Mia: Has she got glasses? = Ha gli occhiali?
+Leo: No, she hasn't. She's got beautiful green eyes. = No. Ha dei bellissimi occhi verdi.
+Mia: Is she nice? = È simpatica?
+Leo: Very nice. But we've got a problem: her dog is in the office! = Molto. Ma abbiamo un problema: il suo cane è in ufficio!
+Mia: A dog? Has it got a name? = Un cane? Ha un nome?
+Leo: Yes, it has. Its name is Boss. = Sì. Si chiama Boss.
+
+### Domande
+? Come sono i capelli di Grace? {corti e scuri | lunghi e biondi | ricci e rossi}
+? Grace ha gli occhiali? {no | sì | solo in ufficio}
+? Qual è il problema? {il cane è in ufficio | il capo non è simpatico | il cane non ha un nome}
+
+### Frasi
+I've got a brother and a sister. = Ho un fratello e una sorella.
+Have you got a car? = Hai la macchina?
+No, I haven't. = No, non ce l'ho.
+She's got long blond hair. = Ha i capelli lunghi e biondi.
+He hasn't got a beard. = Lui non ha la barba.
+What's your sister like? = Com'è tua sorella?
+
+### Esercizi
+? She ___ got two children. {has | have | is} = Lei ha due figli.
+? We ___ got a big flat. {have | has | are} = Abbiamo un appartamento grande.
+? Have you got a dog? Yes, I ___. {have | am | has} = Hai un cane? Sì.
+? Has your sister got a bike? No, she ___. {hasn't | haven't | isn't} = Tua sorella ha la bici? No.
+? Ho vent'anni. {I'm twenty. | I've got twenty years. | I have twenty.}
+? Ho fame. {I'm hungry. | I've got hungry. | I have hunger.}
+> Ho una domanda. → I've got a question. / I have got a question. / I have a question.
+> Mio padre ha la barba. → My father has got a beard. / My father's got a beard. / My dad has got a beard. / My dad's got a beard. / My father has a beard.
+~ Has your brother got blue eyes? = Tuo fratello ha gli occhi azzurri?
+@ He's got curly hair. → Com'è? {ha i capelli ricci | ha i capelli corti | ha la barba} = Ha i capelli ricci.
+@ I haven't got a ticket. → Che cosa senti? {non ho il biglietto | ho un biglietto | non ho tempo} = Non ho il biglietto.
+% We've got an idea. = Abbiamo un'idea.
+! My sister have got long hair. → My sister has got long hair. / My sister's got long hair. = Mia sorella ha i capelli lunghi. // Con he/she/it: `has`.
+! She's got the hair blond. → She's got blond hair. = Ha i capelli biondi. // Niente `the` e l'aggettivo prima.
+! I've got cold. → I'm cold. / I am cold. = Ho freddo. // Il freddo vuole `be`. (`I've got a cold` = ho il raffreddore.)
+! His hairs are short. → His hair is short. = Ha i capelli corti. // `hair` (i capelli) è singolare.
+& has | as
+
+### Traduci
+I've got a dog and a cat. = Ho un cane e un gatto.
+Have you got an umbrella? = Hai un ombrello?
+My mother has got green eyes. | My mum has got green eyes. | My mother's got green eyes. = Mia madre ha gli occhi verdi.
+He hasn't got a car. = Lui non ha la macchina.
+Has she got a brother? = (Lei) ha un fratello?
+We haven't got time. = Non abbiamo tempo.
+I'm hot. = Ho caldo.
+
+### Parla
+- Di' quanti fratelli e sorelle hai. → I've got one brother and two sisters.
+- Descrivi i tuoi capelli e i tuoi occhi. → I've got short dark hair and brown eyes.
+- Chiedi a un amico se ha un animale. → Have you got a pet?
+
+### Scrivi
+Descrivi un amico o un familiare: statura, capelli, occhi e due cose che ha.
+modello: My best friend is tall. She's got long curly hair and brown eyes. She's got a dog and a small red car. She hasn't got a bike.
+controlla: Con `he` / `she` hai usato `has got`?
+controlla: `hair` è al singolare e senza `a`?
+
+### Glossario
+as = come
+
+## Giorno 18 | La casa e le stanze
+obiettivo: Nominare le stanze e i mobili e parlare di casa tua.
+breve: `house` = casa (l'edificio), `flat` = appartamento, `home` = casa (dove vivi).
+breve: `ground floor` = piano terra, `first floor` = primo piano.
+breve: Stanze: `kitchen, living room, bedroom, bathroom`.
+extra: Gira per casa e nomina ad alta voce ogni stanza e ogni mobile.
+
+### Lezione
+#### Casa o appartamento?
+- `house` = casa (di solito con il giardino)
+- `flat` (America: `apartment`) = appartamento
+- `home` = casa, nel senso di «dove si vive»: `I'm at home.` = Sono a casa.
+
+---
+#### Le stanze
+`kitchen` cucina · `living room` soggiorno · `bedroom` camera da letto · `bathroom` bagno · `garden` giardino · `balcony` balcone
+
+> In inglese serve l'articolo: `Mum is in **the** kitchen.`
+
+---
+#### I piani
+| Britannico | Italiano |
+|---|---|
+| `ground floor` | piano terra |
+| `first floor` | primo piano |
+| `upstairs` | di sopra |
+| `downstairs` | di sotto |
+
+> In America il `first floor` è il piano terra!
+
+### Parole
+house = casa (edificio) [n] | It's a big house. = È una casa grande.
+flat = appartamento [n; in America: apartment] | Our flat is small but nice. = Il nostro appartamento è piccolo ma bello.
+room = stanza, camera [n] | This room is very big. = Questa stanza è molto grande.
+kitchen = cucina (stanza) [n] | Mum is in the kitchen. = La mamma è in cucina.
+living room = soggiorno, salotto [n] | The TV is in the living room. = La tv è in soggiorno.
+bedroom = camera da letto [n] | Our bedroom is blue. = La nostra camera è blu.
+bathroom = bagno [n] | Where's the bathroom, please? = Dov'è il bagno, per favore?
+garden = giardino [n] | The children are in the garden. = I bambini sono in giardino.
+balcony = balcone [n] | We've got a small balcony. = Abbiamo un piccolo balcone.
+floor = pavimento; piano [n] | The ball is on the floor. = La palla è sul pavimento.
+upstairs = di sopra [avv] | The bathroom is upstairs. = Il bagno è di sopra.
+downstairs = di sotto [avv] | Dad is downstairs. = Papà è di sotto.
+bed = letto [n] | My bed is very old. = Il mio letto è molto vecchio.
+sofa = divano [n] | The cat is on the sofa. = Il gatto è sul divano.
+wardrobe = armadio (per i vestiti) [n] | Your coat is in the wardrobe. = Il tuo cappotto è nell'armadio.
+desk = scrivania [n] | His laptop is on the desk. = Il suo portatile è sulla scrivania.
+fridge = frigorifero [n] | The milk is in the fridge. = Il latte è in frigo.
+shower = doccia [n] | The shower is very small. = La doccia è molto piccola.
+TV = televisione [n] | Is the TV new? = La tv è nuova?
+welcome = benvenuto [inter] | Welcome to our home! = Benvenuti a casa nostra!
+
+### Dialogo | Welcome to my flat | Benvenuta a casa mia
+Lily: Welcome to my new flat! = Benvenuta nel mio nuovo appartamento!
+Grace: Thank you. Wow, it's beautiful! = Grazie. Wow, è bellissimo!
+Lily: This is the living room. = Questo è il soggiorno.
+Grace: What a big sofa! Is it new? = Che divano grande! È nuovo?
+Lily: No, it's my aunt's old sofa. = No, è il vecchio divano di mia zia.
+Grace: And the kitchen? = E la cucina?
+Lily: It's here. It's small, but it's got a big fridge. = È qui. È piccola, ma ha un frigorifero grande.
+Grace: Have you got a garden? = Hai un giardino?
+Lily: No, I haven't. But I've got a balcony. = No. Ma ho un balcone.
+Grace: Great! And where's the bathroom? = Che bello! E il bagno?
+Lily: It's upstairs. My bedroom is upstairs too. = È di sopra. Anche la mia camera è di sopra.
+
+### Domande
+? Il divano è… {il vecchio divano della zia | nuovo | piccolo}
+? La cucina è… {piccola, con un frigorifero grande | grande | di sopra}
+? Lily ha un giardino? {no, un balcone | sì | no, niente}
+
+### Frasi
+Welcome to our house! = Benvenuto a casa nostra!
+Where's the bathroom? = Dov'è il bagno?
+The kitchen is downstairs. = La cucina è di sotto.
+We've got three bedrooms. = Abbiamo tre camere da letto.
+My room is very small. = La mia stanza è molto piccola.
+Has your flat got a balcony? = Il tuo appartamento ha un balcone?
+
+### Esercizi
+? La cucina (la stanza) {kitchen | chicken | cook}
+? Il piano terra (britannico) {ground floor | first floor | earth floor}
+? Dove dormi? {in the bedroom | in the bathroom | in the kitchen}
+? Dove fai la doccia? {in the bathroom | in the living room | in the garden}
+? L'appartamento (britannico) {flat | floor | plate}
+> il frigorifero → fridge / the fridge
+> il soggiorno → living room / the living room
+~ My parents' bedroom is upstairs. = La camera dei miei genitori è di sopra.
+~ Has your house got a garden? = La tua casa ha un giardino?
+@ The cat is in the wardrobe! → Dov'è il gatto? {nell'armadio | in giardino | sul letto} = Il gatto è nell'armadio!
+@ Dad's in the kitchen. → Dov'è papà? {in cucina | in bagno | in soggiorno} = Papà è in cucina.
+% The bathroom is upstairs. = Il bagno è di sopra.
+! My flat has got two rooms of bed. → My flat has got two bedrooms. / My flat's got two bedrooms. = Il mio appartamento ha due camere da letto. // La camera da letto è `bedroom`.
+! Mum is in kitchen. → Mum is in the kitchen. / Mum's in the kitchen. = La mamma è in cucina. // In inglese serve `the`.
+! The TV is in the salon. → The TV is in the living room. = La tv è in salotto. // Il salotto è la `living room`; `salon` è il salone di bellezza.
+& floor | flour
+
+### Traduci
+This is our new house. = Questa è la nostra casa nuova.
+Where is the kitchen? | Where's the kitchen? = Dov'è la cucina?
+The keys are on my desk. = Le chiavi sono sulla mia scrivania.
+My brother's room is downstairs. = La camera di mio fratello è di sotto.
+We've got a big garden. | We have got a big garden. = Abbiamo un giardino grande.
+Is your bed new? = Il tuo letto è nuovo?
+
+### Parla
+- Di' com'è casa tua. → My flat is small, but it's nice.
+- Di' dov'è il bagno. → The bathroom is upstairs.
+- Chiedi a un amico se ha un giardino. → Have you got a garden?
+
+### Scrivi
+Descrivi casa tua in 4-6 frasi.
+modello: I've got a small flat. It's got a living room, a kitchen, two bedrooms and a bathroom. My bedroom is blue. We haven't got a garden, but we've got a balcony.
+controlla: Stanze e mobili con le parole giuste (`flat`, `living room`, `bedroom`)?
+controlla: `I've got` per quello che hai, `it's got` per quello che ha la casa.
+
+### Glossario
+milk = latte
+flour = farina
+salon = salone di bellezza
+wow = wow
+
+## Giorno 19 | There is, there are
+obiettivo: Dire che cosa c'è in un posto.
+breve: `There is` (`There's`) + uno = c'è; `There are` + tanti = ci sono.
+breve: Domanda: `Is there…?` / `Are there…?` – `Yes, there is.`
+breve: `How many … are there?` = Quanti … ci sono?
+extra: Guarda una stanza e descrivila: `There's a…, there are two…`.
+
+### Lezione
+#### C'è, ci sono
+- `There's a cat on the sofa.` = C'è un gatto sul divano.
+- `There are two chairs.` = Ci sono due sedie.
+
+Nelle liste il verbo segue il **primo** elemento: `There's a sofa, a table and two chairs.`
+
+---
+#### Negazioni e domande
+- `There isn't a garden.` = Non c'è il giardino.
+- `There aren't two beds.` = Non ci sono due letti.
+- `Is there a shower?` – `Yes, there is.` / `No, there isn't.`
+- `How many bedrooms are there?` = Quante camere ci sono?
+
+---
+#### C'è o è?
+| Italiano | Inglese |
+|---|---|
+| **C'è** un libro sul tavolo. | `There's a book on the table.` |
+| Il libro **è** sul tavolo. | `The book is on the table.` |
+
+> `there` (lì, ci) e `their` (loro) si pronunciano uguali, come anche `they're`.
+
+### Parole
+there is = c'è [espr] | There is a dog in the garden. = C'è un cane in giardino.
+there are = ci sono [espr] | There are four chairs in the kitchen. = Ci sono quattro sedie in cucina.
+how many = quanti, quante [espr] | How many rooms are there? = Quante stanze ci sono?
+picture = quadro, immagine [n] | There's a picture on the wall. = C'è un quadro sulla parete.
+wall = parete, muro [n] | The walls are white. = Le pareti sono bianche.
+mirror = specchio [n] | There's a big mirror in the bathroom. = C'è un grande specchio in bagno.
+lamp = lampada [n] | There's a lamp on the desk. = C'è una lampada sulla scrivania.
+plant = pianta [n] | Are there plants on your balcony? = Ci sono piante sul tuo balcone?
+carpet = tappeto, moquette [n] | The carpet is grey. = Il tappeto è grigio.
+curtain = tenda [n] | The curtains are yellow. = Le tende sono gialle.
+cupboard = credenza, armadietto [n] | There are glasses in the cupboard. = Ci sono bicchieri nella credenza.
+clock = orologio (da parete) [n] | The clock on the wall is wrong. = L'orologio sulla parete è sbagliato.
+shelf = mensola, scaffale [n; pl. shelves] | There are books on the shelf. = Ci sono libri sulla mensola.
+stairs = scale [n; plurale] | The stairs are very old. = Le scale sono molto vecchie.
+garage = garage [n] | Is there a garage? = C'è un garage?
+
+### Dialogo | A flat for rent | Un appartamento in affitto
+Agent: So, this is the flat. = Allora, questo è l'appartamento.
+Paul: How many bedrooms are there? = Quante camere ci sono?
+Agent: There are two bedrooms and one bathroom. = Ci sono due camere e un bagno.
+Paul: Is there a garden? = C'è un giardino?
+Agent: No, there isn't. But there's a big balcony. = No. Ma c'è un grande balcone.
+Paul: Is there a fridge in the kitchen? = C'è il frigorifero in cucina?
+Agent: Yes, there is. And there's a table and four chairs. = Sì. E ci sono un tavolo e quattro sedie.
+Paul: Are there two beds? = Ci sono due letti?
+Agent: No, there aren't. There's one bed and a sofa bed. = No. C'è un letto e un divano letto.
+Paul: And is it expensive? = Ed è caro?
+Agent: Well, it's not cheap! = Beh, non è economico!
+
+### Domande
+? Quante camere ci sono? {due | una | quattro}
+? C'è un giardino? {no, un balcone | sì, piccolo | no, niente}
+? L'appartamento è economico? {no | sì | molto}
+
+### Frasi
+There's a cat on your bed! = C'è un gatto sul tuo letto!
+There are two windows in my room. = Nella mia stanza ci sono due finestre.
+Is there a shower? = C'è la doccia?
+No, there isn't. = No, non c'è.
+There aren't plants in the office. = In ufficio non ci sono piante.
+How many chairs are there? = Quante sedie ci sono?
+
+### Esercizi
+? ___ a mirror in the bathroom. {There's | There are | It is} = C'è uno specchio in bagno.
+? ___ two lamps on the table. {There are | There is | They are} = Ci sono due lampade sul tavolo.
+? Where's the key? ___ on the table. {It's | There's | There are} = Dov'è la chiave? È sul tavolo.
+? ___ a garage? No, there isn't. {Is there | Are there | There is} = C'è un garage? No.
+? How many rooms ___ there? {are | is | have} = Quante stanze ci sono?
+> C'è una pianta sul balcone. → There's a plant on the balcony. / There is a plant on the balcony.
+> Ci sono tre quadri sulla parete. → There are three pictures on the wall.
+~ Is there a clock in your kitchen? = C'è un orologio nella tua cucina?
+~ There aren't curtains in the living room. = In soggiorno non ci sono tende.
+@ There's a dog in the garage. → Che cosa c'è nel garage? {un cane | un gatto | una macchina} = C'è un cane nel garage.
+@ There are five books on the shelf. → Quanti libri ci sono? {5 | 9 | 2} = Ci sono cinque libri sulla mensola.
+% There aren't two sofas. = Non ci sono due divani.
+! There is two windows. → There are two windows. = Ci sono due finestre. // Plurale: `there are`.
+! Is a garden? → Is there a garden? = C'è un giardino? // Manca `there`.
+! Have a lamp on the desk. → There's a lamp on the desk. / There is a lamp on the desk. = C'è una lampada sulla scrivania. // «C'è» non si dice con `have`.
+! Their are books on the floor. → There are books on the floor. = Ci sono libri sul pavimento. // `their` = loro; `there` = ci.
+
+### Traduci
+There's a sofa in the living room. = In soggiorno c'è un divano.
+There are two bathrooms in this house. = In questa casa ci sono due bagni.
+Is there a mirror in your bedroom? = C'è uno specchio in camera tua?
+There isn't a desk here. = Qui non c'è una scrivania.
+How many beds are there? = Quanti letti ci sono?
+There are beautiful plants in the garden. = In giardino ci sono piante bellissime.
+
+### Parla
+- Di' che cosa c'è nella tua camera. → There's a bed, a desk and a wardrobe.
+- Chiedi se c'è un bagno. → Is there a bathroom, please?
+- Di' quante stanze ci sono a casa tua. → There are four rooms in my flat.
+
+### Scrivi
+Descrivi la tua stanza preferita con `there is` e `there are`.
+modello: My favourite room is the living room. There's a big sofa and a small table. There are two pictures on the wall. There isn't a TV.
+controlla: `there is` con una cosa, `there are` con più cose?
+controlla: Non hai confuso `there`, `their` e `they're`?
+
+### Glossario
+so = allora, quindi
+well = beh
+agent = agente immobiliare
+
+## Giorno 20 | Dove sta? Le preposizioni di luogo
+obiettivo: Dire dove sono le cose.
+breve: `in, on, under, next to, between, behind, in front of, near, above`.
+breve: `in front of` = davanti a; `opposite` = di fronte (dall'altra parte).
+breve: Alla parete si dice `on the wall`; nella foto `in the photo`.
+extra: Nascondi un oggetto e descrivi a qualcuno dov'è (anche a te stesso, ad alta voce).
+
+### Lezione
+#### Le preposizioni
+
+| Inglese | Italiano |
+|---|---|
+| `in` | in, dentro |
+| `on` | su, sopra (a contatto) |
+| `under` | sotto |
+| `above` | sopra (senza toccare) |
+| `next to` | accanto a |
+| `near` | vicino a |
+| `between` | tra (due cose) |
+| `behind` | dietro |
+| `in front of` | davanti a |
+| `opposite` | di fronte a |
+
+---
+#### Due trappole
+- `in front of` = davanti; `opposite` = dall'altra parte, faccia a faccia: `The shop is opposite the school.`
+- Alla parete: `on the wall`. Nella foto: `in the photo` (mai `on the photo`).
+
+---
+#### Destra e sinistra
+`on the left` = a sinistra · `on the right` = a destra · `in the middle` = in mezzo · `in the corner` = nell'angolo
+
+### Parole
+under = sotto [prep] | The cat is under the table. = Il gatto è sotto il tavolo.
+above = sopra (senza toccare) [prep] | There's a mirror above the desk. = C'è uno specchio sopra la scrivania.
+next to = accanto a [prep] | The bathroom is next to my room. = Il bagno è accanto alla mia stanza.
+near = vicino a [prep] | Is your flat near the hospital? = Il tuo appartamento è vicino all'ospedale?
+between = tra (due) [prep] | The lamp is between the bed and the window. = La lampada è tra il letto e la finestra.
+behind = dietro [prep] | The keys are behind the computer. = Le chiavi sono dietro il computer.
+in front of = davanti a [prep] | There's a car in front of the house. = C'è una macchina davanti a casa.
+opposite = di fronte a [prep] | The shop is opposite the school. = Il negozio è di fronte alla scuola.
+left = sinistra [n] | The kitchen is on the left. = La cucina è a sinistra.
+right = destra [n] | The bathroom is on the right. = Il bagno è a destra.
+middle = mezzo, centro [n] | The table is in the middle of the room. = Il tavolo è in mezzo alla stanza.
+corner = angolo [n] | The plant is in the corner. = La pianta è nell'angolo.
+drawer = cassetto [n] | Your wallet is in the drawer. = Il tuo portafoglio è nel cassetto.
+remote control = telecomando [n] | Where's the remote control? = Dov'è il telecomando?
+
+### Dialogo | Where are my glasses? | Dove sono i miei occhiali?
+Dad: Where are my glasses? = Dove sono i miei occhiali?
+Lucy: Are they on your desk? = Sono sulla scrivania?
+Dad: No, they aren't. My laptop is on the desk. = No. Sulla scrivania c'è il portatile.
+Lucy: In the drawer next to your bed? = Nel cassetto accanto al letto?
+Dad: No. And they aren't under the bed! = No. E non sono sotto il letto!
+Lucy: Are they in the bathroom, near the mirror? = Sono in bagno, vicino allo specchio?
+Dad: No, they aren't there. = No, lì non ci sono.
+Lucy: Dad… = Papà…
+Dad: What? = Cosa?
+Lucy: Your glasses are on your head! = Hai gli occhiali in testa!
+
+### Domande
+? Che cosa cerca il papà? {gli occhiali | le chiavi | il portatile}
+? Dove sono alla fine? {in testa | in bagno | sotto il letto}
+? Che cosa c'è sulla scrivania? {il portatile | gli occhiali | il cassetto}
+
+### Frasi
+It's under the sofa. = È sotto il divano.
+The shop is next to the bar. = Il negozio è accanto al bar.
+There's a lamp behind the sofa. = C'è una lampada dietro il divano.
+The children are in front of the TV. = I bambini sono davanti alla tv.
+My school is opposite the hospital. = La mia scuola è di fronte all'ospedale.
+The photo is between two books. = La foto è tra due libri.
+
+### Esercizi
+? The cat is ___ the bed. (sotto) {under | on | between} = Il gatto è sotto il letto.
+? The picture is ___ the wall. (alla parete) {on | in | under} = Il quadro è alla parete.
+? The bathroom is ___ the kitchen. (accanto) {next to | near of | in front to} = Il bagno è accanto alla cucina.
+? «Tra il letto e la finestra» {between the bed and the window | behind the bed and the window | in the middle the bed and the window}
+? «Davanti a casa» {in front of the house | opposite of the house | before of the house}
+? Where are the keys? ___ in the drawer. {They're | It's | There} = Dove sono le chiavi? Sono nel cassetto.
+> Il telecomando è sul tavolo. → The remote control is on the table. / The remote control's on the table.
+> C'è un cane dietro la porta. → There's a dog behind the door. / There is a dog behind the door.
+~ The car is in front of the garage. = La macchina è davanti al garage.
+~ Is there a mirror above the desk? = C'è uno specchio sopra la scrivania?
+@ It's behind the curtain. → Dov'è? {dietro la tenda | sotto il tappeto | davanti allo specchio} = È dietro la tenda.
+@ The kitchen is on the right. → Dov'è la cucina? {a destra | a sinistra | in mezzo} = La cucina è a destra.
+% It's in the middle of the room. = È in mezzo alla stanza.
+! The man on the photo is my uncle. → The man in the photo is my uncle. = L'uomo nella foto è mio zio. // Nelle foto si dice `in`.
+! The keys are in the table. → The keys are on the table. = Le chiavi sono sul tavolo. // Sul tavolo: `on`.
+! The shop is in front to the school. → The shop is opposite the school. / The shop is in front of the school. = Il negozio è di fronte alla scuola. // `opposite` = dall'altra parte; `in front of` = davanti.
+& bed | bad
+
+### Traduci
+The book is under the chair. = Il libro è sotto la sedia.
+Your shoes are next to the door. = Le tue scarpe sono accanto alla porta.
+The ball is behind the sofa. = La palla è dietro il divano.
+Is there a shop near your house? = C'è un negozio vicino a casa tua?
+The mirror is on the wall. = Lo specchio è alla parete.
+Where's the cat? It's on the bed. | Where is the cat? It's on the bed. = Dov'è il gatto? È sul letto.
+The bathroom is on the left. = Il bagno è a sinistra.
+
+### Parla
+- Di' dov'è il tuo telefono adesso. → My phone is on the table, next to my laptop.
+- Chiedi dov'è il telecomando. → Where's the remote control?
+- Descrivi dove sono due cose in cucina. → The fridge is next to the window. The table is in the middle of the room.
+
+### Scrivi
+Descrivi la tua camera: dove sono il letto, la scrivania, la lampada…
+modello: My bed is next to the window. My desk is opposite the bed. There's a lamp on the desk and a mirror above it. My shoes are under the bed!
+controlla: `on` per superfici e pareti, `in` per «dentro»?
+controlla: Non hai confuso `in front of` (davanti) e `opposite` (di fronte)?
+
+### Glossario
+head = testa
+bad = cattivo, brutto
+only = solo, soltanto
+
+## Giorno 21 | Ripasso · Our new flat
+obiettivo: Leggere la descrizione di una casa e ripassare la settimana.
+
+### Lettura | Our new flat | Il nostro nuovo appartamento
+Hi! I'm Giulia and this is our new flat in Turin. = Ciao! Sono Giulia e questo è il nostro nuovo appartamento a Torino.
+It isn't big, but it's got a balcony. = Non è grande, ma ha un balcone.
+There's a living room, a small kitchen, two bedrooms and a bathroom. = Ci sono un soggiorno, una piccola cucina, due camere e un bagno.
+The living room is my favourite room. = Il soggiorno è la mia stanza preferita.
+There's a red sofa opposite the window. = C'è un divano rosso di fronte alla finestra.
+Above the sofa there's a big picture of my grandmother. = Sopra il divano c'è un grande ritratto di mia nonna.
+My husband's desk is in the corner, next to the door. = La scrivania di mio marito è nell'angolo, accanto alla porta.
+Our son's room is small and blue. = La camera di nostro figlio è piccola e blu.
+His toys are on the floor, under the bed and behind the curtain! = I suoi giocattoli sono sul pavimento, sotto il letto e dietro la tenda!
+We've got a cat, Miso. = Abbiamo un gatto, Miso.
+Where's Miso now? He's in the wardrobe, on my coat. = Dov'è Miso adesso? È nell'armadio, sul mio cappotto.
+
+### Domande
+? Quante camere da letto ci sono? {due | tre | una}
+? Che cosa c'è nel soggiorno? {un divano rosso di fronte alla finestra | un divano blu | un letto}
+? Di chi è il ritratto? {della nonna di Giulia | del marito | del figlio}
+? Dov'è il gatto adesso? {nell'armadio | sotto il letto | sul divano}
+
+### Scrivi
+Descrivi la casa dei tuoi sogni.
+modello: My house is big and white. It's got a beautiful garden. There are four bedrooms and two bathrooms. In the living room there's a big sofa in front of the window.
+controlla: `there's` / `there are` e `it's got` al posto giusto?
+controlla: Le preposizioni di luogo sono corrette?
+
+### Parla
+- Di' qual è la tua stanza preferita e com'è. → My favourite room is the kitchen. It's big and there's a beautiful window.
+- Di' dove sono le tue chiavi adesso. → My keys are in my bag.
+
+### Glossario
+miso = Miso (il nome del gatto)

@@ -1,0 +1,766 @@
+# Settimana 4 | La giornata
+
+## Giorno 22 | Il present simple: I work, she works
+obiettivo: Parlare di lavoro, studio e abitudini.
+breve: Per abitudini e cose vere si usa il present simple: `I work`, `you live`, `we study`.
+breve: Con `he`, `she`, `it` si aggiunge `-s`: `she works`, `he lives`.
+breve: `go → goes`, `watch → watches`, `study → studies`, `have → has`.
+extra: Scrivi cinque frasi su una persona che lavora o studia: non dimenticare la `s`!
+
+### Lezione
+#### Il present simple
+Si usa per le cose che si fanno di solito o che sono sempre vere:
+- `I work in a bank.` = Lavoro in banca.
+- `They live in London.` = Abitano a Londra.
+
+Il verbo è uguale per tutti, **tranne che con la terza persona**.
+
+---
+#### La famosa `-s`
+| Soggetto | Verbo |
+|---|---|
+| I, you, we, they | `work` |
+| **he, she, it** | **`works`** |
+
+> È l'errore più comune degli italiani: `She work` ✗ → `She works` ✓.
+
+---
+#### Come si scrive
+| Finisce in… | Aggiungi | Esempio |
+|---|---|---|
+| quasi tutto | `-s` | `live → lives` |
+| `-ch, -sh, -s, -x, -o` | `-es` | `teach → teaches`, `go → goes` |
+| consonante + `y` | `-ies` | `study → studies` |
+
+E `have` diventa `has`.
+
+---
+#### Come si pronuncia
+`works`, `speaks` → `/s/` · `lives`, `goes` → `/z/` · `watches`, `teaches` → `/ɪz/` (una sillaba in più)
+
+### Parole
+work = lavorare [v] | I work in an office. = Lavoro in ufficio.
+live = vivere, abitare [v] | They live in London. = Abitano a Londra.
+study = studiare [v; studies] | She studies English. = Studia inglese.
+speak = parlare (una lingua) [v; spoke, spoken] | He speaks French. = Parla francese.
+teach = insegnare [v; taught] | My mum teaches Italian. = Mia mamma insegna italiano.
+drive = guidare [v; drove, driven] | Tom drives a bus. = Tom guida un autobus.
+come = venire [v; came] | They come from Spain. = Vengono dalla Spagna.
+go = andare [v; went, gone] | She goes to school in London. = Va a scuola a Londra.
+play = giocare; suonare [v] | The children play in the garden. = I bambini giocano in giardino.
+read = leggere [v; read] | He reads in bed. = Legge a letto.
+cook = cucinare [v] | My husband cooks at home. = Mio marito cucina a casa.
+watch = guardare (la tv) [v] | Dad watches TV on the sofa. = Papà guarda la tv sul divano.
+with = con [prep] | I live with my parents. = Vivo con i miei genitori.
+language = lingua (che si parla) [n] | Spanish is a beautiful language. = Lo spagnolo è una bella lingua.
+company = azienda [n] | She works for a big company. = Lavora per una grande azienda.
+bank = banca [n] | My father works in a bank. = Mio padre lavora in banca.
+university = università [n] | He studies at the university. = Studia all'università.
+boyfriend = fidanzato, ragazzo [n] | Anna's boyfriend is very tall. = Il ragazzo di Anna è molto alto.
+girlfriend = fidanzata, ragazza [n] | His girlfriend is a doctor. = La sua ragazza è medico.
+together = insieme [avv] | We work together. = Lavoriamo insieme.
+
+### Dialogo | Where do people live? | Dove vivono le persone
+Emma: Hi, I'm Emma. = Ciao, sono Emma.
+Tom: Nice to meet you. I'm Tom. I live in Bristol. = Piacere. Sono Tom. Abito a Bristol.
+Emma: Really? My parents live in Bristol too! = Davvero? Anche i miei genitori abitano a Bristol!
+Tom: And where's your flat? = E il tuo appartamento dov'è?
+Emma: It's in York. I study at the university there. = È a York. Studio all'università lì.
+Tom: I work in a bank. = Io lavoro in banca.
+Emma: And your wife? = E tua moglie?
+Tom: She teaches Spanish at a school near our house. = Insegna spagnolo in una scuola vicino a casa.
+Emma: Great! My boyfriend speaks Spanish. = Che bello! Il mio ragazzo parla spagnolo.
+Tom: Is he Spanish? = È spagnolo?
+Emma: No, he's Italian. But he works for a Spanish company. = No, è italiano. Ma lavora per un'azienda spagnola.
+
+### Domande
+? Dove abita Tom? {a Bristol | a York | a Londra}
+? Che cosa fa Emma? {studia all'università | lavora in banca | insegna spagnolo}
+? Chi insegna spagnolo? {la moglie di Tom | il ragazzo di Emma | Tom}
+
+### Frasi
+I live in a small flat. = Abito in un piccolo appartamento.
+She works in a hospital. = Lavora in ospedale.
+He studies English. = Studia inglese.
+My parents live in Naples. = I miei genitori abitano a Napoli.
+My son plays with the dog. = Mio figlio gioca con il cane.
+Dad watches TV in the living room. = Papà guarda la tv in soggiorno.
+
+### Esercizi
+? She ___ in a bank. {works | work | is work} = Lei lavora in banca.
+? They ___ in London. {live | lives | are live} = Abitano a Londra.
+? He ___ English at school. {studies | studys | study} = Studia inglese a scuola.
+? My mum ___ Italian. {teaches | teachs | teach} = Mia mamma insegna italiano.
+? My brother ___ to university. {goes | gos | go} = Mio fratello va all'università.
+> Io abito a Milano. → I live in Milan.
+> Lei parla francese. → She speaks French.
+~ My parents work together. = I miei genitori lavorano insieme.
+~ His girlfriend plays with the children. = La sua ragazza gioca con i bambini.
+@ She drives a bus. → Che cosa fa? {guida un autobus | lavora in banca | studia} = Guida un autobus.
+@ They come from Germany. → Da dove vengono? {dalla Germania | dalla Francia | dall'Inghilterra} = Vengono dalla Germania.
+% He reads in bed. = Legge a letto.
+! She work in a hospital. → She works in a hospital. = Lavora in ospedale. // Con `she` serve la `-s`.
+! My friends studies English. → My friends study English. = I miei amici studiano inglese. // Plurale: niente `-s`.
+! He is work in London. → He works in London. = Lavora a Londra. // Niente `is` con il present simple.
+! I am live with my parents. → I live with my parents. = Vivo con i miei genitori. // Dopo `I` il verbo da solo, senza `am`.
+& live | leave
+
+### Traduci
+I work for a big company. = Lavoro per una grande azienda.
+She lives with her boyfriend. = Abita con il suo ragazzo.
+My father drives a bus. = Mio padre guida l'autobus.
+We study at the university. = Studiamo all'università.
+He speaks Italian and French. = Parla italiano e francese.
+The children watch TV. = I bambini guardano la tv.
+
+### Parla
+- Di' dove abiti. → I live in Milan.
+- Di' che lavoro fai o che cosa studi. → I study English.
+- Parla di un amico: dove lavora? → My friend works in a bank.
+
+### Scrivi
+Scrivi 5 frasi su una persona che conosci: dove abita, dove lavora o studia, che lingue parla.
+modello: My friend Sara lives in Rome. She works for a big company. She speaks English and French. Her boyfriend studies at the university. They live together.
+controlla: Hai messo la `-s` a ogni verbo con `he` e `she`?
+controlla: Niente `am` o `is` davanti al verbo?
+
+### Glossario
+there = lì
+
+## Giorno 23 | La routine quotidiana
+obiettivo: Raccontare la tua giornata.
+breve: Molti verbi della giornata sono di due parole: `get up`, `wake up`, `go to bed`.
+breve: In inglese non c'è il riflessivo: «mi alzo» = `I get up`.
+breve: `in the morning`, `in the afternoon`, `in the evening`, ma `at night`.
+breve: `go home` senza `to`; `have breakfast / lunch / dinner`.
+extra: Racconta a voce alta la tua giornata mentre la vivi: `I get up…`, `I have breakfast…`.
+
+### Lezione
+#### Niente riflessivo
+| Italiano | Inglese |
+|---|---|
+| mi sveglio | `I wake up` |
+| mi alzo | `I get up` |
+| mi faccio la doccia | `I have a shower` |
+| mi vesto | `I get dressed` |
+
+> Non si dice `I get me up`: il «mi» sparisce.
+
+---
+#### I pasti con `have`
+`have breakfast` fare colazione · `have lunch` pranzare · `have dinner` cenare
+
+Senza `the`: `We have dinner at eight.`
+
+---
+#### Le parti del giorno
+`in the morning` · `in the afternoon` · `in the evening` · **`at night`**
+
+Per mettere in fila le azioni: `first…`, `then…`, `after breakfast…`
+
+---
+#### `go home`
+`go to work`, `go to school`, `go to bed`, ma **`go home`** (senza `to`).
+
+### Parole
+get up = alzarsi [phr; got up] | I get up at seven. = Mi alzo alle sette.
+wake up = svegliarsi [phr; woke up] | He wakes up late. = Si sveglia tardi.
+have breakfast = fare colazione [espr] | We have breakfast in the kitchen. = Facciamo colazione in cucina.
+have lunch = pranzare [espr] | She has lunch at the office. = Pranza in ufficio.
+have dinner = cenare [espr] | They have dinner together. = Cenano insieme.
+have a shower = farsi la doccia [espr] | I have a shower in the morning. = La mattina mi faccio la doccia.
+get dressed = vestirsi [phr] | The children get dressed in their bedroom. = I bambini si vestono in camera.
+brush your teeth = lavarsi i denti [espr] | I brush my teeth after breakfast. = Mi lavo i denti dopo colazione.
+go to work = andare al lavoro [espr] | Mum goes to work at eight. = La mamma va al lavoro alle otto.
+go home = tornare a casa [espr] | I go home at six. = Torno a casa alle sei.
+go to bed = andare a letto [espr] | We go to bed late. = Andiamo a letto tardi.
+start = cominciare [v] | Work starts at nine. = Il lavoro comincia alle nove.
+finish = finire [v] | School finishes at four. = La scuola finisce alle quattro.
+leave = uscire, partire [v; left] | Dad leaves home at seven. = Papà esce di casa alle sette.
+morning = mattina [n] | I study in the morning. = Studio la mattina.
+afternoon = pomeriggio [n] | She works in the afternoon. = Lavora il pomeriggio.
+evening = sera [n] | We watch TV in the evening. = La sera guardiamo la tv.
+night = notte [n] | He works at night. = Lavora di notte.
+early = presto [avv] | I get up early. = Mi alzo presto.
+after = dopo [prep] | After dinner I read. = Dopo cena leggo.
+then = poi, allora [avv] | I get up, then I have a shower. = Mi alzo, poi mi faccio la doccia.
+
+### Dialogo | A busy day | Una giornata piena
+Jack: You're very tired! = Sei stanchissima!
+Amy: Yes. I get up at five. = Sì. Mi alzo alle cinque.
+Jack: At five? Really? = Alle cinque? Davvero?
+Amy: I'm a nurse. I start work at six. = Faccio l'infermiera. Comincio alle sei.
+Jack: And lunch? = E il pranzo?
+Amy: I have lunch at twelve at the hospital. = Pranzo a mezzogiorno in ospedale.
+Jack: And your husband? = E tuo marito?
+Amy: He gets up at nine. He works at night. = Si alza alle nove. Lavora di notte.
+Jack: Is dinner your family time? = La cena è il momento della famiglia?
+Amy: Yes. We have dinner together, then he goes to work. = Sì. Ceniamo insieme, poi lui va al lavoro.
+Jack: And you? = E tu?
+Amy: I read in the living room and then I go to bed early. = Leggo in soggiorno e poi vado a letto presto.
+
+### Domande
+? A che ora si alza Amy? {alle cinque | alle sei | alle nove}
+? Quando lavora il marito di Amy? {di notte | la mattina | il pomeriggio}
+? Che cosa fa Amy dopo cena? {legge e va a letto presto | esce | lavora}
+
+### Frasi
+I wake up at seven. = Mi sveglio alle sette.
+I have breakfast and then I go to work. = Faccio colazione e poi vado al lavoro.
+She finishes work at five. = Finisce di lavorare alle cinque.
+He goes to bed very late. = Va a letto molto tardi.
+We have dinner at eight. = Ceniamo alle otto.
+In the evening I study. = La sera studio.
+
+### Esercizi
+? «Mi alzo» {I get up | I get me up | I up}
+? «Di notte» {at night | in the night | on night}
+? «La mattina» {in the morning | at the morning | on morning}
+? «Torno a casa» {I go home | I go to home | I go at home}
+? She ___ breakfast at seven. {has | have | haves} = Fa colazione alle sette.
+> fare colazione → have breakfast
+> andare a letto → go to bed
+~ I brush my teeth after breakfast. = Mi lavo i denti dopo colazione.
+~ Dad leaves home early in the morning. = Papà esce di casa presto la mattina.
+@ She gets up at six. → A che ora si alza? {alle sei | alle sette | alle nove} = Si alza alle sei.
+@ The children go to bed at eight. → Quando vanno a letto i bambini? {alle otto | alle nove | alle cinque} = I bambini vanno a letto alle otto.
+% School finishes at four. = La scuola finisce alle quattro.
+! I wake up me at seven. → I wake up at seven. = Mi sveglio alle sette. // Niente riflessivo.
+! He go to work at eight. → He goes to work at eight. = Va al lavoro alle otto. // `he goes`.
+! I go to home at six. → I go home at six. = Torno a casa alle sei. // `go home` senza `to`.
+! We have the breakfast in the kitchen. → We have breakfast in the kitchen. = Facciamo colazione in cucina. // I pasti senza `the`.
+& work | walk
+
+### Traduci
+I get up early in the morning. = La mattina mi alzo presto.
+She has a shower and gets dressed. = Si fa la doccia e si veste.
+My husband cooks dinner in the evening. = La sera mio marito prepara la cena.
+He goes to work at eight. = Va al lavoro alle otto.
+We go to bed late. = Andiamo a letto tardi.
+The children have lunch at school. = I bambini pranzano a scuola.
+
+### Parla
+- Racconta la tua mattina. → I get up at seven, I have a shower and then I have breakfast.
+- Di' a che ora vai a letto. → I go to bed at eleven.
+- Di' che cosa fai la sera. → In the evening I cook dinner and I read.
+
+### Scrivi
+Scrivi la tua giornata in ordine, dalla mattina alla sera.
+modello: I wake up at seven and I get up early. I have a shower, then I have breakfast. I go to work at eight. I have lunch at one. I go home at six. After dinner I watch TV, and I go to bed at eleven.
+controlla: `in the morning`, `in the afternoon`, `at night` al posto giusto?
+controlla: Niente riflessivo (`get up`, non `get me up`)?
+
+### Glossario
+walk = camminare
+
+## Giorno 24 | Che ore sono?
+obiettivo: Chiedere e dire l'ora.
+breve: `What time is it?` = Che ore sono?
+breve: `It's three o'clock` · `half past three` (3:30) · `quarter past` (e un quarto) · `quarter to` (meno un quarto).
+breve: Coi minuti: `ten past six` (6:10), `twenty to eight` (7:40).
+breve: Davanti all'orario: `at` (`at seven`).
+extra: Ogni volta che guardi l'orologio, di' l'ora in inglese.
+
+### Lezione
+#### In punto e mezza
+`It's three o'clock.` = Sono le tre.
+`It's half past three.` = Sono le tre e mezza.
+
+> `half past two` = le **due** e mezza. Nel parlato britannico senti anche `half two`, sempre 2:30.
+
+---
+#### `past` e `to`
+Fino alla mezz'ora si usa `past` (dopo), oltre si usa `to` (manca a):
+
+| Orario | Inglese |
+|---|---|
+| 6:10 | `ten past six` |
+| 6:15 | `quarter past six` |
+| 6:45 | `quarter to seven` |
+| 6:50 | `ten to seven` |
+
+---
+#### Come sul telefono
+Si può anche leggere l'ora cifra per cifra: `seven fifteen`, `eight forty-five`. Per distinguere mattina e pomeriggio si aggiunge `a.m.` o `p.m.`, perché parlando non si usano le 24 ore.
+
+`noon` = mezzogiorno · `midnight` = mezzanotte
+
+### Parole
+what time is it? = che ore sono? [espr] | What time is it? It's late! = Che ore sono? È tardi!
+o'clock = in punto [avv] | It's three o'clock. = Sono le tre.
+half past = e mezza [espr] | It's half past two. = Sono le due e mezza.
+quarter past = e un quarto [espr] | It's quarter past five. = Sono le cinque e un quarto.
+quarter to = meno un quarto [espr] | It's quarter to nine. = Sono le nove meno un quarto.
+past = e (i minuti dopo l'ora) [prep] | It's ten past six. = Sono le sei e dieci.
+noon = mezzogiorno [n] | We have lunch at noon. = Pranziamo a mezzogiorno.
+midnight = mezzanotte [n] | It's midnight. = È mezzanotte.
+minute = minuto [n] | Five minutes, please! = Cinque minuti, per favore!
+hour = ora (60 minuti) [n] | An hour has sixty minutes. = Un'ora ha sessanta minuti.
+half an hour = mezz'ora [espr] | I've got half an hour for lunch. = Ho mezz'ora per il pranzo.
+almost = quasi [avv] | It's almost ten. = Sono quasi le dieci.
+when = quando [avv] | When is the party? = Quando è la festa?
+meeting = riunione [n] | The meeting is at ten. = La riunione è alle dieci.
+lesson = lezione [n] | My English lesson is at six. = La mia lezione d'inglese è alle sei.
+film = film [n; in America: movie] | The film starts at nine. = Il film comincia alle nove.
+train = treno [n] | The train leaves at quarter to eight. = Il treno parte alle otto meno un quarto.
+excuse me = scusi, mi scusi [espr] | Excuse me, is this the train to London? = Scusi, è il treno per Londra?
+
+### Dialogo | Late for the train | In ritardo per il treno
+Sam: Excuse me, what time is it? = Scusi, che ore sono?
+Woman: It's almost quarter past eight. = Sono quasi le otto e un quarto.
+Sam: Oh no! The train to London leaves at half past eight. = Oh no! Il treno per Londra parte alle otto e mezza.
+Woman: At half past eight? You've got fifteen minutes. = Alle otto e mezza? Ha quindici minuti.
+Sam: Where's the station? = Dov'è la stazione?
+Woman: It's near here, next to the bank. = È qui vicino, accanto alla banca.
+Sam: Great. My meeting in London is at noon. = Bene. La mia riunione a Londra è a mezzogiorno.
+Woman: Then you've got time. = Allora ha tempo.
+Sam: Thank you! = Grazie!
+Woman: You're welcome. Goodbye! = Prego. Arrivederci!
+
+### Domande
+? Che ore sono quando Sam chiede l'ora? {quasi le otto e un quarto | le otto e mezza | mezzogiorno}
+? A che ora parte il treno? {alle 8:30 | alle 8:15 | alle 9:30}
+? A che ora è la riunione? {a mezzogiorno | alle otto | alle sei}
+
+### Frasi
+What time is it? = Che ore sono?
+It's half past six. = Sono le sei e mezza.
+It's quarter to four. = Sono le quattro meno un quarto.
+It's twenty past nine. = Sono le nove e venti.
+The film starts at eight o'clock. = Il film comincia alle otto.
+When is your lesson? = Quando è la tua lezione?
+
+### Esercizi
+? 7:30 {half past seven | half past eight | seven past half}
+? 4:15 {quarter past four | quarter to four | fifteen to four}
+? 8:45 {quarter to nine | quarter past eight | quarter to eight}
+? 6:10 {ten past six | ten to six | six past ten}
+? 2:50 {ten to three | ten past two | ten to two}
+? ___ time is it? {What | When | Which} = Che ore sono?
+> Le 12:00 di giorno, con una parola → noon
+> Sono le tre in punto. → It's three o'clock. / It is three o'clock.
+~ The meeting is at quarter past ten. = La riunione è alle dieci e un quarto.
+~ What time is your English lesson? = A che ora è la tua lezione d'inglese?
+@ It's half past eleven. → Che ore sono? {11:30 | 10:30 | 12:30} = Sono le undici e mezza.
+@ The train leaves at five to seven. → A che ora parte il treno? {6:55 | 7:05 | 7:55} = Il treno parte alle sette meno cinque.
+% It's almost midnight. = È quasi mezzanotte.
+! What hour is it? → What time is it? = Che ore sono? // L'ora dell'orologio è `time`.
+! The lesson is to eight. → The lesson is at eight. = La lezione è alle otto. // «Alle» = `at`.
+! It's three and half. → It's half past three. = Sono le tre e mezza. // `half past three`.
+& hour | hair
+
+### Traduci
+Excuse me, what time is it? = Scusi, che ore sono?
+It's half past nine. = Sono le nove e mezza.
+It's ten to eight. = Sono le otto meno dieci.
+The film starts at quarter to nine. = Il film comincia alle nove meno un quarto.
+I have lunch at noon. = Pranzo a mezzogiorno.
+When is the meeting? = Quando è la riunione?
+
+### Parla
+- Chiedi l'ora a una persona per strada. → Excuse me, what time is it?
+- Di' che ore sono adesso. → It's quarter past three.
+- Di' a che ora è la tua lezione. → My lesson is at six o'clock.
+
+### Scrivi
+Scrivi gli orari della tua giornata.
+modello: I get up at quarter to seven. I have breakfast at half past seven. I leave home at eight o'clock. I have lunch at one. I go home at quarter past six. I go to bed at eleven.
+controlla: `past` fino alla mezz'ora, `to` dopo?
+controlla: Davanti all'orario hai usato `at`?
+
+### Glossario
+station = stazione
+
+## Giorno 25 | Domande e negazioni con do e does
+obiettivo: Fare domande sulle abitudini e dire che cosa non fai.
+breve: Domande: `Do you…?`, `Does she…?` + verbo alla forma base.
+breve: Negazioni: `I don't…`, `he doesn't…`.
+breve: Risposte brevi: `Yes, I do.` / `No, she doesn't.`
+breve: `What do you do?` = Che lavoro fai?
+extra: Fai a un amico (o a te stesso) cinque domande con `Do you…?` e rispondi.
+
+### Lezione
+#### Negazione
+`I **don't** drink coffee.` = Non bevo caffè.
+`He **doesn't** eat meat.` = Non mangia carne.
+
+`don't` = `do not`, `doesn't` = `does not`. La `-s` passa a `does`: il verbo torna alla forma base.
+
+---
+#### Domanda
+
+| | Domanda | Risposta breve |
+|---|---|---|
+| I, you, we, they | `Do you work?` | `Yes, I do.` / `No, I don't.` |
+| he, she, it | `Does she work?` | `Yes, she does.` / `No, she doesn't.` |
+
+Con la parola della domanda davanti: `Where **do** you live?` `What time **does** he get up?`
+
+---
+#### Attenzione
+Con `be` e con `have got` **non** si usa `do`: `Are you tired?` `Have you got a car?`
+
+> Errore tipico: `Does she works?` ✗ → `Does she work?` ✓
+
+### Parole
+do = fare (serve anche per domande e negazioni) [v; did, done] | Do you work here? = Lavori qui?
+what do you do? = che lavoro fai? [espr] | What do you do? I'm a chef. = Che lavoro fai? Il cuoco.
+eat = mangiare [v; ate, eaten] | He doesn't eat meat. = Non mangia carne.
+drink = bere [v; drank, drunk] | Do you drink tea? = Bevi il tè?
+coffee = caffè [n] | I drink coffee in the morning. = La mattina bevo il caffè.
+tea = tè [n] | My father drinks tea at night. = Mio padre beve il tè la sera.
+milk = latte [n] | She doesn't drink milk. = Non beve latte.
+meat = carne [n] | Do you eat meat? = Mangi carne?
+want = volere [v] | I want a coffee. = Voglio un caffè.
+need = avere bisogno di [v] | I need your help. = Ho bisogno del tuo aiuto.
+help = aiuto [n] | Thanks for your help. = Grazie del tuo aiuto.
+know = sapere, conoscere [v; knew, known] | I don't know. = Non lo so.
+understand = capire [v; understood] | Sorry, I don't understand. = Scusa, non capisco.
+mean = voler dire, significare [v; meant] | What does this mean? = Che cosa vuol dire questo?
+say = dire [v; said] | How do you say it in English? = Come si dice in inglese?
+word = parola [n] | What does this word mean? = Che cosa vuol dire questa parola?
+homework = compiti (di scuola) [n] | The children do their homework. = I bambini fanno i compiti.
+sleep = dormire [v; slept] | My cat sleeps on my bed. = Il mio gatto dorme sul mio letto.
+
+### Dialogo | The new flatmate | Il nuovo coinquilino
+Lisa: So, Max, what do you do? = Allora, Max, che lavoro fai?
+Max: I'm a chef. I work at a restaurant near the station. = Faccio il cuoco. Lavoro in un ristorante vicino alla stazione.
+Lisa: Do you work at night? = Lavori di sera?
+Max: Yes, I do. I go home at midnight. = Sì. Torno a casa a mezzanotte.
+Lisa: Do you want a coffee? = Vuoi un caffè?
+Max: No, thank you. I don't drink coffee. Have you got tea? = No, grazie. Non bevo caffè. Hai del tè?
+Lisa: Yes, I have. Do you drink it with milk? = Sì. Lo bevi con il latte?
+Max: Yes, I do. = Sì.
+Lisa: Have you got a pet? = Hai un animale?
+Max: No, I haven't. Does your cat sleep in the kitchen? = No. Il tuo gatto dorme in cucina?
+Lisa: No, it doesn't. It sleeps on your bed! = No. Dorme sul tuo letto!
+
+### Domande
+? Che lavoro fa Max? {il cuoco | il cameriere | l'infermiere}
+? Che cosa beve Max? {tè con il latte | caffè | latte freddo}
+? Dove dorme il gatto? {sul letto di Max | in cucina | sul divano}
+
+### Frasi
+What do you do? = Che lavoro fai?
+Do you speak English? = Parli inglese?
+Yes, I do. = Sì.
+I don't understand. = Non capisco.
+What does this word mean? = Che cosa vuol dire questa parola?
+He doesn't get up early. = Non si alza presto.
+
+### Esercizi
+? ___ you speak English? {Do | Does | Are} = Parli inglese?
+? ___ she live here? {Does | Do | Is} = Abita qui?
+? He ___ drink coffee. {doesn't | don't | isn't} = Non beve caffè.
+? We ___ eat meat. {don't | doesn't | aren't} = Non mangiamo carne.
+? Does your sister work? Yes, she ___. {does | do | is} = Tua sorella lavora? Sì.
+> Non lo so. → I don't know. / I do not know.
+> Dove abiti? → Where do you live?
+~ What time do you go to bed? = A che ora vai a letto?
+~ Does your mum drink tea in the morning? = Tua mamma beve il tè la mattina?
+@ My dad doesn't eat meat. → Che cosa senti? {mio padre non mangia carne | mio padre mangia carne | mio padre non beve latte} = Mio padre non mangia carne.
+% Do you want a coffee? = Vuoi un caffè?
+! Does she works in a bank? → Does she work in a bank? = Lavora in banca? // Dopo `does` il verbo senza `-s`.
+! He don't understand. → He doesn't understand. = Non capisce. // Con `he`: `doesn't`.
+! You speak Italian? → Do you speak Italian? = Parli italiano? // La domanda vuole `do`.
+! I no drink milk. → I don't drink milk. = Non bevo latte. // La negazione è `don't`.
+! Do you are hungry? → Are you hungry? = Hai fame? // Con `be` niente `do`.
+& want | won't
+
+### Traduci
+Do you study English? = Studi inglese?
+Where does your brother work? = Dove lavora tuo fratello?
+I don't drink coffee in the evening. = La sera non bevo caffè.
+She doesn't speak German. = Non parla tedesco.
+What time do you get up? = A che ora ti alzi?
+Sorry, I don't know. = Scusa, non lo so.
+
+### Parla
+- Chiedi a qualcuno che lavoro fa. → What do you do?
+- Chiedi se parla inglese. → Do you speak English?
+- Di' una cosa che non fai. → I don't drink coffee.
+
+### Scrivi
+Scrivi 6 domande a un nuovo amico (o a un attore famoso) con `do` e `does`.
+modello: Where do you live? What do you do? Do you speak Italian? Does your family live with you? What time do you get up? Do you drink coffee?
+controlla: Dopo `do` / `does` il verbo è alla forma base (senza `-s`)?
+controlla: Con `be` e `have got` non hai usato `do`?
+
+### Glossario
+so = allora
+
+## Giorno 26 | Sempre, spesso, mai
+obiettivo: Dire quanto spesso fai le cose.
+breve: `always, usually, often, sometimes, never` vanno prima del verbo, dopo `be`.
+breve: `once a week` (una volta), `twice a week` (due volte), `three times a week`.
+breve: `never` è già negativo: `I never eat meat`.
+breve: `How often…?` = Ogni quanto…?
+extra: Scrivi cinque cose che fai sempre, spesso, a volte e mai.
+
+### Lezione
+#### Da sempre a mai
+
+| Avverbio | Significato |
+|---|---|
+| `always` | sempre (100%) |
+| `usually` | di solito |
+| `often` | spesso |
+| `sometimes` | a volte |
+| `never` | mai (0%) |
+
+---
+#### Dove si mettono
+- **prima** del verbo: `I **always** get up early.`
+- **dopo** `be`: `She is **often** late.`
+- `sometimes` può stare anche all'inizio: `Sometimes I walk.`
+
+> Con `never` il verbo resta positivo: `I never drink coffee`, non `I don't never`.
+
+---
+#### Quante volte
+`once a week` · `twice a month` · `three times a year` · `every day`
+
+`How often do you go to the gym?` – `Twice a week.`
+`At the weekend` = nel fine settimana (in America `on the weekend`).
+
+### Parole
+always = sempre [avv] | I always have breakfast. = Faccio sempre colazione.
+usually = di solito [avv] | We usually have dinner at eight. = Di solito ceniamo alle otto.
+often = spesso [avv] | She often reads in bed. = Legge spesso a letto.
+sometimes = a volte [avv] | Sometimes I work at home. = A volte lavoro a casa.
+never = mai [avv] | He never gets up early. = Non si alza mai presto.
+once = una volta [avv] | I go to the gym once a week. = Vado in palestra una volta a settimana.
+twice = due volte [avv] | We play tennis twice a month. = Giochiamo a tennis due volte al mese.
+times = volte [n] | She swims three times a week. = Nuota tre volte a settimana.
+how often = ogni quanto [espr] | How often do you go to the cinema? = Ogni quanto vai al cinema?
+week = settimana [n] | A week has seven days. = Una settimana ha sette giorni.
+day = giorno [n] | It's a beautiful day. = È una bella giornata.
+every = ogni, tutti i [det] | I study every day. = Studio tutti i giorni.
+weekend = fine settimana [n] | At the weekend I get up late. = Nel fine settimana mi alzo tardi.
+gym = palestra [n] | He goes to the gym after work. = Va in palestra dopo il lavoro.
+run = correre [v; ran] | Do you run in the morning? = Corri la mattina?
+swim = nuotare [v; swam] | The children swim every week. = I bambini nuotano ogni settimana.
+walk = camminare, andare a piedi [v] | I walk to work. = Vado al lavoro a piedi.
+cinema = cinema [n] | We go to the cinema at the weekend. = Nel fine settimana andiamo al cinema.
+park = parco [n] | We walk in the park. = Camminiamo nel parco.
+tennis = tennis [n] | They play tennis together. = Giocano a tennis insieme.
+
+### Dialogo | How often? | Ogni quanto?
+Nick: You look great! Do you go to the gym? = Ti trovo benissimo! Vai in palestra?
+Rose: No, never! But I often walk to work. = No, mai! Ma vado spesso al lavoro a piedi.
+Nick: How often do you walk? = Ogni quanto vai a piedi?
+Rose: Three or four times a week. = Tre o quattro volte a settimana.
+Nick: And at the weekend? = E nel fine settimana?
+Rose: I usually swim with my sister. = Di solito nuoto con mia sorella.
+Nick: I never swim. = Io non nuoto mai.
+Rose: Do you run? = Corri?
+Nick: Sometimes. Once a month. = A volte. Una volta al mese.
+Rose: Once a month? That's not often! = Una volta al mese? Non è spesso!
+
+### Domande
+? Come va al lavoro Rose? {spesso a piedi | in macchina | in treno}
+? Ogni quanto corre Nick? {una volta al mese | tutti i giorni | mai}
+? Che cosa fa Rose nel fine settimana? {nuota con la sorella | va in palestra | corre}
+
+### Frasi
+I always get up at seven. = Mi alzo sempre alle sette.
+She is often late. = È spesso in ritardo.
+We sometimes go to the cinema. = A volte andiamo al cinema.
+I never drink coffee at night. = Di sera non bevo mai caffè.
+How often do you run? = Ogni quanto corri?
+Twice a week. = Due volte a settimana.
+
+### Esercizi
+? «Di solito» {usually | always | often}
+? «Mai» {never | ever | not}
+? L'ordine giusto {I always have breakfast. | I have always breakfast. | Always I have breakfast.}
+? He ___ late. {is always | always is | is every} = È sempre in ritardo.
+? «Due volte al giorno» {twice a day | two time a day | twice for day}
+? ___ do you go to the gym? Once a week. {How often | How many | How much} = Ogni quanto vai in palestra? Una volta a settimana.
+> Una volta a settimana → once a week
+~ My parents usually watch TV in the evening. = Di solito i miei genitori guardano la tv la sera.
+~ Do you often go to the park? = Vai spesso al parco?
+@ I sometimes cook at the weekend. → Quando cucina? {a volte, nel fine settimana | sempre | mai} = A volte cucino nel fine settimana.
+@ She swims twice a week. → Quante volte nuota? {due volte a settimana | tre volte a settimana | una volta al mese} = Nuota due volte a settimana.
+% He never walks to work. = Non va mai al lavoro a piedi.
+! I don't never eat meat. → I never eat meat. = Non mangio mai carne. // `never` è già negativo.
+! She goes always to bed late. → She always goes to bed late. = Va sempre a letto tardi. // L'avverbio va prima del verbo.
+! I go to the gym one time for week. → I go to the gym once a week. = Vado in palestra una volta a settimana.
+! We play tennis every days. → We play tennis every day. = Giochiamo a tennis tutti i giorni. // `every` + singolare.
+& run | ran
+
+### Traduci
+I usually have lunch at the office. = Di solito pranzo in ufficio.
+She never gets up early. = Non si alza mai presto.
+We sometimes cook together. = A volte cuciniamo insieme.
+He goes to the gym twice a week. = Va in palestra due volte a settimana.
+How often do you walk in the park? = Ogni quanto cammini nel parco?
+They are always happy. = Sono sempre felici.
+
+### Parla
+- Di' una cosa che fai sempre. → I always drink coffee in the morning.
+- Di' quante volte fai sport. → I run twice a week.
+- Chiedi a un amico ogni quanto va al cinema. → How often do you go to the cinema?
+
+### Scrivi
+Scrivi le tue abitudini con gli avverbi di frequenza.
+modello: I always have breakfast at home. I usually walk to work. I often read in the evening. Sometimes I go to the cinema. I never play tennis. I swim once a week.
+controlla: L'avverbio è prima del verbo (ma dopo `am`, `is`, `are`)?
+controlla: Con `never` non hai usato `don't`?
+
+## Giorno 27 | Giorni, mesi e date
+obiettivo: Dire i giorni, i mesi e quando succedono le cose.
+breve: Giorni e mesi hanno la **maiuscola**: `Monday`, `May`.
+breve: `on` + giorno (`on Monday`), `in` + mese (`in May`), `at` + ora (`at six`).
+breve: `on Mondays` = il lunedì (tutti i lunedì).
+breve: `When is your birthday?` – `It's in June.`
+extra: Di' ad alta voce che giorno è oggi e in che mese sono i compleanni delle persone che conosci.
+
+### Lezione
+#### I giorni
+`Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday`
+
+Pronuncia: `Tuesday` «tiùs-dei», `Wednesday` «uèns-dei» (la prima `d` è muta), `Thursday` «thèrs-dei».
+
+---
+#### I mesi
+`January, February, March, April, May, June, July, August, September, October, November, December`
+
+Attento a `June` («giùn») e `July` («giulài»).
+
+---
+#### `in`, `on`, `at`
+
+| Preposizione | Con | Esempio |
+|---|---|---|
+| `in` | mesi, parti del giorno | `in May`, `in the morning` |
+| `on` | giorni | `on Monday`, `on Fridays` |
+| `at` | ore, e notte | `at six`, `at night` |
+
+`What day is it today?` = Che giorno è oggi?
+
+### Parole
+Monday = lunedì [n] | I work from Monday to Friday. = Lavoro da lunedì a venerdì.
+Tuesday = martedì [n] | The lesson is on Tuesday. = La lezione è martedì.
+Wednesday = mercoledì [n] | I go to the gym on Wednesdays. = Il mercoledì vado in palestra.
+Thursday = giovedì [n] | The meeting is on Thursday. = La riunione è giovedì.
+Friday = venerdì [n] | Friday is my favourite day. = Il venerdì è il mio giorno preferito.
+Saturday = sabato [n] | We cook together on Saturdays. = Il sabato cuciniamo insieme.
+Sunday = domenica [n] | On Sunday I get up late. = Domenica mi alzo tardi.
+January = gennaio [n] | My birthday is in January. = Il mio compleanno è a gennaio.
+February = febbraio [n] | February is a short month. = Febbraio è un mese corto.
+March = marzo [n] | Her birthday is in March. = Il suo compleanno è a marzo.
+April = aprile [n] | We have a holiday in April. = Ad aprile abbiamo una vacanza.
+May = maggio [n] | The party is in May. = La festa è a maggio.
+June = giugno [n] | School finishes in June. = La scuola finisce a giugno.
+July = luglio [n] | It's very hot in July. = A luglio fa molto caldo.
+August = agosto [n] | I'm on holiday in August. = Ad agosto sono in vacanza.
+September = settembre [n] | School starts in September. = La scuola comincia a settembre.
+October = ottobre [n] | My parents come in October. = I miei genitori vengono a ottobre.
+November = novembre [n] | It's cold here in November. = Qui a novembre fa freddo.
+December = dicembre [n] | My birthday is in December too. = Anche il mio compleanno è a dicembre.
+holiday = vacanza [n; in America: vacation] | Our holiday is in August. = Le nostre vacanze sono in agosto.
+date = data [n] | What's the date today? = Che data è oggi?
+what day is it? = che giorno è? [espr] | What day is it today? = Che giorno è oggi?
+see you! = ci vediamo! [espr] | See you on Monday! = Ci vediamo lunedì!
+
+### Dialogo | A birthday party | Una festa di compleanno
+Amy: What day is it today? = Che giorno è oggi?
+Ben: It's Friday! = È venerdì!
+Amy: Great! Are you free on Saturday? = Che bello! Sei libero sabato?
+Ben: No, I'm not. It's my mum's birthday. = No. È il compleanno di mia mamma.
+Amy: A birthday in May! Mine is in October. = Un compleanno a maggio! Il mio è a ottobre.
+Ben: We've got a party on Saturday. Come with your boyfriend! = Sabato facciamo una festa. Vieni col tuo ragazzo!
+Amy: Thank you! What time does it start? = Grazie! A che ora comincia?
+Ben: At one o'clock. We have lunch in the garden. = All'una. Pranziamo in giardino.
+Amy: What's your mum's favourite colour? = Qual è il colore preferito di tua mamma?
+Ben: Green. = Il verde.
+Amy: OK. See you on Saturday! = Va bene. A sabato!
+
+### Domande
+? Che giorno è oggi? {venerdì | sabato | domenica}
+? Quando è il compleanno di Amy? {a ottobre | a maggio | sabato}
+? Dove pranzano alla festa? {in giardino | al ristorante | in cucina}
+
+### Frasi
+What day is it today? = Che giorno è oggi?
+It's Wednesday. = È mercoledì.
+My birthday is in February. = Il mio compleanno è a febbraio.
+We don't work on Sundays. = La domenica non lavoriamo.
+I'm on holiday in August. = Ad agosto sono in vacanza.
+The meeting is on Thursday at ten. = La riunione è giovedì alle dieci.
+
+### Esercizi
+? Il giorno dopo `Monday` {Tuesday | Thursday | Wednesday}
+? «Mercoledì» {Wednesday | Thursday | Tuesday}
+? The party is ___ May. {in | on | at} = La festa è a maggio.
+? I have a lesson ___ Friday. {on | in | at} = Venerdì ho lezione.
+? The film starts ___ nine. {at | on | in} = Il film comincia alle nove.
+? «Il lunedì» (tutte le settimane) {on Mondays | in Mondays | the Monday}
+> Il mese dopo «June» → July
+> Il mese prima di «October» → September
+~ Our holiday starts on Saturday. = Le nostre vacanze cominciano sabato.
+~ Do you work at the weekend? = Lavori nel fine settimana?
+@ My birthday is in April. → Quando è il compleanno? {ad aprile | ad agosto | a ottobre} = Il mio compleanno è ad aprile.
+@ The meeting is on Tuesday. → Quando è la riunione? {martedì | giovedì | sabato} = La riunione è martedì.
+% See you on Thursday! = Ci vediamo giovedì!
+! I play tennis in Sunday. → I play tennis on Sunday. = Domenica gioco a tennis. // Con i giorni: `on`.
+! My birthday is on July. → My birthday is in July. = Il mio compleanno è a luglio. // Con i mesi: `in`.
+! What day is today? → What day is it today? / What day is it? = Che giorno è oggi? // Serve il soggetto `it`.
+& Tuesday | Thursday
+
+### Traduci
+Today is Saturday. | It's Saturday today. = Oggi è sabato.
+My birthday is in September. = Il mio compleanno è a settembre.
+I don't work on Fridays. = Il venerdì non lavoro.
+School starts in September. = La scuola comincia a settembre.
+What day is the party? = Che giorno è la festa?
+See you on Wednesday! = Ci vediamo mercoledì!
+
+### Parla
+- Di' che giorno è oggi. → It's Monday today.
+- Di' quando è il tuo compleanno. → My birthday is in June.
+- Saluta un collega: vi vedete venerdì. → See you on Friday!
+
+### Scrivi
+Scrivi la tua settimana: che cosa fai nei diversi giorni.
+modello: I work from Monday to Friday. On Tuesdays I go to the gym. On Thursdays I have an English lesson at six. On Saturdays I cook and on Sundays I sleep!
+controlla: `on` con i giorni, `in` con i mesi, `at` con le ore?
+controlla: Giorni e mesi con la maiuscola?
+
+## Giorno 28 | Ripasso, test del modulo 1 · A day in the life of Paolo
+obiettivo: Rivedere il primo modulo e leggere una giornata intera.
+
+### Lettura | A day in the life of Paolo | Una giornata di Paolo
+Paolo is thirty and he lives in Milan with his girlfriend, Chiara. = Paolo ha trent'anni e vive a Milano con la sua ragazza, Chiara.
+He's a chef at a small restaurant near the station. = Fa il cuoco in un piccolo ristorante vicino alla stazione.
+He usually gets up late, at half past nine. = Di solito si alza tardi, alle nove e mezza.
+He has breakfast: coffee with milk. = Fa colazione: caffè col latte.
+Then he walks to the gym. He goes there three times a week. = Poi va a piedi in palestra. Ci va tre volte a settimana.
+He starts work at noon and he finishes at midnight. = Comincia a lavorare a mezzogiorno e finisce a mezzanotte.
+In the kitchen there are two chefs and three waiters. = In cucina ci sono due cuochi e tre camerieri.
+Paolo never has dinner at home on Fridays. = Il venerdì Paolo non cena mai a casa.
+On Mondays the restaurant is closed, so he's free. = Il lunedì il ristorante è chiuso, quindi è libero.
+On Mondays he sleeps, reads and sometimes goes to the cinema with Chiara. = Il lunedì dorme, legge e a volte va al cinema con Chiara.
+Does he cook at home? No, he doesn't! Chiara cooks. = Cucina a casa? No! Cucina Chiara.
+
+### Domande
+? A che ora si alza Paolo di solito? {alle 9:30 | alle 7:00 | a mezzogiorno}
+? Ogni quanto va in palestra? {tre volte a settimana | tutti i giorni | mai}
+? Quando è libero? {il lunedì | il venerdì | la domenica}
+? Chi cucina a casa? {Chiara | Paolo | nessuno}
+
+### Scrivi
+Scrivi la giornata di una persona che conosci (almeno 8 frasi).
+modello: My sister Anna is twenty-two. She studies at the university. She gets up at eight and she drinks a coffee. She doesn't have breakfast. She walks to university. She has lunch with her friends. In the evening she studies. She usually goes to bed at midnight.
+controlla: Verbi con la `-s` per `she` e `he`?
+controlla: `doesn't` + forma base nelle negazioni?
+
+### Parla
+- Racconta la tua giornata in cinque frasi. → I get up at seven. I have breakfast. I go to work. I have lunch at one. I go to bed at eleven.
+- Di' che cosa fai nel fine settimana. → At the weekend I get up late and I walk in the park.
+
+### Glossario
+station = stazione
+there = lì, ci
+so = quindi

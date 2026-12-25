@@ -1,0 +1,14 @@
+# numero | titolo | livello | descrizione
+1 | Primi passi | A1 | Presentarti, numeri, la famiglia, la casa, la tua giornata
+2 | Vita quotidiana | A1 | Gusti, cibo e bar, soldi, la città, il passato di «be»
+3 | Ieri, oggi, domani | A2 | Passato e futuro, viaggi, confronti, shopping, salute
+4 | Esperienze | A2 | Present perfect, lavoro e studio, casa, le persone
+5 | Il mondo intorno | A2 | Raccontare, natura, tecnologia, cultura e opinioni
+6 | Il salto al B1 | B1 | Present perfect continuous, abitudini, futuro, imprevisti
+7 | Studio e lavoro | B1 | Passivo, colloqui ed email, ipotesi, frasi relative
+8 | Comunicare | B1 | Discorso indiretto, -ing e to, phrasal verbs, obblighi
+9 | Il mondo di oggi | B1 | Media, salute, ambiente, cultura britannica
+10 | Verso il B2 | B2 | Rimpianti e ipotesi, deduzioni, racconti, futuro
+11 | La frase complessa | B2 | Passivo avanzato, reclami, participi, enfasi e stile
+12 | Parlare come si deve | B2 | Idiomi, formazione delle parole, conversazione, pronuncia
+13 | Consolidare il B2 | B2 | Grandi temi, scrittura, allenamento da esame

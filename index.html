@@ -13,18 +13,28 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="English">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="splash-ios/splash-750x1334.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="splash-ios/splash-828x1792.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash-ios/splash-1125x2436.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash-ios/splash-1170x2532.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash-ios/splash-1179x2556.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash-ios/splash-1242x2688.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash-ios/splash-1284x2778.jpg">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="splash-ios/splash-1290x2796.jpg">
 <script>
   // tema scelto, applicato prima di disegnare la pagina
   try{var t=(JSON.parse(localStorage.getItem('eng_settings_v1')||'{}')||{}).tema;
   if(t==='chiaro')document.documentElement.setAttribute('data-theme','light');
   else if(t==='scuro')document.documentElement.setAttribute('data-theme','dark');}catch(e){}
 </script>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/caslon-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="app.css">
 </head>
 <body class="is-home">
+<div id="splash"><img src="splash.jpg" alt="English with Poppy" width="800" height="1422"></div>
+<script>if (history.state) document.getElementById('splash').remove();   // non è un'apertura: si ricarica e basta</script>
+<div id="campagna" aria-hidden="true"></div>
 
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
   <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
@@ -61,8 +71,16 @@
   <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 3l10 18H2L12 3zM12 10v5M12 18h.01"/></symbol>
   <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
   <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9S14.5 18.5 12 21c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4V3z"/></symbol>
+  <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 7H5v6h5c0 2-1 4-4 4M20 7h-5v6h5c0 2-1 4-4 4"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/><path d="M19 17l.7 2.3L22 20l-2.3.7L19 23l-.7-2.3L16 20l2.3-.7z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></symbol>
 </svg>
 
+<div id="scena"></div>
 <header id="bar">
   <button id="back" type="button" aria-label="Indietro"><svg class="i"><use href="#i-back"/></svg></button>
   <div id="title">English</div>
@@ -73,6 +91,13 @@
   <div class="loading">Carico il corso…</div>
 </main>
 
+<script src="disegni.js"></script>
+<script src="giro.js"></script>
 <script src="app.js"></script>
+<script src="casa.js"></script>
+<script src="pratica.js"></script>
+<script src="cultura.js"></script>
+<script src="tutor.js"></script>
+<script src="avvio.js"></script>
 </body>
 </html>

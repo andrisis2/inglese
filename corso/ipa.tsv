@@ -78,6 +78,7 @@ across	əˈkrɒs	dizionario
 act	ækt	dizionario
 acting	ˈæktɪŋ	dizionario
 action	ˈækʃən	dizionario
+actions	ˈækʃənz	espeak
 active	ˈæktɪv	dizionario
 actor	ˈæktə	dizionario
 actors	ˈæktəz	dizionario
@@ -90,7 +91,10 @@ added	ˈædɪd	dizionario
 adding	ˈædɪŋ	dizionario
 addition	əˈdɪʃən	dizionario
 address	əˈdres	espeak
+addressed	əˈdrest	espeak
+addresses	əˈdresɪz	espeak
 adjective	ˈædʒɪkˌtɪv	dizionario
+adjusted	əˈdʒʌstɪd	espeak
 admit	ədˈmɪt	dizionario
 admits	ədˈmɪts	dizionario
 admitted	ədˈmɪtɪd	dizionario
@@ -294,6 +298,7 @@ article's	ˈɑːtɪkəlz	espeak
 artificial	ˌɑːtɪˈfɪʃəl	dizionario
 artist	ˈɑːtɪst	dizionario
 artist's	ˈɑːtɪsts	espeak
+arts	ɑːts	espeak
 arvo	ˈɑːvəʊ	dizionario
 as	æz	espeak
 ashamed	əˈʃeɪmd	dizionario
@@ -373,6 +378,7 @@ backpacks	ˈbækpæks	dizionario
 backshift	ˈbækʃɪft	espeak
 backup	ˈbækʌp	dizionario
 backyard	ˈbækjɑːd	dizionario
+bacon	ˈbeɪkən	espeak
 bad	bæd	dizionario
 badge	bædʒ	dizionario
 badly	ˈbædli	dizionario
@@ -398,6 +404,7 @@ bandage	ˈbændɪdʒ	dizionario
 bang	bæŋ	dizionario
 bank	bæŋk	dizionario
 bankers	ˈbæŋkəz	dizionario
+banknotes	ˈbænnəʊts	espeak
 banks	bæŋks	dizionario
 banned	bænd	dizionario
 banning	ˈbænɪŋ	dizionario
@@ -434,6 +441,7 @@ beat	biːt	dizionario
 beaten	ˈbiːtən	dizionario
 beautiful	ˈbjuːtɪfəl	dizionario
 beautifully	ˈbjuːtɪfəli	dizionario
+beauty	ˈbjuːti	espeak
 became	bɪˈkeɪm	dizionario
 because	bɪˈkʌz	dizionario
 become	bɪˈkʌm	dizionario
@@ -465,6 +473,7 @@ behaved	bɪˈheɪvd	dizionario
 behavior	bɪˈheɪvjə	dizionario
 behaviour	bɪˈheɪvjə	dizionario
 behind	bɪˈhaɪnd	dizionario
+beholder	bɪˈhəʊldə	espeak
 being	ˈbiːɪŋ	dizionario
 believe	bɪˈliːv	dizionario
 believed	bɪˈliːvd	dizionario
@@ -479,6 +488,7 @@ bend	bend	dizionario
 benefit	ˈbenɪˌfɪt	dizionario
 benefits	ˈbenɪˌfɪts	dizionario
 bent	bent	dizionario
+beside	bɪˈsaɪd	espeak
 besides	bɪˈsaɪdz	dizionario
 best	best	dizionario
 best-case	ˈbestˈkeɪs	espeak
@@ -526,6 +536,7 @@ bled	bled	dizionario
 bleed	bliːd	dizionario
 bleeding	ˈbliːdɪŋ	dizionario
 blend	blend	dizionario
+blessing	ˈblesɪŋ	espeak
 blew	bluː	dizionario
 blind	blaɪnd	dizionario
 blister	ˈblɪstə	dizionario
@@ -559,6 +570,7 @@ boiler's	ˈbɔɪləz	espeak
 boiling	ˈbɔɪlɪŋ	dizionario
 boils	bɔɪlz	dizionario
 bonfire	ˈbɒnfaɪə	dizionario
+bonfires	ˈbɒnfaɪəz	espeak
 bonus	ˈbəʊnəs	dizionario
 book	bʊk	dizionario
 booked	bʊkt	dizionario
@@ -605,6 +617,7 @@ brakes	breɪks	dizionario
 brand	brænd	dizionario
 brands	brændz	dizionario
 brave	breɪv	dizionario
+bravest	ˈbreɪvɪst	espeak
 brazil	brəˈzɪl	dizionario
 bread	bred	dizionario
 breads	bredz	dizionario
@@ -636,6 +649,7 @@ broadcast	ˈbrɔːdkɑːst	dizionario
 brochure	ˈbrəʊʃə	dizionario
 broke	brəʊk	dizionario
 broken	ˈbrəʊkən	dizionario
+broth	brɒθ	espeak
 brother	ˈbrʌðə	dizionario
 brother's	ˈbrʌðəz	espeak
 brothers	ˈbrʌðəz	dizionario
@@ -657,10 +671,12 @@ building	ˈbɪldɪŋ	dizionario
 buildings	ˈbɪldɪŋz	dizionario
 built	bɪlt	dizionario
 bulb	bʌlb	dizionario
+bullet	ˈbʊlɪt	espeak
 bullied	ˈbʊlɪd	dizionario
 bump	bʌmp	dizionario
 bumped	bʌmpt	dizionario
 bun	bʌn	dizionario
+bunch	bʌntʃ	espeak
 bungee	ˈbʌndʒiː	dizionario
 burglar	ˈbɜːɡlə	dizionario
 burglars	ˈbɜːɡləz	dizionario
@@ -671,6 +687,7 @@ burnt	bɜːnt	dizionario
 burst	bɜːst	dizionario
 bus	bʌs	dizionario
 buses	ˈbʌsɪz	dizionario
+bush	bʊʃ	espeak
 busier	ˈbɪzɪə	dizionario
 business	ˈbɪznəs	dizionario
 bust	bʌst	dizionario
@@ -688,6 +705,7 @@ bye	baɪ	dizionario
 bystander	ˈbaɪstændə	dizionario
 c'mon	kəˈmɒn	espeak
 cab	kæb	dizionario
+cabin	ˈkæbɪn	espeak
 cable	ˈkeɪbəl	dizionario
 cactus	ˈkæktəs	dizionario
 cafe	ˈkæfeɪ	espeak
@@ -724,6 +742,7 @@ canvas	ˈkænvəs	dizionario
 cap	kæp	dizionario
 capable	ˈkeɪpəbəl	dizionario
 capital	ˈkæpɪtəl	dizionario
+cappuccino	ˌkæpuːˈtʃiːnəʊ	espeak
 captain	ˈkæptɪn	dizionario
 caption	ˈkæpʃən	dizionario
 car	kɑː	dizionario
@@ -758,7 +777,9 @@ castle	ˈkɑːsəl	dizionario
 castles	ˈkɑːsəlz	dizionario
 casual	ˈkæʒuːəl	dizionario
 cat	kæt	dizionario
+cat's	kæts	espeak
 catch	kætʃ	dizionario
+catches	ˈkætʃɪz	espeak
 catchy	ˈkætʃi	dizionario
 cathedral	kəˈθiːdrəl	dizionario
 cats	kæts	dizionario
@@ -778,6 +799,7 @@ cellar	ˈselə	dizionario
 cells	selz	dizionario
 cent	sent	dizionario
 center	ˈsentə	dizionario
+central	ˈsentrəl	espeak
 centre	ˈsentə	dizionario
 century	ˈsentʃəri	dizionario
 certain	ˈsɜːtən	dizionario
@@ -852,6 +874,7 @@ children's	ˈtʃɪldrənz	espeak
 childs	tʃaɪldz	espeak
 chilly	ˈtʃɪli	dizionario
 chin	tʃɪn	dizionario
+chinwag	ˈtʃɪnwæɡ	espeak
 chip	tʃɪp	dizionario
 chips	tʃɪps	dizionario
 chocolate	ˈtʃɒklət	dizionario
@@ -872,6 +895,7 @@ chubby	ˈtʃʌbi	dizionario
 chuffed	tʃʌft	dizionario
 church	tʃɜːtʃ	dizionario
 churches	ˈtʃɜːtʃɪz	dizionario
+cider	ˈsaɪdə	espeak
 cinema	ˈsɪnəmə	dizionario
 cinemas	ˈsɪnəməz	dizionario
 circle	ˈsɜːkəl	dizionario
@@ -881,6 +905,7 @@ city	ˈsɪti	dizionario
 city's	ˈsɪtiz	espeak
 claim	kleɪm	dizionario
 claims	kleɪmz	dizionario
+clapped	klæpt	espeak
 clarify	ˈklærɪˌfaɪ	dizionario
 clash	klæʃ	dizionario
 clashes	ˈklæʃɪz	dizionario
@@ -1099,6 +1124,7 @@ cool	kuːl	dizionario
 cope	kəʊp	dizionario
 coping	ˈkəʊpɪŋ	dizionario
 copy	ˈkɒpi	dizionario
+corgi	ˈkɔːɡɪ	espeak
 corkscrew	ˈkɔːkskruː	dizionario
 corner	ˈkɔːnə	dizionario
 cornet	ˈkɔːnɪt	dizionario
@@ -1162,6 +1188,7 @@ creativity	kriːˌeɪˈtɪvɪti	dizionario
 credit	ˈkredɪt	dizionario
 creep	kriːp	dizionario
 crept	krept	dizionario
+cricket	ˈkrɪkɪt	espeak
 cried	kraɪd	dizionario
 cries	kraɪz	dizionario
 crime	kraɪm	dizionario
@@ -1214,6 +1241,7 @@ cycle	ˈsaɪkəl	dizionario
 cycling	ˈsaɪklɪŋ	dizionario
 cyclist	ˈsaɪklɪst	dizionario
 cyclists	ˈsaɪklɪsts	dizionario
+dab	dæb	espeak
 dad	dæd	dizionario
 dad's	dædz	espeak
 daily	ˈdeɪli	dizionario
@@ -1252,6 +1280,7 @@ death	deθ	dizionario
 debate	dɪˈbeɪt	dizionario
 debt	det	dizionario
 debts	dets	dizionario
+decades	ˈdekeɪdz	espeak
 decent	ˈdiːsənt	dizionario
 decide	dɪˈsaɪd	dizionario
 decided	dɪˈsaɪdɪd	dizionario
@@ -1305,6 +1334,7 @@ depending	dɪˈpendɪŋ	dizionario
 depends	dɪˈpendz	dizionario
 deposit	dɪˈpɒsɪt	dizionario
 describe	dɪˈskraɪb	dizionario
+described	dɪˈskraɪbd	espeak
 description	dɪˈskrɪpʃən	dizionario
 desert	ˈdezət	espeak
 deserve	dɪˈzɜːv	dizionario
@@ -1331,6 +1361,7 @@ developing	dɪˈveləpɪŋ	dizionario
 development	dɪˈveləpmənt	dizionario
 device	dɪˈvaɪs	dizionario
 di	dɪ	espeak
+dial	daɪəl	espeak
 dialect	ˈdaɪəlekt	dizionario
 dialects	ˈdaɪəlekts	dizionario
 diary	ˈdaɪəri	dizionario
@@ -1350,6 +1381,7 @@ dig	dɪɡ	dizionario
 digging	ˈdɪɡɪŋ	dizionario
 dilemma	daɪˈlemə	dizionario
 dinner	ˈdɪnə	dizionario
+dinner's	ˈdɪnəz	espeak
 dinners	ˈdɪnəz	dizionario
 direct	daɪˈrekt	dizionario
 direction	daɪˈrekʃən	dizionario
@@ -1377,6 +1409,7 @@ discuss	dɪˈskʌs	dizionario
 discussed	dɪˈskʌst	dizionario
 discussion	dɪˈskʌʃən	dizionario
 disgrace	dɪsˈɡreɪs	dizionario
+disguise	dɪsˈɡaɪz	espeak
 dish	dɪʃ	dizionario
 dishes	ˈdɪʃɪz	dizionario
 dishonest	dɪˈsɒnɪst	dizionario
@@ -1399,6 +1432,7 @@ dna	ˌdiːˌeˈneɪ	espeak
 doctor	ˈdɒktə	dizionario
 doctor's	ˈdɒktəz	espeak
 doctors	ˈdɒktəz	dizionario
+document	ˈdɒkjuːmənt	espeak
 documentary	ˌdɒkjuːˈmentəri	dizionario
 documents	ˈdɒkjuːmənts	espeak
 dodgy	ˈdɒdʒi	dizionario
@@ -1608,6 +1642,8 @@ engaging	enˈɡeɪdʒɪŋ	dizionario
 engine	ˈendʒɪn	dizionario
 engineer	ˌendʒɪˈnɪə	dizionario
 engineers	ˌendʒɪˈnɪəz	dizionario
+english-speaking	ˈɪŋɡlɪʃˈspiːkɪŋ	espeak
+englishman	ˈɪŋɡlɪʃmən	espeak
 engrave	enˈɡreɪv	dizionario
 engraved	enˈɡreɪvd	dizionario
 enjoy	enˈdʒɔɪ	dizionario
@@ -1638,6 +1674,7 @@ environmental	enˌvaɪrənˈmentəl	dizionario
 envy	ˈenvi	dizionario
 episode	ˈepɪˌsəʊd	dizionario
 episodes	ˈepɪˌsəʊdz	dizionario
+equal	ˈiːkwəl	espeak
 equally	ˈiːkwəli	dizionario
 equipment	ɪˈkwɪpmənt	dizionario
 equivalent	ɪˈkwɪvələnt	dizionario
@@ -1790,6 +1827,7 @@ favourite	ˈfeɪvrɪt	dizionario
 fear	fɪə	dizionario
 feared	fɪəd	dizionario
 feasible	ˈfiːzəbəl	dizionario
+feather	ˈfeðə	espeak
 fed	fed	dizionario
 feed	fiːd	dizionario
 feeding	ˈfiːdɪŋ	dizionario
@@ -1876,6 +1914,7 @@ flat	flæt	dizionario
 flat's	flæts	espeak
 flatmate	ˈflætmeɪt	dizionario
 flatmate's	ˈflætmeɪtz	espeak
+flatmates	ˈflætmeɪts	espeak
 flats	flæts	dizionario
 flavour	ˈfleɪvə	dizionario
 flawed	flɔːd	dizionario
@@ -1891,6 +1930,7 @@ flight's	flaɪts	espeak
 flights	flaɪts	dizionario
 fling	flɪŋ	dizionario
 flip-flops	ˈflɪpˈflɒps	espeak
+flock	flɒk	espeak
 flood	flʌd	dizionario
 floods	flʌdz	dizionario
 floor	flɔː	dizionario
@@ -1918,6 +1958,7 @@ followers	ˈfɒləʊəz	dizionario
 following	ˈfɒləʊɪŋ	dizionario
 follows	ˈfɒləʊz	dizionario
 fond	fɒnd	dizionario
+fonder	ˈfɒndə	espeak
 food	fuːd	dizionario
 fool	fuːl	dizionario
 foot	fʊt	dizionario
@@ -1968,6 +2009,7 @@ four	fɔː	dizionario
 fourteen	fɔːˈtiːn	dizionario
 fourth	fɔːθ	dizionario
 fox	fɒks	dizionario
+fraction	ˈfrækʃən	espeak
 frame	freɪm	dizionario
 framed	freɪmd	dizionario
 fraud	frɔːd	dizionario
@@ -2074,6 +2116,7 @@ glaciers	ˈɡleɪʃəz	dizionario
 glass	ɡlɑːs	dizionario
 glasses	ˈɡlɑːsɪz	dizionario
 glitch	ɡlɪtʃ	dizionario
+glitters	ˈɡlɪtəz	espeak
 global	ˈɡləʊbəl	dizionario
 globalisation	ˌɡləʊbəlaɪˈzeɪʃən	dizionario
 glove	ɡlʌv	dizionario
@@ -2083,6 +2126,7 @@ go	ɡəʊ	dizionario
 goal	ɡəʊl	dizionario
 goals	ɡəʊlz	dizionario
 goat	ɡəʊt	dizionario
+gobsmacked	ˈɡɒbsmækt	espeak
 goes	ɡəʊz	dizionario
 going	ɡəʊɪŋ	dizionario
 gold	ɡəʊld	dizionario
@@ -2108,6 +2152,7 @@ grammar	ˈɡræmə	dizionario
 grammatical	ɡrəˈmætɪkəl	dizionario
 grandad	ˈɡrændæd	dizionario
 granddaughter	ˈɡrændɔːtə	dizionario
+grande	ɡrænd	espeak
 grandfather	ˈɡrændfɑːðə	dizionario
 grandfather's	ˈɡrændfɑːðəz	espeak
 grandma	ˈɡrændmɑː	dizionario
@@ -2217,7 +2262,9 @@ harmless	ˈhɑːmləs	dizionario
 harms	hɑːmz	dizionario
 harvest	ˈhɑːvɪst	dizionario
 hasn't	ˈhæzənt	espeak
+haste	heɪst	espeak
 hat	hæt	dizionario
+hatch	hætʃ	espeak
 hate	heɪt	dizionario
 hated	ˈheɪtɪd	dizionario
 hates	heɪts	dizionario
@@ -2300,6 +2347,7 @@ hindsight	ˈhaɪndsaɪt	dizionario
 hire	haɪə	dizionario
 hired	haɪəd	dizionario
 his	hɪz	dizionario
+historians	hɪˈstɔːrɪənz	espeak
 historic	hɪˈstɒrɪk	dizionario
 historical	hɪˈstɒrɪkəl	dizionario
 history	ˈhɪstəˌri	dizionario
@@ -2343,6 +2391,7 @@ hospitality	ˌhɒspɪˈtælɪti	dizionario
 host	həʊst	dizionario
 hostel	ˈhɒstəl	dizionario
 hostels	ˈhɒstəlz	dizionario
+hosts	həʊsts	espeak
 hot	hɒt	dizionario
 hot-air	ˈhɒˈteə	espeak
 hotel	həʊˈtel	dizionario
@@ -2391,6 +2440,7 @@ ideal	aɪˈdɪəl	dizionario
 ideas	aɪˈdɪəz	dizionario
 identical	aɪˈdentɪkəl	dizionario
 identify	aɪˈdentɪˌfaɪ	dizionario
+identity	aɪˈdentɪti	espeak
 if	ɪf	dizionario
 ignore	ɪɡˈnɔː	dizionario
 ill	ɪl	dizionario
@@ -2461,6 +2511,7 @@ inhabitants	ɪnˈhæbɪtənts	dizionario
 inherit	ɪnˈherɪt	dizionario
 inherited	ɪnˈherɪtɪd	dizionario
 initial	ɪˈnɪʃəl	dizionario
+initials	ɪˈnɪʃəlz	espeak
 initiative	ɪˈnɪʃɪəˌtɪv	dizionario
 injection	ɪnˈdʒekʃən	dizionario
 injections	ɪnˈdʒekʃənz	dizionario
@@ -2470,6 +2521,7 @@ injury	ˈɪndʒəri	dizionario
 ink	ɪŋk	dizionario
 innocent	ˈɪnəsənt	dizionario
 innovation	ˌɪnəˈveɪʃən	dizionario
+insect	ˈɪnsekt	espeak
 inside	ɪnˈsaɪd	espeak
 insist	ɪnˈsɪst	dizionario
 insisted	ɪnˈsɪstɪd	dizionario
@@ -2591,6 +2643,7 @@ jumped	dʒʌmpt	dizionario
 jumper	ˈdʒʌmpə	dizionario
 jumpers	ˈdʒʌmpəz	dizionario
 jumping	ˈdʒʌmpɪŋ	dizionario
+jumps	dʒʌmps	espeak
 junk	dʒʌŋk	dizionario
 jury	ˈdʒɔːri	dizionario
 just	dʒʌst	dizionario
@@ -2616,6 +2669,7 @@ kid	kɪd	dizionario
 kidding	ˈkɪdɪŋ	dizionario
 kids	kɪdz	dizionario
 kill	kɪl	dizionario
+killed	kɪld	espeak
 kilo	ˈkiːləʊ	dizionario
 kilometer	kɪˈlɒmɪtə	dizionario
 kilometre	ˈkɪləˌmiːtə	dizionario
@@ -2656,6 +2710,7 @@ ladder	ˈlædə	dizionario
 ladders	ˈlædəz	dizionario
 lady	ˈleɪdi	dizionario
 lag	læɡ	dizionario
+lager	ˈlɑːɡə	espeak
 lagoon	ləˈɡuːn	dizionario
 laid	leɪd	dizionario
 lain	leɪn	dizionario
@@ -2729,6 +2784,7 @@ legend	ˈledʒənd	dizionario
 legs	leɡz	dizionario
 lemme	ˈlemi	dizionario
 lemon	ˈlemən	dizionario
+lemonade	ˌleməˈneɪd	espeak
 lend	lend	dizionario
 lends	lendz	dizionario
 length	leŋθ	dizionario
@@ -2736,6 +2792,7 @@ lengthen	ˈleŋθən	dizionario
 lengthening	ˈleŋθənɪŋ	dizionario
 lens	lenz	espeak
 lent	lent	dizionario
+leopard	ˈlepəd	espeak
 less	les	dizionario
 lesson	ˈlesən	dizionario
 lessons	ˈlesənz	dizionario
@@ -2749,6 +2806,7 @@ librarian	laɪˈbreərɪən	dizionario
 library	ˈlaɪbrəri	dizionario
 licence	ˈlaɪsəns	dizionario
 licking	ˈlɪkɪŋ	dizionario
+licks	lɪks	espeak
 lid	lɪd	dizionario
 lie	laɪ	dizionario
 lie-in	ˈlaɪˈɪn	espeak
@@ -2771,6 +2829,7 @@ likes	laɪks	dizionario
 limit	ˈlɪmɪt	dizionario
 line	laɪn	dizionario
 lines	laɪnz	dizionario
+lining	ˈlaɪnɪŋ	espeak
 link	lɪŋk	dizionario
 linking	ˈlɪŋkɪŋ	dizionario
 lion	laɪən	dizionario
@@ -2808,6 +2867,7 @@ lodger	ˈlɒdʒə	dizionario
 log	lɒɡ	dizionario
 logical	ˈlɒdʒɪkəl	dizionario
 londoner	ˈlʌndənə	espeak
+londoners	ˈlʌndənəz	espeak
 loneliness	ˈləʊnlinəs	dizionario
 lonely	ˈləʊnli	dizionario
 long	lɒŋ	dizionario
@@ -2966,6 +3026,7 @@ middle	ˈmɪdəl	dizionario
 middle-aged	ˈmɪdəˈleɪdʒd	espeak
 midnight	ˈmɪdnaɪt	dizionario
 might	maɪt	dizionario
+mightier	ˈmaɪtɪə	espeak
 migration	maɪˈɡreɪʃən	dizionario
 milan	mɪˈlæn	espeak
 mild	maɪld	dizionario
@@ -2999,6 +3060,7 @@ misread	mɪsˈriːd	espeak
 miss	mɪs	dizionario
 missed	mɪst	dizionario
 missing	ˈmɪsɪŋ	dizionario
+mist	mɪst	espeak
 mistake	mɪˈsteɪk	dizionario
 mistaken	mɪˈsteɪkən	dizionario
 mistakes	mɪˈsteɪks	dizionario
@@ -3089,6 +3151,7 @@ myself	maɪˈself	dizionario
 mystery	ˈmɪstəri	dizionario
 nag	næɡ	dizionario
 nagging	ˈnæɡɪŋ	dizionario
+nail	neɪl	espeak
 nails	neɪlz	dizionario
 name	neɪm	dizionario
 name's	neɪmz	espeak
@@ -3104,11 +3167,13 @@ narrow	ˈnærəʊ	dizionario
 narrowed	ˈnærəʊd	dizionario
 narrowly	ˈnærəʊli	dizionario
 nasty	ˈnɑːsti	dizionario
+nation	ˈneɪʃən	espeak
 national	ˈnæʃənəl	dizionario
 nationality	ˌnæʃəˈnælɪti	dizionario
 nations	ˈneɪʃənz	dizionario
 native	ˈneɪtɪv	dizionario
 natural	ˈnætʃərəl	dizionario
+naturally	ˈnætʃərəli	espeak
 nature	ˈneɪtʃə	dizionario
 naughty	ˈnɔːti	dizionario
 near	nɪə	dizionario
@@ -3153,6 +3218,7 @@ nicer	ˈnaɪsə	dizionario
 nicest	ˈnaɪsəst	dizionario
 nick	nɪk	dizionario
 nicked	nɪkt	dizionario
+nickname	ˈnɪkneɪm	espeak
 niece	niːs	dizionario
 night	naɪt	dizionario
 night's	naɪts	espeak
@@ -3276,6 +3342,7 @@ opportunity	ɒpəˈtjuːnɪti	dizionario
 opposite	ˈɒpəˌsɪt	dizionario
 optician	ɒpˈtɪʃən	dizionario
 optimism	ˈɒptɪˌmɪzəm	dizionario
+optimist	ˈɒptɪˌmɪst	espeak
 option	ˈɒpʃən	dizionario
 optional	ˈɒpʃənəl	dizionario
 options	ˈɒpʃənz	dizionario
@@ -3308,6 +3375,7 @@ outdoors	aʊtˈdɔːz	dizionario
 outgoing	aʊtˈɡəʊɪŋ	dizionario
 outline	ˈaʊtlaɪn	dizionario
 output	ˈaʊtpʊt	dizionario
+outrageous	aʊˈtreɪdʒəs	espeak
 outside	aʊtˈsaɪd	espeak
 outskirts	ˈaʊtskɜːts	dizionario
 outsource	aʊtˈsɔːs	dizionario
@@ -3406,6 +3474,7 @@ parked	pɑːkt	dizionario
 parking	ˈpɑːkɪŋ	dizionario
 parks	pɑːks	dizionario
 parliament	ˈpɑːləmənt	dizionario
+parrot	ˈpærət	espeak
 part	pɑːt	dizionario
 part-time	ˈpɑːtˈtaɪm	espeak
 participant	pɑːˈtɪsɪpənt	dizionario
@@ -3444,6 +3513,7 @@ pazienza	ˈpæzɪənzə	espeak
 peace	piːs	dizionario
 peaceful	ˈpiːsfəl	dizionario
 peak	piːk	dizionario
+pear-shaped	ˈpeəˈʃeɪpt	espeak
 pedal	ˈpedəl	espeak
 pedals	ˈpedəlz	dizionario
 pedestrian	pəˈdestrɪən	dizionario
@@ -3453,6 +3523,7 @@ pegs	peɡz	dizionario
 pen	pen	dizionario
 pence	pens	dizionario
 pencil	ˈpensəl	dizionario
+pendulum	ˈpendjʊləm	espeak
 penguin	ˈpeŋɡwɪn	dizionario
 penguins	ˈpeŋɡwɪnz	dizionario
 penicillin	ˈpenɪˌsɪlɪn	dizionario
@@ -3504,6 +3575,7 @@ phrasal	ˈfreɪzəl	espeak
 phrase	freɪz	dizionario
 phrases	ˈfreɪzɪz	dizionario
 physics	ˈfɪzɪks	dizionario
+pianist	ˈpɪənɪst	espeak
 piano	pɪˈænəʊ	dizionario
 pianos	pɪˈænəʊz	dizionario
 pick	pɪk	dizionario
@@ -3515,6 +3587,7 @@ pictures	ˈpɪktʃəz	dizionario
 pie	paɪ	dizionario
 piece	piːs	dizionario
 pieces	ˈpiːsɪz	dizionario
+pier	pɪə	espeak
 pig	pɪɡ	dizionario
 pigs	pɪɡz	dizionario
 pile	paɪl	dizionario
@@ -3523,6 +3596,9 @@ pilot	ˈpaɪlət	dizionario
 pinch	pɪntʃ	dizionario
 pinched	pɪntʃt	dizionario
 pink	pɪŋk	dizionario
+pins	pɪnz	espeak
+pint	paɪnt	espeak
+pints	paɪnts	espeak
 pitch	pɪtʃ	dizionario
 pity	ˈpɪti	dizionario
 pizza	ˈpiːtsə	dizionario
@@ -3577,6 +3653,7 @@ poland	ˈpəʊlənd	espeak
 poles	pəʊlz	dizionario
 police	pəˈliːs	dizionario
 policeman	pəˈliːsmən	dizionario
+policy	ˈpɒlɪsi	espeak
 polish	ˈpɒlɪʃ	espeak
 polished	ˈpɒlɪʃt	dizionario
 polite	pəˈlaɪt	dizionario
@@ -3627,6 +3704,7 @@ pounds	paʊndz	dizionario
 pour	pɔː	dizionario
 poured	pɔːd	dizionario
 pouring	ˈpɔːrɪŋ	dizionario
+pours	pɔːz	espeak
 poverty	ˈpɒvəti	dizionario
 power	paʊə	dizionario
 powerful	ˈpaʊəfəl	dizionario
@@ -3684,6 +3762,7 @@ private	ˈpraɪvət	dizionario
 prize	praɪz	dizionario
 pro	prəʊ	dizionario
 probability	ˌprɒbəˈbɪlɪti	dizionario
+probable	ˈprɒbəbəl	espeak
 probably	ˈprɒbəbli	dizionario
 problem	ˈprɒbləm	dizionario
 problems	ˈprɒbləmz	dizionario
@@ -3784,6 +3863,7 @@ quietly	ˈkwaɪətli	dizionario
 quit	kwɪt	dizionario
 quite	kwaɪt	espeak
 quitting	ˈkwɪtɪŋ	dizionario
+quiz	kwɪz	espeak
 quote	kwəʊt	dizionario
 quoted	ˈkwəʊtɪd	dizionario
 rabbit	ˈræbɪt	dizionario
@@ -3815,6 +3895,7 @@ rash	ræʃ	dizionario
 rates	reɪts	dizionario
 rather	ˈrɑːðə	dizionario
 rating	ˈreɪtɪŋ	dizionario
+rationed	ˈræʃənd	espeak
 reach	riːtʃ	dizionario
 reached	riːtʃt	dizionario
 react	rɪˈækt	dizionario
@@ -3913,6 +3994,7 @@ reliability	rɪˌlaɪəˈbɪlɪti	dizionario
 reliable	rɪˈlaɪəbəl	dizionario
 relief	rɪˈliːf	dizionario
 relieved	rɪˈliːvd	dizionario
+religious	rɪˈlɪdʒəs	espeak
 rely	rɪˈlaɪ	dizionario
 remain	rɪˈmeɪn	dizionario
 remark	rɪˈmɑːk	espeak
@@ -3926,6 +4008,7 @@ reminder	rɪˈmaɪndə	dizionario
 reminders	rɪˈmaɪndəz	dizionario
 reminds	rɪˈmaɪndz	dizionario
 remote	rɪˈməʊt	dizionario
+renamed	rɪˈneɪmd	espeak
 renew	rɪˈnjuː	dizionario
 renewable	rɪˈnjuːəbəl	dizionario
 renovate	ˈrenəˌveɪt	dizionario
@@ -3998,6 +4081,7 @@ restarting	rɪˈstɑːtɪŋ	dizionario
 restaurant	ˈrestrɒnt	dizionario
 restaurants	ˈrestrɒnts	dizionario
 rested	ˈrestɪd	dizionario
+restoration	ˌrestəˈreɪʃən	espeak
 result	rɪˈzʌlt	dizionario
 resulted	rɪˈzʌltɪd	dizionario
 results	rɪˈzʌlts	dizionario
@@ -4063,6 +4147,7 @@ rode	rəʊd	dizionario
 role	rəʊl	dizionario
 roles	rəʊlz	dizionario
 romance	rəʊˈmæns	espeak
+romans	ˈrəʊmənz	espeak
 roof	ruːf	dizionario
 room	ruːm	dizionario
 roommate	ˈruːmeɪt	dizionario
@@ -4139,6 +4224,8 @@ satisfied	ˈsætɪˌsfaɪd	dizionario
 saturdays	ˈsætəˌdeɪz	espeak
 sauce	sɔːs	dizionario
 sauces	ˈsɔːsɪz	dizionario
+sausage	ˈsɒsɪdʒ	espeak
+sausages	ˈsɒsɪdʒɪz	espeak
 save	seɪv	dizionario
 saved	seɪvd	dizionario
 saves	seɪvz	dizionario
@@ -4188,6 +4275,8 @@ scrolling	ˈskrəʊlɪŋ	dizionario
 scuba	ˈskuːbə	dizionario
 sculpture	ˈskʌlptʃə	dizionario
 sea	siː	dizionario
+seagull	ˈsiːɡʌl	espeak
+seagulls	ˈsiːɡʌlz	espeak
 search	sɜːtʃ	dizionario
 searched	sɜːtʃt	dizionario
 seaside	ˈsiːsaɪd	dizionario
@@ -4338,6 +4427,8 @@ sick	sɪk	dizionario
 side	saɪd	dizionario
 sides	saɪdz	dizionario
 sidewalk	ˈsaɪdwɔːk	dizionario
+sigh	saɪ	espeak
+sight	saɪt	espeak
 sightseeing	ˈsaɪtsiːɪŋ	dizionario
 sign	saɪn	dizionario
 signal	ˈsɪɡnəl	dizionario
@@ -4349,6 +4440,7 @@ signs	saɪnz	dizionario
 silence	ˈsaɪləns	dizionario
 silent	ˈsaɪlənt	dizionario
 silly	ˈsɪli	dizionario
+silver	ˈsɪlvə	espeak
 similar	ˈsɪmɪlə	dizionario
 simon	ˈsaɪmən	espeak
 simple	ˈsɪmpəl	dizionario
@@ -4466,6 +4558,7 @@ social	ˈsəʊʃəl	dizionario
 society	səˈsaɪəti	dizionario
 sock	sɒk	dizionario
 socket	ˈsɒkɪt	dizionario
+sockets	ˈsɒkɪts	espeak
 socks	sɒks	dizionario
 sofa	ˈsəʊfə	dizionario
 sofas	ˈsəʊfəz	dizionario
@@ -4516,6 +4609,7 @@ sowed	səʊd	dizionario
 sown	səʊn	dizionario
 space	speɪs	dizionario
 spaces	ˈspeɪsɪz	dizionario
+spanner	ˈspænə	espeak
 spare	speə	dizionario
 sparkling	ˈspɑːklɪŋ	dizionario
 speak	spiːk	dizionario
@@ -4548,6 +4642,7 @@ spite	spaɪt	dizionario
 splash	splæʃ	dizionario
 splashed	splæʃt	dizionario
 split	splɪt	dizionario
+spoil	spɔɪl	espeak
 spoilt	spɔɪlt	dizionario
 spoke	spəʊk	dizionario
 spoken	ˈspəʊkən	dizionario
@@ -4559,6 +4654,7 @@ spoon	spuːn	dizionario
 sport	spɔːt	dizionario
 sports	spɔːts	dizionario
 spot	spɒt	dizionario
+spots	spɒts	espeak
 spotted	ˈspɒtɪd	dizionario
 sprang	spræŋ	dizionario
 spread	spred	dizionario
@@ -4575,6 +4671,7 @@ stain	steɪn	dizionario
 stairs	steəz	dizionario
 stall	stɔːl	dizionario
 stamp	stæmp	dizionario
+stamps	stæmps	espeak
 stance	stɑːns	dizionario
 stand	stænd	dizionario
 standard	ˈstændəd	dizionario
@@ -4654,6 +4751,7 @@ straighten	ˈstreɪtən	dizionario
 strange	streɪndʒ	dizionario
 stranger	ˈstreɪndʒə	dizionario
 strangers	ˈstreɪndʒəz	dizionario
+straw	strɔː	espeak
 stream	striːm	dizionario
 streams	striːmz	dizionario
 street	striːt	dizionario
@@ -4673,6 +4771,7 @@ strike	straɪk	dizionario
 string	strɪŋ	dizionario
 striped	straɪpt	dizionario
 strong	strɒŋ	dizionario
+stronger	ˈstrɒŋɡə	espeak
 strongly	ˈstrɒŋli	dizionario
 struck	strʌk	dizionario
 structure	ˈstrʌktʃə	dizionario
@@ -4818,6 +4917,7 @@ synonyms	ˈsɪnəˌnɪmz	dizionario
 syrup	ˈsɪrʌp	dizionario
 system	ˈsɪstəm	dizionario
 t-shirts	ˈtiːˈʃɜːts	espeak
+tab	tæb	espeak
 table	ˈteɪbəl	dizionario
 tables	ˈteɪbəlz	dizionario
 tablet	ˈtæblət	dizionario
@@ -4852,6 +4952,7 @@ tango	ˈtæŋɡəʊ	dizionario
 tank	tæŋk	dizionario
 tap	tæp	dizionario
 tapping	ˈtæpɪŋ	dizionario
+taps	tæps	espeak
 target	ˈtɑːɡɪt	dizionario
 targets	ˈtɑːɡɪts	dizionario
 tariff	ˈtærɪf	dizionario
@@ -4872,6 +4973,7 @@ teacher	ˈtiːtʃə	dizionario
 teachers	ˈtiːtʃəz	dizionario
 teaches	ˈtiːtʃɪz	dizionario
 teaching	ˈtiːtʃɪŋ	dizionario
+teacup	ˈtiːkʌp	espeak
 team	tiːm	dizionario
 teams	tiːmz	dizionario
 tears	tɪəz	espeak
@@ -5129,6 +5231,7 @@ trusted	ˈtrʌstɪd	dizionario
 truth	truːθ	dizionario
 try	traɪ	dizionario
 trying	traɪɪŋ	dizionario
+tube	tjuːb	espeak
 tuesdays	ˈtjuːzdeɪz	espeak
 tuition	tjuːˈɪʃən	dizionario
 tune	tjuːn	dizionario
@@ -5145,6 +5248,7 @@ twelve	twelv	dizionario
 twenties	ˈtwentɪz	dizionario
 twentieth	ˈtwentɪəθ	dizionario
 twenty	ˈtwenti	dizionario
+twenty-eight	ˈtwentiˈeɪt	espeak
 twenty-first	ˈtwentiˈfɜːst	espeak
 twenty-five	ˈtwentiˈfaɪv	espeak
 twenty-four	ˈtwentiˈfɔː	espeak
@@ -5178,6 +5282,7 @@ unbelievable	ʌnbɪˈliːvəbəl	dizionario
 unbreakable	ʌnˈbreɪkəbəl	dizionario
 unchanged	ʌnˈtʃeɪndʒd	dizionario
 uncle	ˈʌŋkəl	dizionario
+uncle's	ˈʌŋkəlz	espeak
 unclear	ʌnˈklɪə	dizionario
 uncles	ˈʌŋkəlz	dizionario
 uncomfortable	ʌnˈkʌmftəbəl	dizionario
@@ -5231,6 +5336,7 @@ unusual	ʌˈnjuːʒuːəl	dizionario
 unwell	ʌnˈwel	dizionario
 unwind	ʌnˈwaɪnd	dizionario
 unwound	ʌnˈwaʊnd	dizionario
+unwritten	ʌnˈrɪtən	espeak
 up	ʌp	dizionario
 upbringing	ʌpˈbrɪŋɪŋ	dizionario
 update	ˈʌpdeɪt	espeak
@@ -5294,11 +5400,13 @@ views	vjuːz	dizionario
 village	ˈvɪlɪdʒ	dizionario
 villages	ˈvɪlɪdʒɪz	dizionario
 vine	vaɪn	dizionario
+vinegar	ˈvɪnɪɡə	espeak
 violin	vaɪəˈlɪn	dizionario
 viral	ˈvaɪərəl	dizionario
 virtual	ˈvɜːtʃuːəl	dizionario
 virus	ˈvaɪrəs	dizionario
 visa	ˈviːzə	dizionario
+visible	ˈvɪzɪbəl	espeak
 visit	ˈvɪzɪt	dizionario
 visited	ˈvɪzɪtɪd	dizionario
 visiting	ˈvɪzɪtɪŋ	dizionario
@@ -5329,6 +5437,7 @@ waiter	ˈweɪtə	dizionario
 waiters	ˈweɪtəz	dizionario
 waiting	ˈweɪtɪŋ	dizionario
 waitress	ˈweɪtrəs	dizionario
+waits	weɪts	espeak
 wake	weɪk	dizionario
 wakes	weɪks	dizionario
 waking	ˈweɪkɪŋ	dizionario
@@ -5375,6 +5484,7 @@ waterfall	ˈwɔːtəˌfɔːl	dizionario
 watering	ˈwɔːtərɪŋ	dizionario
 watermelon	ˈwɔːtəˌmelən	dizionario
 waterproof	ˈwɔːtəˌpruːf	dizionario
+waters	ˈwɔːtəz	espeak
 wave	weɪv	dizionario
 waved	weɪvd	dizionario
 waves	weɪvz	dizionario
@@ -5523,7 +5633,9 @@ working	ˈwɜːkɪŋ	dizionario
 works	wɜːks	dizionario
 workshop	ˈwɜːkʃɒp	dizionario
 world	wɜːld	dizionario
+worlds	wɜːldz	espeak
 worldwide	ˈwɜːldwaɪd	dizionario
+worm	wɜːm	espeak
 worn	wɔːn	dizionario
 worried	ˈwʌrɪd	dizionario
 worries	ˈwʌrɪz	dizionario

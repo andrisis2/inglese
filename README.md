@@ -26,8 +26,16 @@ Ogni giorno:
 
 Il 7° giorno si ripassa (riepilogo, lettura, test), ogni 4 settimane c'è il test del modulo.
 
-In più: vocabolario, pronuncia dei suoni difficili (con quiz «quale senti?»), verbi irregolari,
-falsi amici, grammatica, errori da rivedere, progressi, promemoria nel calendario, esporta/importa.
+Si viaggia: le tappe del **Grand Tour** (da Dover a Londra, una per modulo) con mappa e cartoline, e il
+passaporto coi timbri.
+
+In più: flashcard, dettati, numeri e ore, palestra di grammatica, giochi, «I miei esercizi», «Traduci tu»,
+vocabolario, pronuncia dei suoni difficili (con quiz «quale senti?»), verbi irregolari, falsi amici,
+grammatica, dialoghi, frasario, letture graduate, curiosità britanniche, modi di dire e proverbi, errori da
+rivedere, progressi e traguardi, promemoria nel calendario, esporta/importa.
+
+C'è anche **Poppy**, una tutor con cui parlare o scrivere in inglese: usa l'intelligenza artificiale Gemini di
+Google con la chiave gratuita di chi la usa (ciò che si dice a Poppy viene inviato a Google).
 
 ## Quanto tempo serve
 Per arrivare al B2 servono circa 500-600 ore: **un'ora e mezza al giorno** (50-60 minuti nell'app e 30 di
@@ -37,7 +45,8 @@ inglese vero fuori). Con meno tempo il corso funziona lo stesso, ma ci vuole pi�
 I progressi restano sul telefono (nessun account, nessun server). Dalle Impostazioni si possono esportare.
 
 ## Per chi modifica i contenuti
-Le lezioni si scrivono in `corso/sNN.txt` (una settimana per file, formato in [`corso/FORMATO.md`](corso/FORMATO.md)).
+Le lezioni si scrivono in `corso/sNN.txt` (una settimana per file, formato in [`corso/FORMATO.md`](corso/FORMATO.md)),
+frasario e letture in `contenuti/` (formato in [`contenuti/FORMATO.md`](contenuti/FORMATO.md)).
 Poi:
 
 ```
@@ -51,4 +60,5 @@ introdotta due volte e che ogni giorno sia completo.
 ## Fonti
 - Pronunce: [ipa-dict](https://github.com/open-dict-data/ipa-dict) (MIT) e [espeak-ng](https://github.com/espeak-ng/espeak-ng).
 - Livelli del lessico: *The CEFR-J Wordlist* (Tono Lab, Tokyo University of Foreign Studies), usata come riferimento.
-- Carattere: Inter. Voce e riconoscimento vocale: quelli del telefono.
+- Caratteri: Inter, Libre Caslon e Baloo 2 (OFL). Voce e riconoscimento vocale: quelli del telefono.
+- Confine della mappa: Natural Earth (dominio pubblico), tramite world-atlas.

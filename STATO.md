@@ -5,9 +5,32 @@
 - **App live (GitHub Pages, ramo `main`):** https://andrisis2.github.io/inglese/
 
 ## Cosa c'è
-- App completa (25/12/2026): `index.html`, `app.js`, `app.css`, `sw.js`, `manifest.json`, `icons/`.
+- App completa (25/12/2026) con la grafica nuova del 26/12/2026: scena di Londra che cambia con l'ora, il meteo
+  e la stagione; campagna sullo sfondo; il **Grand Tour** (mappa e 13 cartoline, una tappa per modulo); copertina
+  d'avvio con **Poppy**, la tutor (IA con la chiave gratuita di Google Gemini dell'utente).
+- Sezioni: ripasso, i miei esercizi, traduci tu, Poppy, progressi (grado, passaporto, traguardi); Pratica
+  (flashcard, scrittura, frasi, verbi, numeri e ore, palestra, giochi, errori) e Teoria (vocabolario, lezioni,
+  pronuncia, dialoghi, frasario, letture e cultura, modi di dire, falsi amici).
 - Programma dei 365 giorni: `corso/PROGRAMMA.md` (titoli di tutti i giorni).
-- Contenuti extra: `corso/suoni.txt` (pronuncia), `corso/verbi.txt` (irregolari), `corso/falsi_amici.txt`.
+- Contenuti extra: `corso/suoni.txt` (pronuncia), `corso/verbi.txt` (irregolari), `corso/falsi_amici.txt`;
+  in `contenuti/` frasario (15 categorie), modi di dire, proverbi, curiosità, parole gemelle e 16 letture
+  (formato: `contenuti/FORMATO.md`).
+
+## File dell'app (caricati in quest'ordine, senza librerie)
+| File | Cosa fa |
+|---|---|
+| `disegni.js` | illustrazioni SVG: scena di Londra, campagna, motivi, rosa Tudor, Poppy, scena del tè |
+| `giro.js` | le 13 tappe del Grand Tour, le cartoline e la mappa della Gran Bretagna |
+| `app.js` | memoria, voce, ripasso, esercizi, corso, giorni, vocabolario, progressi, impostazioni |
+| `casa.js` | la home: scena, grado, carta di oggi, tappa, «Oggi per te», schede |
+| `pratica.js` | flashcard, scrittura, frasi, numeri e ore, palestra, giochi, miei esercizi, traduci tu |
+| `cultura.js` | dialoghi, frasario, letture e cultura, modi di dire |
+| `tutor.js` | Poppy (Gemini) e la correzione dei testi |
+| `avvio.js` | copertina, service worker, caricamento |
+
+- `arte/copertina.py` → `arte/copertina.svg` → `node arte/rendi.js` → `splash.jpg` e `splash-ios/`.
+- `fonts/`: Inter, Libre Caslon e Baloo 2 (licenze OFL accanto).
+- Cambiando un file dell'app si alza il numero in `CACHE` di `sw.js`; un file nuovo va aggiunto anche a `SHELL`.
 
 ## Lezioni scritte
 | Settimane | Giorni | Livello |
@@ -34,13 +57,17 @@ Il build controlla anche l'ordine della grammatica: `going to`, comparativi, `sh
 relative (dal 110), past continuous (113), primo condizionale (117), passivo, condizionali, `wish`, past perfect… non devono comparire prima della lezione che li spiega (`CANCELLI` e `CANCELLI_FRASI` in `scripts/build.py`).
 
 ## Dove sta cosa nell'app
-- Dati: `data/indice.json` (tutti i giorni), `data/mNN.json` (un file per modulo scritto), `data/extra.json`.
+- Dati: `data/indice.json` (tutti i giorni), `data/mNN.json` (un file per modulo scritto), `data/extra.json`,
+  `data/cultura.json`.
 - Sul telefono, in `localStorage` con prefisso `eng_`: `eng_course_v1` (giorno, passi, test), `eng_srs_v1`
   (ripetizione dilazionata), `eng_settings_v1`, `eng_activity_v1`, `eng_streak_v1`, `eng_errors_v1`,
-  `eng_writing_v1`, `eng_saved_v1` (parole aggiunte al ripasso), `eng_sess_v1` (sessioni a metà), `eng_xp_v1`.
+  `eng_writing_v1`, `eng_saved_v1` (parole aggiunte al ripasso), `eng_sess_v1` (sessioni a metà), `eng_xp_v1`,
+  `eng_records_v1` (primati dei giochi), `eng_flash_v1`, `eng_tab_v1`, `eng_read_v1` (letture fatte),
+  `eng_gemini_key` (mai nei backup), `eng_tutor_memoria`, `eng_tutor_conf`.
 - Risposte scritte (`norm()` e `isCorrect()` in `app.js`): maiuscole e punteggiatura non contano, le contrazioni
   valgono come la forma lunga; `’s` e `’d` si leggono «is/would» oppure «has/had» secondo la parola che segue.
 - Passi del giorno: `stepsOf()` in `app.js`; il giorno è «fatto» con lezione, parole, dialogo, frasi,
   esercizi e traduci (parla, scrivi e «fuori dall'app» sono consigliati).
-- Tipi di domanda: `RENDER` in `app.js`; gli esercizi dei sorgenti hanno `t` = `s` scelta, `w` scrittura,
-  `c` ricomporre, `a` ascolto, `d` dettato, `e` correggi l'errore, `p` suoni simili.
+- Tipi di domanda: `RENDER` in `app.js` (più `mo`, `md`, `mt`, `ml`, `ts` in `pratica.js`); gli esercizi dei
+  sorgenti hanno `t` = `s` scelta, `w` scrittura, `c` ricomporre, `a` ascolto, `d` dettato, `e` correggi
+  l'errore, `p` suoni simili.

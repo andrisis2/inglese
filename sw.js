@@ -2,13 +2,12 @@
 // - Pagina, codice e contenuti: prima la rete, così gli aggiornamenti arrivano
 //   subito; se la rete non risponde entro pochi secondi si usa la copia salvata
 //   (che la risposta, se poi arriva, aggiorna per la volta dopo).
-// - Icone e font: prima la copia salvata.
+// - Icone, font e copertine d'avvio: prima la copia salvata.
 // Il dominio è condiviso con altre app: si toccano solo le cache «inglese-».
-const CACHE = 'inglese-v1';
-const CACHE_FONT = 'inglese-font';
-const SHELL = ['./', './index.html', './app.css', './app.js', './manifest.json', './data/indice.json', './data/extra.json',
-  './icons/icon-192.png', './icons/icon-512.png'];
-const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
+const CACHE = 'inglese-v2';
+const SHELL = ['./', './index.html', './splash.jpg', './app.css', './app.js', './disegni.js', './giro.js', './casa.js', './pratica.js', './cultura.js',
+  './tutor.js', './avvio.js', './manifest.json', './data/indice.json', './data/extra.json', './data/cultura.json',
+  './fonts/inter.woff2', './fonts/caslon-700.woff2', './fonts/caslon-400i.woff2', './fonts/baloo-800.woff2', './icons/icon-192.png', './icons/icon-512.png'];
 const ATTESA_RETE = 2500;
 // dopo un'attesa andata a vuoto, per mezzo minuto si apre subito la copia salvata
 const PAUSA_RETE_LENTA = 30000;
@@ -29,7 +28,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k.startsWith('inglese-') && k !== CACHE && k !== CACHE_FONT).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k.startsWith('inglese-') && k !== CACHE).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -76,7 +75,7 @@ function primaLaRete(e) {
 function primaLaCache(e, nome) {
   const req = e.request;
   return caches.open(nome).then(c => c.match(req, { ignoreVary: true }).then(hit => hit || fetch(req).then(r => {
-    if (r.ok || r.type === 'opaque') e.waitUntil(c.put(req, r.clone()).catch(() => {}));
+    if (r.ok) e.waitUntil(c.put(req, r.clone()).catch(() => {}));
     return r;
   })));
 }
@@ -85,8 +84,7 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (FONT_HOSTS.includes(url.hostname)) { e.respondWith(primaLaCache(e, CACHE_FONT)); return; }
   if (url.origin !== self.location.origin) return;
-  if (/\/icons\//.test(url.pathname)) { e.respondWith(primaLaCache(e, CACHE)); return; }
+  if (/\/(icons|fonts|splash)\//.test(url.pathname)) { e.respondWith(primaLaCache(e, CACHE)); return; }
   e.respondWith(primaLaRete(e));
 });

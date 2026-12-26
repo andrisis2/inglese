@@ -1034,6 +1034,8 @@ function lancia(n = 70) {
   setTimeout(() => box.remove(), 4200);
   onLeave(() => box.remove());
 }
+/** nel medaglione di fine: un disegno di disegni.js, oppure un'icona */
+const emblema = n => DIS.motivo(n) || ic(n);
 function finishStep(g, step, msg) {
   markStep(g, step);
   swap(() => DoneScreen(g, step, msg));
@@ -1043,10 +1045,10 @@ function DoneScreen(g, step, msg = {}) {
   const d = dayInfo(g);
   const complete = d && coreSteps(d).every(s => doneSteps(g).has(s));
   const box = $('<div class="card done-box"><div class="big"></div><h2></h2><p class="muted"></p></div>');
-  box.querySelector('.big').textContent = msg.icon || '✅';
+  box.querySelector('.big').innerHTML = emblema(msg.icon || 'check');
   box.querySelector('h2').textContent = msg.title || `${STEP[step][1]}: fatto!`;
   box.querySelector('p').textContent = msg.text || '';
-  festa(box, { coriandoli: msg.icon !== '✨' });
+  festa(box, { coriandoli: msg.icon !== 'tazze' });
   c.appendChild(box);
   const next = nextStep(g, step);
   if (next) continueButton(c, `Avanti: ${esc(STEP[next][1])} ${ic('next')}`, () => swap(() => runStep(g, next)));
@@ -1061,7 +1063,7 @@ function DoneScreen(g, step, msg = {}) {
 
 function ReviewStep(g) {
   const due = dueList();
-  if (!due.length) return finishStep(g, 'ripasso', { icon: '✨', title: 'Niente da ripassare', text: 'Sei in pari: le cose che sai torneranno al momento giusto.' });
+  if (!due.length) return finishStep(g, 'ripasso', { icon: 'tazze', title: 'Niente da ripassare', text: 'Sei in pari: le cose che sai torneranno al momento giusto.' });
   Session({
     title: 'Ripasso', key: 'rip', items: due.slice(0, settings().reviewSize).map(x => reviewItem(x.id, x.box)),
     onFinish: r => finishStep(g, 'ripasso', { title: 'Ripasso finito', text: `${r.ok} giuste su ${r.tot}.` }),
@@ -1201,7 +1203,7 @@ function textBlock(c, lines, { speakers, showIt = false } = {}) {
     if (!r.s) node.querySelector('.who').remove();
     node.querySelector('.e').appendChild(tapText(r.en));
     node.querySelector('.t').textContent = r.it;
-    if (r.nota) { const n = $('<div class="nt"></div>'); n.textContent = '💡 ' + r.nota; node.querySelector('.body').appendChild(n); }
+    if (r.nota) { const n = $('<div class="nt"></div>'); n.innerHTML = `${ic('bulb')} ${esc(r.nota)}`; node.querySelector('.body').appendChild(n); }
     node.appendChild(iconButton('vol', 'Ascolta la frase', () => say(r.en, { voice: voiceOf(r) }), 'sm'));
     node.querySelector('.body').addEventListener('dblclick', () => node.querySelector('.t').style.display = 'block');
     list.appendChild(node);
@@ -1255,7 +1257,7 @@ function SentencesStep(g) {
     const node = $('<div class="ln"><div class="body"><div class="e"></div><div class="t"></div><div class="out"></div></div></div>');
     node.querySelector('.e').appendChild(tapText(f.en));
     node.querySelector('.t').textContent = f.it;
-    if (f.nota) { const n = $('<div class="nt"></div>'); n.textContent = '💡 ' + f.nota; node.querySelector('.body').appendChild(n); }
+    if (f.nota) { const n = $('<div class="nt"></div>'); n.innerHTML = `${ic('bulb')} ${esc(f.nota)}`; node.querySelector('.body').appendChild(n); }
     const tools = $('<div style="display:flex;flex-direction:column;gap:6px"></div>');
     tools.appendChild(iconButton('vol', 'Ascolta', () => say(f.en), 'sm'));
     tools.appendChild(iconButton('slow', 'Lentamente', () => say(f.en, { rate: SLOW }), 'sm plain'));
@@ -1297,7 +1299,7 @@ function ExercisesStep(g) {
   const d = dayInfo(g);
   Session({
     title: `Giorno ${g} · Esercizi`, key: `es${g}`, items: dayExercises(d),
-    onFinish: r => finishStep(g, 'esercizi', { icon: r.ok / Math.max(1, r.tot) >= 0.8 ? '🌟' : '💪', title: 'Esercizi finiti', text: `${r.ok} giuste su ${r.tot} al primo colpo.` }),
+    onFinish: r => finishStep(g, 'esercizi', { icon: r.ok / Math.max(1, r.tot) >= 0.8 ? 'corona' : 'freccette', title: 'Esercizi finiti', text: `${r.ok} giuste su ${r.tot} al primo colpo.` }),
   });
 }
 function TranslateStep(g) {
@@ -1376,7 +1378,7 @@ function RolePlay(g, role) {
     if (!alive) return;
     area.innerHTML = '';
     if (k >= dl.righe.length) {
-      const fine = $('<div class="card done-box"><div class="big">🎭</div><h2>Scena finita!</h2></div>');
+      const fine = $(`<div class="card done-box"><div class="big">${emblema('fumetti')}</div><h2>Scena finita!</h2></div>`);
       festa(fine);
       area.appendChild(fine);
       continueButton(area, `${ic('repeat')} Rifai la scena`, () => swap(() => RolePlay(g, role)));
@@ -1573,7 +1575,7 @@ function TestStep(g, kind) {
       const pct = Math.round(100 * r.ok / Math.max(1, r.tot));
       updCourse(c => { c.test[spec.key] = Math.max(c.test[spec.key] || 0, pct); });
       finishStep(g, kind, {
-        icon: pct >= 85 ? '🏆' : pct >= 60 ? '🎉' : '📚',
+        icon: pct >= 85 ? 'corona' : pct >= 60 ? 'bigben' : 'abc',
         title: `${pct}% · ${pct >= 60 ? 'Superato!' : 'Quasi: ripassa e riprova'}`,
         text: `${r.ok} giuste su ${r.tot}.` + (kind === 'esame' && pct >= 60 ? ' Hai completato il corso: congratulazioni!' : ''),
       });
@@ -1735,7 +1737,7 @@ function Review() {
   const due = dueList();
   if (!due.length) {
     const c = screen('Ripasso');
-    const pari = $('<div class="card done-box"><div class="big">✨</div><h2>Sei in pari!</h2><p class="muted">Le cose che sai tornano dopo 1, 3, 7, 16 giorni e così via.</p></div>');
+    const pari = $(`<div class="card done-box"><div class="big">${emblema('tazze')}</div><h2>Sei in pari!</h2><p class="muted">Le cose che sai tornano dopo 1, 3, 7, 16 giorni e così via.</p></div>`);
     festa(pari, { coriandoli: false, lode: false });
     c.appendChild(pari);
     const c2 = course();
@@ -1754,7 +1756,7 @@ function Review() {
 }
 function simpleDone(title, text, again) {
   const c = screen(title);
-  const box = $('<div class="card done-box"><div class="big">🎯</div><h2></h2><p class="muted"></p></div>');
+  const box = $(`<div class="card done-box"><div class="big">${emblema('freccette')}</div><h2></h2><p class="muted"></p></div>`);
   box.querySelector('h2').textContent = title;
   box.querySelector('p').textContent = text;
   festa(box);
@@ -2039,7 +2041,7 @@ function Errors() {
   const c = screen('I miei errori');
   const ids = load(K.errors, []).filter(exists);
   if (!ids.length) {
-    const vuoto = $('<div class="card done-box"><div class="big">🌱</div><h2>Nessun errore da rivedere</h2></div>');
+    const vuoto = $(`<div class="card done-box"><div class="big">${emblema('corona')}</div><h2>Nessun errore da rivedere</h2></div>`);
     festa(vuoto, { coriandoli: false, lode: false });
     c.appendChild(vuoto);
     return;
@@ -2097,15 +2099,15 @@ function Progress() {
   const rec = load(K.records, {});
   const serie = Math.max(streakNow(), load(K.streak, {}).max || 0);
   const BADGE = [
-    ['👣', 'Primo passo', 'Un giorno fatto', done + known >= 1], ['🔥', 'Una settimana', '7 giorni di fila', serie >= 7],
-    ['🌕', 'Un mese', '30 giorni di fila', serie >= 30], ['💯', 'Cento giorni', '100 giorni', done + known >= 100],
-    ['📒', 'Cento parole', '100 imparate', learned >= 100], ['📚', 'Mille parole', '1000 imparate', learned >= 1000],
-    ['🧳', 'Viaggiatore', '3 tappe', giro.fatte.length >= 3], ['👑', 'Fino a Londra', 'Tutte le tappe', giro.fatte.length >= 13],
-    ['🏆', 'Campione', 'Un test ≥ 85%', Object.values(state.test).some(p => p >= 85)], ['⏱️', 'Fulmine', '200 punti in 60 s', (rec.sfida || 0) >= 200],
-    ['📖', 'Lettore', '5 letture', Object.keys(load('eng_read_v1', {})).length >= 5], ['✍️', 'Autore', '10 voci tue', savedWords().length >= 10],
+    ['cartelli', 'Primo passo', 'Un giorno fatto', done + known >= 1], ['flame', 'Una settimana', '7 giorni di fila', serie >= 7],
+    ['orologio', 'Un mese', '30 giorni di fila', serie >= 30], ['bus', 'Cento giorni', '100 giorni', done + known >= 100],
+    ['abc', 'Cento parole', '100 imparate', learned >= 100], ['fumetti', 'Mille parole', '1000 imparate', learned >= 1000],
+    ['valigia', 'Viaggiatore', '3 tappe', giro.fatte.length >= 3], ['bigben', 'Fino a Londra', 'Tutte le tappe', giro.fatte.length >= 13],
+    ['corona', 'Campione', 'Un test ≥ 85%', Object.values(state.test).some(p => p >= 85)], ['freccette', 'Fulmine', '200 punti in 60\u00a0s', (rec.sfida || 0) >= 200],
+    ['cartoline', 'Lettore', '5 letture', Object.keys(load('eng_read_v1', {})).length >= 5], ['piuma', 'Autore', '10 voci tue', savedWords().length >= 10],
   ];
   const g2 = $('<div class="badge-g"></div>');
-  BADGE.forEach(([em, nome, sub, ok]) => g2.appendChild($(`<div class="badge${ok ? ' ok' : ''}"><span class="em">${em}</span><b>${nome}</b>${sub}</div>`)));
+  BADGE.forEach(([dis, nome, sub, ok]) => g2.appendChild($(`<div class="badge${ok ? ' ok' : ''}"><span class="em">${emblema(dis)}</span><b>${nome}</b>${sub}</div>`)));
   c.appendChild(g2);
   const heat = $('<div class="card"><b>Le ultime 18 settimane</b><div class="heat" style="margin-top:10px"></div></div>');
   const h = heat.querySelector('.heat');

@@ -198,7 +198,7 @@ function TutorPoppy() {
       const sentito = (out.trascrizione || '').trim();
       if (audio) bolla(true, sentito || '(audio non chiaro)');
       storia.push({ role: 'user', parts: [{ text: testo || sentito || 'Hello!' }] });
-      if (out.pronuncia) chat.appendChild($(`<div class="fb mid small">🗣️ ${esc(out.pronuncia)}</div>`));
+      if (out.pronuncia) chat.appendChild($(`<div class="fb mid small">${ic('ear')} ${esc(out.pronuncia)}</div>`));
       const risposta = (out.risposta || '').trim();
       if (risposta) {
         storia.push({ role: 'model', parts: [{ text: risposta }] });
@@ -238,7 +238,7 @@ function TutorPoppy() {
   const invia = () => { const t = inp.value.trim(); if (t && !occupata) { inp.value = ''; manda({ testo: t }); } };
   inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); invia(); } };
   riga.querySelector('button').onclick = invia;
-  const avvio = $('<button type="button" class="btn block">👋 Comincia tu, Poppy</button>');
+  const avvio = $(`<button type="button" class="btn block">${ic('chat')} Comincia tu, Poppy</button>`);
   avvio.onclick = () => manda({});
   c.append(stato, mic, riga, avvio);
 

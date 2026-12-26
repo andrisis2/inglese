@@ -392,7 +392,7 @@ function Sfida() {
       if (ok) { serie++; punti += 10 + Math.min(serie - 1, 5) * 2; } else serie = 0;
       record(ok);
       head.querySelector('.punti').textContent = `${punti} punti`;
-      head.querySelector('.serie').textContent = serie > 1 ? `🔥 ${serie} di fila` : '';
+      head.querySelector('.serie').innerHTML = serie > 1 ? `${ic('flame')} ${serie} di fila` : '';
       setTimeout(domanda, ok ? 450 : 1100);
     });
   }

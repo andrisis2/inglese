@@ -1,0 +1,241 @@
+# ## Titolo inglese | livello | titolo italiano
+# righe: inglese = italiano        domande: ? domanda = giusta | sbagliata | sbagliata
+
+## Hello, I'm Poppy | A1 | Ciao, sono Poppy
+My name is Poppy and I am twenty-eight. = Mi chiamo Poppy e ho ventotto anni.
+I am from Brighton, a city by the sea. = Sono di Brighton, una città sul mare.
+Now I live in London. = Adesso vivo a Londra.
+I have a small flat near a big park. = Ho un piccolo appartamento vicino a un grande parco.
+I am an English teacher. = Sono un'insegnante di inglese.
+I have a dog. His name is Biscuit. = Ho un cane. Si chiama Biscuit.
+Biscuit is a corgi. He has short legs and big ears. = Biscuit è un corgi. Ha le zampe corte e le orecchie grandi.
+He is very friendly, but he is always hungry. = È molto affettuoso, ma ha sempre fame.
+I love tea, books and long walks. = Amo il tè, i libri e le lunghe passeggiate.
+Welcome to my English lessons! = Benvenuto alle mie lezioni di inglese!
+? Di dov'è Poppy? = Di Brighton | Di Londra | Di Oxford
+? Che animale è Biscuit? = Un cane | Un gatto | Un coniglio
+? Che lavoro fa Poppy? = L'insegnante | La cuoca | L'infermiera
+
+## Biscuit's morning | A1 | La mattina di Biscuit
+Biscuit gets up at seven o'clock. = Biscuit si alza alle sette.
+First, he wakes me up. = Per prima cosa sveglia me.
+He jumps on my bed and licks my face. = Salta sul mio letto e mi lecca la faccia.
+Then he waits next to the fridge. = Poi aspetta vicino al frigorifero.
+He eats his breakfast very fast. = Mangia la sua colazione molto in fretta.
+At eight we go to the park. = Alle otto andiamo al parco.
+There are many dogs in the park. = Ci sono molti cani al parco.
+Biscuit likes a black dog called Luna. = A Biscuit piace una cagnolina nera che si chiama Luna.
+He can run fast, but he cannot swim well. = Sa correre veloce, ma non sa nuotare bene.
+In the afternoon he sleeps under my desk. = Il pomeriggio dorme sotto la mia scrivania.
+? A che ora si alza Biscuit? = Alle sette | Alle otto | Alle nove
+? Dove vanno alle otto? = Al parco | Al mercato | A scuola
+? Che cosa non sa fare bene Biscuit? = Nuotare | Correre | Mangiare
+
+## At the market | A1 | Al mercato
+On Saturday I go to the market. = Il sabato vado al mercato.
+It is in a small square near my house. = È in una piazzetta vicino a casa mia.
+There is a man with fruit and vegetables. = C'è un uomo che vende frutta e verdura.
+«How much are the apples?» I ask. = «Quanto costano le mele?» chiedo.
+«Two pounds a kilo,» he says. = «Due sterline al chilo», dice lui.
+I buy six apples and some carrots. = Compro sei mele e delle carote.
+There is also a woman with flowers. = C'è anche una donna che vende fiori.
+Her flowers are yellow, red and white. = I suoi fiori sono gialli, rossi e bianchi.
+I buy a cup of hot chocolate. = Compro una tazza di cioccolata calda.
+Biscuit wants a sausage, of course. = Biscuit vuole una salsiccia, naturalmente.
+? Quando va al mercato Poppy? = Il sabato | La domenica | Il lunedì
+? Quanto costano le mele? = Due sterline al chilo | Una sterlina al chilo | Sei sterline
+? Che cosa vuole Biscuit? = Una salsiccia | Una mela | Una carota
+
+## My street | A1 | La mia strada
+I live in a quiet street in north London. = Abito in una via tranquilla nel nord di Londra.
+The houses are tall and they have red doors. = Le case sono alte e hanno le porte rosse.
+There is a café on the corner. = All'angolo c'è un bar.
+Next to the café there is a small bookshop. = Accanto al bar c'è una piccola libreria.
+Opposite my house there is a red post box. = Di fronte a casa mia c'è una cassetta della posta rossa.
+There are two big trees near the bus stop. = Vicino alla fermata ci sono due grandi alberi.
+My neighbour is Mrs Patel. = La mia vicina è la signora Patel.
+She is kind and she makes very good cakes. = È gentile e fa dolci buonissimi.
+The bus number 24 goes to the centre. = L'autobus numero 24 va in centro.
+I like my street very much. = La mia via mi piace molto.
+? Che cosa c'è all'angolo? = Un bar | Una banca | Una scuola
+? Di che colore sono le porte? = Rosse | Blu | Verdi
+? Che cosa sa fare bene la signora Patel? = I dolci | Il giardino | La musica
+
+## A day in Brighton | A2 | Una giornata a Brighton
+Last Sunday I took the train to Brighton. = Domenica scorsa ho preso il treno per Brighton.
+The journey was only one hour. = Il viaggio è durato solo un'ora.
+My parents met me at the station. = I miei genitori mi aspettavano alla stazione.
+It was windy, but the sun was shining. = Tirava vento, ma c'era il sole.
+We walked along the beach and looked at the sea. = Abbiamo camminato lungo la spiaggia e guardato il mare.
+Biscuit ran after the seagulls, but he didn't catch any. = Biscuit ha rincorso i gabbiani, ma non ne ha preso nessuno.
+We had fish and chips on the pier. = Abbiamo mangiato fish and chips sul molo.
+A seagull stole one of my chips! = Un gabbiano mi ha rubato una patatina!
+In the evening we played cards at home. = La sera abbiamo giocato a carte a casa.
+I came back to London tired but happy. = Sono tornata a Londra stanca ma felice.
+? Come è andata a Brighton Poppy? = In treno | In macchina | In autobus
+? Chi ha rubato una patatina? = Un gabbiano | Biscuit | Suo padre
+? Che tempo faceva? = C'era vento ma anche sole | Pioveva | Nevicava
+
+## The lost umbrella | A2 | L'ombrello perduto
+On Monday morning it started to rain. = Lunedì mattina ha cominciato a piovere.
+I looked for my umbrella, but I couldn't find it. = Ho cercato il mio ombrello, ma non riuscivo a trovarlo.
+I thought about the weekend. = Ho ripensato al fine settimana.
+Did I leave it on the train? = L'avevo lasciato in treno?
+I rang the lost property office. = Ho chiamato l'ufficio oggetti smarriti.
+«We have two hundred umbrellas,» the man said. = «Abbiamo duecento ombrelli», ha detto l'uomo.
+«Mine is yellow with white ducks,» I told him. = «Il mio è giallo con delle paperelle bianche», gli ho detto.
+He laughed and said, «Then we haven't got it.» = Lui ha riso e ha detto: «Allora non ce l'abbiamo».
+An hour later Mrs Patel knocked on my door. = Un'ora dopo la signora Patel ha bussato alla mia porta.
+She had my umbrella: I left it in her kitchen on Friday! = Aveva il mio ombrello: l'avevo lasciato nella sua cucina venerdì!
+? Com'è l'ombrello? = Giallo con delle paperelle | Rosso | Nero a pois
+? Dove era l'ombrello? = Nella cucina della vicina | In treno | All'ufficio oggetti smarriti
+? Che tempo faceva lunedì? = Pioveva | C'era il sole | Faceva caldissimo
+
+## Marco's first week | A2 | La prima settimana di Marco
+Marco arrived in London on a cold Monday. = Marco è arrivato a Londra in un lunedì freddo.
+He was one of my new students. = Era uno dei miei nuovi studenti.
+At the café he asked for a «cappuccino grande». = Al bar ha chiesto un «cappuccino grande».
+The waitress gave him a cup as big as a bucket. = La cameriera gli ha dato una tazza grande come un secchio.
+On Tuesday he looked left and a bus came from the right. = Martedì ha guardato a sinistra e un autobus è arrivato da destra.
+Luckily, he was fine. = Per fortuna non si è fatto niente.
+On Wednesday someone asked him, «You all right?» = Mercoledì qualcuno gli ha chiesto: «Tutto bene?»
+Marco told him everything about his problems. = Marco gli ha raccontato tutti i suoi problemi.
+In England, this question only means «Hello». = In Inghilterra quella domanda vuol dire solo «ciao».
+By Friday, Marco said «sorry» more than any Englishman. = Entro venerdì Marco diceva «sorry» più di qualsiasi inglese.
+? Che cosa ha chiesto al bar? = Un cappuccino grande | Un tè | Un succo
+? Che cosa vuol dire «You all right?» = Semplicemente «ciao» | «Hai bisogno di un medico?» | «Ti sei perso?»
+? Da che parte è arrivato l'autobus? = Da destra | Da sinistra | Da dietro
+
+## Tea with the neighbours | A2 | Il tè dai vicini
+Mrs Patel invited me for tea on Sunday. = La signora Patel mi ha invitata per un tè domenica.
+«I'm going to make a lemon cake,» she said. = «Farò una torta al limone», ha detto.
+I wanted to bring something too. = Volevo portare qualcosa anch'io.
+So I bought a bunch of flowers at the market. = Così ho comprato un mazzo di fiori al mercato.
+Her husband, Ravi, opened the door. = Ha aperto la porta suo marito, Ravi.
+Their living room was warm and full of photos. = Il loro salotto era caldo e pieno di foto.
+Ravi makes better tea than me, I must say. = Devo dire che Ravi fa il tè meglio di me.
+We talked about their village in India and my family. = Abbiamo parlato del loro villaggio in India e della mia famiglia.
+Biscuit ate a piece of cake when nobody was looking. = Biscuit ha mangiato un pezzo di torta mentre nessuno guardava.
+Next week they are going to come to my flat. = La prossima settimana verranno loro da me.
+? Che dolce ha fatto la signora Patel? = Una torta al limone | Biscotti | Una torta di mele
+? Che cosa ha portato Poppy? = Dei fiori | Del vino | Del tè
+? Chi ha mangiato la torta di nascosto? = Biscuit | Ravi | Poppy
+
+## The night train to Edinburgh | B1 | Il treno notturno per Edimburgo
+I had never taken a night train before. = Non avevo mai preso un treno notturno.
+The Caledonian Sleeper leaves London late in the evening. = Il Caledonian Sleeper parte da Londra in tarda serata.
+While I was looking for my cabin, I met an old Scottish woman. = Mentre cercavo la mia cuccetta, ho incontrato un'anziana scozzese.
+She was travelling to see her grandson for the first time. = Stava andando a vedere suo nipote per la prima volta.
+«If the train is on time, I'll be there for breakfast,» she said. = «Se il treno è puntuale, arriverò per colazione», ha detto.
+We drank hot chocolate and talked until midnight. = Abbiamo bevuto cioccolata calda e chiacchierato fino a mezzanotte.
+I woke up when we were crossing green hills covered in mist. = Mi sono svegliata mentre attraversavamo colline verdi coperte di nebbia.
+It was the most beautiful view I had seen in months. = Era il panorama più bello che vedessi da mesi.
+When we arrived, a young man was waiting with a tiny baby. = All'arrivo, un giovane aspettava con un bimbo piccolissimo.
+I have taken that train twice since then. = Da allora ho preso quel treno altre due volte.
+? Why was the woman travelling? = To see her grandson | To visit a museum | To start a new job
+? When did Poppy wake up? = While crossing misty hills | At midnight | In London
+? How many times has she taken the train since then? = Twice | Never | Once
+
+## The interview | B1 | Il colloquio
+Last spring Marco applied for a job at a small museum. = La primavera scorsa Marco si è candidato per un lavoro in un piccolo museo.
+He had been in London for six months. = Era a Londra da sei mesi.
+The night before, we practised for two hours. = La sera prima ci siamo esercitati per due ore.
+«Have you ever worked with the public?» I asked him. = «Hai mai lavorato a contatto con il pubblico?» gli ho chiesto.
+«I used to work in my uncle's restaurant,» he answered. = «Lavoravo nel ristorante di mio zio», ha risposto.
+«Perfect, say that!» I told him. = «Perfetto, dillo!» gli ho detto.
+On the day of the interview, his train was cancelled. = Il giorno del colloquio il suo treno è stato soppresso.
+He ran all the way and arrived with a red face. = Ha fatto tutta la strada di corsa ed è arrivato paonazzo.
+The manager smiled and offered him a glass of water. = La responsabile ha sorriso e gli ha offerto un bicchiere d'acqua.
+Two days later, she rang: he had got the job. = Due giorni dopo ha telefonato: il posto era suo.
+? Where did Marco use to work? = In his uncle's restaurant | In a museum | In a school
+? What happened on the day of the interview? = His train was cancelled | He forgot the address | It was snowing
+? Did he get the job? = Yes, he did | No, he didn't | We don't know yet
+
+## Where is Biscuit? | B1 | Dov'è Biscuit?
+On a foggy evening in November, Biscuit disappeared. = In una sera di nebbia a novembre, Biscuit è sparito.
+I had left the gate open while I was carrying the shopping. = Avevo lasciato il cancello aperto mentre portavo la spesa.
+I searched the whole street, calling his name. = Ho cercato per tutta la via, chiamandolo per nome.
+I asked the man at the café if he had seen him. = Ho chiesto al barista se l'aveva visto.
+«A small dog with big ears? He went towards the park.» = «Un cagnolino con le orecchie grandi? È andato verso il parco».
+The park was dark and I was getting worried. = Il parco era buio e cominciavo a preoccuparmi.
+If I had closed the gate, this would not have happened. = Se avessi chiuso il cancello, non sarebbe successo.
+Then I heard a bark from behind the fish and chip shop. = Poi ho sentito abbaiare dietro la friggitoria.
+There he was, sitting next to the owner, eating a chip. = Eccolo, seduto accanto al proprietario, con una patatina in bocca.
+Since that day, I have always checked the gate twice. = Da quel giorno controllo sempre il cancello due volte.
+? Why did Biscuit get out? = The gate was open | Someone took him | He jumped over the wall
+? Where was he? = Behind the fish and chip shop | In the park | At the café
+? What does Poppy do now? = She checks the gate twice | She keeps Biscuit inside | She has moved house
+
+## Quiz night | B1 | La serata quiz
+Every Thursday our local pub holds a quiz night. = Ogni giovedì il pub del quartiere organizza una serata quiz.
+Our team is called «The Lost Umbrellas». = La nostra squadra si chiama «Gli ombrelli perduti».
+Ravi knows everything about cricket, and I know about books. = Ravi sa tutto di cricket, e io di libri.
+We had never won until Marco joined us. = Non avevamo mai vinto finché non è arrivato Marco.
+The last question was about an Italian composer. = L'ultima domanda riguardava un compositore italiano.
+«Who wrote The Barber of Seville?» the landlord asked. = «Chi ha scritto Il barbiere di Siviglia?» ha chiesto il gestore.
+Marco stood up and sang a whole line of the opera. = Marco si è alzato in piedi e ha cantato un intero verso dell'opera.
+Everybody clapped, even the other teams. = Hanno applaudito tutti, anche le altre squadre.
+The prize was a voucher for twenty pounds. = Il premio era un buono da venti sterline.
+We spent it straight away on crisps and lemonade. = L'abbiamo speso subito in patatine e gazzosa.
+? What is the name of the team? = The Lost Umbrellas | The Red Buses | The Corgis
+? What did Marco do? = He sang part of an opera | He told a joke | He left early
+? What was the prize? = A twenty-pound voucher | A bottle of wine | A trophy
+
+## The letter in the post box | B2 | La lettera nella cassetta
+The old red post box opposite my house is older than anyone in the street. = La vecchia cassetta rossa di fronte a casa mia è più vecchia di chiunque in via.
+Last winter the postman found a letter that had been stuck inside it for decades. = L'inverno scorso il postino ha trovato una lettera rimasta incastrata dentro per decenni.
+It had been posted in 1968 by someone called Edward. = L'aveva imbucata nel 1968 un certo Edward.
+The envelope was addressed to a woman who used to live in my flat. = La busta era indirizzata a una donna che un tempo abitava nel mio appartamento.
+Had it arrived on time, two lives might have been very different. = Se fosse arrivata in tempo, due vite sarebbero forse andate in modo molto diverso.
+Edward wrote that he would wait for her at Waterloo station. = Edward scriveva che l'avrebbe aspettata alla stazione di Waterloo.
+Mrs Patel, who knows everyone, managed to track her down. = La signora Patel, che conosce tutti, è riuscita a rintracciarla.
+She is now eighty and lives by the sea. = Oggi ha ottant'anni e vive al mare.
+When she read the letter, she burst out laughing. = Quando ha letto la lettera è scoppiata a ridere.
+«I married him anyway,» she said. «He was just very bad at writing addresses.» = «L'ho sposato lo stesso», ha detto. «Solo che era negato a scrivere gli indirizzi».
+? How long had the letter been stuck? = For decades | For a week | For a year
+? Where did Edward want to meet her? = At Waterloo station | By the sea | In the park
+? What had happened between them? = They got married anyway | They never met again | He moved abroad
+
+## The art of queuing | B2 | L'arte di fare la fila
+It is often said that the British could queue for hours without complaining. = Si dice spesso che i britannici potrebbero stare in fila per ore senza lamentarsi.
+This is not entirely true: they complain, but very quietly. = Non è del tutto vero: si lamentano, ma molto sottovoce.
+A queue has unwritten rules that everyone is expected to follow. = La fila ha regole non scritte che tutti sono tenuti a rispettare.
+You must never stand beside the person in front of you. = Non bisogna mai mettersi a fianco di chi ci precede.
+Saving a place for five friends is considered outrageous. = Tenere il posto a cinque amici è considerato scandaloso.
+If someone jumps the queue, people will stare and sigh. = Se qualcuno salta la fila, la gente lo fissa e sospira.
+Only the bravest will say, «Excuse me, I think there's a queue.» = Solo i più coraggiosi diranno: «Scusi, mi pare che ci sia la fila».
+Some historians believe the habit grew stronger during the war, when food was rationed. = Alcuni storici ritengono che l'abitudine si sia rafforzata in guerra, quando il cibo era razionato.
+Whatever its origin, queuing is a way of showing that everyone is equal. = Qualunque ne sia l'origine, fare la fila è un modo per dire che siamo tutti uguali.
+So next time you wait for the bus, take your place and enjoy it. = Quindi, la prossima volta che aspetti l'autobus, mettiti al tuo posto e goditela.
+? What do the British do if someone jumps the queue? = They stare and sigh | They shout | They call the police
+? When did the habit grow stronger, according to some historians? = During the war | In the 1990s | Last year
+? What does queuing show? = That everyone is equal | That buses are slow | That people are bored
+
+## A room in Camden | B2 | Una stanza a Camden
+Marco had been sleeping on a friend's sofa for a month when he saw the advert. = Marco dormiva da un mese sul divano di un amico quando ha visto l'annuncio.
+The room was described as «cosy», which usually means tiny. = La stanza era descritta come «accogliente», che di solito vuol dire minuscola.
+The rent was surprisingly low for that part of town. = L'affitto era sorprendentemente basso per quella zona.
+When he got there, he understood why. = Arrivato lì, ha capito perché.
+One of his future flatmates kept a parrot in the kitchen. = Uno dei suoi futuri coinquilini teneva un pappagallo in cucina.
+The bird had learnt to say «Whose turn is it to do the washing-up?» = L'uccello aveva imparato a dire: «A chi tocca lavare i piatti?»
+Marco said he would think about it, although he had already decided. = Marco ha detto che ci avrebbe pensato, anche se aveva già deciso.
+To his own surprise, he rang the next morning to say yes. = Con sua stessa sorpresa, la mattina dopo ha telefonato per dire di sì.
+He claims that the parrot is the best English teacher he has ever had. = Sostiene che il pappagallo sia il miglior insegnante di inglese che abbia mai avuto.
+I have decided not to take it personally. = Ho deciso di non prenderla sul personale.
+? What does «cosy» usually mean in adverts, according to the story? = Tiny | Expensive | Modern
+? What could the parrot say? = A question about the washing-up | His own name | Good morning
+? What did Marco finally do? = He took the room | He stayed on the sofa | He went back to Italy
+
+## Under the Elizabeth Tower | B2 | Sotto la torre dell'Elisabetta
+Most visitors believe that Big Ben is the name of the tower. = La maggior parte dei visitatori crede che Big Ben sia il nome della torre.
+In fact, it is the nickname of the largest bell inside it. = In realtà è il soprannome della più grande delle campane che contiene.
+The tower itself was renamed in 2012 in honour of the Queen. = La torre è stata ribattezzata nel 2012 in onore della regina.
+The clock has been keeping time since 1859. = L'orologio segna l'ora dal 1859.
+If it runs slightly fast or slow, it is adjusted with old pennies. = Se va un po' avanti o indietro, lo si regola con dei vecchi penny.
+Adding a coin to the pendulum changes its speed by a fraction of a second a day. = Aggiungere una moneta al pendolo ne cambia la velocità di una frazione di secondo al giorno.
+During a long restoration, the bell was silent for several years. = Durante un lungo restauro la campana è rimasta muta per diversi anni.
+Londoners, who rarely notice it, suddenly complained that they missed it. = I londinesi, che di rado ci fanno caso, all'improvviso si sono lamentati che ne sentivano la mancanza.
+Sometimes you only realise what you have once it has gone quiet. = A volte ci si accorge di quello che si ha solo quando tace.
+? What is Big Ben, strictly speaking? = The largest bell | The clock | The tower
+? How is the clock adjusted? = With old pennies | By computer | With a key
+? What happened during the restoration? = The bell was silent | The tower was closed forever | The clock ran backwards

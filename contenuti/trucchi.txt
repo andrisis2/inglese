@@ -1,0 +1,89 @@
+## -tion → -zione | g1
+nota: Quasi tutte le parole in -zione hanno la gemella in -tion, che si pronuncia «scion».
+station = stazione
+information = informazione
+nation = nazione
+situation = situazione
+attention = attenzione
+solution = soluzione
+
+## -ty → -tà | g2
+nota: Le parole in -tà diventano spesso -ty, con l'accento spostato indietro.
+city = città
+university = università
+society = società
+quality = qualità
+identity = identità
+curiosity = curiosità
+
+## -ous → -oso | g3
+nota: Gli aggettivi in -oso diventano spesso -ous.
+famous = famoso
+nervous = nervoso
+generous = generoso
+curious = curioso
+delicious = delizioso
+religious = religioso
+
+## -al → -ale | g4
+nota: Aggettivi e nomi in -ale: basta togliere la e finale.
+natural = naturale
+final = finale
+animal = animale
+central = centrale
+special = speciale
+hospital = ospedale
+
+## -ble → -bile | g5
+nota: -abile e -ibile diventano -able e -ible.
+possible = possibile
+terrible = terribile
+probable = probabile
+flexible = flessibile
+visible = visibile
+comfortable = comodo (confortevole)
+
+## -ly → -mente | g6
+nota: Gli avverbi in -mente si fanno di solito con -ly.
+finally = finalmente (alla fine)
+normally = normalmente
+totally = totalmente
+naturally = naturalmente
+perfectly = perfettamente
+absolutely = assolutamente
+
+## -ence, -ance → -enza, -anza | g7
+nota: Anche qui la somiglianza è fortissima.
+difference = differenza
+experience = esperienza
+importance = importanza
+distance = distanza
+silence = silenzio
+patience = pazienza
+
+## -ist → -ista | g8
+nota: Chi fa un mestiere o segue un'idea.
+artist = artista
+tourist = turista
+dentist = dentista
+pianist = pianista
+journalist = giornalista
+optimist = ottimista
+
+## -ment → -mento | g9
+nota: Molti nomi in -mento perdono solo la o finale.
+moment = momento
+document = documento
+monument = monumento
+apartment = appartamento (in America)
+argument = discussione, lite (attenzione!)
+movement = movimento
+
+## -ct → -tto | g1
+nota: Il «tt» italiano in inglese è spesso «ct».
+act = atto
+perfect = perfetto
+fact = fatto
+project = progetto
+insect = insetto
+direct = diretto

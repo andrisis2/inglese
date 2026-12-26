@@ -16,6 +16,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import OrderedDict, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -795,6 +796,123 @@ def scrivi_json(nome, obj, a_righe=None):
 
 
 # ---------------------------------------------------------------------------
+# Contenuti fuori dal corso (contenuti/): frasario, modi di dire, proverbi,
+# curiosità, trucchi per le parole gemelle, letture graduate
+# ---------------------------------------------------------------------------
+CONT = os.path.join(ROOT, 'contenuti')
+NOMI_CONT = set("""poppy biscuit luna patel ravi camden waterloo stonehenge wimbledon shakespeare stratford avon loch ness
+fringe beatles caledonian sleeper barber seville edward bob elizabeth stratford-upon-avon""".split())
+
+
+def righe_contenuto(nome):
+    path = os.path.join(CONT, nome)
+    with open(path, encoding='utf-8') as f:
+        for n, riga in enumerate(f, 1):
+            riga = riga.strip()
+            if riga and (not riga.startswith('#') or riga.startswith('## ')):
+                yield path, n, riga
+
+
+def coppia(path, n, riga):
+    en, sep, it = riga.partition(' = ')
+    if not sep or not en.strip() or not it.strip():
+        avviso(path, n, f'manca « = »: {riga[:60]}')
+    return en.strip(), it.strip()
+
+
+def cultura(ipa, traduzione):
+    testi = []                                    # (file, riga, testo inglese) per il tocco sulle parole
+    out = {'frasario': [], 'modi': [], 'proverbi': [], 'curiosita': [], 'trucchi': [], 'letture': []}
+    viste = set()
+
+    def inglese(path, n, t):
+        testi.append((path, n, t))
+        return t
+
+    for path, n, riga in righe_contenuto('frasario.txt'):
+        if riga.startswith('## '):
+            titolo, motivo, colore = [x.strip() for x in riga[3:].split('|')]
+            out['frasario'].append({'titolo': titolo, 'motivo': motivo, 'colore': colore, 'frasi': []})
+            continue
+        en, it = coppia(path, n, riga)
+        if en.lower() in viste:
+            avviso(path, n, f'frase ripetuta: {en}')
+        viste.add(en.lower())
+        out['frasario'][-1]['frasi'].append({'en': inglese(path, n, en), 'it': it})
+
+    for path, n, riga in righe_contenuto('modi.txt'):
+        testa, sep, esempio = riga.partition(' | ')
+        en, it = coppia(path, n, testa)
+        es, esit = coppia(path, n, esempio)
+        inglese(path, n, en)
+        out['modi'].append({'en': en, 'it': it, 'es': inglese(path, n, es), 'esit': esit})
+
+    for nome, chiave in (('proverbi.txt', 'proverbi'), ('curiosita.txt', 'curiosita')):
+        for path, n, riga in righe_contenuto(nome):
+            en, it = coppia(path, n, riga)
+            out[chiave].append({'en': inglese(path, n, en), 'it': it})
+
+    for path, n, riga in righe_contenuto('trucchi.txt'):
+        if riga.startswith('## '):
+            titolo, colore = [x.strip() for x in riga[3:].split('|')]
+            out['trucchi'].append({'titolo': titolo, 'colore': colore, 'nota': '', 'coppie': []})
+        elif riga.startswith('nota:'):
+            out['trucchi'][-1]['nota'] = riga[5:].strip()
+        else:
+            en, it = coppia(path, n, riga)
+            out['trucchi'][-1]['coppie'].append({'en': inglese(path, n, en), 'it': it})
+
+    for path, n, riga in righe_contenuto('letture.txt'):
+        if riga.startswith('## '):
+            titolo, liv, it = [x.strip() for x in riga[3:].split('|')]
+            if liv not in ('A1', 'A2', 'B1', 'B2'):
+                avviso(path, n, f'livello sconosciuto: {liv}')
+            out['letture'].append({'id': 'l:' + slug(titolo), 'titolo': inglese(path, n, titolo), 'liv': liv, 'it': it,
+                                   'righe': [], 'domande': []})
+        elif riga.startswith('? '):
+            q, _, risposte = riga[2:].partition(' = ')
+            r = [x.strip() for x in risposte.split('|')]
+            if len(r) != 3 or len(set(r)) != 3:
+                avviso(path, n, f'servono tre risposte diverse: {riga[:60]}')
+            out['letture'][-1]['domande'].append({'q': q.strip(), 'ok': r[0], 'opts': r[1:]})
+        else:
+            en, it = coppia(path, n, riga)
+            out['letture'][-1]['righe'].append({'en': inglese(path, n, en), 'it': it})
+
+    # la traduzione al tocco delle parole di questi testi
+    extra_gl = {}
+    for path, n, riga in righe_contenuto('glossario.txt'):
+        en, it = coppia(path, n, riga)
+        extra_gl[en.lower()] = it
+    gl, ignote = {}, {}
+    for path, n, testo in testi:
+        if path.endswith('frasario.txt'):
+            testo = re.sub(r'«[^»]*»', ' ', testo)                      # le parole italiane citate
+        testo = re.sub(r'\d+(st|nd|rd|th)\b', ' ', testo)                 # «5th»
+        testo = unicodedata.normalize('NFD', testo).encode('ascii', 'ignore').decode()   # «café» → «cafe»
+        for tok in tokens(testo):
+            k = tok.lower()
+            if len(tok) < 2 or k in gl or k in ignote:
+                continue
+            base_nome = re.sub(r"['’]s$", '', k)
+            if k in extra_gl:
+                gl[k] = [extra_gl[k], ipa.parola(k)]
+            elif base_nome in NOMI or base_nome in NOMI_CONT:
+                gl[k] = ['nome proprio', '', '', 'nome']
+            elif r := traduzione(k) or traduzione(base_nome):
+                v = [r[0], r[1] if r[2].lower() == k else ipa.parola(k)]
+                if r[2].lower() != k:
+                    v.append(r[2])
+                gl[k] = v
+            else:
+                ignote[k] = (path, n)
+    for k, (path, n) in ignote.items():
+        avviso(path, n, f'parola senza traduzione (aggiungila a contenuti/glossario.txt): {k}')
+    out['gl'] = gl
+    return out
+
+
+# ---------------------------------------------------------------------------
 def main():
     ipa = Ipa()
     titoli, nomi_sett = leggi_programma()
@@ -998,6 +1116,7 @@ def main():
     settimane = [{'w': w, 't': nomi_sett.get(w, f'Settimana {w}')} for w in range(1, 53)]
     extra_d = extra(ipa)
     scrivi_json('extra.json', extra_d)
+    scrivi_json('cultura.json', cultura(ipa, traduzione))
     scrivi_json('indice.json', {'moduli': ndx_moduli, 'settimane': settimane, 'giorni': elenco}, a_righe='giorni')
     ipa.salva_cache()
     if ipa.mancanti:

@@ -20,6 +20,13 @@ App PWA per imparare l'inglese (utente italiano, da zero al B2 in un anno). Sore
   (cambiarli azzera il ripasso dell'utente).
 - Inglese britannico, segnalando le principali differenze americane.
 
+## App
+- File senza librerie né build, caricati in quest'ordine: `disegni.js`, `giro.js`, `app.js`, `casa.js`,
+  `pratica.js`, `cultura.js`, `tutor.js`, `avvio.js` (`app.css` per lo stile). Frasario, letture, modi di
+  dire ecc. stanno in `contenuti/` (stesso build del corso).
+- Cambiando i file dell'app si alza il numero in `CACHE` di `sw.js`; un file nuovo va aggiunto a `SHELL`.
+- Illustrazioni originali in SVG (mai personaggi o marchi altrui): Poppy è la tutor dell'app.
+
 ## Trappole
 - Il dominio `andrisis2.github.io` è condiviso con altre app: `localStorage` solo con prefisso `eng_`,
   cache del service worker solo con prefisso `inglese-`, mai toccare il service worker di altre app.

@@ -197,7 +197,7 @@ function diffWords(target, input) {
 /* =====================================================================
    Contenuti
    ===================================================================== */
-const D = { idx: null, days: {}, gl: {}, words: {}, sents: {}, ex: {}, quiz: {}, trans: {}, extra: { suoni: [], verbi: [], falsi: [] } };
+const D = { idx: null, days: {}, gl: {}, words: {}, sents: {}, ex: {}, quiz: {}, trans: {}, fr: {}, extra: { suoni: [], verbi: [], falsi: [] } };
 async function getJSON(url) {
   const r = await fetch(url, { cache: 'no-cache' });
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
@@ -219,6 +219,12 @@ async function loadData() {
   const files = D.idx.moduli.filter(m => m.file).map(m => 'data/' + m.file);
   (await Promise.all(files.map(getJSON))).forEach(integrate);
   try { D.extra = await getJSON('data/extra.json'); } catch {}
+  try {
+    const c = await getJSON('data/cultura.json');
+    D.extra.cultura = c;
+    for (const [k, v] of Object.entries(c.gl)) if (!D.gl[k]) D.gl[k] = v;
+    c.frasario.forEach(cat => cat.frasi.forEach(f => { f.id = 'fr:' + f.en.toLowerCase().replace(/[^a-z0-9]+/g, '-'); D.fr[f.id] = f; }));
+  } catch {}
 }
 const dayInfo = g => D.days[g] || null;
 const dayTitle = g => (D.idx.giorni[g - 1] || {}).t || `Giorno ${g}`;
@@ -228,7 +234,7 @@ const levelOfDay = g => g <= 56 ? 'A1' : g <= 140 ? 'A2' : g <= 252 ? 'B1' : 'B2
 const weekName = w => (D.idx.settimane[w - 1] || {}).t || `Settimana ${w}`;
 const savedWords = () => load(K.saved, []);
 const wordById = id => D.words[id] || savedWords().find(x => x.id === id) || null;
-const exists = id => !!(wordById(id) || D.sents[id] || D.ex[id] || D.trans[id] || D.quiz[id]);
+const exists = id => !!(wordById(id) || D.fr[id] || D.sents[id] || D.ex[id] || D.trans[id] || D.quiz[id]);
 
 /* =====================================================================
    Stato del corso, ripetizione dilazionata, attività
@@ -261,6 +267,11 @@ const STEP = {
   modulo: ['bolt', 'Test del modulo', 'Le ultime quattro settimane'],
   esame: ['bolt', 'Esame finale', 'Tutto il corso'],
 };
+const STEP_COL = {
+  ripasso: ['g2', 'teiera'], lezione: ['g1', 'cabina'], parole: ['g6', 'cartoline'], dialogo: ['g4', 'tazze'], frasi: ['g5', 'fumetti'],
+  esercizi: ['g9', 'freccette'], traduci: ['g3', 'cartelli'], parla: ['g7', 'bigben'], scrivi: ['g8', 'piuma'], extra: ['g4', 'bus'],
+  riepilogo: ['g1', 'corona'], lettura: ['g5', 'stonehenge'], test: ['g2', 'orologio'], modulo: ['g9', 'leone'], esame: ['g8', 'corona'],
+};
 const OPTIONAL = new Set(['ripasso', 'parla', 'scrivi', 'extra']);
 function stepsOf(d) {
   if (!d) return [];
@@ -288,7 +299,8 @@ const streakNow = () => { const s = load(K.streak, {}); return s.last === today(
 function touchStreak() {
   const s = load(K.streak, {}), t = today();
   if (s.last === t) return;
-  save(K.streak, { last: t, n: s.last === yesterday() ? (s.n || 0) + 1 : 1 });
+  const n = s.last === yesterday() ? (s.n || 0) + 1 : 1;
+  save(K.streak, { last: t, n, max: Math.max(n, s.max || 0, s.n || 0) });
 }
 function addXP(n) { save(K.xp, load(K.xp, 0) + n); }
 function record(ok) {
@@ -396,6 +408,7 @@ window.addEventListener('popstate', e => {
 document.getElementById('back').onclick = () => history.back();
 function screen(title, right) {
   document.body.classList.toggle('is-home', !title);
+  if (title) { document.getElementById('scena').innerHTML = ''; tinta(buio() ? '#191e31' : '#ffffff'); }
   document.getElementById('title').textContent = title || 'English';
   const br = document.getElementById('bar-right');
   br.innerHTML = '';
@@ -455,6 +468,8 @@ function lookup(word) {
   const k = word.toLowerCase().replace(/’/g, "'");
   if (D.gl[k]) return D.gl[k];
   if (D.gl[k.replace(/'s$/, '')]) return D.gl[k.replace(/'s$/, '')];
+  const piano = k.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  if (piano !== k && D.gl[piano]) return D.gl[piano];
   const w = Object.values(D.words).find(p => p.en.toLowerCase() === k);
   return w ? [w.it, w.ipa] : null;
 }
@@ -501,7 +516,7 @@ function saveWord(en, it, ipa) {
 function tapText(text) {
   const span = document.createElement('span');
   span.lang = 'en';
-  String(text).split(/([A-Za-z]+(?:['’][A-Za-z]+)*(?:-[A-Za-z]+)*)/).forEach((part, i) => {
+  String(text).split(/([A-Za-zÀ-ÖØ-öø-ÿ]+(?:['’][A-Za-z]+)*(?:-[A-Za-z]+)*)/).forEach((part, i) => {
     if (i % 2) {
       const w = document.createElement('span');
       w.className = 'w';
@@ -994,6 +1009,31 @@ function runStep(g, s) {
   if (s === 'test' || s === 'modulo' || s === 'esame') return TestStep(g, s);
   return (map[s] || (() => DayScreen(g)))(g);
 }
+// Bandierine, rosa Tudor, una lode inglese e i coriandoli
+const LODI = [['Brilliant!', 'Fantastico!'], ['Well done!', 'Ben fatto!'], ['Lovely job!', 'Ottimo lavoro!'], ['Spot on!', 'Perfetto!'], ['Cracking!', 'Grandioso!'], ['Good for you!', 'Bravo!']];
+function festa(box, { coriandoli = true, lode = true } = {}) {
+  box.insertAdjacentHTML('afterbegin', DIS.festone() + DIS.rosa('sfondo-rosa'));
+  if (lode) {
+    const [en, it] = pick(LODI);
+    const b = $(`<button type="button" class="lode" lang="en">${en} ${ic('vol')}</button>`);
+    b.onclick = () => { say(en); toast(`${en} · ${it}`); };
+    box.appendChild(b);
+  }
+  if (coriandoli) lancia();
+}
+function lancia(n = 70) {
+  const col = ['#c8102e', '#ffffff', '#1f3a8a', '#f2b632', '#1f8a4c'];
+  const box = $('<div class="coriandoli" aria-hidden="true"></div>');
+  for (let i = 0; i < n; i++) {
+    const p = document.createElement('i');
+    p.style.cssText = `left:${(Math.random() * 100).toFixed(1)}%;background:${col[i % col.length]};--d:${(1.6 + Math.random() * 1.6).toFixed(2)}s;--x:${Math.round(Math.random() * 120 - 60)}px;--r:${Math.round(Math.random() * 900 - 450)}deg;animation-delay:${(Math.random() * 0.4).toFixed(2)}s`;
+    if (i % col.length === 1) p.style.boxShadow = '0 0 0 1px rgba(0,0,0,.12)';
+    box.appendChild(p);
+  }
+  document.body.appendChild(box);
+  setTimeout(() => box.remove(), 4200);
+  onLeave(() => box.remove());
+}
 function finishStep(g, step, msg) {
   markStep(g, step);
   swap(() => DoneScreen(g, step, msg));
@@ -1006,6 +1046,7 @@ function DoneScreen(g, step, msg = {}) {
   box.querySelector('.big').textContent = msg.icon || '✅';
   box.querySelector('h2').textContent = msg.title || `${STEP[step][1]}: fatto!`;
   box.querySelector('p').textContent = msg.text || '';
+  festa(box, { coriandoli: msg.icon !== '✨' });
   c.appendChild(box);
   const next = nextStep(g, step);
   if (next) continueButton(c, `Avanti: ${esc(STEP[next][1])} ${ic('next')}`, () => swap(() => runStep(g, next)));
@@ -1335,7 +1376,9 @@ function RolePlay(g, role) {
     if (!alive) return;
     area.innerHTML = '';
     if (k >= dl.righe.length) {
-      area.appendChild($('<div class="card done-box"><div class="big">🎭</div><h2>Scena finita!</h2></div>'));
+      const fine = $('<div class="card done-box"><div class="big">🎭</div><h2>Scena finita!</h2></div>');
+      festa(fine);
+      area.appendChild(fine);
       continueButton(area, `${ic('repeat')} Rifai la scena`, () => swap(() => RolePlay(g, role)));
       return;
     }
@@ -1397,7 +1440,24 @@ function WriteStep(g) {
       after.appendChild(l);
     }
   };
-  const ai = $(`<button class="btn soft block" type="button">${ic('copy')} Copia per farlo correggere</button>`);
+  const esito = $('<div></div>');
+  const poppy = $(`<button class="btn soft block" type="button">${ic('spark')} Fallo correggere a Poppy</button>`);
+  poppy.onclick = async () => {
+    if (!inp.value.trim()) return toast('Prima scrivi il tuo testo.');
+    if (!chiaveIA()) { esito.innerHTML = ''; esito.appendChild(schedaChiave(() => { esito.innerHTML = ''; poppy.onclick(); })); return; }
+    poppy.disabled = true;
+    esito.innerHTML = '<p class="muted center">Poppy sta leggendo…</p>';
+    try {
+      const r = await correggiConPoppy(inp.value.trim(), s.consegna.replace(/`/g, ''), levelOfDay(g));
+      const card = $(`<div class="card correzione">${DIS.poppy('mini')}<div class="testo"></div></div>`);
+      card.querySelector('.testo').textContent = r;
+      esito.innerHTML = '';
+      esito.appendChild(card);
+    } catch (e) { esito.innerHTML = ''; toast('Non ha funzionato: ' + erroreIA(e)); }
+    finally { poppy.disabled = false; }
+  };
+  c.append(poppy, esito);
+  const ai = $(`<button class="btn block" type="button">${ic('copy')} Copia per un’altra AI</button>`);
   ai.onclick = () => {
     if (!inp.value.trim()) return toast('Prima scrivi il tuo testo.');
     aiPrompt(`Sono italiano e studio inglese (livello ${levelOfDay(g)}). Correggi il mio testo: 1) riscrivilo corretto; 2) spiega ogni errore in italiano, in modo semplice; 3) dammi un consiglio per migliorare, senza usare parole o strutture troppo difficili per il livello ${levelOfDay(g)}.\n\nConsegna: ${s.consegna.replace(/`/g, '')}\n\nIl mio testo:\n${inp.value.trim()}`);
@@ -1533,9 +1593,12 @@ function DayScreen(g) {
   next.disabled = g >= 365;
   const c = screen(`Giorno ${g}`, [prev, next]);
   const m = D.idx.moduli[moduleOfDay(g) - 1];
-  const head = $(`<div class="day-head"><span class="pill level">${levelOfDay(g)}</span> <span class="pill">Modulo ${m.n} · ${esc(m.titolo)}</span><h2></h2><p class="muted" style="margin:0 0 14px"></p></div>`);
+  const t = m.n - 1;
+  const head = $(`<div class="day-head"><div class="grow"><span class="pill level">${levelOfDay(g)}</span> <span class="pill">Modulo ${m.n} · ${esc(m.titolo)}</span><h2></h2><p class="muted"></p></div>
+    <button type="button" class="cartolina" aria-label="La tappa del viaggio">${GIRO.vignetta(t)}<span>${esc(GIRO.TAPPE[t].nome)}</span></button></div>`);
   head.querySelector('h2').textContent = dayTitle(g);
   head.querySelector('p').textContent = d?.obiettivo || '';
+  head.querySelector('.cartolina').onclick = () => go(() => Tappa(t));
   c.appendChild(head);
   if (!d) {
     c.appendChild($('<div class="card center"><b>Lezione in preparazione</b><p class="muted small" style="margin:6px 0 0">Il programma è già deciso: questa giornata sarà scritta nei prossimi aggiornamenti.</p></div>'));
@@ -1554,7 +1617,8 @@ function DayScreen(g) {
     if (s === 'ripasso') info = due ? `${plur(due, 'cosa', 'cose')} da ripassare` : 'Niente in scadenza';
     if (s === 'parole') info = `${d.parole.length} parole nuove`;
     if (OPTIONAL.has(s) && s !== 'ripasso') info += ' · consigliato';
-    const b = $(`<button class="step${done.has(s) ? ' done' : ''}${s === nx ? ' next' : ''}" type="button"><span class="ico">${ic(icon)}</span><span class="txt"><b>${esc(label)}</b><small>${esc(info)}</small></span>${done.has(s) ? `<span class="chk">${ic('check')}</span>` : ic('next')}</button>`);
+    const [colore, motivo] = STEP_COL[s];
+    const b = $(`<button class="step ${colore}${done.has(s) ? ' done' : ''}${s === nx ? ' next' : ''}" type="button">${DIS.motivo(motivo)}<span class="ico">${ic(icon)}</span><span class="txt"><b>${esc(label)}</b><small>${esc(info)}</small></span>${done.has(s) ? `<span class="chk">${ic('check')}</span>` : ic('next')}</button>`);
     b.onclick = () => go(() => runStep(g, s));
     c.appendChild(b);
   });
@@ -1581,12 +1645,17 @@ function DayScreen(g) {
 function CourseScreen() {
   const c = screen('Il corso');
   const state = course(), cur = currentDay(), curM = moduleOfDay(cur);
+  const mappa = $(`<div class="card mappa-card">${GIRO.mappa(statoGiro())}<p class="muted">Il Grand Tour: tredici tappe, una per modulo. Tocca un numero per la cartolina.</p>
+    <button type="button" class="btn soft sm">${ic('down')} Vai al giorno ${cur}</button></div>`);
+  mappa.addEventListener('click', e => { const t = e.target.closest('[data-tappa]'); if (t) go(() => Tappa(+t.dataset.tappa)); });
+  mappa.querySelector('button').onclick = () => c.querySelector('.day-row.cur')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  c.appendChild(mappa);
   D.idx.moduli.forEach(m => {
     const days = Array.from({ length: 28 }, (_, i) => 28 * (m.n - 1) + i + 1);
     if (m.n === 13) days.push(365);
     const n = days.filter(g => isDone(g, state)).length;
-    const mod = $(`<div class="mod${n === days.length ? ' full' : ''}"><button type="button"><span class="num">${m.n}</span><span class="grow" style="text-align:left"><b></b><br><small class="muted"></small></span><span class="pill level">${m.livello}</span></button></div>`);
-    mod.querySelector('b').textContent = m.titolo;
+    const mod = $(`<div class="mod${n === days.length ? ' full' : ''}"><button type="button"><span class="mini">${GIRO.vignetta(m.n - 1)}<b>${n === days.length ? '✓' : m.n}</b></span><span class="grow" style="text-align:left"><b></b><br><small class="muted"></small></span><span class="pill level">${m.livello}</span></button></div>`);
+    mod.querySelector('.grow b').textContent = m.titolo;
     const written = days.filter(g => dayInfo(g)).length;
     mod.querySelector('small').textContent = written ? `${n}/${days.length} fatti` : 'In preparazione';
     const head = mod.querySelector('button');
@@ -1594,6 +1663,9 @@ function CourseScreen() {
     const open = () => {
       body = $('<div class="body"></div>');
       body.appendChild($(`<p class="muted small" style="margin:10px 4px 0">${esc(m.descr || '')}</p>`));
+      const tappa = $(`<button type="button" class="btn soft sm" style="margin:8px 0 0">${ic('map')} Tappa ${m.n}: ${esc(GIRO.TAPPE[m.n - 1].nome)}</button>`);
+      tappa.onclick = () => go(() => Tappa(m.n - 1));
+      body.appendChild(tappa);
       let week = 0;
       days.forEach(g => {
         const w = weekOfDay(g);
@@ -1621,7 +1693,28 @@ function CourseScreen() {
     if (m.n === curM) open();
     c.appendChild(mod);
   });
-  setTimeout(() => c.querySelector('.day-row.cur')?.scrollIntoView({ block: 'center' }), 60);
+}
+function Tappa(i) {
+  const T = GIRO.TAPPE[i], m = D.idx.moduli[i];
+  const c = screen(`Tappa ${i + 1} di 13`);
+  const card = $(`<div class="card tappa-h">${GIRO.vignetta(i)}<h2></h2><div class="dove"></div><p class="fatto" lang="en"></p><p class="muted small"></p></div>`);
+  card.querySelector('h2').textContent = T.nome;
+  card.querySelector('.dove').textContent = T.dove;
+  card.querySelector('.fatto').appendChild(tapText(T.en));
+  card.querySelectorAll('p')[1].textContent = T.it;
+  card.appendChild(playButtons(T.en, { small: true }));
+  c.appendChild(card);
+  const days = giorniModulo(i + 1), n = days.filter(g => isDone(g)).length;
+  c.appendChild($(`<div class="card"><div class="row"><b class="grow">Modulo ${m.n} · ${esc(m.titolo)}</b><span class="pill level">${m.livello}</span></div><p class="muted small" style="margin:6px 0 10px">${esc(m.descr || '')}</p><span class="pbar"><i style="width:${Math.round(100 * n / days.length)}%"></i></span><div class="muted small" style="margin-top:4px">${n} di ${days.length} giorni${n === days.length ? ' · tappa completata! 🎉' : ''}</div></div>`));
+  const primo = days.find(g => !isDone(g)) || days[0];
+  continueButton(c, `${ic('play')} ${n === days.length ? 'Rivedi' : 'Vai al'} giorno ${primo}`, () => go(() => DayScreen(primo)));
+  const nav = $(`<div class="row" style="margin-top:12px"><button type="button" class="btn grow">${ic('back')} ${i ? esc(GIRO.TAPPE[i - 1].nome) : ''}</button><button type="button" class="btn grow">${i < 12 ? esc(GIRO.TAPPE[i + 1].nome) : ''} ${ic('next')}</button></div>`);
+  const [prec, succ] = nav.children;
+  if (!i) prec.style.visibility = 'hidden';
+  if (i === 12) succ.style.visibility = 'hidden';
+  prec.onclick = () => swap(() => Tappa(i - 1));
+  succ.onclick = () => swap(() => Tappa(i + 1));
+  c.appendChild(nav);
 }
 
 /* =====================================================================
@@ -1631,7 +1724,9 @@ function reviewItem(id, box) {
   if (D.trans[id]) return { k: 'tr', id };
   if (D.sents[id]) return { k: box >= 2 ? pick(['fo', 'fd', 'fl']) : pick(['fl', 'fo']), id };
   if (D.ex[id]) return { k: 'ex', id };
+  if (D.fr[id]) return { k: box >= 2 ? pick(['mo', 'mt']) : pick(['ml', 'mo']), id };
   const p = wordById(id);
+  if (p && id.startsWith('s:') && p.en.split(' ').length > 3) return { k: box >= 2 ? pick(['mt', 'md', 'mo']) : pick(['wi', 'mo']), id };
   let kinds = box <= 1 ? ['wi', 'we', 'wl'] : box === 2 ? ['we', 'wl', 'wi'] : ['ww', 'we', 'wl', 'ww'];
   if (p && !writable(p)) kinds = kinds.filter(k => k !== 'ww');
   return { k: pick(kinds), id };
@@ -1640,7 +1735,9 @@ function Review() {
   const due = dueList();
   if (!due.length) {
     const c = screen('Ripasso');
-    c.appendChild($('<div class="card done-box"><div class="big">✨</div><h2>Sei in pari!</h2><p class="muted">Le cose che sai tornano dopo 1, 3, 7, 16 giorni e così via.</p></div>'));
+    const pari = $('<div class="card done-box"><div class="big">✨</div><h2>Sei in pari!</h2><p class="muted">Le cose che sai tornano dopo 1, 3, 7, 16 giorni e così via.</p></div>');
+    festa(pari, { coriandoli: false, lode: false });
+    c.appendChild(pari);
     const c2 = course();
     const pool = Object.values(D.words).filter(w => c2.g[w.g]);
     if (pool.length) continueButton(c, 'Ripassa comunque 10 parole', () => swap(() => Session({
@@ -1660,6 +1757,7 @@ function simpleDone(title, text, again) {
   const box = $('<div class="card done-box"><div class="big">🎯</div><h2></h2><p class="muted"></p></div>');
   box.querySelector('h2').textContent = title;
   box.querySelector('p').textContent = text;
+  festa(box);
   c.appendChild(box);
   if (again) continueButton(c, `${ic('repeat')} Un altro giro`, again);
   const b = $('<button class="btn block" type="button">Fatto</button>');
@@ -1928,6 +2026,7 @@ function errorLabel(id) {
   const w = wordById(id);
   if (w) return [w.en, w.it];
   if (D.sents[id]) return [D.sents[id].en, D.sents[id].it];
+  if (D.fr[id]) return [D.fr[id].en, D.fr[id].it];
   if (D.trans[id]) return [D.trans[id].en[0], D.trans[id].it];
   const e = D.ex[id];
   if (!e) return ['', ''];
@@ -1939,7 +2038,12 @@ function errorLabel(id) {
 function Errors() {
   const c = screen('I miei errori');
   const ids = load(K.errors, []).filter(exists);
-  if (!ids.length) { c.appendChild($('<div class="card done-box"><div class="big">🌱</div><h2>Nessun errore da rivedere</h2></div>')); return; }
+  if (!ids.length) {
+    const vuoto = $('<div class="card done-box"><div class="big">🌱</div><h2>Nessun errore da rivedere</h2></div>');
+    festa(vuoto, { coriandoli: false, lode: false });
+    c.appendChild(vuoto);
+    return;
+  }
   continueButton(c, `${ic('repeat')} Allenali (${Math.min(ids.length, 20)})`, () => go(() => Session({
     title: 'Errori', items: ids.slice(0, 20).map(id => reviewItem(id, 1)),
     onFinish: r => swap(() => simpleDone('Allenamento finito', `${r.ok} giuste su ${r.tot}.`)),
@@ -1967,6 +2071,20 @@ function Progress() {
   const act = load(K.activity, {});
   const answers = Object.values(act).reduce((a, x) => a + x.r, 0);
   const right = Object.values(act).reduce((a, x) => a + x.ok, 0);
+  const l = livelloPunti();
+  c.appendChild($(`<div class="card grado-card"><div class="row"><span class="grado-n">${l.n}</span><div class="grow"><b lang="en">${l.nome}</b><div class="muted small">${l.it} · ${l.xp} punti</div></div></div>
+    <span class="pbar" style="margin-top:12px"><i style="width:${Math.round(l.quota * 100)}%"></i></span><div class="muted small" style="margin-top:4px">${l.mancano ? `Mancano ${l.mancano} punti per «${GRADI[l.n][0]}»` : 'Grado massimo: sei una leggenda!'}</div></div>`));
+  const giro = statoGiro();
+  const TIMBRI = ['#c8102e', '#1f3a8a', '#197343', '#7a2d8a', '#b85c00', '#0e6e83'];
+  const passaporto = $('<div class="card passaporto"><h3>Passaporto del Grand Tour</h3><div class="timbri"></div></div>');
+  GIRO.TAPPE.forEach((T, i) => {
+    const ok = giro.fatte.includes(i);
+    const t = $(`<button type="button" class="timbro${ok ? ' ok' : ''}" style="--c:${TIMBRI[i % TIMBRI.length]}"><i>${ok ? GIRO.vignetta(i) : i + 1}</i></button>`);
+    t.appendChild(document.createTextNode(T.nome));
+    t.onclick = () => go(() => Tappa(i));
+    passaporto.querySelector('.timbri').appendChild(t);
+  });
+  c.appendChild(passaporto);
   c.appendChild($(`<div class="stats">
     <div class="stat"><b>${done}</b><span>giorni fatti${known ? ` + ${known} noti` : ''}</span></div>
     <div class="stat"><b>${learned}</b><span>parole imparate</span></div>
@@ -1975,6 +2093,20 @@ function Progress() {
     <div class="stat"><b>${answers ? Math.round(100 * right / answers) : 0}%</b><span>corrette</span></div>
     <div class="stat"><b>${load(K.xp, 0)}</b><span>punti</span></div>
   </div>`));
+  c.appendChild($('<div class="sec-h">Traguardi</div>'));
+  const rec = load(K.records, {});
+  const serie = Math.max(streakNow(), load(K.streak, {}).max || 0);
+  const BADGE = [
+    ['👣', 'Primo passo', 'Un giorno fatto', done + known >= 1], ['🔥', 'Una settimana', '7 giorni di fila', serie >= 7],
+    ['🌕', 'Un mese', '30 giorni di fila', serie >= 30], ['💯', 'Cento giorni', '100 giorni', done + known >= 100],
+    ['📒', 'Cento parole', '100 imparate', learned >= 100], ['📚', 'Mille parole', '1000 imparate', learned >= 1000],
+    ['🧳', 'Viaggiatore', '3 tappe', giro.fatte.length >= 3], ['👑', 'Fino a Londra', 'Tutte le tappe', giro.fatte.length >= 13],
+    ['🏆', 'Campione', 'Un test ≥ 85%', Object.values(state.test).some(p => p >= 85)], ['⏱️', 'Fulmine', '200 punti in 60 s', (rec.sfida || 0) >= 200],
+    ['📖', 'Lettore', '5 letture', Object.keys(load('eng_read_v1', {})).length >= 5], ['✍️', 'Autore', '10 voci tue', savedWords().length >= 10],
+  ];
+  const g2 = $('<div class="badge-g"></div>');
+  BADGE.forEach(([em, nome, sub, ok]) => g2.appendChild($(`<div class="badge${ok ? ' ok' : ''}"><span class="em">${em}</span><b>${nome}</b>${sub}</div>`)));
+  c.appendChild(g2);
   const heat = $('<div class="card"><b>Le ultime 18 settimane</b><div class="heat" style="margin-top:10px"></div></div>');
   const h = heat.querySelector('.heat');
   const d = new Date();
@@ -2025,16 +2157,16 @@ function reminder(time) {
 }
 function exportData() {
   const out = {};
-  for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith('eng_')) out[k] = localStorage.getItem(k); }
+  for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith('eng_') && k !== CHIAVE_IA) out[k] = localStorage.getItem(k); }
   download(`inglese-progressi-${today()}.json`, JSON.stringify(out), 'application/json');
 }
 function importData(file) {
   file.text().then(t => {
     const data = JSON.parse(t);
-    const keys = Object.keys(data).filter(k => k.startsWith('eng_'));
+    const keys = Object.keys(data).filter(k => k.startsWith('eng_') && k !== CHIAVE_IA);
     if (!keys.length) throw new Error('vuoto');
     if (!confirm('Sostituire i progressi di questo dispositivo con quelli del file?')) return;
-    for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k.startsWith('eng_')) localStorage.removeItem(k); }
+    for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k.startsWith('eng_') && k !== CHIAVE_IA) localStorage.removeItem(k); }
     keys.forEach(k => localStorage.setItem(k, data[k]));
     toast('Progressi importati');
     setTimeout(() => location.reload(), 900);
@@ -2082,13 +2214,14 @@ function Settings() {
 
   const prefs = $(`<div class="card"><div class="kv"><span>Tema</span><select class="field" style="width:auto" data-k="tema"><option value="auto">Automatico</option><option value="chiaro">Chiaro</option><option value="scuro">Scuro</option></select></div><div class="kv"><span>Carte per ripasso</span><select class="field" style="width:auto" data-k="reviewSize"><option>10</option><option>20</option><option>30</option><option>50</option></select></div><div class="kv"><span>Pronuncia automatica</span><input type="checkbox" style="width:22px;height:22px" data-k="autoplay"></div></div>`);
   prefs.querySelector('[data-k=tema]').value = st.tema;
-  prefs.querySelector('[data-k=tema]').onchange = e => { set({ tema: e.target.value }); applyTheme(e.target.value); };
+  prefs.querySelector('[data-k=tema]').onchange = e => { set({ tema: e.target.value }); applyTheme(e.target.value); disegnaSfondo(); };
   prefs.querySelector('[data-k=reviewSize]').value = st.reviewSize;
   prefs.querySelector('[data-k=reviewSize]').onchange = e => set({ reviewSize: +e.target.value });
   prefs.querySelector('[data-k=autoplay]').checked = st.autoplay;
   prefs.querySelector('[data-k=autoplay]').onchange = e => set({ autoplay: e.target.checked });
   c.appendChild(prefs);
 
+  c.appendChild(schedaChiave());
   const rem = $(`<div class="card"><b>Promemoria giornaliero</b><p class="muted small" style="margin:4px 0 8px">Crea un evento ripetuto nel calendario del telefono.</p><div class="row"><input class="field grow" type="time" value="19:00"><button class="btn soft" type="button">${ic('bell')} Aggiungi</button></div></div>`);
   rem.querySelector('button').onclick = () => reminder(rem.querySelector('input').value);
   c.appendChild(rem);
@@ -2114,8 +2247,6 @@ function Settings() {
 /* =====================================================================
    Home e benvenuto
    ===================================================================== */
-const SKYLINE = '<svg class="skyline" viewBox="0 0 400 60" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M0 60V46h10V36h8v10h6V30h3v-9l4-7 4 7v9h3v16h10V40l3-6 3 6v6h8V38l2-5 2 5v8h9V36h6v10h12V42h16v18zM96 60V46h16v-8h10v8h14V34h12v12h12v14z"/><g fill="none" stroke="rgba(255,255,255,.18)" stroke-width="2"><circle cx="210" cy="32" r="24"/><path d="M210 8v48M186 32h48M193 15l34 34M227 15l-34 34M200 56l10-24 10 24"/></g><path d="M270 60V20l3-8 3 8h2v-6l2-4 2 4v6h4v40h-4V44h-8v16zM336 60V20h4v-6l2-4 2 4v6h2l3-8 3 8v40h-4V44h-8v16zM286 40h50v4h-50z"/><path fill="none" stroke="rgba(255,255,255,.2)" stroke-width="2" d="M240 54c14-2 24-14 30-30M352 24c8 16 20 28 48 30M286 22c12 24 38 24 50 0"/></svg>';
-const BUS = '<svg class="bus" viewBox="0 0 30 24" aria-hidden="true"><rect x="1" y="1" width="28" height="19" rx="4" fill="#d5313d"/><rect x="4" y="4" width="4.5" height="4.5" rx="1" fill="#fff"/><rect x="10" y="4" width="4.5" height="4.5" rx="1" fill="#fff"/><rect x="16" y="4" width="4.5" height="4.5" rx="1" fill="#fff"/><rect x="22" y="4" width="4" height="4.5" rx="1" fill="#fff"/><rect x="4" y="11" width="4.5" height="4.5" rx="1" fill="#fff"/><rect x="10" y="11" width="4.5" height="4.5" rx="1" fill="#fff"/><rect x="16" y="11" width="4.5" height="4.5" rx="1" fill="#fff"/><rect x="22" y="11" width="4" height="9" rx="1" fill="#ffd977"/><circle cx="7.5" cy="20.5" r="3" fill="#1a1e33"/><circle cx="22.5" cy="20.5" r="3" fill="#1a1e33"/></svg>';
 function greeting() {
   const h = new Date().getHours();
   if (h >= 5 && h < 12) return ['Good morning!', 'Buongiorno!'];
@@ -2123,92 +2254,10 @@ function greeting() {
   if (h >= 18 && h < 23) return ['Good evening!', 'Buonasera!'];
   return ['Good night!', 'Buonanotte!'];
 }
-function roadCard() {
-  const state = course();
-  const count = Object.values(state.g).filter(x => x.f || x.n).length;
-  const pct = Math.min(1, count / 364);
-  const lv = levelOfDay(currentDay());
-  const card = $(`<div class="card road-card"><div class="row"><b class="grow">La strada verso il B2</b><span class="pill level">Ora: ${lv}</span></div><div class="road"><div class="track"></div><div class="done" style="width:${pct * 100}%"></div></div></div>`);
-  const road = card.querySelector('.road');
-  [['A1', 56], ['A2', 140], ['B1', 252], ['B2', 364]].forEach(([l, g]) => {
-    const m = $(`<div class="mile${count >= g ? ' reached' : ''}" style="left:${g / 364 * 100}%"><span>${l}</span></div>`);
-    road.appendChild(m);
-  });
-  const bus = $(BUS);
-  bus.style.left = `max(15px, ${pct * 100}%)`;
-  road.appendChild(bus);
-  return card;
-}
-function heroCard() {
-  const state = course();
-  const cur = currentDay();
-  const doneToday = Object.entries(state.g).filter(([, x]) => x.f === today()).map(([g]) => +g);
-  const last = doneToday.length ? Math.max(...doneToday) : 0;
-  const g = cur;
-  const d = dayInfo(g);
-  const steps = stepsOf(d), done = doneSteps(g);
-  const hero = $(`<section class="hero"><div class="eyebrow"></div><h2></h2><p></p>${d ? `<div class="dots">${coreSteps(d).map(s => `<i class="${done.has(s) ? 'on' : ''}"></i>`).join('')}</div>` : ''}<div class="row wrap"></div>${SKYLINE}</section>`);
-  const row = hero.querySelector('.row');
-  const btn = (label, fn, ghost) => { const b = $(`<button class="btn${ghost ? ' ghost' : ''}" type="button">${label}</button>`); b.onclick = fn; row.appendChild(b); };
-  if (last && !done.size) {
-    hero.querySelector('.dots')?.remove();
-    hero.querySelector('.eyebrow').textContent = `Giorno ${last} fatto oggi 🎉`;
-    hero.querySelector('h2').textContent = `Domani: giorno ${g} · ${dayTitle(g)}`;
-    hero.querySelector('p').textContent = 'Se vuoi, fai un ripasso o porta avanti il corso.';
-    btn(`${ic('repeat')} Ripassa`, () => go(Review));
-    btn('Vai avanti', () => go(() => DayScreen(g)), true);
-    return hero;
-  }
-  hero.querySelector('.eyebrow').textContent = `Oggi · giorno ${g} di 365`;
-  hero.querySelector('h2').textContent = dayTitle(g);
-  if (!d) {
-    hero.querySelector('p').textContent = 'Hai raggiunto l’ultima lezione scritta: le prossime arrivano con gli aggiornamenti. Intanto ripassa.';
-    btn(`${ic('repeat')} Ripassa`, () => go(Review));
-    btn('Il corso', () => go(CourseScreen), true);
-    return hero;
-  }
-  hero.querySelector('p').textContent = steps.length ? d.obiettivo : '';
-  const nx = nextStep(g);
-  btn(`${ic('play')} ${done.size ? 'Continua' : 'Comincia'}`, () => go(() => DayScreen(g)));
-  if (nx && done.size) btn(STEP[nx][1], () => go(() => runStep(g, nx)), true);
-  return hero;
-}
-function Home() {
-  const fire = barButton(`${ic('flame')} ${streakNow()}`, 'Giorni di fila', () => go(Progress), 'fire');
-  const gear = barButton(ic('gear'), 'Impostazioni', () => go(Settings));
-  const c = screen(null, [fire, gear]);
-  const [en, it] = greeting();
-  const g = $(`<div class="greet"><button type="button" lang="en">${en}${ic('vol')}</button><p>${it}</p></div>`);
-  g.querySelector('button').onclick = () => say(en);
-  c.appendChild(g);
-  c.appendChild(heroCard());
-  c.appendChild(roadCard());
-  const due = dueList().length;
-  const errors = load(K.errors, []).filter(exists).length;
-  const tiles = $('<div class="tiles"></div>');
-  const tile = (icon, title, sub, fn, cls) => {
-    const b = $(`<button type="button" class="tile${cls ? ' ' + cls : ''}"><span class="ico">${ic(icon)}</span><b></b><small></small></button>`);
-    b.querySelector('b').textContent = title;
-    b.querySelector('small').textContent = sub;
-    b.onclick = () => go(fn);
-    tiles.appendChild(b);
-  };
-  tile('repeat', 'Ripasso', due ? plur(due, 'cosa in scadenza', 'cose in scadenza') : 'Sei in pari', Review, due ? 'red' : 'green');
-  tile('map', 'Il corso', '365 giorni, 13 moduli', CourseScreen);
-  tile('cards', 'Vocabolario', 'Le parole, con la pronuncia', Vocabulary);
-  tile('ear', 'Pronuncia', 'I suoni difficili per noi', Pronunciation, 'gold');
-  tile('swap', 'Verbi irregolari', 'go · went · gone', Verbs, 'green');
-  tile('warn', 'Falsi amici', '«library» non è libreria', FalseFriends, 'red');
-  tile('book', 'Grammatica', 'Tutte le spiegazioni', Lessons);
-  tile('x', 'I miei errori', errors ? plur(errors, 'da rivedere', 'da rivedere') : 'Nessuno per ora', Errors, 'gold');
-  tile('chart', 'Progressi', 'Parole, giorni, test', Progress, 'green');
-  c.appendChild($('<div class="sec-h">Tutto il resto</div>'));
-  c.appendChild(tiles);
-}
-
 function Welcome() {
   const c = screen(null);
-  c.appendChild($(`<section class="hero" style="padding-bottom:70px"><div class="eyebrow">Benvenuto</div><h2>Da zero al B2 in 365 giorni</h2><p>Un corso di inglese pensato per chi parla italiano: un giorno alla volta, con lezioni, ascolto, parlato e ripasso.</p>${SKYLINE}</section>`));
+  scenaHome();
+  c.appendChild($(`<section class="hero benvenuto"><div class="eyebrow">Welcome!</div><h2>Da zero al B2 in 365 giorni</h2><p>Un corso di inglese pensato per chi parla italiano: un giorno alla volta, con lezioni, ascolto, parlato e ripasso. E un viaggio in tredici tappe, da Dover a Londra.</p><div class="hero-giro">${GIRO.vignetta(0)}${GIRO.vignetta(2)}${GIRO.vignetta(12)}</div></section>`));
   c.appendChild($(`<div class="card lesson"><h3>Come funziona</h3><ul>
     <li>Ogni giorno: <b>ripasso</b>, lezione, parole, <b>dialogo</b> da ascoltare, esercizi, traduzione, <b>parlato</b> e <b>scrittura</b>.</li>
     <li>Calcola circa <b>un’ora e mezza</b> al giorno: 50-60 minuti qui e 30 con inglese vero (l’app ti dice cosa).</li>
@@ -2234,17 +2283,3 @@ function Welcome() {
   }
   c.appendChild($('<p class="muted small center">Potrai sempre saltare avanti, tornare indietro o segnare un giorno come «lo so già».</p>'));
 }
-
-/* =====================================================================
-   Avvio
-   ===================================================================== */
-(async function start() {
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
-  try { await loadData(); }
-  catch (e) {
-    appEl.innerHTML = '<div class="loading">Non riesco a caricare il corso.<br>Controlla la connessione.<br><br><button class="btn primary" type="button" onclick="location.reload()">Riprova</button></div>';
-    return;
-  }
-  history.replaceState({ d: 0 }, '');
-  if (!load(K.course, null)) Welcome(); else Home();
-})();

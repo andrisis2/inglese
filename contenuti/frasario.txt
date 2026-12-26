@@ -1,0 +1,211 @@
+## Saluti e presentazioni | fumetti | g1
+Hello! = Ciao! / Salve!
+Good morning. = Buongiorno.
+Good evening. = Buonasera.
+How are you? = Come stai?
+I'm fine, thanks. And you? = Bene, grazie. E tu?
+What's your name? = Come ti chiami?
+My name is Luca. = Mi chiamo Luca.
+Nice to meet you. = Piacere di conoscerti.
+Where are you from? = Di dove sei?
+I'm from Italy. = Vengo dall'Italia.
+How long are you staying? = Quanto ti fermi?
+See you later! = A più tardi!
+Have a nice day! = Buona giornata!
+Take care! = Stammi bene!
+
+## Cortesia | teiera | g2
+Please. = Per favore.
+Thank you very much. = Grazie mille.
+You're welcome. = Prego.
+Excuse me. = Mi scusi. / Permesso.
+I'm sorry. = Mi dispiace. / Scusa.
+No problem. = Nessun problema.
+Never mind. = Non fa niente.
+Could you help me, please? = Mi può aiutare, per favore?
+After you. = Dopo di lei.
+That's very kind of you. = È molto gentile da parte sua.
+I don't mind. = Per me va bene lo stesso.
+Would you like a cup of tea? = Vuole una tazza di tè?
+Yes, please. = Sì, grazie.
+No, thank you. = No, grazie.
+
+## Se non capisci | detective | g5
+Sorry, I don't understand. = Scusi, non capisco.
+Could you say that again, please? = Può ripetere, per favore?
+Could you speak more slowly? = Può parlare più lentamente?
+What does this word mean? = Che cosa vuol dire questa parola?
+How do you say «scontrino» in English? = Come si dice «scontrino» in inglese?
+How do you spell it? = Come si scrive?
+Could you write it down, please? = Me lo può scrivere, per favore?
+I'm learning English. = Sto imparando l'inglese.
+My English isn't very good. = Il mio inglese non è molto buono.
+Do you speak Italian? = Parla italiano?
+Let me think. = Fammi pensare.
+What do you mean? = Che cosa intende?
+
+## Al bar e al ristorante | tazze | g3
+A table for two, please. = Un tavolo per due, per favore.
+Can I see the menu, please? = Posso vedere il menù, per favore?
+I'd like a coffee, please. = Vorrei un caffè, per favore.
+Can I have a glass of water? = Posso avere un bicchiere d'acqua?
+What do you recommend? = Che cosa consiglia?
+I'm vegetarian. = Sono vegetariano.
+I'm allergic to nuts. = Sono allergico alla frutta secca.
+Is this dish spicy? = Questo piatto è piccante?
+For here or to take away? = Da mangiare qui o da portare via?
+The same for me, please. = Lo stesso per me, grazie.
+It was delicious. = Era squisito.
+Can we have the bill, please? = Ci porta il conto, per favore?
+Is service included? = Il servizio è incluso?
+Can I pay by card? = Posso pagare con la carta?
+
+## Al pub | corona | g9
+Two pints of lager, please. = Due pinte di birra chiara, per favore.
+Half a pint of cider, please. = Mezza pinta di sidro, per favore.
+What would you like to drink? = Che cosa prendi da bere?
+It's my round. = Questo giro lo offro io.
+Cheers! = Salute! (vale anche «grazie»)
+Do you do food? = Fate da mangiare?
+Is this seat taken? = È occupato questo posto?
+Shall we sit outside? = Ci sediamo fuori?
+Can I open a tab? = Posso tenere il conto aperto?
+Last orders! = Ultime ordinazioni!
+Just a soft drink for me. = Per me solo una bibita analcolica.
+Fancy another one? = Ne vuoi un altro?
+
+## In città | cartelli | g4
+Excuse me, where is the station? = Scusi, dov'è la stazione?
+How do I get to the city centre? = Come arrivo in centro?
+Is it far from here? = È lontano da qui?
+It's about ten minutes on foot. = Sono circa dieci minuti a piedi.
+Go straight on. = Vada sempre dritto.
+Turn left at the traffic lights. = Giri a sinistra al semaforo.
+Take the second on the right. = Prenda la seconda a destra.
+It's opposite the library. = È di fronte alla biblioteca.
+Is there a cash machine near here? = C'è un bancomat qui vicino?
+Where can I find a chemist's? = Dove posso trovare una farmacia?
+I'm lost. = Mi sono perso.
+Can you show me on the map? = Me lo può far vedere sulla mappa?
+
+## Treno, metro e autobus | bus | g6
+A single to Oxford, please. = Un biglietto di sola andata per Oxford, per favore.
+A return to Brighton, please. = Un andata e ritorno per Brighton, per favore.
+What time is the next train? = A che ora è il prossimo treno?
+Which platform does it leave from? = Da quale binario parte?
+Do I have to change? = Devo cambiare?
+Does this bus go to the airport? = Questo autobus va all'aeroporto?
+Where do I get off? = Dove devo scendere?
+Can I tap in with my card? = Posso passare la carta direttamente al tornello?
+The train is delayed. = Il treno è in ritardo.
+I've missed my connection. = Ho perso la coincidenza.
+Mind the gap. = Attenzione allo spazio tra treno e banchina.
+Is this the right way to the Tube? = Si va di qua per la metropolitana?
+
+## In albergo | valigia | g8
+I have a reservation. = Ho una prenotazione.
+I've booked a double room. = Ho prenotato una camera doppia.
+Can I check in early? = Posso fare il check-in prima?
+What time is breakfast? = A che ora è la colazione?
+What's the Wi-Fi password? = Qual è la password del Wi-Fi?
+The shower doesn't work. = La doccia non funziona.
+Could I have an extra towel? = Posso avere un asciugamano in più?
+What time do I have to check out? = Entro che ora devo lasciare la camera?
+Can I leave my luggage here? = Posso lasciare qui i bagagli?
+Could you call me a taxi? = Mi può chiamare un taxi?
+The room is too noisy. = La camera è troppo rumorosa.
+I've lost my key card. = Ho perso la tessera della camera.
+
+## Fare acquisti | cassetta | g7
+How much is it? = Quanto costa?
+How much are these? = Quanto costano questi?
+I'm just looking, thanks. = Do solo un'occhiata, grazie.
+Have you got this in a smaller size? = Ce l'ha in una taglia più piccola?
+Can I try it on? = Posso provarlo?
+Where are the changing rooms? = Dove sono i camerini?
+It's too expensive. = È troppo caro.
+I'll take it. = Lo prendo.
+Do you need a bag? = Le serve una busta?
+Can I have a receipt, please? = Posso avere lo scontrino, per favore?
+I'd like to return this. = Vorrei restituire questo.
+Is it in the sale? = È in saldo?
+
+## Dal medico e in farmacia | ombrello | g4
+I don't feel well. = Non mi sento bene.
+I've got a headache. = Ho mal di testa.
+My stomach hurts. = Mi fa male lo stomaco.
+I've got a temperature. = Ho la febbre.
+I've had a cough for three days. = Ho la tosse da tre giorni.
+I need to see a doctor. = Ho bisogno di un medico.
+I'd like to make an appointment. = Vorrei prendere un appuntamento.
+I'm allergic to penicillin. = Sono allergico alla penicillina.
+Have you got anything for a sore throat? = Ha qualcosa per il mal di gola?
+How often should I take it? = Ogni quanto devo prenderlo?
+Twice a day, after meals. = Due volte al giorno, dopo i pasti.
+Do I need a prescription? = Serve la ricetta?
+
+## Emergenze | bussola | g2
+Help! = Aiuto!
+Call an ambulance! = Chiamate un'ambulanza!
+Call the police! = Chiamate la polizia!
+There's been an accident. = C'è stato un incidente.
+Is anyone hurt? = C'è qualcuno ferito?
+My bag has been stolen. = Mi hanno rubato la borsa.
+I've lost my passport. = Ho perso il passaporto.
+Where is the nearest hospital? = Dov'è l'ospedale più vicino?
+Dial nine nine nine. = Chiama il 999 (il numero delle emergenze).
+I need help. = Ho bisogno di aiuto.
+Stay calm. = Stia calmo.
+
+## Al telefono | cabina | g2
+Hello, who's speaking? = Pronto, chi parla?
+This is Marco speaking. = Sono Marco.
+Can I speak to Mrs Jones, please? = Posso parlare con la signora Jones, per favore?
+Hold on a moment, please. = Resti in linea un momento.
+Can I take a message? = Vuole lasciare un messaggio?
+Could you ask him to call me back? = Può dirgli di richiamarmi?
+I'll ring you later. = Ti chiamo più tardi.
+You're breaking up. = Si sente a scatti.
+Sorry, I've got the wrong number. = Scusi, ho sbagliato numero.
+My battery is nearly dead. = Ho il telefono quasi scarico.
+
+## Al lavoro e a scuola | piuma | g8
+What do you do? = Che lavoro fai?
+I work in an office. = Lavoro in un ufficio.
+I'm a student. = Sono uno studente.
+Could I have a word with you? = Posso parlarle un momento?
+Let's have a meeting on Monday. = Facciamo una riunione lunedì.
+I'll send you an email. = Ti mando un'email.
+Could you send it by Friday? = Può mandarlo entro venerdì?
+I'm working from home today. = Oggi lavoro da casa.
+Sorry I'm late. = Scusate il ritardo.
+I'm afraid I can't make it. = Temo di non farcela.
+Well done! = Ottimo lavoro!
+Let's take a break. = Facciamo una pausa.
+
+## Casa e coinquilini | stonehenge | g6
+Make yourself at home. = Fai come se fossi a casa tua.
+Would you like a hand? = Ti serve una mano?
+Whose turn is it to do the washing-up? = A chi tocca lavare i piatti?
+Could you turn the heating on? = Puoi accendere il riscaldamento?
+Can you turn the music down, please? = Puoi abbassare la musica, per favore?
+The washing machine is broken. = La lavatrice è rotta.
+We've run out of milk. = Abbiamo finito il latte.
+I'll pop to the shop. = Faccio un salto al negozio.
+When is the rent due? = Quando scade l'affitto?
+Don't forget to lock the door. = Non dimenticare di chiudere a chiave.
+Dinner's ready! = La cena è pronta!
+
+## Due chiacchiere | pioggia | g1
+Lovely day, isn't it? = Bella giornata, vero?
+Awful weather today! = Che tempaccio oggi!
+It looks like rain. = Sembra che stia per piovere.
+Did you have a good weekend? = Hai passato un bel weekend?
+What did you get up to? = Che cosa hai combinato?
+Nothing much. = Niente di speciale.
+How's it going? = Come va?
+Not too bad. = Non c'è male.
+Have you been here before? = Ci sei già stato?
+What do you think of London? = Che cosa ne pensi di Londra?
+I love it here. = Qui mi piace tantissimo.
+Fancy a cuppa? = Ti va un tè?

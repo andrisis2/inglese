@@ -4,7 +4,7 @@
 //   (che la risposta, se poi arriva, aggiorna per la volta dopo).
 // - Icone, font e copertine d'avvio: prima la copia salvata.
 // Il dominio è condiviso con altre app: si toccano solo le cache «inglese-».
-const CACHE = 'inglese-v2';
+const CACHE = 'inglese-v3';
 const SHELL = ['./', './index.html', './splash.jpg', './app.css', './app.js', './disegni.js', './giro.js', './casa.js', './pratica.js', './cultura.js',
   './tutor.js', './avvio.js', './manifest.json', './data/indice.json', './data/extra.json', './data/cultura.json',
   './fonts/inter.woff2', './fonts/caslon-700.woff2', './fonts/caslon-400i.woff2', './fonts/baloo-800.woff2', './icons/icon-192.png', './icons/icon-512.png'];

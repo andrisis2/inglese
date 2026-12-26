@@ -457,17 +457,21 @@ button.item{width:100%;text-align:left}
 .timbro.ok i svg{width:150%;height:100%;mix-blend-mode:multiply;opacity:.9}
 .badge-g{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .badge{background:var(--card2);border-radius:14px;padding:10px 6px;text-align:center;font-size:12px;line-height:1.3;color:var(--muted)}
-.badge .em{font-size:26px;display:block;filter:grayscale(1);opacity:.35}
+.badge .em{display:grid;place-items:center;height:38px;margin-bottom:4px;color:var(--muted);opacity:.4}
+.badge .em>svg{width:34px;height:34px}
+.badge .em>svg.i{width:30px;height:30px}
 .badge b{display:block;color:var(--ink2);font-size:12.5px}
 .badge.ok{background:var(--gold-soft)}
-.badge.ok .em{filter:none;opacity:1}
+.badge.ok .em{color:var(--gold);opacity:1}
 
 /* ---------- risultati ---------- */
 .done-box{position:relative;text-align:center;padding:56px 16px 26px;overflow:hidden}
 .done-box>.festone{position:absolute;left:0;right:0;top:4px;width:100%;height:44px}
 .done-box>.sfondo-rosa{position:absolute;left:50%;top:38px;width:210px;height:210px;transform:translateX(-50%);color:var(--red);opacity:.08;pointer-events:none;animation:ruota-rosa 1.1s cubic-bezier(.2,.7,.3,1) both}
 @keyframes ruota-rosa{from{transform:translateX(-50%) rotate(-60deg) scale(.6);opacity:0}}
-.done-box .big{position:relative;font-size:44px;line-height:1;width:88px;height:88px;margin:0 auto;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff8e1,#f6d67a 70%,#e2ac33);box-shadow:0 10px 22px -10px rgba(170,110,0,.7),inset 0 0 0 4px rgba(255,255,255,.55);animation:spunta .6s cubic-bezier(.2,1.6,.4,1) both}
+.done-box .big{position:relative;font-size:44px;line-height:1;width:88px;height:88px;margin:0 auto;border-radius:50%;display:grid;place-items:center;color:#6d4a00;background:radial-gradient(circle at 35% 30%,#fff8e1,#f6d67a 70%,#e2ac33);box-shadow:0 10px 22px -10px rgba(170,110,0,.7),inset 0 0 0 4px rgba(255,255,255,.55);animation:spunta .6s cubic-bezier(.2,1.6,.4,1) both}
+.done-box .big>svg{width:50px;height:50px}
+.done-box .big>svg.i{width:46px;height:46px;stroke-width:3}
 @keyframes spunta{from{transform:scale(.3);opacity:0}}
 .done-box h2{position:relative;margin:14px 0 6px;font-size:23px}
 .done-box p{position:relative;margin:0}

@@ -110,7 +110,7 @@ function heroCard() {
   hero.querySelector('.cartolina').onclick = () => go(() => Tappa(t));
   if (last && !done.size) {
     hero.querySelector('.dots')?.remove();
-    hero.querySelector('.eyebrow').textContent = `Giorno ${last} fatto oggi 🎉`;
+    hero.querySelector('.eyebrow').innerHTML = `${ic('check')} Giorno ${last} fatto oggi`;
     hero.querySelector('h2').textContent = `Domani: ${dayTitle(g)}`;
     hero.querySelector('p').textContent = 'Se vuoi, fai un ripasso o porta avanti il corso.';
     btn(`${ic('repeat')} Ripassa`, () => go(Review));

@@ -7,7 +7,7 @@
 ## Cosa c'è
 - App completa (25/12/2026) con la grafica nuova del 26/12/2026: scena di Londra che cambia con l'ora, il meteo
   e la stagione; campagna sullo sfondo; il **Grand Tour** (mappa e 13 cartoline, una tappa per modulo); copertina
-  d'avvio con **Poppy**, la tutor (IA con la chiave gratuita di Google Gemini dell'utente).
+  d’avvio «English with Oliver»; **Poppy**, la tutor (IA con la chiave gratuita di Google Gemini dell’utente).
 - Sezioni: ripasso, i miei esercizi, traduci tu, Poppy, progressi (grado, passaporto, traguardi); Pratica
   (flashcard, scrittura, frasi, verbi, numeri e ore, palestra, giochi, errori) e Teoria (vocabolario, lezioni,
   pronuncia, dialoghi, frasario, letture e cultura, modi di dire, falsi amici).
@@ -28,7 +28,8 @@
 | `tutor.js` | Poppy (Gemini) e la correzione dei testi |
 | `avvio.js` | copertina, service worker, caricamento |
 
-- `arte/copertina.py` → `arte/copertina.svg` → `node arte/rendi.js` → `splash.jpg` e `splash-ios/`.
+- `arte/copertina.jpg` (copertina «English with Oliver», fornita dall’utente il 30/12/2026) → `node arte/rendi.js` →
+  `splash.jpg` e `splash-ios/`. `arte/copertina.py` e `.svg` sono la copertina precedente, non più usata.
 - `fonts/`: Inter, Libre Caslon e Baloo 2 (licenze OFL accanto).
 - Cambiando un file dell'app si alza il numero in `CACHE` di `sw.js`; un file nuovo va aggiunto anche a `SHELL`.
 

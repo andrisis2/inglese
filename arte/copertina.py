@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Disegna la copertina d'avvio (Londra + la tutor Poppy) in SVG.
 Uso: python3 arte/copertina.py  -> arte/copertina.svg
-Le immagini JPG si ottengono con: node arte/rendi.js <font Baloo 2 (ttf o woff2)>"""
+Copertina precedente, non più usata: le immagini d'avvio ora nascono da arte/copertina.jpg."""
 import math, random, pathlib
 
 random.seed(11)

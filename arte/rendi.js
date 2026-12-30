@@ -1,17 +1,15 @@
-// Trasforma il disegno SVG nelle immagini d'avvio. Uso: node arte/rendi.js <font Baloo 2 extrabold (ttf o woff2)>
+// Ritaglia la copertina (arte/copertina.jpg) nelle immagini d'avvio. Uso: node arte/rendi.js
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const QUI = __dirname, RADICE = path.join(QUI, '..');
-const font = process.argv[2] || path.join(RADICE, 'fonts', 'baloo-800.woff2');
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage();
-  const tipo = font.endsWith('woff2') ? 'font/woff2' : 'font/ttf';
-  const css = `@font-face{font-family:Baloo;src:url(data:${tipo};base64,${fs.readFileSync(font).toString('base64')})}`;
+  const foto = fs.readFileSync(path.join(QUI, 'copertina.jpg')).toString('base64');
   async function scatta(w, h, file) {
     await p.setViewportSize({ width: w, height: h });
-    await p.setContent(`<style>${css}body{margin:0;background:#79bdee}svg{display:block;width:${w}px;height:${h}px}</style>${fs.readFileSync(path.join(QUI, 'copertina.svg'), 'utf8')}`);
-    await p.evaluate(() => document.fonts.ready);
+    await p.setContent(`<style>body{margin:0}img{display:block;width:${w}px;height:${h}px;object-fit:cover}</style><img src="data:image/jpeg;base64,${foto}">`);
+    await p.evaluate(() => document.images[0].decode());
     await p.screenshot({ path: path.join(RADICE, file), type: 'jpeg', quality: 86 });
   }
   await scatta(800, 1422, 'splash.jpg');

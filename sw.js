@@ -4,10 +4,10 @@
 //   (che la risposta, se poi arriva, aggiorna per la volta dopo).
 // - Icone, font e copertine d'avvio: prima la copia salvata.
 // Il dominio è condiviso con altre app: si toccano solo le cache «inglese-».
-const CACHE = 'inglese-v6';
+const CACHE = 'inglese-v7';
 const SHELL = ['./', './index.html', './splash.jpg', './oliver.jpg', './app.css', './app.js', './disegni.js', './giro.js', './casa.js', './pratica.js', './cultura.js',
   './tutor.js', './avvio.js', './manifest.json', './data/indice.json', './data/extra.json', './data/cultura.json',
-  './fonts/inter.woff2', './fonts/caslon-700.woff2', './fonts/caslon-400i.woff2', './fonts/baloo-800.woff2', './icons/biscuit-192.png', './icons/biscuit-512.png', './icons/biscuit-apple-180.png'];
+  './fonts/inter.woff2', './fonts/caslon-700.woff2', './fonts/caslon-400i.woff2', './fonts/baloo-800.woff2', './icons/bigben-192.png', './icons/bigben-512.png', './icons/bigben-apple-180.png'];
 const ATTESA_RETE = 2500;
 // dopo un'attesa andata a vuoto, per mezzo minuto si apre subito la copia salvata
 const PAUSA_RETE_LENTA = 30000;

@@ -59,6 +59,9 @@ function secondVoice() {
   return rest.find(v => aFem ? MASC.test(v.name) && !FEM.test(v.name) : FEM.test(v.name))
     || rest.find(v => /en[-_]GB/i.test(v.lang)) || a;
 }
+// la voce di Oliver: la migliore tra quelle riconoscibili come maschili
+const isMale = v => MASC.test(v.name) && !FEM.test(v.name);
+const maleVoice = () => VOICES.filter(isMale).sort((a, b) => scoreVoice(b) - scoreVoice(a))[0] || mainVoice();
 const SLOW = 0.62;
 let speakGen = 0, interrupted = null;
 function say(text, opts = {}) {
@@ -71,11 +74,13 @@ function say(text, opts = {}) {
   synth.cancel();
   const u = new SpeechSynthesisUtterance(clean);
   const main = mainVoice();
-  const v = opts.voice === 'B' ? secondVoice() : main;
+  const v = opts.voice === 'B' ? secondVoice() : opts.voice === 'M' ? maleVoice() : main;
   u.lang = v ? v.lang : 'en-GB';
   if (v) u.voice = v;
   u.rate = opts.rate || settings().rate;
   if (opts.voice === 'B' && v === main) u.pitch = 0.8;
+  // nessuna voce maschile riconoscibile sul telefono: si abbassa il tono
+  if (opts.voice === 'M' && !(v && isMale(v))) u.pitch = 0.8;
   u.onend = end;
   u.onerror = end;
   interrupted = opts.oninterrupt || null;
@@ -1443,22 +1448,22 @@ function WriteStep(g) {
     }
   };
   const esito = $('<div></div>');
-  const poppy = $(`<button class="btn soft block" type="button">${ic('spark')} Fallo correggere a Poppy</button>`);
-  poppy.onclick = async () => {
+  const oliver = $(`<button class="btn soft block" type="button">${ic('spark')} Fallo correggere a Oliver</button>`);
+  oliver.onclick = async () => {
     if (!inp.value.trim()) return toast('Prima scrivi il tuo testo.');
-    if (!chiaveIA()) { esito.innerHTML = ''; esito.appendChild(schedaChiave(() => { esito.innerHTML = ''; poppy.onclick(); })); return; }
-    poppy.disabled = true;
-    esito.innerHTML = '<p class="muted center">Poppy sta leggendo…</p>';
+    if (!chiaveIA()) { esito.innerHTML = ''; esito.appendChild(schedaChiave(() => { esito.innerHTML = ''; oliver.onclick(); })); return; }
+    oliver.disabled = true;
+    esito.innerHTML = '<p class="muted center">Oliver sta leggendo…</p>';
     try {
-      const r = await correggiConPoppy(inp.value.trim(), s.consegna.replace(/`/g, ''), levelOfDay(g));
-      const card = $(`<div class="card correzione">${DIS.poppy('mini')}<div class="testo"></div></div>`);
+      const r = await correggiConOliver(inp.value.trim(), s.consegna.replace(/`/g, ''), levelOfDay(g));
+      const card = $(`<div class="card correzione">${DIS.oliver('mini')}<div class="testo"></div></div>`);
       card.querySelector('.testo').textContent = r;
       esito.innerHTML = '';
       esito.appendChild(card);
     } catch (e) { esito.innerHTML = ''; toast('Non ha funzionato: ' + erroreIA(e)); }
-    finally { poppy.disabled = false; }
+    finally { oliver.disabled = false; }
   };
-  c.append(poppy, esito);
+  c.append(oliver, esito);
   const ai = $(`<button class="btn block" type="button">${ic('copy')} Copia per un’altra AI</button>`);
   ai.onclick = () => {
     if (!inp.value.trim()) return toast('Prima scrivi il tuo testo.');

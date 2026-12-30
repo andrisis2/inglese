@@ -132,7 +132,7 @@ function Cultura() {
     ['abc', 'spark', 'g6', 'Parole gemelle', '-tion, -ty, -ous: migliaia di parole gratis', () => go(Trucchi)],
   ]);
 }
-const MOTIVI_LETTURE = ['corgi', 'corgi', 'cassetta', 'cartelli', 'ponte', 'ombrello', 'bus', 'teiera', 'valigia', 'piuma', 'detective', 'tazze', 'cassetta', 'cartelli', 'cabina', 'bigben'];
+const MOTIVI_LETTURE = ['bulldog', 'bulldog', 'cassetta', 'cartelli', 'ponte', 'ombrello', 'bus', 'teiera', 'valigia', 'piuma', 'detective', 'tazze', 'cassetta', 'cartelli', 'cabina', 'bigben'];
 function Lettura(n) {
   const x = cultura().letture[n];
   const c = screen(`Lettura · ${x.liv}`);

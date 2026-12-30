@@ -7,8 +7,8 @@
 ## Cosa c'è
 - App completa (25/12/2026) con la grafica nuova del 26/12/2026: scena di Londra che cambia con l'ora, il meteo
   e la stagione; campagna sullo sfondo; il **Grand Tour** (mappa e 13 cartoline, una tappa per modulo); copertina
-  d’avvio «English with Oliver»; **Poppy**, la tutor (IA con la chiave gratuita di Google Gemini dell’utente).
-- Sezioni: ripasso, i miei esercizi, traduci tu, Poppy, progressi (grado, passaporto, traguardi); Pratica
+  d’avvio «English with Oliver»; **Oliver**, il tutor (IA con la chiave gratuita di Google Gemini dell’utente).
+- Sezioni: ripasso, i miei esercizi, traduci tu, Oliver, progressi (grado, passaporto, traguardi); Pratica
   (flashcard, scrittura, frasi, verbi, numeri e ore, palestra, giochi, errori) e Teoria (vocabolario, lezioni,
   pronuncia, dialoghi, frasario, letture e cultura, modi di dire, falsi amici).
 - Programma dei 365 giorni: `corso/PROGRAMMA.md` (titoli di tutti i giorni).
@@ -19,17 +19,17 @@
 ## File dell'app (caricati in quest'ordine, senza librerie)
 | File | Cosa fa |
 |---|---|
-| `disegni.js` | illustrazioni SVG: scena di Londra, campagna, motivi, rosa Tudor, Poppy, scena del tè |
+| `disegni.js` | illustrazioni SVG: scena di Londra, campagna, motivi, rosa Tudor, scena del tè |
 | `giro.js` | le 13 tappe del Grand Tour, le cartoline e la mappa della Gran Bretagna |
 | `app.js` | memoria, voce, ripasso, esercizi, corso, giorni, vocabolario, progressi, impostazioni |
 | `casa.js` | la home: scena, grado, carta di oggi, tappa, «Oggi per te», schede |
 | `pratica.js` | flashcard, scrittura, frasi, numeri e ore, palestra, giochi, miei esercizi, traduci tu |
 | `cultura.js` | dialoghi, frasario, letture e cultura, modi di dire |
-| `tutor.js` | Poppy (Gemini) e la correzione dei testi |
+| `tutor.js` | Oliver (Gemini) e la correzione dei testi |
 | `avvio.js` | copertina, service worker, caricamento |
 
 - `arte/copertina.jpg` (copertina «English with Oliver», fornita dall’utente il 30/12/2026) → `node arte/rendi.js` →
-  `splash.jpg` e `splash-ios/`. `arte/copertina.py` e `.svg` sono la copertina precedente, non più usata.
+  `splash.jpg`, `splash-ios/` e il ritratto `oliver.jpg`. `arte/copertina.py` e `.svg` sono la copertina precedente, non più usata.
 - `fonts/`: Inter, Libre Caslon e Baloo 2 (licenze OFL accanto).
 - Cambiando un file dell'app si alza il numero in `CACHE` di `sw.js`; un file nuovo va aggiunto anche a `SHELL`.
 

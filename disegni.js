@@ -296,7 +296,7 @@ const DIS = (() => {
     piuma: `<path d="M42 4C28 6 14 18 12 34l-6 12l4 1l6-10c16-1 26-14 26-33z M16 34C24 24 30 18 38 9" ${E} stroke="currentColor" stroke-width=".8"/><path d="M28 44h16v3H28z M32 36h8l2 8H30z"/>`,
     fumetti: `<path d="M3 5h28v18H16l-8 7v-7H3zM20 28h16l8 7v-7h2V14H35v11H20z"/>`,
     cassetta: `<path d="M12 14h24v30H12z M15 20h18v3H15z" ${E}/><path d="M9 14c0-7 30-7 30 0zM9 42h30v5H9zM18 28h12v8H18z"/>`,
-    corgi: `<path d="M8 6l8 9c3-1 13-1 16 0l8-9c2 8 1 14-1 17c2 4 2 9-1 13c-3 6-8 8-14 8s-11-2-14-8c-3-4-3-9-1-13c-2-3-3-9-1-17z M17 24a2.6 2.6 0 1 0 0 5.2a2.6 2.6 0 0 0 0-5.2zM31 24a2.6 2.6 0 1 0 0 5.2a2.6 2.6 0 0 0 0-5.2zM24 32c-3 0-5 1-5 3s3 4 5 4s5-2 5-4s-2-3-5-3z" ${E}/>`,
+    bulldog: `<path d="M13 9C6 7 2 13 4 22c3 0 5-2 6-4c-3 6-3 11-1 14c-2 8 5 13 15 13s17-5 15-13c2-3 2-8-1-14c1 2 3 4 6 4c2-9-2-15-9-13c-6-4-16-4-22 0z M17 19a2.6 2.6 0 1 0 0 5.2a2.6 2.6 0 0 0 0-5.2zM31 19a2.6 2.6 0 1 0 0 5.2a2.6 2.6 0 0 0 0-5.2zM19 28q5-3 10 0q-1 4-5 4t-5-4zM13 36q5-4 11-1q6-3 11 1q-3 1-5 0q-2 4-6 4t-6-4q-2 1-5 0z" ${E}/>`,
     cartoline: `<path d="M6 10l28-6l3 14H12v19l-2 1z"/><path d="M14 18h30v24H14z M33 22h7v8h-7z M18 29h11v2.4H18zM18 35h16v2.4H18z" ${E}/>`,
     bussola: `<circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="4"/><path d="M33 15l-5 13l-13 5l5-13z"/>`,
     leone: `<path d="M24 4l5 6l8-1l-2 8l8 4l-8 4l3 8l-8 0l-1 9l-5-6l-5 6l-1-9l-8 0l3-8l-8-4l8-4l-2-8l8 1z M24 16a9 9 0 1 0 0 18a9 9 0 0 0 0-18z" ${E}/><circle cx="21" cy="23" r="2"/><circle cx="27" cy="23" r="2"/><path d="M21 29q3 2 6 0" stroke="currentColor" stroke-width="2" fill="none"/>`,
@@ -327,40 +327,18 @@ const DIS = (() => {
     return `<svg class="festone" viewBox="0 0 360 40" preserveAspectRatio="xMidYMin meet" aria-hidden="true">${o}</svg>`;
   }
 
-  // La fila in fondo alla home: guardia del re, corgi, teiera, cabina, cassetta
+  // La fila in fondo alla home: guardia del re, bulldog, teiera, cabina, cassetta
   const FIGURE = {
     guardia: '<svg viewBox="0 0 40 70"><path d="M12 6q8-10 16 0l2 20H10z" fill="#16161c"/><circle cx="20" cy="29" r="7" fill="#f2c7a5"/><path d="M17 28h1.6M21.4 28H23" stroke="#222" stroke-width="1.6"/><path d="M17.5 32q2.5 1.6 5 0" stroke="#8a4b3a" stroke-width="1" fill="none"/><path d="M10 36h20l2 18H8z" fill="#cf1f2e"/><path d="M20 36v18M14 40h4M22 40h4M14 46h4M22 46h4" stroke="#ffd76a" stroke-width="1.6"/><path d="M8 52h24v3H8z" fill="#fff"/><path d="M12 55h6v12h-6zM22 55h6v12h-6z" fill="#16161c"/><path d="M10 67h9v3h-9zM21 67h9v3h-9z" fill="#111"/></svg>',
-    corgi: '<svg viewBox="0 0 66 52"><path d="M10 24q2-6 14-6h20q10 0 10 12v8q0 4-4 4H14q-4 0-4-4z" fill="#d9892e"/><path d="M14 30q6 10 24 8l2 4H14z" fill="#fff"/><path d="M13 40v10h6V40M40 40v10h6V40" fill="#d9892e"/><path d="M13 47h6v3h-6zM40 47h6v3h-6z" fill="#fff"/><g class="coda"><path d="M10 26q-8-2-8-8q6 0 10 5z" fill="#d9892e"/></g><g class="testa"><path d="M42 4l6 10h8l6-10q4 8 2 16q2 8-4 13q-4 3-8 3t-8-3q-6-5-4-13q-2-8 2-16z" fill="#d9892e"/><path d="M48 20l4-7l4 7q4 3 3 9q-3 5-7 5t-7-5q-1-6 3-9z" fill="#fff"/><circle cx="46" cy="21" r="2" fill="#222"/><circle cx="58" cy="21" r="2" fill="#222"/><path d="M49.5 26h5l-2.5 3z" fill="#222"/><path d="M50 31q2 3 4 0" fill="#e86a72"/></g></svg>',
+    bulldog: '<svg viewBox="0 0 66 52"><path d="M8 26q2-8 16-8h18q12 1 12 14v6q0 4-4 4H13q-5 0-5-6z" fill="#c98446"/><path d="M26 32q8 8 24 4v6H28z" fill="#fff"/><path d="M11 38h9v12h-9zM42 38h9v12h-9z" fill="#fff"/><path d="M11 38h9v5h-9z" fill="#c98446"/><g class="coda"><circle cx="8" cy="26" r="3.6" fill="#c98446"/></g><g class="testa"><path d="M37 8q11-6 22 0q6 9 5 20q-2 11-16 11t-16-11q-1-11 5-20z" fill="#c98446"/><path d="M37 8q-9-2-8 10q6 1 10-5zM59 8q9-2 7 10q-6 1-9-5z" fill="#8f5528"/><path d="M45 9h6l2 13q10 3 8 10q-3 6-13 6t-13-6q-2-7 8-10z" fill="#fff"/><circle cx="41" cy="18" r="2" fill="#222"/><circle cx="55" cy="18" r="2" fill="#222"/><path d="M44 24q4-3 8 0q-1 3-4 3t-4-3z" fill="#222"/><path d="M39 33q4-5 9-2q5-3 9 2" fill="none" stroke="#7a4a2a" stroke-width="1.3"/><path d="M45 33h6q0 5-3 5t-3-5z" fill="#e86a72"/></g></svg>',
     teiera: '<svg viewBox="0 0 56 46"><path d="M12 18q0-8 16-8t16 8q0 2-1 3q6-2 7-8l5 1q-1 10-11 13q-3 12-16 12T12 27q-9-1-10-8t10-6z" fill="#f7f4ee"/><path d="M13 22q-6-1-7-5q4-1 7 1z" fill="#f4f2ee"/><path d="M22 10q0-5 6-5t6 5z" fill="#1f3a8a"/><circle cx="28" cy="4" r="2.4" fill="#1f3a8a"/><path d="M14 22q14 6 28 0" stroke="#1f3a8a" stroke-width="3" fill="none"/><circle cx="28" cy="31" r="4" fill="#cf1f2e"/><circle cx="21" cy="30" r="2" fill="#1f8a4c"/><circle cx="35" cy="30" r="2" fill="#1f8a4c"/><path d="M12 42h32v3H12z" fill="#1f3a8a"/></svg>',
     cabina: '<svg viewBox="0 0 34 66"><path d="M4 12q13-12 26 0v50H4z" fill="#cf1f2e"/><rect x="2" y="60" width="30" height="5" fill="#8e1420"/><circle cx="17" cy="8" r="1.8" fill="#ffd76a"/><rect x="7" y="13" width="20" height="5" fill="#f6eedc"/><rect x="8" y="21" width="18" height="36" fill="#f6eedc"/><path d="M14 21v36M20 21v36M8 28h18M8 35h18M8 42h18M8 49h18" stroke="#cf1f2e" stroke-width="1.4"/></svg>',
     cassetta: '<svg viewBox="0 0 30 60"><rect x="6" y="14" width="18" height="40" rx="3" fill="#cf1f2e"/><ellipse cx="15" cy="15" rx="12" ry="4" fill="#8e1420"/><ellipse cx="15" cy="11" rx="8" ry="4" fill="#cf1f2e"/><rect x="9" y="22" width="12" height="3" fill="#3a0a10"/><rect x="10" y="30" width="10" height="7" fill="#f6eedc"/><path d="M5 54h20v5H5z" fill="#1c1c22"/></svg>',
   };
-  const figure = () => ['guardia', 'teiera', 'corgi', 'cabina', 'cassetta'].map(k => `<span class="fig fig-${k}">${FIGURE[k]}</span>`).join('');
+  const figure = () => ['guardia', 'teiera', 'bulldog', 'cabina', 'cassetta'].map(k => `<span class="fig fig-${k}">${FIGURE[k]}</span>`).join('');
 
-  // Poppy, la tutor (personaggio originale)
-  function poppy(cls = '') {
-    const viso = '#f6cfae', capelli = '#a8432a';
-    let lentiggini = '';
-    [[45, 58], [48, 61], [43, 62], [74, 58], [77, 61], [72, 62]].forEach(([x, y]) => { lentiggini += `<circle cx="${x}" cy="${y}" r=".8" fill="#c77d55"/>`; });
-    return `<svg class="poppy${cls ? ' ' + cls : ''}" viewBox="2 2 116 116" role="img" aria-label="Poppy">
-      <circle cx="60" cy="60" r="58" fill="#cfe7f8"/><circle cx="60" cy="60" r="56" fill="none" stroke="#fff" stroke-width="3"/>
-      <path d="M29 60C23 30 40 12 62 13c23 0 37 19 33 47c-1 12 3 20-6 27c-9 6-19-1-19-1H50s-10 8-20 2c-9-6-3-16-1-28z" fill="${capelli}"/>
-      <path d="M52 72h17v18H52z" fill="#eebd97"/>
-      <path d="M20 103c8-15 22-20 32-20h17c10 0 24 5 32 20C90 113 76 118 60 118S30 113 20 103z" fill="#1f3a8a"/>
-      <path d="M49 84q11 15 23 0l-5-3q-6 8-13 0z" fill="#cf1f2e"/><path d="M60 92l-6 13l6-3l6 3z" fill="#cf1f2e"/>
-      <ellipse cx="61" cy="52" rx="24" ry="27" fill="${viso}"/>
-      <path d="M36 49C32 28 49 20 64 22c18 1 26 14 23 30c-7-7-15-9-21-19c-6 10-17 15-30 16z" fill="${capelli}"/>
-      <path d="M37 46c-2 13 1 24 6 31c-12-1-15-17-10-33zM87 48c1 12-1 21-7 28c12 0 15-16 9-31z" fill="${capelli}"/>
-      <path d="M45 43q6-4 11-1M66 42q6-3 11 1" stroke="#7d3220" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-      <circle cx="51" cy="52" r="2.7" fill="#2b2b3a"/><circle cx="71" cy="52" r="2.7" fill="#2b2b3a"/>
-      <circle cx="51.8" cy="51.2" r=".9" fill="#fff"/><circle cx="71.8" cy="51.2" r=".9" fill="#fff"/>
-      <g fill="none" stroke="#33262c" stroke-width="1.8"><circle cx="50.5" cy="52" r="8.2"/><circle cx="71.5" cy="52" r="8.2"/><path d="M58.6 50.5q2.4-2 4.8 0M42.4 50l-5-1M79.6 50l6-1.4"/></g>
-      <ellipse cx="45" cy="63" rx="5" ry="3.2" fill="#f28b82" opacity=".45"/><ellipse cx="77" cy="63" rx="5" ry="3.2" fill="#f28b82" opacity=".45"/>${lentiggini}
-      <path d="M61 55q-3 6 1 7" stroke="#c98a63" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-      <path d="M52 68q9 10 19 0q-9 3-19 0z" fill="#fff" stroke="#b4493a" stroke-width="1.6" stroke-linejoin="round"/>
-      <circle cx="37.5" cy="63" r="2.6" fill="#f2b632"/><circle cx="85.5" cy="63" r="2.6" fill="#f2b632"/>
-    </svg>`;
-  }
+  // Oliver, il tutor: il ritratto ritagliato dalla copertina (arte/rendi.js)
+  const oliver = (cls = '') => `<img class="oliver${cls ? ' ' + cls : ''}" src="oliver.jpg" alt="Oliver" width="320" height="320">`;
 
   // La scena del tè, in cima a «Letture e cultura»
   function te() {
@@ -378,7 +356,7 @@ const DIS = (() => {
       <rect x="226" y="88" width="30" height="12" rx="3" fill="#cf1f2e"/><path d="M230 91h5v4h-5zM238 91h5v4h-5zM246 91h5v4h-5z" fill="#fff"/><circle cx="233" cy="100" r="3" fill="#222"/><circle cx="250" cy="100" r="3" fill="#222"/>
       <path d="M269 16h1.6v84H269zM212 57h114v1.6H212z" fill="#fff"/>
       <path d="M196 8h22c-2 40-6 66-14 98h-8zM342 8h-22c2 40 6 66 14 98h8z" fill="#c8102e"/><rect x="194" y="5" width="150" height="7" rx="3" fill="#8e1420"/>
-      <g transform="translate(36 86)"><path d="M0 6l8 10c4-1 16-1 20 0l8-10c2 10 1 18-1 21c3 6 2 13-2 18c-4 6-9 7-15 7s-11-1-15-7c-4-5-5-12-2-18c-2-3-3-11-1-21z" fill="#d9892e"/><path d="M14 24l4-8l4 8q5 5 4 12c-2 5-5 7-8 7s-6-2-8-7q-1-7 4-12z" fill="#fff"/><circle cx="11" cy="27" r="2.6" fill="#222"/><circle cx="25" cy="27" r="2.6" fill="#222"/><path d="M15 33h6l-3 4z" fill="#222"/><path d="M16 39q2 3 4 0" fill="#e86a72"/></g>
+      <g transform="translate(36 86)"><path d="M4 9q14-8 28 0q7 10 5 22q-3 13-19 13T-1 31q-2-12 5-22z" fill="#c98446"/><path d="M5 9q-11-3-10 11q7 1 12-6zM31 9q11-3 10 11q-7 1-12-6z" fill="#8f5528"/><path d="M14 9h8l2 15q12 3 10 11q-4 8-16 8T2 35q-2-8 10-11z" fill="#fff"/><circle cx="9" cy="21" r="2.6" fill="#222"/><circle cx="27" cy="21" r="2.6" fill="#222"/><path d="M13 28q5-4 10 0q-1 4-5 4t-5-4z" fill="#222"/><path d="M7 38q5-6 11-3q6-3 11 3" fill="none" stroke="#7a4a2a" stroke-width="1.4"/><path d="M14 38h8q0 6-4 6t-4-6z" fill="#e86a72"/></g>
       <rect x="0" y="122" width="360" height="50" fill="#fdfbf6"/><rect x="0" y="120" width="360" height="5" fill="#d8c3a0"/>${quadri}
       <path d="M92 92q0-13 26-13t26 13c0 5-1 7-2 9c10-2 12-10 13-13l8 2c-2 14-10 19-21 21q-7 17-24 17t-22-15c-13-2-16-13-11-18s10-1 7-2z" fill="#fff" stroke="#c8cbe0"/>
       <path d="M92 101c-9-2-10-12-3-11c3 0 5 2 5 3" fill="none" stroke="#c8cbe0" stroke-width="2"/><path d="M104 80q0-8 14-8t14 8z" fill="#1f3a8a"/><circle cx="118" cy="69" r="4" fill="#1f3a8a"/>
@@ -391,5 +369,5 @@ const DIS = (() => {
     </svg>`;
   }
 
-  return { scena, campagna, motivo, rosa, festone, figure, FIGURE, poppy, te, momento, stagione, meteo, METEO_FRASE, sorte, mix, union };
+  return { scena, campagna, motivo, rosa, festone, figure, FIGURE, oliver, te, momento, stagione, meteo, METEO_FRASE, sorte, mix, union };
 })();

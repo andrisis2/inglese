@@ -281,7 +281,7 @@ function Home() {
     riga('teiera', 'repeat', 'g2', 'Ripasso di oggi', due ? plur(due, 'cosa in scadenza', 'cose in scadenza') : 'Sei in pari: ripasso libero', Review),
     riga('cassetta', 'bookmark', 'g1', 'I miei esercizi', 'Le parole e le frasi che salvi tu', MieiEsercizi),
     riga('bussola', 'swap', 'g9', 'Traduci tu', 'Dall’italiano, con ciò che sai', TraduciTu),
-    riga('corgi', 'spark', 'g5', 'Poppy, la tutor', 'Parla in inglese con l’intelligenza artificiale', TutorPoppy),
+    riga('bulldog', 'spark', 'g5', 'Oliver, il tutor', 'Parla in inglese con l’intelligenza artificiale', TutorOliver),
     riga('ponte', 'chart', 'g4', 'Progressi e traguardi', `${streakNow()} giorni di fila · grado ${livelloPunti().n}`, Progress),
   );
   c.appendChild(azioni);

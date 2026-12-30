@@ -21,7 +21,7 @@ Le righe vuote e quelle che iniziano con `#` (ma non `##`) sono commenti.
 - **colore**: `g1`…`g9` (i colori delle icone, in `app.css`).
 - **motivo**: uno dei disegni di `disegni.js` (`teiera`, `cartelli`, `cabina`, `bigben`, `bus`,
   `detective`, `corona`, `ombrello`, `ponte`, `tazze`, `valigia`, `stonehenge`, `pioggia`, `orologio`,
-  `remi`, `freccette`, `piuma`, `fumetti`, `cassetta`, `corgi`, `cartoline`, `bussola`, `leone`, `abc`).
+  `remi`, `freccette`, `piuma`, `fumetti`, `cassetta`, `bulldog`, `cartoline`, `bussola`, `leone`, `abc`).
 - Gli id del frasario e delle letture nascono dal testo inglese: cambiare una frase o un titolo
   azzera il suo ripasso o il segno di «letta».
 - Inglese britannico. Nessun testo preso da libri o canzoni: le letture sono originali.

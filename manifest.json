@@ -11,8 +11,8 @@
   "background_color": "#79bdee",
   "theme_color": "#1b2a6b",
   "icons": [
-    { "src": "icons/biscuit-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/biscuit-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/biscuit-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icons/bigben-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/bigben-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/bigben-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

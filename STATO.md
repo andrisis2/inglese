@@ -30,7 +30,7 @@
 
 - `arte/copertina.jpg` (copertina «English with Oliver», fornita dall’utente il 30/12/2026) → `node arte/rendi.js` →
   `splash.jpg`, `splash-ios/` e il ritratto `oliver.jpg`. `arte/copertina.py` e `.svg` sono la copertina precedente, non più usata.
-- `arte/icona.py` → `arte/icona.svg` → `node arte/icona.js` → `icons/` (l’icona: il bulldog Biscuit nella tazza).
+- `arte/icona.py` → `arte/icona.svg` → `node arte/icona.js` → `icons/` (l’icona: il Big Ben al tramonto).
 - `fonts/`: Inter, Libre Caslon e Baloo 2 (licenze OFL accanto).
 - Cambiando un file dell'app si alza il numero in `CACHE` di `sw.js`; un file nuovo va aggiunto anche a `SHELL`.
 

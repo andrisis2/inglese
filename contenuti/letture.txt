@@ -1,20 +1,20 @@
 # ## Titolo inglese | livello | titolo italiano
 # righe: inglese = italiano        domande: ? domanda = giusta | sbagliata | sbagliata
 
-## Hello, I'm Poppy | A1 | Ciao, sono Poppy
-My name is Poppy and I am twenty-eight. = Mi chiamo Poppy e ho ventotto anni.
+## Hello, I'm Oliver | A1 | Ciao, sono Oliver
+My name is Oliver and I am fifty-two. = Mi chiamo Oliver e ho cinquantadue anni.
 I am from Brighton, a city by the sea. = Sono di Brighton, una città sul mare.
 Now I live in London. = Adesso vivo a Londra.
 I have a small flat near a big park. = Ho un piccolo appartamento vicino a un grande parco.
-I am an English teacher. = Sono un'insegnante di inglese.
+I am an English teacher. = Sono un insegnante di inglese.
 I have a dog. His name is Biscuit. = Ho un cane. Si chiama Biscuit.
-Biscuit is a corgi. He has short legs and big ears. = Biscuit è un corgi. Ha le zampe corte e le orecchie grandi.
+Biscuit is a bulldog. He has short legs and a big head. = Biscuit è un bulldog. Ha le zampe corte e la testa grossa.
 He is very friendly, but he is always hungry. = È molto affettuoso, ma ha sempre fame.
 I love tea, books and long walks. = Amo il tè, i libri e le lunghe passeggiate.
 Welcome to my English lessons! = Benvenuto alle mie lezioni di inglese!
-? Di dov'è Poppy? = Di Brighton | Di Londra | Di Oxford
+? Di dov'è Oliver? = Di Brighton | Di Londra | Di Oxford
 ? Che animale è Biscuit? = Un cane | Un gatto | Un coniglio
-? Che lavoro fa Poppy? = L'insegnante | La cuoca | L'infermiera
+? Che lavoro fa Oliver? = L'insegnante | La cuoca | L'infermiera
 
 ## Biscuit's morning | A1 | La mattina di Biscuit
 Biscuit gets up at seven o'clock. = Biscuit si alza alle sette.
@@ -42,7 +42,7 @@ There is also a woman with flowers. = C'è anche una donna che vende fiori.
 Her flowers are yellow, red and white. = I suoi fiori sono gialli, rossi e bianchi.
 I buy a cup of hot chocolate. = Compro una tazza di cioccolata calda.
 Biscuit wants a sausage, of course. = Biscuit vuole una salsiccia, naturalmente.
-? Quando va al mercato Poppy? = Il sabato | La domenica | Il lunedì
+? Quando va al mercato Oliver? = Il sabato | La domenica | Il lunedì
 ? Quanto costano le mele? = Due sterline al chilo | Una sterlina al chilo | Sei sterline
 ? Che cosa vuole Biscuit? = Una salsiccia | Una mela | Una carota
 
@@ -71,8 +71,8 @@ Biscuit ran after the seagulls, but he didn't catch any. = Biscuit ha rincorso i
 We had fish and chips on the pier. = Abbiamo mangiato fish and chips sul molo.
 A seagull stole one of my chips! = Un gabbiano mi ha rubato una patatina!
 In the evening we played cards at home. = La sera abbiamo giocato a carte a casa.
-I came back to London tired but happy. = Sono tornata a Londra stanca ma felice.
-? Come è andata a Brighton Poppy? = In treno | In macchina | In autobus
+I came back to London tired but happy. = Sono tornato a Londra stanco ma felice.
+? Come è andato a Brighton Oliver? = In treno | In macchina | In autobus
 ? Chi ha rubato una patatina? = Un gabbiano | Biscuit | Suo padre
 ? Che tempo faceva? = C'era vento ma anche sole | Pioveva | Nevicava
 
@@ -107,7 +107,7 @@ By Friday, Marco said «sorry» more than any Englishman. = Entro venerdì Marco
 ? Da che parte è arrivato l'autobus? = Da destra | Da sinistra | Da dietro
 
 ## Tea with the neighbours | A2 | Il tè dai vicini
-Mrs Patel invited me for tea on Sunday. = La signora Patel mi ha invitata per un tè domenica.
+Mrs Patel invited me for tea on Sunday. = La signora Patel mi ha invitato per un tè domenica.
 «I'm going to make a lemon cake,» she said. = «Farò una torta al limone», ha detto.
 I wanted to bring something too. = Volevo portare qualcosa anch'io.
 So I bought a bunch of flowers at the market. = Così ho comprato un mazzo di fiori al mercato.
@@ -118,8 +118,8 @@ We talked about their village in India and my family. = Abbiamo parlato del loro
 Biscuit ate a piece of cake when nobody was looking. = Biscuit ha mangiato un pezzo di torta mentre nessuno guardava.
 Next week they are going to come to my flat. = La prossima settimana verranno loro da me.
 ? Che dolce ha fatto la signora Patel? = Una torta al limone | Biscotti | Una torta di mele
-? Che cosa ha portato Poppy? = Dei fiori | Del vino | Del tè
-? Chi ha mangiato la torta di nascosto? = Biscuit | Ravi | Poppy
+? Che cosa ha portato Oliver? = Dei fiori | Del vino | Del tè
+? Chi ha mangiato la torta di nascosto? = Biscuit | Ravi | Oliver
 
 ## The night train to Edinburgh | B1 | Il treno notturno per Edimburgo
 I had never taken a night train before. = Non avevo mai preso un treno notturno.
@@ -128,13 +128,13 @@ While I was looking for my cabin, I met an old Scottish woman. = Mentre cercavo 
 She was travelling to see her grandson for the first time. = Stava andando a vedere suo nipote per la prima volta.
 «If the train is on time, I'll be there for breakfast,» she said. = «Se il treno è puntuale, arriverò per colazione», ha detto.
 We drank hot chocolate and talked until midnight. = Abbiamo bevuto cioccolata calda e chiacchierato fino a mezzanotte.
-I woke up when we were crossing green hills covered in mist. = Mi sono svegliata mentre attraversavamo colline verdi coperte di nebbia.
+I woke up when we were crossing green hills covered in mist. = Mi sono svegliato mentre attraversavamo colline verdi coperte di nebbia.
 It was the most beautiful view I had seen in months. = Era il panorama più bello che vedessi da mesi.
 When we arrived, a young man was waiting with a tiny baby. = All'arrivo, un giovane aspettava con un bimbo piccolissimo.
 I have taken that train twice since then. = Da allora ho preso quel treno altre due volte.
 ? Why was the woman travelling? = To see her grandson | To visit a museum | To start a new job
-? When did Poppy wake up? = While crossing misty hills | At midnight | In London
-? How many times has she taken the train since then? = Twice | Never | Once
+? When did Oliver wake up? = While crossing misty hills | At midnight | In London
+? How many times has he taken the train since then? = Twice | Never | Once
 
 ## The interview | B1 | Il colloquio
 Last spring Marco applied for a job at a small museum. = La primavera scorsa Marco si è candidato per un lavoro in un piccolo museo.
@@ -156,7 +156,7 @@ On a foggy evening in November, Biscuit disappeared. = In una sera di nebbia a n
 I had left the gate open while I was carrying the shopping. = Avevo lasciato il cancello aperto mentre portavo la spesa.
 I searched the whole street, calling his name. = Ho cercato per tutta la via, chiamandolo per nome.
 I asked the man at the café if he had seen him. = Ho chiesto al barista se l'aveva visto.
-«A small dog with big ears? He went towards the park.» = «Un cagnolino con le orecchie grandi? È andato verso il parco».
+«A small dog with a big head? He went towards the park.» = «Un cagnolino con la testa grossa? È andato verso il parco».
 The park was dark and I was getting worried. = Il parco era buio e cominciavo a preoccuparmi.
 If I had closed the gate, this would not have happened. = Se avessi chiuso il cancello, non sarebbe successo.
 Then I heard a bark from behind the fish and chip shop. = Poi ho sentito abbaiare dietro la friggitoria.
@@ -164,7 +164,7 @@ There he was, sitting next to the owner, eating a chip. = Eccolo, seduto accanto
 Since that day, I have always checked the gate twice. = Da quel giorno controllo sempre il cancello due volte.
 ? Why did Biscuit get out? = The gate was open | Someone took him | He jumped over the wall
 ? Where was he? = Behind the fish and chip shop | In the park | At the café
-? What does Poppy do now? = She checks the gate twice | She keeps Biscuit inside | She has moved house
+? What does Oliver do now? = He checks the gate twice | He keeps Biscuit inside | He has moved house
 
 ## Quiz night | B1 | La serata quiz
 Every Thursday our local pub holds a quiz night. = Ogni giovedì il pub del quartiere organizza una serata quiz.

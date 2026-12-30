@@ -1,4 +1,4 @@
-/* Poppy, la tutor di inglese: conversazione con Gemini di Google, con la chiave
+/* Oliver, il tutor di inglese: conversazione con Gemini di Google, con la chiave
    personale dell'utente (salvata solo su questo dispositivo, fuori dai backup). */
 'use strict';
 
@@ -28,13 +28,13 @@ const erroreIA = e => /key|permission|403|400/i.test(e.message) ? 'controlla la 
 const SCENE = [['cafe', 'Al bar'], ['pub', 'Al pub'], ['station', 'In stazione'], ['hotel', 'In albergo'], ['doctor', 'Dal medico'],
   ['shop', 'In un negozio di vestiti'], ['interview', 'Colloquio di lavoro'], ['flat', 'Affittare una stanza'], ['friends', 'Organizzare la serata'], ['debate', 'Un dibattito di attualità']];
 
-function istruzioniPoppy(o) {
+function istruzioniOliver(o) {
   const g = currentDay(), liv = levelOfDay(g), m = D.idx.moduli[moduleOfDay(g) - 1];
   const parole = Object.values(D.words).filter(w => w.g < g).slice(-80).map(w => w.en).join(', ');
   const temi = Array.from({ length: 6 }, (_, i) => dayInfo(g - 6 + i)).filter(Boolean).map(d => d.titolo).join('; ');
   const scena = (SCENE.find(s => s[0] === o.scena) || [])[1];
   return [
-    'You are Poppy, an English tutor from Brighton who lives in London with her corgi Biscuit: patient, cheerful and encouraging.',
+    'You are Oliver, an English tutor from Brighton who lives in London with his bulldog Biscuit: patient, cheerful and encouraging.',
     `The student is Italian. Level ${liv} (course module «${m.titolo}», day ${g} of 365). Use British English that suits level ${liv}.`,
     o.lingua === 'en+it'
       ? 'Reply in English and then add, on a separate line starting with «IT:», a short help in Italian. If the student speaks Italian, understand it and show how to say it in English.'
@@ -89,8 +89,8 @@ async function registratore() {
 /* ---------- la chiave ---------- */
 function schedaChiave(dopo) {
   const card = $(`<div class="card"><b>${ic('lock')} La tua chiave di Google</b>
-    <p class="small" style="margin:8px 0">Poppy usa l’intelligenza artificiale Gemini di Google. La chiave è gratuita: vai su <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>, premi «Create API key» e incollala qui.</p>
-    <p class="muted small" style="margin:0 0 10px">Resta solo su questo dispositivo e non finisce nelle copie dei progressi. Ciò che dici a Poppy viene inviato a Google.</p>
+    <p class="small" style="margin:8px 0">Oliver usa l’intelligenza artificiale Gemini di Google. La chiave è gratuita: vai su <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>, premi «Create API key» e incollala qui.</p>
+    <p class="muted small" style="margin:0 0 10px">Resta solo su questo dispositivo e non finisce nelle copie dei progressi. Ciò che dici a Oliver viene inviato a Google.</p>
     <div class="row"><input class="field grow" type="password" placeholder="Incolla la chiave…" autocomplete="off"><button class="btn primary" type="button">Salva</button></div></div>`);
   const inp = card.querySelector('input');
   inp.value = chiaveIA();
@@ -107,31 +107,32 @@ function schedaChiave(dopo) {
 }
 
 // Correzione di un testo scritto (usata anche dal passo «Scrivi»)
-async function correggiConPoppy(testo, consegna, liv) {
+async function correggiConOliver(testo, consegna, liv) {
   return gemini({
-    system_instruction: { parts: [{ text: `You are Poppy, an English tutor. The student is Italian, level ${liv}. Answer in Italian with: 1) the corrected text (in English); 2) a short list of the mistakes, each explained simply in Italian; 3) one tip. Do not use structures above level ${liv}. Plain text, no markdown headings.` }] },
+    system_instruction: { parts: [{ text: `You are Oliver, an English tutor. The student is Italian, level ${liv}. Answer in Italian with: 1) the corrected text (in English); 2) a short list of the mistakes, each explained simply in Italian; 3) one tip. Do not use structures above level ${liv}. Plain text, no markdown headings.` }] },
     contents: [{ role: 'user', parts: [{ text: `Consegna: ${consegna}\n\nIl mio testo:\n${testo}` }] }],
     generationConfig: { temperature: 0.4, maxOutputTokens: 1200 },
   });
 }
 
 /* ---------- la conversazione ---------- */
-function TutorPoppy() {
-  const c = screen('Poppy, la tutor');
+function TutorOliver() {
+  const c = screen('Oliver, il tutor');
   const conf = Object.assign({ lingua: 'en+it', modo: 'chiacchiera', scena: 'cafe' }, load(CONF_IA, {}));
   const storia = [];
   let occupata = false, ferma = null, viva = true;
   onLeave(() => {
     viva = false;
     if (ferma) { ferma(); ferma = null; }
-    const m = storia.slice(-8).map(x => `${x.role === 'user' ? 'Student' : 'Poppy'}: ${x.parts[0].text.slice(0, 160)}`).join('\n');
+    const m = storia.slice(-8).map(x => `${x.role === 'user' ? 'Student' : 'Oliver'}: ${x.parts[0].text.slice(0, 160)}`).join('\n');
     if (m) try { localStorage.setItem(MEMORIA_IA, m); } catch {}
   });
   let memoria = '';
-  try { memoria = localStorage.getItem(MEMORIA_IA) || ''; } catch {}
+  // le conversazioni salvate quando la tutor si chiamava Poppy
+  try { memoria = (localStorage.getItem(MEMORIA_IA) || '').replace(/^Poppy:/gm, 'Oliver:'); } catch {}
   const salvaConf = () => save(CONF_IA, conf);
 
-  c.appendChild($(`<div class="poppy-testa">${DIS.poppy()}<div><h2 lang="en">Hiya, I’m Poppy!</h2><p>Parlami o scrivimi in inglese. Tocca una parola per sapere che cosa vuol dire.</p></div></div>`));
+  c.appendChild($(`<div class="oliver-testa">${DIS.oliver()}<div><h2 lang="en">Hiya, I’m Oliver!</h2><p>Parlami o scrivimi in inglese. Tocca una parola per sapere che cosa vuol dire.</p></div></div>`));
 
   const gruppo = (scelte, attuale, fn) => {
     const box = $('<div class="chips-f"></div>');
@@ -157,7 +158,7 @@ function TutorPoppy() {
     const b = $(`<div class="bolla${mia ? ' mia' : ''}"></div>`);
     if (mia) { b.textContent = testo; chat.appendChild(b); }
     else {
-      const riga = $(`<div class="msg">${DIS.poppy('mini')}</div>`);
+      const riga = $(`<div class="msg">${DIS.oliver('mini')}</div>`);
       riga.appendChild(b);
       chat.appendChild(riga);
       const en = [];
@@ -168,7 +169,7 @@ function TutorPoppy() {
       });
       const inglese = en.join(' ');
       const t = $('<div class="row" style="margin-top:6px"></div>');
-      t.append(iconButton('vol', 'Ascolta', () => say(inglese), 'sm'), iconButton('slow', 'Lentamente', () => say(inglese, { rate: SLOW }), 'sm plain'));
+      t.append(iconButton('vol', 'Ascolta', () => say(inglese, { voice: 'M' }), 'sm'), iconButton('slow', 'Lentamente', () => say(inglese, { voice: 'M', rate: SLOW }), 'sm plain'));
       b.appendChild(t);
     }
     b.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
@@ -178,16 +179,16 @@ function TutorPoppy() {
   async function manda({ testo, audio }) {
     if (occupata) return;
     if (!chiaveIA()) { chiedi(() => manda({ testo, audio })); return; }
-    if (!navigator.onLine) return toast('Poppy ha bisogno della rete.');
+    if (!navigator.onLine) return toast('Oliver ha bisogno della rete.');
     occupata = true;
-    stato.textContent = 'Poppy sta pensando…';
+    stato.textContent = 'Oliver sta pensando…';
     if (testo) bolla(true, testo);
     const turno = { role: 'user', parts: audio
       ? [{ inlineData: { mimeType: 'audio/wav', data: audio } }, { text: 'Voice message from the student: transcribe it, check the pronunciation and reply.' }]
       : [{ text: testo || 'Greet the student in English and ask what they would like to talk about.' }] };
     try {
       const grezzo = await gemini({
-        system_instruction: { parts: [{ text: istruzioniPoppy(Object.assign({ memoria }, conf)) }] },
+        system_instruction: { parts: [{ text: istruzioniOliver(Object.assign({ memoria }, conf)) }] },
         contents: [...storia, turno],
         generationConfig: { temperature: 0.8, maxOutputTokens: 600, responseMimeType: 'application/json',
           responseSchema: { type: 'OBJECT', properties: { trascrizione: { type: 'STRING' }, pronuncia: { type: 'STRING' }, risposta: { type: 'STRING' } }, required: ['risposta'] } },
@@ -203,7 +204,7 @@ function TutorPoppy() {
       if (risposta) {
         storia.push({ role: 'model', parts: [{ text: risposta }] });
         bolla(false, risposta);
-        say(risposta.split('\n').filter(r => !/^\s*IT:/.test(r)).join(' '));
+        say(risposta.split('\n').filter(r => !/^\s*IT:/.test(r)).join(' '), { voice: 'M' });
         record(true);
       }
       stato.textContent = '';
@@ -212,7 +213,7 @@ function TutorPoppy() {
     } finally { occupata = false; }
   }
 
-  const mic = $(`<button type="button" class="mic-grande" aria-label="Parla con Poppy">${ic('mic')}</button>`);
+  const mic = $(`<button type="button" class="mic-grande" aria-label="Parla con Oliver">${ic('mic')}</button>`);
   mic.onclick = async () => {
     if (ferma) {
       const audio = ferma();
@@ -238,7 +239,7 @@ function TutorPoppy() {
   const invia = () => { const t = inp.value.trim(); if (t && !occupata) { inp.value = ''; manda({ testo: t }); } };
   inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); invia(); } };
   riga.querySelector('button').onclick = invia;
-  const avvio = $(`<button type="button" class="btn block">${ic('chat')} Comincia tu, Poppy</button>`);
+  const avvio = $(`<button type="button" class="btn block">${ic('chat')} Comincia tu, Oliver</button>`);
   avvio.onclick = () => manda({});
   c.append(stato, mic, riga, avvio);
 

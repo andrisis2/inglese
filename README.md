@@ -34,8 +34,8 @@ vocabolario, pronuncia dei suoni difficili (con quiz «quale senti?»), verbi ir
 grammatica, dialoghi, frasario, letture graduate, curiosità britanniche, modi di dire e proverbi, errori da
 rivedere, progressi e traguardi, promemoria nel calendario, esporta/importa.
 
-C'è anche **Poppy**, una tutor con cui parlare o scrivere in inglese: usa l'intelligenza artificiale Gemini di
-Google con la chiave gratuita di chi la usa (ciò che si dice a Poppy viene inviato a Google).
+C'è anche **Oliver**, un tutor con cui parlare o scrivere in inglese: usa l'intelligenza artificiale Gemini di
+Google con la chiave gratuita di chi la usa (ciò che si dice a Oliver viene inviato a Google).
 
 ## Quanto tempo serve
 Per arrivare al B2 servono circa 500-600 ore: **un'ora e mezza al giorno** (50-60 minuti nell'app e 30 di

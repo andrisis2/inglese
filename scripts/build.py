@@ -800,7 +800,7 @@ def scrivi_json(nome, obj, a_righe=None):
 # curiosità, trucchi per le parole gemelle, letture graduate
 # ---------------------------------------------------------------------------
 CONT = os.path.join(ROOT, 'contenuti')
-NOMI_CONT = set("""poppy biscuit luna patel ravi camden waterloo stonehenge wimbledon shakespeare stratford avon loch ness
+NOMI_CONT = set("""oliver biscuit luna patel ravi camden waterloo stonehenge wimbledon shakespeare stratford avon loch ness
 fringe beatles caledonian sleeper barber seville edward bob elizabeth stratford-upon-avon""".split())
 
 
